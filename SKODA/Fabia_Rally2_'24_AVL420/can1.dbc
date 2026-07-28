@@ -1,0 +1,75 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SKODA_Fabia_Rally2__24_AVL420 AIM_LOGGER
+
+BO_ 97 SKODA_Fabia_Rally2__24_AVL420_061: 8 SKODA_Fabia_Rally2__24_AVL420
+ SG_ Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 365 SKODA_Fabia_Rally2__24_AVL420_16D: 8 SKODA_Fabia_Rally2__24_AVL420
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EngineRPM m1 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 366 SKODA_Fabia_Rally2__24_AVL420_16E: 8 SKODA_Fabia_Rally2__24_AVL420
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PedalPosition m8 : 16|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ SteeringAngle m1 : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ FrontBrakePres m4 : 32|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ RearDiffClutchP m5 : 32|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ TripDistance2 m2 : 32|16@1+ (10,0) [0|655350] "m"  AIM_LOGGER
+ SG_ VehicleSpeed m7 : 48|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ STRoadMode m8 : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 367 SKODA_Fabia_Rally2__24_AVL420_16F: 8 SKODA_Fabia_Rally2__24_AVL420
+ SG_ AcvShiftRcmn1 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AcvShiftRcmn2 : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AcvShiftRcmn3 : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SKODA / Fabia Rally2 '24    AVL420, driver 02.00.00, bus mode 6";
+CM_ SG_ 97 Gear "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 365 EngineRPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 366 PedalPosition "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 366 SteeringAngle "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 366 FrontBrakePres "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 366 RearDiffClutchP "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 366 TripDistance2 "AiM channel CC04, 10 Hz, physical = raw*10+0";
+CM_ SG_ 366 VehicleSpeed "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 366 STRoadMode "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 367 AcvShiftRcmn1 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 367 AcvShiftRcmn2 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 367 AcvShiftRcmn3 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+
+

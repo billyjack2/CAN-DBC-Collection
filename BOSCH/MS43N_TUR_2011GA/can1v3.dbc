@@ -1,0 +1,148 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS43N_TUR_2011GA AIM_LOGGER
+
+BO_ 112 BOSCH_MS43N_TUR_2011GA_070: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ Yaw : 0|16@1+ (0.005,-163.8) [-163.8|163.875] "deg/s"  AIM_LOGGER
+ SG_ AccY : 16|16@1+ (0.000127,-4.177) [-4.177|4.14594] "g"  AIM_LOGGER
+
+BO_ 128 BOSCH_MS43N_TUR_2011GA_080: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ YawAcc : 3|13@1+ (1,-4096) [-4096|4095] ""  AIM_LOGGER
+ SG_ AccX : 32|16@1+ (0.000127,-4.177) [-4.177|4.14594] "g"  AIM_LOGGER
+
+BO_ 1472 BOSCH_MS43N_TUR_2011GA_5C0: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ SwPosABS : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BrakePress : 8|16@1+ (0.0153,0) [0|1002.69] "bar"  AIM_LOGGER
+
+BO_ 1904 BOSCH_MS43N_TUR_2011GA_770: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM : 10|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Speed : 27|13@1+ (0.625,0) [0|5119.38] "km/h"  AIM_LOGGER
+ SG_ TPS : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ IgnAngle : 48|8@1+ (0.075,0) [0|19.125] "deg"  AIM_LOGGER
+ SG_ Gear m9 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ WaterTemp m3 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ RelAirCharge m0 : 56|8@1+ (0.075,0) [0|19.125] "%"  AIM_LOGGER
+ SG_ OilTemp m4 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp m5 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AirTemp m6 : 56|8@1+ (1,-0) [-0|255] "C"  AIM_LOGGER
+
+BO_ 1905 BOSCH_MS43N_TUR_2011GA_771: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MAPAfT1 m0 : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ MAPAfT2 m1 : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ FuelPress1 m3 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ WaterPress m4 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ FuelPress2 m3 : 48|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ Baro m2 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+ SG_ OilPress m3 : 56|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ OilPGauge m3 : 56|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ CrankPress m4 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+
+BO_ 1906 BOSCH_MS43N_TUR_2011GA_772: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AFR1 m0 : 16|16@1+ (0.000244141,0) [0|15.9998] "λ"  AIM_LOGGER
+ SG_ FueUsed m2 : 16|16@1+ (0.046,0) [0|3014.61] "l"  AIM_LOGGER
+ SG_ InjTime1 m3 : 16|8@1+ (0.8192,0) [0|208.896] "ms"  AIM_LOGGER
+ SG_ InjTime2 m3 : 24|8@1+ (0.8192,0) [0|208.896] "ms"  AIM_LOGGER
+ SG_ AFR2 m0 : 32|16@1+ (0.000244141,0) [0|15.9998] "λ"  AIM_LOGGER
+ SG_ TCActive m0 : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1907 BOSCH_MS43N_TUR_2011GA_773: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MAPBeT1 m0 : 8|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ LambdaSetPoint m1 : 8|16@1+ (0.000244141,0) [0|15.9998] "λ"  AIM_LOGGER
+ SG_ ExhaustGas1 m2 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ LambdaTemp1 m3 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ ExhaustGas2 m2 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ LambdaTemp2 m3 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ MAPBeT2 m0 : 24|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ GearboxTemp m3 : 24|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+
+BO_ 1909 BOSCH_MS43N_TUR_2011GA_775: 8 BOSCH_MS43N_TUR_2011GA
+ SG_ SpeedFR : 3|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 19|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 35|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 51|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS43N TUR 2011GA, driver 02.00.00, bus mode 6";
+CM_ SG_ 112 Yaw "AiM channel CC02, 10 Hz, physical = raw*0.005-163.8";
+CM_ SG_ 112 AccY "AiM channel CC01, 10 Hz, physical = raw*0.000127-4.177";
+CM_ SG_ 128 YawAcc "AiM channel CC04, 10 Hz, physical = raw*1-4096";
+CM_ SG_ 128 AccX "AiM channel CC03, 10 Hz, physical = raw*0.000127-4.177";
+CM_ SG_ 1472 SwPosABS "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 BrakePress "AiM channel CC05, 10 Hz, physical = raw*0.0153+0";
+CM_ SG_ 1904 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1904 Speed "AiM channel CC08, 10 Hz, physical = raw*0.625+0";
+CM_ SG_ 1904 TPS "AiM channel CC09, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1904 IgnAngle "AiM channel CC10, 10 Hz, physical = raw*0.075+0";
+CM_ SG_ 1904 Gear "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1904 WaterTemp "AiM channel CC12, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 RelAirCharge "AiM channel CC13, 10 Hz, physical = raw*0.075+0";
+CM_ SG_ 1904 OilTemp "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 FuelTemp "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 AirTemp "AiM channel CC16, 10 Hz, physical = raw*1-0";
+CM_ SG_ 1905 MAPAfT1 "AiM channel CC17, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1905 MAPAfT2 "AiM channel CC18, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1905 FuelPress1 "AiM channel CC20, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 WaterPress "AiM channel CC24, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 FuelPress2 "AiM channel CC21, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 Baro "AiM channel CC19, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1905 OilPress "AiM channel CC22, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 OilPGauge "AiM channel CC23, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 CrankPress "AiM channel CC25, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1906 AFR1 "AiM channel CC27, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1906 FueUsed "AiM channel CC29, 10 Hz, physical = raw*0.046+0";
+CM_ SG_ 1906 InjTime1 "AiM channel CC30, 10 Hz, physical = raw*0.8192+0";
+CM_ SG_ 1906 InjTime2 "AiM channel CC31, 10 Hz, physical = raw*0.8192+0";
+CM_ SG_ 1906 AFR2 "AiM channel CC28, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1906 TCActive "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 MAPBeT1 "AiM channel CC32, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1907 LambdaSetPoint "AiM channel CC34, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1907 ExhaustGas1 "AiM channel CC35, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 LambdaTemp1 "AiM channel CC37, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 ExhaustGas2 "AiM channel CC36, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 LambdaTemp2 "AiM channel CC38, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 MAPBeT2 "AiM channel CC33, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1907 GearboxTemp "AiM channel CC39, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1909 SpeedFR "AiM channel CC41, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1909 SpeedRR "AiM channel CC43, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1909 SpeedFL "AiM channel CC40, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1909 SpeedRL "AiM channel CC42, 10 Hz, physical = raw*0.0625+0";
+
+VAL_ 1904 Gear 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" 254 "-" 255 "R" ;
+

@@ -1,0 +1,93 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_X_BOW AIM_LOGGER
+
+BO_ 640 KTM_X_BOW_280: 8 KTM_X_BOW
+ SG_ KTM_CLUTCH_SW : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ KTM_TORQUE : 8|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ KTM_RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ KTM_PPS1 : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ KTM_TORQUE_LOSS : 48|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ KTM_TORQUE_DES : 56|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 648 KTM_X_BOW_288: 8 KTM_X_BOW
+ SG_ KTM_WATER_TEMP : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ KTM_BRAKE_SW : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 896 KTM_X_BOW_380: 8 KTM_X_BOW
+ SG_ KTM_INTK_AIR_T : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ KTM_PPS2 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ KTM_TPS : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 1088 KTM_X_BOW_440: 8 KTM_X_BOW
+ SG_ KTM_GEAR : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ KTM_GBOX_TEMP : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ KTM_GBOX_POTI : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ KTM_GBOX_TVOLT : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1184 KTM_X_BOW_4A0: 8 KTM_X_BOW
+ SG_ KTM_WH_SPD_FL : 0|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ KTM_WH_SPD_FR : 16|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ KTM_WH_SPD_RL : 32|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ KTM_WH_SPD_RR : 48|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+
+BO_ 1416 KTM_X_BOW_588: 8 KTM_X_BOW
+ SG_ KTM_BOOST : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / X-BOW, driver 02.00.02, bus mode 6";
+CM_ SG_ 640 KTM_CLUTCH_SW "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 KTM_TORQUE "AiM channel CC02, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 KTM_RPM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 KTM_PPS1 "AiM channel CC04, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 640 KTM_TORQUE_LOSS "AiM channel CC05, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 KTM_TORQUE_DES "AiM channel CC06, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 648 KTM_WATER_TEMP "AiM channel CC07, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 648 KTM_BRAKE_SW "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 896 KTM_INTK_AIR_T "AiM channel CC09, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 KTM_PPS2 "AiM channel CC10, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 896 KTM_TPS "AiM channel CC11, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 1088 KTM_GEAR "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 KTM_GBOX_TEMP "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 KTM_GBOX_POTI "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 KTM_GBOX_TVOLT "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1184 KTM_WH_SPD_FL "AiM channel CC16, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 KTM_WH_SPD_FR "AiM channel CC17, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 KTM_WH_SPD_RL "AiM channel CC18, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 KTM_WH_SPD_RR "AiM channel CC19, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1416 KTM_BOOST "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+
+

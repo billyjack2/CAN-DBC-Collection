@@ -1,0 +1,125 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_M6_GT3_043 AIM_LOGGER
+
+BO_ 16 BMW_M6_GT3_043_010: 8 BMW_M6_GT3_043
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS_2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 17 BMW_M6_GT3_043_011: 8 BMW_M6_GT3_043
+ SG_ Inje_time : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Lambda : 48|8@1+ (0.005,0.5) [0.5|1.775] ""  AIM_LOGGER
+ SG_ Lambda_2 : 56|8@1+ (0.005,0.5) [0.5|1.775] ""  AIM_LOGGER
+
+BO_ 18 BMW_M6_GT3_043_012: 8 BMW_M6_GT3_043
+ SG_ Igni_angle : 8|16@1+ (0.25,-90) [-90|16293.8] ""  AIM_LOGGER
+ SG_ TC : 56|8@1+ (0.392156,0) [0|99.9998] ""  AIM_LOGGER
+
+BO_ 20 BMW_M6_GT3_043_014: 9 BMW_M6_GT3_043
+ SG_ MAP_press : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ MAP_press_2 : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ PPS : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 32 BMW_M6_GT3_043_020: 9 BMW_M6_GT3_043
+ SG_ CAM_in : 8|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+ SG_ CAM_in_2 : 24|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+ SG_ CAM_out : 40|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+ SG_ CAM_out_2 : 56|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+
+BO_ 33 BMW_M6_GT3_043_021: 8 BMW_M6_GT3_043
+ SG_ Fue_rail : 24|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+ SG_ Fuel_rail_2 : 40|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+
+BO_ 112 BMW_M6_GT3_043_070: 8 BMW_M6_GT3_043
+ SG_ Brake_press_F : 8|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Brake_press_R : 24|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Speed : 40|16@1+ (0.06,0) [0|3932.1] ""  AIM_LOGGER
+
+BO_ 113 BMW_M6_GT3_043_071: 9 BMW_M6_GT3_043
+ SG_ Speed_fl : 8|16@1+ (0.06,0) [0|3932.1] ""  AIM_LOGGER
+ SG_ Speed_fr : 24|16@1+ (0.06,0) [0|3932.1] ""  AIM_LOGGER
+ SG_ Speed_rl : 40|16@1+ (0.06,0) [0|3932.1] ""  AIM_LOGGER
+ SG_ Speed_rr : 56|16@1+ (0.06,0) [0|3932.1] ""  AIM_LOGGER
+
+BO_ 128 BMW_M6_GT3_043_080: 8 BMW_M6_GT3_043
+ SG_ Fuel_press : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 130 BMW_M6_GT3_043_082: 8 BMW_M6_GT3_043
+ SG_ Water_temp : 0|8@1+ (1,-55) [-55|200] ""  AIM_LOGGER
+
+BO_ 144 BMW_M6_GT3_043_090: 8 BMW_M6_GT3_043
+ SG_ Air_temp : 0|8@1+ (1,-55) [-55|200] ""  AIM_LOGGER
+ SG_ Fuel_cons : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Mapping : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 581 BMW_M6_GT3_043_245: 8 BMW_M6_GT3_043
+ SG_ Gear : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / M6_GT3_043, driver 00.01.01, bus mode ?";
+CM_ SG_ 16 TPS "AiM channel ECU 3, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 16 TPS_2 "AiM channel ECU 2, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 16 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 17 Inje_time "AiM channel ECU 4, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 17 Lambda "AiM channel ECU 5, 20 Hz, physical = raw*0.005+0.5";
+CM_ SG_ 17 Lambda_2 "AiM channel ECU 6, 20 Hz, physical = raw*0.005+0.5";
+CM_ SG_ 18 Igni_angle "AiM channel ECU 7, 20 Hz, physical = raw*0.25-90";
+CM_ SG_ 18 TC "AiM channel ECU 30, 20 Hz, physical = raw*0.392156+0";
+CM_ SG_ 20 MAP_press "AiM channel ECU 8, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 20 MAP_press_2 "AiM channel ECU 9, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 20 PPS "AiM channel ECU 10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 32 CAM_in "AiM channel ECU 11, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 32 CAM_in_2 "AiM channel ECU 12, 20 Hz, physical = raw*0.25+0";
+CM_ SG_ 32 CAM_out "AiM channel ECU 13, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 32 CAM_out_2 "AiM channel ECU 14, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 33 Fue_rail "AiM channel ECU 15, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 33 Fuel_rail_2 "AiM channel ECU 16, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 112 Brake_press_F "AiM channel ECU 17, 20 Hz, physical = raw*0.005+0";
+CM_ SG_ 112 Brake_press_R "AiM channel ECU 18, 20 Hz, physical = raw*0.005+0";
+CM_ SG_ 112 Speed "AiM channel ECU 19, 20 Hz, physical = raw*0.06+0";
+CM_ SG_ 113 Speed_fl "AiM channel ECU 20, 20 Hz, physical = raw*0.06+0";
+CM_ SG_ 113 Speed_fr "AiM channel ECU 21, 20 Hz, physical = raw*0.06+0";
+CM_ SG_ 113 Speed_rl "AiM channel ECU 22, 20 Hz, physical = raw*0.06+0";
+CM_ SG_ 113 Speed_rr "AiM channel ECU 23, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 128 Fuel_press "AiM channel ECU 24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 130 Water_temp "AiM channel ECU 25, 10 Hz, physical = raw*1-55";
+CM_ SG_ 144 Air_temp "AiM channel ECU 26, 10 Hz, physical = raw*1-55";
+CM_ SG_ 144 Fuel_cons "AiM channel ECU 27, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 144 Mapping "AiM channel ECU 28, 20 Hz, physical = raw*1+0";
+CM_ SG_ 581 Gear "AiM channel ECU 29, 20 Hz, physical = raw*1+0";
+
+

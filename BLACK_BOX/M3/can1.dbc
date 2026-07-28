@@ -1,0 +1,77 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BLACK_BOX_M3 AIM_LOGGER
+
+BO_ 1 BLACK_BOX_M3_001: 8 BLACK_BOX_M3
+ SG_ ECU_RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_TPS : 16|16@1+ (0.0078125,0) [0|511.992] "%"  AIM_LOGGER
+ SG_ ECU_MAP : 32|16@1+ (0.00025,0) [0|16.3837] "bar"  AIM_LOGGER
+ SG_ ECU_LAMBDA : 48|16@1+ (0.0001,0) [0|6.5535] "λ"  AIM_LOGGER
+
+BO_ 2 BLACK_BOX_M3_002: 8 BLACK_BOX_M3
+ SG_ ECU_ECT : 0|16@1+ (0.01,-100) [-100|555.35] "C"  AIM_LOGGER
+ SG_ ECU_IAT : 16|16@1+ (0.01,-100) [-100|555.35] "C"  AIM_LOGGER
+ SG_ ECU_V_BATT : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ ECU_ROAD_SPD : 48|16@1+ (0.2,0) [0|13107] "km/h"  AIM_LOGGER
+
+BO_ 3 BLACK_BOX_M3_003: 8 BLACK_BOX_M3
+ SG_ ECU_FUEL_ETH : 0|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ ECU_OILP : 20|12@1+ (0.0689474,0) [0|282.34] "bar"  AIM_LOGGER
+ SG_ ECU_FUEP : 36|12@1+ (0.0689474,0) [0|282.34] "bar"  AIM_LOGGER
+ SG_ ECU_FUEL_T : 48|16@1+ (0.01,-100) [-100|555.35] "C"  AIM_LOGGER
+
+BO_ 4 BLACK_BOX_M3_004: 8 BLACK_BOX_M3
+ SG_ ECU_LAUNCH : 0|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ ECU_GEAR : 16|8@1+ (1,-100) [-100|155] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol BLACK_BOX / M3, driver 02.00.01, bus mode 6";
+CM_ SG_ 1 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1 ECU_TPS "AiM channel CC02, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1 ECU_MAP "AiM channel CC03, 10 Hz, physical = raw*0.00025+0";
+CM_ SG_ 1 ECU_LAMBDA "AiM channel CC04, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 2 ECU_ECT "AiM channel CC05, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 2 ECU_IAT "AiM channel CC06, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 2 ECU_V_BATT "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2 ECU_ROAD_SPD "AiM channel CC08, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 3 ECU_FUEL_ETH "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 3 ECU_OILP "AiM channel CC10, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 3 ECU_FUEP "AiM channel CC11, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 3 ECU_FUEL_T "AiM channel CC12, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 4 ECU_LAUNCH "AiM channel CC13, 10 Hz, physical = raw*10+0";
+CM_ SG_ 4 ECU_GEAR "AiM channel CC14, 10 Hz, physical = raw*1-100";
+
+

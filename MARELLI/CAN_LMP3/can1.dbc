@@ -1,0 +1,115 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_CAN_LMP3 AIM_LOGGER
+
+BO_ 256 MARELLI_CAN_LMP3_100: 9 MARELLI_CAN_LMP3
+ SG_ ECU_WSPD_FL : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ ECU_WSPD_FR : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ ECU_WSPD_RL : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ ECU_WSPD_RR : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 264 MARELLI_CAN_LMP3_108: 8 MARELLI_CAN_LMP3
+ SG_ ECU_TPS : 8|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ ECU_PEDAL : 40|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 272 MARELLI_CAN_LMP3_110: 9 MARELLI_CAN_LMP3
+ SG_ ECU_T_AIR : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ECU_T_WATER : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ECU_T_OIL : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ECU_T_GBOX : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 296 MARELLI_CAN_LMP3_128: 8 MARELLI_CAN_LMP3
+ SG_ ECU_P_OIL : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_P_FUEL : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_P_BARO : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 312 MARELLI_CAN_LMP3_138: 8 MARELLI_CAN_LMP3
+ SG_ ECU_STEER_ANG : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ ECU_P_MEGALINE : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_V_BATT : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 360 MARELLI_CAN_LMP3_168: 8 MARELLI_CAN_LMP3
+ SG_ ECU_GBOX_BARREL : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 368 MARELLI_CAN_LMP3_170: 9 MARELLI_CAN_LMP3
+ SG_ ECU_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_P_INLET : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_VEH_SPEED : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 392 MARELLI_CAN_LMP3_188: 8 MARELLI_CAN_LMP3
+ SG_ ECU_GEAR : 24|16@1+ (1,-1) [-1|65534] "gear"  AIM_LOGGER
+
+BO_ 424 MARELLI_CAN_LMP3_1A8: 9 MARELLI_CAN_LMP3
+ SG_ ECU_LAP_T : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_LAP_N : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 432 MARELLI_CAN_LMP3_1B0: 9 MARELLI_CAN_LMP3
+ SG_ ECU_P_BRK_F : 8|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ ECU_P_BRK_R : 24|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ ECU_CONS_LAP : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ ECU_FUEL_LEV : 56|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / CAN_LMP3, driver 02.00.02, bus mode 6";
+CM_ SG_ 256 ECU_WSPD_FL "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_WSPD_FR "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_WSPD_RL "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_WSPD_RR "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 ECU_TPS "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 ECU_PEDAL "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 ECU_T_AIR "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 ECU_T_WATER "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 ECU_T_OIL "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 ECU_T_GBOX "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 296 ECU_P_OIL "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 ECU_P_FUEL "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 ECU_P_BARO "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 ECU_STEER_ANG "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 312 ECU_P_MEGALINE "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 ECU_V_BATT "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 360 ECU_GBOX_BARREL "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 ECU_RPM "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 ECU_P_INLET "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 368 ECU_VEH_SPEED "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 ECU_GEAR "AiM channel CC21, 10 Hz, physical = raw*1-1";
+CM_ SG_ 424 ECU_LAP_T "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 ECU_LAP_N "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 ECU_P_BRK_F "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 ECU_P_BRK_R "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 ECU_CONS_LAP "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 432 ECU_FUEL_LEV "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+
+

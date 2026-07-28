@@ -1,0 +1,117 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PORSCHE_911_GT3_R_041 AIM_LOGGER
+
+BO_ 577 PORSCHE_911_GT3_R_041_241: 9 PORSCHE_911_GT3_R_041
+ SG_ Speed_fl : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_fr : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rl : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rr : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 579 PORSCHE_911_GT3_R_041_243: 8 PORSCHE_911_GT3_R_041
+ SG_ Brake_press_F : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Brake_press_R : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 586 PORSCHE_911_GT3_R_041_24A: 8 PORSCHE_911_GT3_R_041
+ SG_ Steer_angle : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Brake : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Speed : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1344 PORSCHE_911_GT3_R_041_540: 8 PORSCHE_911_GT3_R_041
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Fuel_quanti : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Rail_press : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1346 PORSCHE_911_GT3_R_041_542: 8 PORSCHE_911_GT3_R_041
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS_2 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1348 PORSCHE_911_GT3_R_041_544: 8 PORSCHE_911_GT3_R_041
+ SG_ Fuel_cons : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1349 PORSCHE_911_GT3_R_041_545: 8 PORSCHE_911_GT3_R_041
+ SG_ Gear : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1369 PORSCHE_911_GT3_R_041_559: 8 PORSCHE_911_GT3_R_041
+ SG_ MAP_press : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Air_temp : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1370 PORSCHE_911_GT3_R_041_55A: 8 PORSCHE_911_GT3_R_041
+ SG_ Lambda : 48|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+ SG_ Lambda_2 : 56|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+
+BO_ 1372 PORSCHE_911_GT3_R_041_55C: 9 PORSCHE_911_GT3_R_041
+ SG_ Water_temp : 0|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ Baro_press : 8|8@1+ (0.004,0.1) [0.1|1.12] ""  AIM_LOGGER
+ SG_ CAM_IN_L : 16|8@1+ (0.25,-31) [-31|32.75] ""  AIM_LOGGER
+ SG_ CAM_IN_R : 24|8@1+ (0.25,-31) [-31|32.75] ""  AIM_LOGGER
+ SG_ TC : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fuel_press : 40|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+ SG_ Rail_press_2 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PORSCHE / 911_GT3_R_041, driver 00.01.02, bus mode ?";
+CM_ SG_ 577 Speed_fl "AiM channel ECU 2, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 577 Speed_fr "AiM channel ECU 3, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 577 Speed_rl "AiM channel ECU 4, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 577 Speed_rr "AiM channel ECU 5, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 579 Brake_press_F "AiM channel ECU 6, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 579 Brake_press_R "AiM channel ECU 7, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 586 Steer_angle "AiM channel ECU 28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 586 Brake "AiM channel ECU 8, 20 Hz, physical = raw*1+0";
+CM_ SG_ 586 Speed "AiM channel ECU 9, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1344 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1344 Fuel_quanti "AiM channel ECU 10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 Rail_press "AiM channel ECU 11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 PPS "AiM channel ECU 12, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 TPS "AiM channel ECU 13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 TPS_2 "AiM channel ECU 14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1348 Fuel_cons "AiM channel ECU 15, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1349 Gear "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1369 MAP_press "AiM channel ECU 17, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 1369 Air_temp "AiM channel ECU 18, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1370 Lambda "AiM channel ECU 19, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1370 Lambda_2 "AiM channel ECU 20, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1372 Water_temp "AiM channel ECU 21, 20 Hz, physical = raw*1-40";
+CM_ SG_ 1372 Baro_press "AiM channel ECU 22, 20 Hz, physical = raw*0.004+0.1";
+CM_ SG_ 1372 CAM_IN_L "AiM channel ECU 23, 10 Hz, physical = raw*0.25-31";
+CM_ SG_ 1372 CAM_IN_R "AiM channel ECU 24, 10 Hz, physical = raw*0.25-31";
+CM_ SG_ 1372 TC "AiM channel ECU 27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1372 Fuel_press "AiM channel ECU 25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1372 Rail_press_2 "AiM channel ECU 26, 10 Hz, physical = raw*0.1+0";
+
+

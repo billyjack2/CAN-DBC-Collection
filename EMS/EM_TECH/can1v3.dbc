@@ -1,0 +1,167 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EMS_EM_TECH AIM_LOGGER
+
+BO_ 1280 EMS_EM_TECH_500: 8 EMS_EM_TECH
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ManifAirPress : 24|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ ThrotPos : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1281 EMS_EM_TECH_501: 9 EMS_EM_TECH
+ SG_ IntkAirTemp : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EngCoolTemp : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FuelTemp : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ VBatt : 56|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+
+BO_ 1282 EMS_EM_TECH_502: 9 EMS_EM_TECH
+ SG_ EthPercent : 8|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ AFR1 : 24|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+ SG_ AFR2 : 40|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+ SG_ BaroPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1283 EMS_EM_TECH_503: 9 EMS_EM_TECH
+ SG_ InjAng : 8|16@1+ (2.85714,0) [0|187243] "deg"  AIM_LOGGER
+ SG_ IgnT : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ InjTime : 56|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+
+BO_ 1284 EMS_EM_TECH_504: 9 EMS_EM_TECH
+ SG_ Analog1 : 8|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ Analog2 : 24|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ ANalog3 : 40|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ Analog4 : 56|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+
+BO_ 1285 EMS_EM_TECH_505: 9 EMS_EM_TECH
+ SG_ Analog : 8|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ Analog6 : 24|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ Analog7 : 40|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+ SG_ Analog8 : 56|16@1+ (4.87805,0) [0|319683] "mV"  AIM_LOGGER
+
+BO_ 1288 EMS_EM_TECH_508: 9 EMS_EM_TECH
+ SG_ KnkCy1 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy3 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy4 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1289 EMS_EM_TECH_509: 9 EMS_EM_TECH
+ SG_ KnkCy5 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy6 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy7 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnkCy8 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1294 EMS_EM_TECH_50E: 9 EMS_EM_TECH
+ SG_ PWM1 : 8|16@1+ (0.391304,0) [0|25644.1] "%"  AIM_LOGGER
+ SG_ PWM2 : 24|16@1+ (0.391304,0) [0|25644.1] "%"  AIM_LOGGER
+ SG_ PWM3 : 40|16@1+ (0.391304,0) [0|25644.1] "%"  AIM_LOGGER
+ SG_ PWM4 : 56|16@1+ (0.391304,0) [0|25644.1] "%"  AIM_LOGGER
+
+BO_ 1296 EMS_EM_TECH_510: 9 EMS_EM_TECH
+ SG_ InjCy1 : 8|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+ SG_ InjCy2 : 24|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+ SG_ InjCy3 : 40|16@1+ (4,0) [0|262140] "%"  AIM_LOGGER
+ SG_ InjCy4 : 56|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+
+BO_ 1297 EMS_EM_TECH_511: 9 EMS_EM_TECH
+ SG_ InjCy5 : 8|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+ SG_ InjCy6 : 24|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+ SG_ InjCy7 : 40|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+ SG_ InjCy8 : 56|16@1+ (4,0) [0|262140] "ms"  AIM_LOGGER
+
+BO_ 1298 EMS_EM_TECH_512: 9 EMS_EM_TECH
+ SG_ IgnCy1 : 8|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy2 : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy3 : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy4 : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 1299 EMS_EM_TECH_513: 9 EMS_EM_TECH
+ SG_ IgnCy5 : 8|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy6 : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy7 : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IgnCy8 : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol EMS / EM_TECH, driver 02.00.00, bus mode 6";
+CM_ SG_ 1280 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 ManifAirPress "AiM channel CC03, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1280 ThrotPos "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1281 IntkAirTemp "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1281 EngCoolTemp "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1281 FuelTemp "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1281 VBatt "AiM channel CC07, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1282 EthPercent "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 AFR1 "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1282 AFR2 "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1282 BaroPress "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1283 InjAng "AiM channel CC12, 10 Hz, physical = raw*2.85714+0";
+CM_ SG_ 1283 IgnT "AiM channel CC13, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1283 InjTime "AiM channel CC14, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1284 Analog1 "AiM channel CC15, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1284 Analog2 "AiM channel CC16, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1284 ANalog3 "AiM channel CC17, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1284 Analog4 "AiM channel CC18, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1285 Analog "AiM channel CC19, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1285 Analog6 "AiM channel CC20, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1285 Analog7 "AiM channel CC21, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1285 Analog8 "AiM channel CC22, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 1288 KnkCy1 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1288 KnkCy2 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1288 KnkCy3 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1288 KnkCy4 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1289 KnkCy5 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1289 KnkCy6 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1289 KnkCy7 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1289 KnkCy8 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1294 PWM1 "AiM channel CC31, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 1294 PWM2 "AiM channel CC32, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 1294 PWM3 "AiM channel CC33, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 1294 PWM4 "AiM channel CC34, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 1296 InjCy1 "AiM channel CC35, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1296 InjCy2 "AiM channel CC36, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1296 InjCy3 "AiM channel CC37, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1296 InjCy4 "AiM channel CC38, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1297 InjCy5 "AiM channel CC39, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1297 InjCy6 "AiM channel CC40, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1297 InjCy7 "AiM channel CC41, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1297 InjCy8 "AiM channel CC42, 10 Hz, physical = raw*4+0";
+CM_ SG_ 1298 IgnCy1 "AiM channel CC43, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1298 IgnCy2 "AiM channel CC44, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1298 IgnCy3 "AiM channel CC45, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1298 IgnCy4 "AiM channel CC46, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1299 IgnCy5 "AiM channel CC47, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1299 IgnCy6 "AiM channel CC48, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1299 IgnCy7 "AiM channel CC49, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1299 IgnCy8 "AiM channel CC50, 10 Hz, physical = raw*0.25+0";
+
+

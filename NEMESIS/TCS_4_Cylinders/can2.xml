@@ -1,0 +1,1085 @@
+<?xml version='1.0'?>
+<canali_ecu>
+<e c="ElencoGConf" i="ElencoGConf.1">
+  <p n="SELECTED_CONF">GConfParam.1.1</p>
+  <p n="VerECUxml"></p>
+  <e c="GConfParam" i="GConfParam.1.1">
+    <p n="CANDevType">2</p>
+      <p n="drvtype">CAN</p>
+      <p n="verdate">20171102</p>
+      
+	<p n= "verdrv">00.01.01</p>
+    <p n= "mancode">99</p>
+    <p n= "manname">NEMESIS</p>
+      <p n="manlabel">NEMESIS</p>
+      <p n="modlabel">TCS_4_Cylinders</p>
+    <p n= "modcode">3</p>
+    <p n= "modname">TCS_4_Cylinders</p>
+    <e c="BusConfiguration" i="">
+      <p n="bitrate">125000</p>
+    </e>
+    <e c="ElencoMetaCanali" i="">
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">0</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 1</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">15</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">0</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_RPM</p>
+            <p n= "ShortName">RPM</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_RPM">
+              <p n= "Hi">32000</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_RPM</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">rpm</p>
+              <p n="gettext_NAME">SN_ECU_RPM</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x248</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">56</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">1</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 2</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">67567632</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">1</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_WHEEL_F</p>
+            <p n= "ShortName">WHF</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_VEL_KMHX10">
+              <p n= "Hi">600</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_SPEED</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">km/h</p>
+              <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.036</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x24C</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">2</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 3</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">34013200</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">2</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_WHEEL_R</p>
+            <p n= "ShortName">WHR</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_VEL_KMHX10">
+              <p n= "Hi">600</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_SPEED</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">km/h</p>
+              <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.036</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x24C</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">56</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">3</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 4</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">3713</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">3</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_TPS</p>
+            <p n= "ShortName">TPS</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_PERC">
+              <p n= "Hi">200</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_PERCENT</p>
+              <p n= "MeasuredObject">FID_OBJ_THROTTLE_LOAD</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">%</p>
+              <p n="gettext_NAME">SN_ECU_PERC</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x248</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">4</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 5</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">405</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">4</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">100000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_BATTVOLT</p>
+            <p n= "ShortName">BAT</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_TENS_VOLTX1000">
+              <p n= "Hi">36</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_VOLTAGE</p>
+              <p n= "MeasuredObject">FID_OBJ_BATTERY</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">V</p>
+              <p n="gettext_NAME">SN_ECU_TENS_VOLTX1000</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x23C</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">40</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">5</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 6</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">3723</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">5</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">100000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_TPS_Raw</p>
+            <p n= "ShortName">TPSR</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">131070</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_THROTTLE_LOAD</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x23C</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">56</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">6</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 7</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">198546</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">6</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_T_IGNCOIL1</p>
+            <p n= "ShortName">IGN1</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_TIME_US">
+              <p n= "Hi">10000</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_TIME</p>
+              <p n= "MeasuredObject">FID_OBJ_INJECTION</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">us</p>
+              <p n="gettext_NAME">SN_ECU_TIME_US</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.000001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x244</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">8</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">7</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 8</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">198546</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">7</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_T_IGNCOIL2</p>
+            <p n= "ShortName">IGN2</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_TIME_US">
+              <p n= "Hi">10000</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_TIME</p>
+              <p n= "MeasuredObject">FID_OBJ_INJECTION</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">us</p>
+              <p n="gettext_NAME">SN_ECU_TIME_US</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.000001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x244</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">8</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 9</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">198546</p>
+            <p n="FwChTyp">10</p>
+            <p n="FwFlags">2</p>
+            <p n= "IDFis">8</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_T_IGNCOIL3</p>
+            <p n= "ShortName">ING3</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_TIME_US">
+              <p n= "Hi">10000</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_TIME</p>
+              <p n= "MeasuredObject">FID_OBJ_INJECTION</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">us</p>
+              <p n="gettext_NAME">SN_ECU_TIME_US</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.000001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x264</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">8</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">9</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 10</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">198546</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">9</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_T_IGNCOIL4</p>
+            <p n= "ShortName">ING4</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_TIME_US">
+              <p n= "Hi">10000</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_TIME</p>
+              <p n= "MeasuredObject">FID_OBJ_INJECTION</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">us</p>
+              <p n="gettext_NAME">SN_ECU_TIME_US</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.000001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x264</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">10</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 11</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">426000</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">10</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_SPD_Virt</p>
+            <p n= "ShortName">SPDV</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_VEL_KMHX10">
+              <p n= "Hi">600</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_SPEED</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">km/h</p>
+              <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.036</p>
+                </e>
+              <p n="InitValue">0</p>
+              </e>
+            <e c="CANP" i="">
+              <p n="CID">0x250</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">56</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">11</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 12</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">1</p>
+            <p n="RawFmt">1</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">693377</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">11</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_TYRE_SLIP%</p>
+            <p n= "ShortName">TYSL</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_PERC_X10">
+              <p n= "Hi">600</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_PERCENT</p>
+              <p n= "MeasuredObject">FID_OBJ_SLOPE</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">%</p>
+              <p n="gettext_NAME">SN_ECU_PERC_X10</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.1</p>
+                </e>
+              <p n="InitValue">0</p>
+              </e>
+            <e c="CANP" i="">
+              <p n="CID">0x254</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">40</p>
+            </e>
+          </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">12</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 13</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">6</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">12</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_TC_MAP_LEV</p>
+            <p n= "ShortName">TCLV</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">16</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+              </e>
+            <e c="CANP" i="">
+              <p n="CID">0x254 </p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">48</p>
+            </e>
+          </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">13</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 14</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">13</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_TC_SLIP_COR</p>
+            <p n= "ShortName">TCCR</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">16</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+              </e>
+            <e c="CANP" i="">
+              <p n="CID">0x254</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">56</p>
+            </e>
+          </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">14</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 15</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">6</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">14</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_QUICK_SHFT</p>
+            <p n= "ShortName">QSSF</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x258</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">16</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">15</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 16</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">1</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">15</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">10000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_CRN_POS_Base</p>
+            <p n= "ShortName">CPBA</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPUROX1000">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPUROX1000</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x254</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">16</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 17</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">20</p>
+            <p n="RawFmt">1</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">16</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">20000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_CRN_POS_Trim</p>
+            <p n= "ShortName">CPTR</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPUROX1000">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPUROX1000</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">0.001</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x264</p>
+              <p n="CFlg">0</p>
+              <p n="bLen">16</p>
+              <p n="sBit">40</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">17</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 18</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">17</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_SYST_ST_2</p>
+            <p n= "ShortName">SYS2</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x25C</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">16</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">18</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 19</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">18</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_SYST_ST_1</p>
+            <p n= "ShortName">SYS1</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x25C</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">19</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 20</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">19</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_DIAG_ERR1</p>
+            <p n= "ShortName">ERR1</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x260</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">0</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">20</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 21</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">20</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_DIAG_ERR2</p>
+            <p n= "ShortName">ERR2</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x260</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">8</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">21</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 22</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">21</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_DIAG_ERR3</p>
+            <p n= "ShortName">ERR3</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x260</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">16</p>
+              </e>
+            </e>
+          </e>
+          </e>
+        <e c="MetaCanale" i="">
+        <p n="IDFisicoStart">22</p>
+        <p n="TipoMetaCanale">202</p>
+        <e c="ElencoCanaliMetaCanale" i="">
+          <e c="Canale" i="">
+            <p n="CHID">ECU 23</p>
+            <p n="ChAbil">1</p>
+            <p n="ChC">0</p>
+            <p n="ChCC">0</p>
+            <p n="ChFmt">4</p>
+            <p n="RawFmt">4</p>
+            <p n="ChMemo">1</p>
+            <p n="ChModif">1</p>
+            <p n="ChVisib">1</p>
+            <p n= "FID">11</p>
+            <p n="FwChTyp">10</p>
+            <p n= "IDFis">22</p>
+            <p n="IuS">100000</p>
+            <p n= "MaxFreqIus">50000</p>
+            <p n="MinFreqIus">1000000</p>
+            <p n="LongName">TCS_DIAG_ERR4</p>
+            <p n= "ShortName">ERR4</p>
+            <p n="SwTipoCanale">31</p>
+            <e c="SENS" i="SN_ECU_NUMPURO">
+              <p n= "Hi">510</p>
+              <p n="In">mV</p>
+              <p n= "PhysicalQuantity">FID_PHI_NUMBER</p>
+              <p n= "MeasuredObject">FID_OBJ_UNDEFINED</p>
+              <p n= "Lo">0</p>
+              <p n="Type">undef</p>
+              <p n="UIB">#</p>
+              <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+              <e c="ConvFunc" i="polyn">
+                <p n="1">1</p>
+                </e>
+              <p n="InitValue">0</p>
+            </e>
+            <e c="CANP" i="">
+              <p n="CID">0x260</p>
+              <p n="CFlg">1</p>
+              <p n="bLen">8</p>
+              <p n="sBit">24</p>
+              </e>
+            </e>
+          </e>
+          </e>
+      <p n="MaxMetaCanali">23</p>
+    </e>
+  </e>
+</e>
+</canali_ecu>

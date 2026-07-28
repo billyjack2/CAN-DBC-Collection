@@ -1,0 +1,132 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_MINI_CHALLENGE AIM_LOGGER
+
+BO_ 168 BMW_MINI_CHALLENGE_0A8: 8 BMW_MINI_CHALLENGE
+ SG_ TorqueActual : 9|15@1+ (0.03125,0) [0|1023.97] "Nm"  AIM_LOGGER
+ SG_ TorqueStatus : 24|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ ClutchSw : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake : 61|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 170 BMW_MINI_CHALLENGE_0AA: 8 BMW_MINI_CHALLENGE
+ SG_ PedalPos : 24|8@1+ (0.3906,0) [0|99.603] "%"  AIM_LOGGER
+ SG_ RPM : 34|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+
+BO_ 196 BMW_MINI_CHALLENGE_0C4: 8 BMW_MINI_CHALLENGE
+ SG_ SWAngle : 0|16@1+ (0.043956,0) [0|2880.66] "deg"  AIM_LOGGER
+
+BO_ 206 BMW_MINI_CHALLENGE_0CE: 8 BMW_MINI_CHALLENGE
+ SG_ SpeedFL : 1|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 17|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 33|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 49|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 414 BMW_MINI_CHALLENGE_19E: 8 BMW_MINI_CHALLENGE
+ SG_ BrakePress : 48|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 416 BMW_MINI_CHALLENGE_1A0: 8 BMW_MINI_CHALLENGE
+ SG_ SpeedVeh : 0|12@1+ (1,0) [0|4095] "km/h"  AIM_LOGGER
+ SG_ LongAcc : 16|12@1+ (0.0254842,0) [0|104.358] "g"  AIM_LOGGER
+ SG_ LatAcc : 28|12@1+ (0.254842,0) [0|1043.58] "g"  AIM_LOGGER
+ SG_ Gyro : 41|11@1+ (0.01,0) [0|20.47] "deg"  AIM_LOGGER
+
+BO_ 436 BMW_MINI_CHALLENGE_1B4: 8 BMW_MINI_CHALLENGE
+ SG_ DashSpeed : 0|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+
+BO_ 464 BMW_MINI_CHALLENGE_1D0: 8 BMW_MINI_CHALLENGE
+ SG_ WaterTemp : 0|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ Baro : 24|8@1+ (0.002,0.598) [0.598|1.108] "bar"  AIM_LOGGER
+ SG_ FuelInjection : 32|16@1+ (1e-06,0) [0|0.065535] "l"  AIM_LOGGER
+
+BO_ 690 BMW_MINI_CHALLENGE_2B2: 8 BMW_MINI_CHALLENGE
+ SG_ BrkFL : 0|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BrkFR : 8|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BrkRL : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BrkRR : 24|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 711 BMW_MINI_CHALLENGE_2C7: 8 BMW_MINI_CHALLENGE
+ SG_ DispOilTemp : 0|8@1+ (1,-50) [-50|205] "C"  AIM_LOGGER
+ SG_ DispOilPress : 25|7@1+ (0.1,0) [0|12.7] "bar"  AIM_LOGGER
+ SG_ DispBoost : 32|8@1+ (0.016,0) [0|4.08] "bar"  AIM_LOGGER
+
+BO_ 784 BMW_MINI_CHALLENGE_310: 8 BMW_MINI_CHALLENGE
+ SG_ AmbientTemp : 0|8@1+ (0.15,0) [0|38.25] "C"  AIM_LOGGER
+
+BO_ 816 BMW_MINI_CHALLENGE_330: 8 BMW_MINI_CHALLENGE
+ SG_ Distance : 0|16@1+ (1000,0) [0|6.5535e+07] "m"  AIM_LOGGER
+ SG_ FuelLevel : 24|8@1+ (1.5625,0) [0|398.437] "%"  AIM_LOGGER
+
+BO_ 937 BMW_MINI_CHALLENGE_3A9: 8 BMW_MINI_CHALLENGE
+ SG_ StatusButton : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 948 BMW_MINI_CHALLENGE_3B4: 8 BMW_MINI_CHALLENGE
+ SG_ Battery : 0|12@1+ (10,0) [0|40950] "mV"  AIM_LOGGER
+
+
+CM_ SG_ 168 TorqueActual "AiM channel CC01, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 168 TorqueStatus "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ClutchSw "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 Brake "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 170 PedalPos "AiM channel CC06, 10 Hz, physical = raw*0.3906+0";
+CM_ SG_ 170 RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 196 SWAngle "AiM channel CC07, 10 Hz, physical = raw*0.043956+0";
+CM_ SG_ 206 SpeedFL "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 SpeedFR "AiM channel CC09, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 SpeedRL "AiM channel CC10, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 SpeedRR "AiM channel CC11, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 414 BrakePress "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 SpeedVeh "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 LongAcc "AiM channel CC14, 10 Hz, physical = raw*0.0254842+0";
+CM_ SG_ 416 LatAcc "AiM channel CC15, 10 Hz, physical = raw*0.254842+0";
+CM_ SG_ 416 Gyro "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 436 DashSpeed "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 464 WaterTemp "AiM channel CC18, 10 Hz, physical = raw*1-48";
+CM_ SG_ 464 Baro "AiM channel CC19, 10 Hz, physical = raw*0.002+0.598";
+CM_ SG_ 464 FuelInjection "AiM channel CC20, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 690 BrkFL "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BrkFR "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BrkRL "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BrkRR "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 711 DispOilTemp "AiM channel CC25, 10 Hz, physical = raw*1-50";
+CM_ SG_ 711 DispOilPress "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 711 DispBoost "AiM channel CC27, 10 Hz, physical = raw*0.016+0";
+CM_ SG_ 784 AmbientTemp "AiM channel CC28, 10 Hz, physical = raw*0.15+0";
+CM_ SG_ 816 Distance "AiM channel CC29, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 816 FuelLevel "AiM channel CC30, 10 Hz, physical = raw*1.5625+0";
+CM_ SG_ 937 StatusButton "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 948 Battery "AiM channel CC32, 10 Hz, physical = raw*10+0";
+
+

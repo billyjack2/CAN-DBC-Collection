@@ -1,0 +1,264 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SIMULATORS_rFactor2 AIM_LOGGER
+
+BO_ 1520 SIMULATORS_rFactor2_5F0: 8 SIMULATORS_rFactor2
+ SG_ WaterTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ AirTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1521 SIMULATORS_rFactor2_5F1: 8 SIMULATORS_rFactor2
+ SG_ Clutch : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ Brake : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1522 SIMULATORS_rFactor2_5F2: 8 SIMULATORS_rFactor2
+ SG_ Throttle : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ FuelLevel : 32|32@1+ (1,0) [0|4.29497e+09] "l"  AIM_LOGGER
+
+BO_ 1523 SIMULATORS_rFactor2_5F3: 8 SIMULATORS_rFactor2
+ SG_ LatAccel : 0|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+ SG_ LongAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1524 SIMULATORS_rFactor2_5F4: 8 SIMULATORS_rFactor2
+ SG_ OilTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ PitchRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1525 SIMULATORS_rFactor2_5F5: 8 SIMULATORS_rFactor2
+ SG_ FLBrake : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ RollRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1526 SIMULATORS_rFactor2_5F6: 8 SIMULATORS_rFactor2
+ SG_ FRBrake : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ YawRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1527 SIMULATORS_rFactor2_5F7: 8 SIMULATORS_rFactor2
+ SG_ Speed : 0|32@1+ (1,0) [0|4.29497e+09] "km/h"  AIM_LOGGER
+ SG_ RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PlyCarPos : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1528 SIMULATORS_rFactor2_5F8: 8 SIMULATORS_rFactor2
+ SG_ TrackTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FuelLevelPct : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1529 SIMULATORS_rFactor2_5F9: 8 SIMULATORS_rFactor2
+ SG_ BrakeBias : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ VertAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1530 SIMULATORS_rFactor2_5FA: 8 SIMULATORS_rFactor2
+ SG_ RLBrake : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ RRBrake : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1531 SIMULATORS_rFactor2_5FB: 8 SIMULATORS_rFactor2
+ SG_ FLTirePress : 0|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+ SG_ FRTirePress : 32|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+
+BO_ 1532 SIMULATORS_rFactor2_5FC: 8 SIMULATORS_rFactor2
+ SG_ RLTirePress : 0|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+ SG_ RRTirePress : 32|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+
+BO_ 1533 SIMULATORS_rFactor2_5FD: 8 SIMULATORS_rFactor2
+ SG_ FLTireCoreTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FRTireCoreTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1534 SIMULATORS_rFactor2_5FE: 8 SIMULATORS_rFactor2
+ SG_ RLTireCoreTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ RRTireCoreTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1535 SIMULATORS_rFactor2_5FF: 8 SIMULATORS_rFactor2
+ SG_ CarDamageSecA : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecE : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecB : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecF : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1536 SIMULATORS_rFactor2_600: 8 SIMULATORS_rFactor2
+ SG_ CarDamageSecC : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecG : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecD : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarDamageSecH : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1537 SIMULATORS_rFactor2_601: 8 SIMULATORS_rFactor2
+ SG_ FLBrakeTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FRBrakeTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1538 SIMULATORS_rFactor2_602: 8 SIMULATORS_rFactor2
+ SG_ RLBrakeTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ RRBrakeTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1539 SIMULATORS_rFactor2_603: 8 SIMULATORS_rFactor2
+ SG_ TractionControl : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ClutchRPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ABS : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ StabilityCtrl : 48|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+
+BO_ 1540 SIMULATORS_rFactor2_604: 8 SIMULATORS_rFactor2
+ SG_ NumPitstops : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ScheduledPit : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TurboBoostPress : 32|32@1+ (0.01,0) [0|4.29497e+07] "kPa"  AIM_LOGGER
+
+BO_ 1541 SIMULATORS_rFactor2_605: 8 SIMULATORS_rFactor2
+ SG_ PitState : 0|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ NumPenalties : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RFlapLegStatus : 32|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ AutoShifter : 48|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+
+BO_ 1542 SIMULATORS_rFactor2_606: 8 SIMULATORS_rFactor2
+ SG_ TimeBehindNext : 0|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+ SG_ LapsBehindNext : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TimeBehindLead : 32|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+ SG_ LapsBehindLead : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1543 SIMULATORS_rFactor2_607: 8 SIMULATORS_rFactor2
+ SG_ FLiTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRiTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLiTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRiTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1544 SIMULATORS_rFactor2_608: 8 SIMULATORS_rFactor2
+ SG_ FLmTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRmTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLmTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRmTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1545 SIMULATORS_rFactor2_609: 8 SIMULATORS_rFactor2
+ SG_ FLoTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRoTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLoTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRoTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1546 SIMULATORS_rFactor2_60A: 8 SIMULATORS_rFactor2
+ SG_ PlyQualifyPos : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SteerAssist : 16|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ BrakeAssist : 32|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ MaxTiresOut : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1547 SIMULATORS_rFactor2_60B: 8 SIMULATORS_rFactor2
+ SG_ Gear : 0|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ TelemStatusBits : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AutoCtrlBits : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ StatusBits : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RaceFlags : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ YellowFlagBits : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SIMULATORS / rFactor2, driver 02.00.04, bus mode 6";
+CM_ SG_ 1520 WaterTemp "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1520 AirTemp "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 Clutch "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 Brake "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 Throttle "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 FuelLevel "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 LatAccel "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 LongAccel "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1524 OilTemp "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1524 PitchRate "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 FLBrake "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 RollRate "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1526 FRBrake "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1526 YawRate "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 Speed "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 RPM "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 PlyCarPos "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 TrackTemp "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 FuelLevelPct "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 BrakeBias "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 VertAccel "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 RLBrake "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 RRBrake "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 FLTirePress "AiM channel CC35, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1531 FRTirePress "AiM channel CC36, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1532 RLTirePress "AiM channel CC37, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1532 RRTirePress "AiM channel CC38, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1533 FLTireCoreTemp "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 FRTireCoreTemp "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 RLTireCoreTemp "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 RRTireCoreTemp "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecA "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecE "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecB "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecF "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecC "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecG "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecD "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecH "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 FLBrakeTemp "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 FRBrakeTemp "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 RLBrakeTemp "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 RRBrakeTemp "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 TractionControl "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 ClutchRPM "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 ABS "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 StabilityCtrl "AiM channel CC47, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1540 NumPitstops "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 ScheduledPit "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 TurboBoostPress "AiM channel CC78, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1541 PitState "AiM channel CC51, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1541 NumPenalties "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 RFlapLegStatus "AiM channel CC53, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1541 AutoShifter "AiM channel CC54, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1542 TimeBehindNext "AiM channel CC55, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1542 LapsBehindNext "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 TimeBehindLead "AiM channel CC57, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1542 LapsBehindLead "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 FLiTireSurfTemp "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 FRiTireSurfTemp "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 RLiTireSurfTemp "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 RRiTireSurfTemp "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FLmTireSurfTemp "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FRmTireSurfTemp "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 RLmTireSurfTemp "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 RRmTireSurfTemp "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FLoTireSurfTemp "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FRoTireSurfTemp "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RLoTireSurfTemp "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RRoTireSurfTemp "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 PlyQualifyPos "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 SteerAssist "AiM channel CC72, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1546 BrakeAssist "AiM channel CC73, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1546 MaxTiresOut "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 Gear "AiM channel CC88, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1547 TelemStatusBits "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 AutoCtrlBits "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 StatusBits "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 RaceFlags "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 YellowFlagBits "AiM channel CC78, 10 Hz, physical = raw*1+0";
+
+VAL_ 1539 StabilityCtrl 0 "OFF" 1 "SC1" 2 "MAX" ;
+VAL_ 1541 PitState 0 "NONE" 1 "REQ" 2 "ENT" 3 "STOP" 4 "EXIT" ;
+VAL_ 1541 RFlapLegStatus 0 "DIS" 1 "NYET" 2 "ALL" ;
+VAL_ 1541 AutoShifter 0 "OFF" 1 "UP" 2 "DOWN" 3 "ALL" ;
+VAL_ 1546 SteerAssist 0 "OFF" 1 "SA1" 2 "SA2" 3 "MAX" ;
+VAL_ 1546 BrakeAssist 0 "OFF" 1 "BA1" 2 "MAX" ;
+VAL_ 1547 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

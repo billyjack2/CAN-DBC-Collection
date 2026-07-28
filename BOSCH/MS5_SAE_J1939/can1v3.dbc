@@ -1,0 +1,105 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS5_SAE_J1939 AIM_LOGGER
+
+BO_ 2147882049 BOSCH_MS5_SAE_J1939_61441: 8 BOSCH_MS5_SAE_J1939
+ SG_ BrkPos : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2147882051 BOSCH_MS5_SAE_J1939_61443: 8 BOSCH_MS5_SAE_J1939
+ SG_ PedalPos1 : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2147882052 BOSCH_MS5_SAE_J1939_61444: 8 BOSCH_MS5_SAE_J1939
+ SG_ EngTorque : 16|8@1+ (1,-125) [-125|130] "%"  AIM_LOGGER
+ SG_ RPM : 35|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+
+BO_ 2147897923 BOSCH_MS5_SAE_J1939_65243: 8 BOSCH_MS5_SAE_J1939
+ SG_ InjMR1P1 : 24|16@1+ (0.0390625,0) [0|2559.96] "bar"  AIM_LOGGER
+ SG_ InjTR1P1 : 40|16@1+ (0.0390625,0) [0|2559.96] "bar"  AIM_LOGGER
+
+BO_ 2147897954 BOSCH_MS5_SAE_J1939_65262: 8 BOSCH_MS5_SAE_J1939
+ SG_ EngCoolTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp : 24|16@1+ (0.03125,-273) [-273|1774.97] "C"  AIM_LOGGER
+
+BO_ 2147897955 BOSCH_MS5_SAE_J1939_65263: 8 BOSCH_MS5_SAE_J1939
+ SG_ FuelDyPr : 0|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ OilPress : 24|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+
+BO_ 2147897957 BOSCH_MS5_SAE_J1939_65265: 8 BOSCH_MS5_SAE_J1939
+ SG_ VehSpeed : 16|16@1+ (0.00390625,0) [0|255.996] "km/h"  AIM_LOGGER
+
+BO_ 2147897958 BOSCH_MS5_SAE_J1939_65266: 8 BOSCH_MS5_SAE_J1939
+ SG_ FuelInst : 8|16@1+ (1.38889e-05,0) [0|0.910208] "l/s"  AIM_LOGGER
+
+BO_ 2147897961 BOSCH_MS5_SAE_J1939_65269: 8 BOSCH_MS5_SAE_J1939
+ SG_ BaroPress : 0|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+
+BO_ 2147897968 BOSCH_MS5_SAE_J1939_65270: 8 BOSCH_MS5_SAE_J1939
+ SG_ BoostPress : 8|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ IntkAirTemp : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ExhGasTemp : 48|16@1+ (0.03125,-273) [-273|1774.97] "C"  AIM_LOGGER
+
+BO_ 2147897969 BOSCH_MS5_SAE_J1939_65271: 9 BOSCH_MS5_SAE_J1939
+ SG_ BattPotV : 56|16@1+ (50,0) [0|3.27675e+06] "mV"  AIM_LOGGER
+
+BO_ 2147897972 BOSCH_MS5_SAE_J1939_65274: 8 BOSCH_MS5_SAE_J1939
+ SG_ Brk1Press : 0|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ Brk2Press : 8|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS5_SAE_J1939, driver 02.00.01, bus mode 6";
+CM_ SG_ 2147882049 BrkPos "AiM channel CC01, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2147882051 PedalPos1 "AiM channel CC02, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2147882052 EngTorque "AiM channel CC04, 10 Hz, physical = raw*1-125";
+CM_ SG_ 2147882052 RPM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147897923 InjMR1P1 "AiM channel CC06, 10 Hz, physical = raw*0.0390625+0";
+CM_ SG_ 2147897923 InjTR1P1 "AiM channel CC05, 10 Hz, physical = raw*0.0390625+0";
+CM_ SG_ 2147897954 EngCoolTemp "AiM channel CC09, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147897954 FuelTemp "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147897954 OilTemp "AiM channel CC08, 10 Hz, physical = raw*0.03125-273";
+CM_ SG_ 2147897955 FuelDyPr "AiM channel CC11, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2147897955 OilPress "AiM channel CC10, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2147897957 VehSpeed "AiM channel CC12, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 2147897958 FuelInst "AiM channel CC13, 10 Hz, physical = raw*1.38889e-05+0";
+CM_ SG_ 2147897961 BaroPress "AiM channel CC14, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2147897968 BoostPress "AiM channel CC17, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 2147897968 IntkAirTemp "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147897968 ExhGasTemp "AiM channel CC16, 10 Hz, physical = raw*0.03125-273";
+CM_ SG_ 2147897969 BattPotV "AiM channel CC18, 10 Hz, physical = raw*50+0";
+CM_ SG_ 2147897972 Brk1Press "AiM channel CC19, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2147897972 Brk2Press "AiM channel CC20, 10 Hz, physical = raw*0.04+0";
+
+

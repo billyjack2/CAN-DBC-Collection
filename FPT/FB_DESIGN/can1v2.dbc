@@ -1,0 +1,61 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FPT_FB_DESIGN AIM_LOGGER
+
+BO_ 865 FPT_FB_DESIGN_361: 8 FPT_FB_DESIGN
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PedalPos : 56|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+
+BO_ 1377 FPT_FB_DESIGN_561: 8 FPT_FB_DESIGN
+ SG_ SpkpgFail : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpkpgLed : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPrSw : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WaterTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1409 FPT_FB_DESIGN_581: 8 FPT_FB_DESIGN
+ SG_ Boost : 16|8@1+ (0.015,0) [0|3.825] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol FPT / FB_DESIGN, driver 02.00.01, bus mode 6";
+CM_ SG_ 865 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 PedalPos "AiM channel CC02, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 1377 SpkpgFail "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1377 SpkpgLed "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1377 OilPrSw "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1377 WaterTemp "AiM channel CC03, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1409 Boost "AiM channel CC07, 10 Hz, physical = raw*0.015+0";
+
+

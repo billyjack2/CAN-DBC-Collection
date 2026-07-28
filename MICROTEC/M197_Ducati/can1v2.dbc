@@ -1,0 +1,109 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICROTEC_M197_Ducati AIM_LOGGER
+
+BO_ 512 MICROTEC_M197_Ducati_200: 8 MICROTEC_M197_Ducati
+ SG_ RPMInst : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RPMMean : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 520 MICROTEC_M197_Ducati_208: 8 MICROTEC_M197_Ducati
+ SG_ Thrott : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Lam1NBego : 24|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+ SG_ Lamb2NBego : 40|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+
+BO_ 524 MICROTEC_M197_Ducati_20C: 9 MICROTEC_M197_Ducati
+ SG_ ADV1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ADV2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ TErogB1 : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogB2 : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 532 MICROTEC_M197_Ducati_214: 8 MICROTEC_M197_Ducati
+ SG_ TETABase : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Phase : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ PhaseBase : 40|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+BO_ 568 MICROTEC_M197_Ducati_238: 9 MICROTEC_M197_Ducati
+ SG_ AirT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ BaroPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 572 MICROTEC_M197_Ducati_23C: 8 MICROTEC_M197_Ducati
+ SG_ Dwell : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ BattVolt : 24|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+
+BO_ 576 MICROTEC_M197_Ducati_240: 8 MICROTEC_M197_Ducati
+ SG_ StopSw : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchSw : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ NeutralSw : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SideStand : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 580 MICROTEC_M197_Ducati_244: 9 MICROTEC_M197_Ducati
+ SG_ MapTune : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Lambda1CAN : 40|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+ SG_ Lambda2CAN : 56|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+
+BO_ 584 MICROTEC_M197_Ducati_248: 8 MICROTEC_M197_Ducati
+ SG_ Speed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol MICROTEC / M197 Ducati, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPMInst "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 RPMMean "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 Thrott "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Lam1NBego "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Lamb2NBego "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 ADV1 "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 ADV2 "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 TErogB1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 TErogB2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 TETABase "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 Phase "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 PhaseBase "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 568 AirT "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 ECT "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 BaroPress "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 572 Dwell "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 572 BattVolt "AiM channel CC17, 10 Hz, physical = raw*100+0";
+CM_ SG_ 576 StopSw "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 ClutchSw "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 NeutralSw "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 SideStand "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 MapTune "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 Lambda1CAN "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 580 Lambda2CAN "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 584 Speed "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+
+

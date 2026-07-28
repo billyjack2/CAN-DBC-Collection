@@ -1,0 +1,97 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS3_SPORT AIM_LOGGER
+
+BO_ 1907 BOSCH_MS3_SPORT_773: 8 BOSCH_MS3_SPORT
+ SG_ RPM : 32|16@1+ (0.5,0) [0|32767.5] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 40|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+
+BO_ 1908 BOSCH_MS3_SPORT_774: 8 BOSCH_MS3_SPORT
+ SG_ Lambda1 : 32|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+
+BO_ 1909 BOSCH_MS3_SPORT_775: 8 BOSCH_MS3_SPORT
+ SG_ Speed : 8|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 16|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 40|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+
+BO_ 1911 BOSCH_MS3_SPORT_777: 8 BOSCH_MS3_SPORT
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 1913 BOSCH_MS3_SPORT_779: 8 BOSCH_MS3_SPORT
+ SG_ BattVolt : 48|8@1+ (42.3047,0) [0|10787.7] "mV"  AIM_LOGGER
+
+BO_ 1915 BOSCH_MS3_SPORT_77B: 8 BOSCH_MS3_SPORT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CrankPress m1 : 8|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ OilPress m1 : 16|8@1+ (0.0513725,0) [0|13.1] "bar"  AIM_LOGGER
+ SG_ WaterTemp m3 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ExhTemp1 m3 : 32|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ AtmPress m1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ AtmTemp m2 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ExhTemp2 m3 : 40|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ FuelPress m1 : 48|8@1+ (0.0513725,0) [0|13.1] "bar"  AIM_LOGGER
+ SG_ FuelTemp m2 : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS3 SPORT, driver 02.00.00, bus mode 6";
+CM_ SG_ 1907 RPM "AiM channel CC01, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1907 ThrotPos "AiM channel CC02, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 1908 Lambda1 "AiM channel CC03, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1908 Lambda2 "AiM channel CC04, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1909 Speed "AiM channel CC05, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SpeedFL "AiM channel CC06, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedFR "AiM channel CC07, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRL "AiM channel CC08, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRR "AiM channel CC09, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1911 Gear "AiM channel CC10, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1913 BattVolt "AiM channel CC11, 10 Hz, physical = raw*42.3047+0";
+CM_ SG_ 1915 CrankPress "AiM channel CC15, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1915 OilPress "AiM channel CC12, 10 Hz, physical = raw*0.0513725+0";
+CM_ SG_ 1915 WaterTemp "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 ExhTemp1 "AiM channel CC20, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 AtmPress "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1915 AtmTemp "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 ExhTemp2 "AiM channel CC21, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 FuelPress "AiM channel CC14, 10 Hz, physical = raw*0.0513725+0";
+CM_ SG_ 1915 FuelTemp "AiM channel CC18, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 OilTemp "AiM channel CC16, 10 Hz, physical = raw*1-40";
+
+VAL_ 1911 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

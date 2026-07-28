@@ -1,0 +1,130 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PORSCHE_992_OBDII AIM_LOGGER
+
+BO_ 1910 PORSCHE_992_OBDII_776: 8 PORSCHE_992_OBDII
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ STEER_ANGLE m34 : 24|16@1+ (0.05,0) [0|3276.75] "deg"  AIM_LOGGER
+
+BO_ 1928 PORSCHE_992_OBDII_788: 8 PORSCHE_992_OBDII
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ WHEEL_SP_RR m35 : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WHEEL_SP_FL m34 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WHEEL_SP_RL m35 : 32|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WHEEL_SP_FR m34 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ BRAKE_PRESS_old m35 : 48|16@1+ (0.3,-30) [-30|19630.5] "bar"  AIM_LOGGER
+
+BO_ 1957 PORSCHE_992_OBDII_7A5: 8 PORSCHE_992_OBDII
+ SG_ BRAKE_PRESS : 40|16@1+ (0.3,-30) [-30|19630.5] "bar"  AIM_LOGGER
+
+BO_ 2024 PORSCHE_992_OBDII_7E8: 8 PORSCHE_992_OBDII
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ COOLANT_TEMP m16645 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ INTK_AIR_TEMP m16655 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MANIFOLD_PRESS m16651 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ FUEL_LEVEL m16687 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ THROTTLE_POS m16657 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ACCEL_POS m16713 : 24|8@1+ (0.543478,-19.5652) [-19.5652|119.022] "%"  AIM_LOGGER
+ SG_ RPM m16652 : 34|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+
+BO_ 2025 PORSCHE_992_OBDII_7E9: 8 PORSCHE_992_OBDII
+ SG_ S_7e9_b0 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7e9_b1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7e9_b2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7e9_b3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GearBK : 32|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Gear : 32|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ S_7e9_b4MSB : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_7e9_b5LSB : 40|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_7e9_b5MSB : 44|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_7e9_b6 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7e9_b7 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2026 PORSCHE_992_OBDII_7EA: 8 PORSCHE_992_OBDII
+ SG_ S_7ea_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2027 PORSCHE_992_OBDII_7EB: 8 PORSCHE_992_OBDII
+ SG_ S_7eb_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2028 PORSCHE_992_OBDII_7EC: 8 PORSCHE_992_OBDII
+ SG_ S_7ec_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2029 PORSCHE_992_OBDII_7ED: 8 PORSCHE_992_OBDII
+ SG_ S_7ed_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2030 PORSCHE_992_OBDII_7EE: 8 PORSCHE_992_OBDII
+ SG_ S_7ee_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2031 PORSCHE_992_OBDII_7EF: 8 PORSCHE_992_OBDII
+ SG_ S_7ef_b1_2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PORSCHE / 992 OBDII, driver 02.00.07, bus mode 6";
+CM_ SG_ 1910 STEER_ANGLE "AiM channel CC01, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1928 WHEEL_SP_RR "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1928 WHEEL_SP_FL "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1928 WHEEL_SP_RL "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1928 WHEEL_SP_FR "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1928 BRAKE_PRESS_old "AiM channel CC06, 10 Hz, physical = raw*0.3-30";
+CM_ SG_ 1957 BRAKE_PRESS "AiM channel CC07, 10 Hz, physical = raw*0.3-30";
+CM_ SG_ 2024 COOLANT_TEMP "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 INTK_AIR_TEMP "AiM channel CC09, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 MANIFOLD_PRESS "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 FUEL_LEVEL "AiM channel CC11, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 THROTTLE_POS "AiM channel CC12, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 ACCEL_POS "AiM channel CC13, 10 Hz, physical = raw*0.543478-19.5652";
+CM_ SG_ 2024 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b0 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b1 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b2 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b3 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 GearBK "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2025 Gear "AiM channel CC25, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2025 S_7e9_b4MSB "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b5LSB "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b5MSB "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b6 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2025 S_7e9_b7 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2026 S_7ea_b1_2 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2027 S_7eb_b1_2 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2028 S_7ec_b1_2 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2029 S_7ed_b1_2 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2030 S_7ee_b1_2 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2031 S_7ef_b1_2 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+
+VAL_ 2025 GearBK 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 15 "R" ;
+VAL_ 2025 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 15 "R" ;
+

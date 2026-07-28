@@ -1,0 +1,98 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VOLVO_C30 AIM_LOGGER
+
+BO_ 2156937502 VOLVO_C30_90411E: 8 VOLVO_C30
+ SG_ RPM : 16|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+
+BO_ 2165327932 VOLVO_C30_110483C: 9 VOLVO_C30
+ SG_ TPS : 56|10@1+ (0.168,-13) [-13|158.864] "%"  AIM_LOGGER
+
+BO_ 2176860198 VOLVO_C30_1C04026: 9 VOLVO_C30
+ SG_ WheSpdFR : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpdFL : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpdRR : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpdRL : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 2181038118 VOLVO_C30_2000026: 8 VOLVO_C30
+ SG_ BrakePos : 16|10@1+ (0.09765,0) [0|99.8959] "%"  AIM_LOGGER
+ SG_ BrakePres : 40|8@1+ (0.5,0) [0|127.5] "bar"  AIM_LOGGER
+
+BO_ 2182103350 VOLVO_C30_2104136: 9 VOLVO_C30
+ SG_ CarSpeed : 56|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 2197831950 VOLVO_C30_300410E: 9 VOLVO_C30
+ SG_ BrkSw : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PPS : 56|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+
+BO_ 2202026286 VOLVO_C30_340412E: 9 VOLVO_C30
+ SG_ SteerSign : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SteerSpeed : 40|15@1+ (0.06111,0) [0|2002.39] "deg/s"  AIM_LOGGER
+ SG_ SteerAngle : 56|14@1+ (0.0439,0) [0|719.214] "deg"  AIM_LOGGER
+
+BO_ 2564485392 VOLVO_C30_18DAF110: 8 VOLVO_C30
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MAP m11 : 24|8@1+ (0.001,-1) [-1|-0.745] "bar"  AIM_LOGGER
+ SG_ IAT m15 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2581594118 VOLVO_C30_19E00006: 8 VOLVO_C30
+ SG_ ECT : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 2607808560 VOLVO_C30_1B700030: 8 VOLVO_C30
+ SG_ Fuel : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol VOLVO / C30, driver 03.00.01, bus mode 6";
+CM_ SG_ 2156937502 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2165327932 TPS "AiM channel CC02, 10 Hz, physical = raw*0.168-13";
+CM_ SG_ 2176860198 WheSpdFR "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2176860198 WheSpdFL "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2176860198 WheSpdRR "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2176860198 WheSpdRL "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2181038118 BrakePos "AiM channel CC07, 10 Hz, physical = raw*0.09765+0";
+CM_ SG_ 2181038118 BrakePres "AiM channel CC08, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2182103350 CarSpeed "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2197831950 BrkSw "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2197831950 PPS "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2202026286 SteerSign "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2202026286 SteerSpeed "AiM channel CC13, 10 Hz, physical = raw*0.06111+0";
+CM_ SG_ 2202026286 SteerAngle "AiM channel CC14, 10 Hz, physical = raw*0.0439+0";
+CM_ SG_ 2564485392 MAP "AiM channel CC15, 10 Hz, physical = raw*0.001-1";
+CM_ SG_ 2564485392 IAT "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2581594118 ECT "AiM channel CC17, 10 Hz, physical = raw*1-60";
+CM_ SG_ 2607808560 Fuel "AiM channel CC18, 10 Hz, physical = raw*1+0";
+
+

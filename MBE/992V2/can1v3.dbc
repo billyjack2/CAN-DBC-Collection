@@ -1,0 +1,82 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MBE_992V2 AIM_LOGGER
+
+BO_ 814 MBE_992V2_32E: 9 MBE_992V2
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear m2 : 8|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ ECT m1 : 8|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ BaroPress m3 : 8|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+ SG_ Lambda m4 : 8|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ GearVolt m2 : 16|8@1+ (19.608,0) [0|5000.04] "mV"  AIM_LOGGER
+ SG_ Map1 m4 : 16|8@1+ (0.0256,-1) [-1|5.528] "bar"  AIM_LOGGER
+ SG_ RPM m1 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ OilP m2 : 24|8@1+ (0.265,0) [0|67.575] "bar"  AIM_LOGGER
+ SG_ InjBank m3 : 24|16@1+ (1.621,0) [0|106232] "ms"  AIM_LOGGER
+ SG_ FuelP m4 : 24|8@1+ (0.265,0) [0|67.575] "bar"  AIM_LOGGER
+ SG_ OilT m2 : 32|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ ThrottleVolt m1 : 32|8@1+ (19.608,0) [0|5000.04] "mV"  AIM_LOGGER
+ SG_ TPS m1 : 40|8@1+ (0.41666,0) [0|106.248] "deg"  AIM_LOGGER
+ SG_ Map1Site m2 : 40|8@1+ (0.062745,0) [0|16] ""  AIM_LOGGER
+ SG_ InjUpper m3 : 40|16@1+ (1.621,0) [0|106232] "ms"  AIM_LOGGER
+ SG_ BattVolt m1 : 48|8@1+ (19.608,0) [0|5000.04] "mV"  AIM_LOGGER
+ SG_ Speed m3 : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ AirTemp m1 : 56|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ IgnAdvance m2 : 56|16@1+ (-0.00183,80) [-39.9291|80] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol MBE / 992V2, driver 02.00.00, bus mode 6";
+CM_ SG_ 814 Gear "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 ECT "AiM channel CC03, 10 Hz, physical = raw*0.62745-30";
+CM_ SG_ 814 BaroPress "AiM channel CC14, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 814 Lambda "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 814 GearVolt "AiM channel CC09, 10 Hz, physical = raw*19.608+0";
+CM_ SG_ 814 Map1 "AiM channel CC18, 10 Hz, physical = raw*0.0256-1";
+CM_ SG_ 814 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 OilP "AiM channel CC10, 10 Hz, physical = raw*0.265+0";
+CM_ SG_ 814 InjBank "AiM channel CC15, 10 Hz, physical = raw*1.621+0";
+CM_ SG_ 814 FuelP "AiM channel CC19, 10 Hz, physical = raw*0.265+0";
+CM_ SG_ 814 OilT "AiM channel CC08, 10 Hz, physical = raw*0.62745-30";
+CM_ SG_ 814 ThrottleVolt "AiM channel CC04, 10 Hz, physical = raw*19.608+0";
+CM_ SG_ 814 TPS "AiM channel CC05, 10 Hz, physical = raw*0.41666+0";
+CM_ SG_ 814 Map1Site "AiM channel CC11, 10 Hz, physical = raw*0.062745+0";
+CM_ SG_ 814 InjUpper "AiM channel CC16, 10 Hz, physical = raw*1.621+0";
+CM_ SG_ 814 BattVolt "AiM channel CC06, 10 Hz, physical = raw*19.608+0";
+CM_ SG_ 814 Speed "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 AirTemp "AiM channel CC02, 10 Hz, physical = raw*0.62745-30";
+CM_ SG_ 814 IgnAdvance "AiM channel CC12, 10 Hz, physical = raw*-0.00183+80";
+
+

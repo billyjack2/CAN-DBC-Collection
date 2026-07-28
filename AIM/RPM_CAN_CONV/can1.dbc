@@ -1,0 +1,57 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AIM_RPM_CAN_CONV AIM_LOGGER
+
+BO_ 512 AIM_RPM_CAN_CONV_200: 8 AIM_RPM_CAN_CONV
+ SG_ RPM : 0|32@1+ (1,0) [0|4.29497e+09] "rpm"  AIM_LOGGER
+ SG_ RPMX2 : 0|32@1+ (2,0) [0|8.58993e+09] "rpm"  AIM_LOGGER
+ SG_ RPMdiv2 : 0|32@1+ (0.5,0) [0|2.14748e+09] "rpm"  AIM_LOGGER
+ SG_ RPMdiv3 : 0|32@1+ (0.333333,0) [0|1.43166e+09] "rpm"  AIM_LOGGER
+ SG_ RPMdiv4 : 0|32@1+ (0.25,0) [0|1.07374e+09] "rpm"  AIM_LOGGER
+ SG_ RPMdiv5 : 0|32@1+ (0.2,0) [0|8.58993e+08] "rpm"  AIM_LOGGER
+ SG_ RMPdiv6 : 0|32@1+ (0.166667,0) [0|7.15828e+08] "rpm"  AIM_LOGGER
+
+
+CM_ "AiM protocol AIM / RPM_CAN_CONV, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 RPMX2 "AiM channel CC02, 10 Hz, physical = raw*2+0";
+CM_ SG_ 512 RPMdiv2 "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 512 RPMdiv3 "AiM channel CC04, 10 Hz, physical = raw*0.333333+0";
+CM_ SG_ 512 RPMdiv4 "AiM channel CC05, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 512 RPMdiv5 "AiM channel CC06, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 512 RMPdiv6 "AiM channel CC07, 10 Hz, physical = raw*0.166667+0";
+
+

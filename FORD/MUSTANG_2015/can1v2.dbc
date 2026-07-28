@@ -1,0 +1,92 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_MUSTANG_2015 AIM_LOGGER
+
+BO_ 342 FORD_MUSTANG_2015_156: 8 FORD_MUSTANG_2015
+ SG_ WaterTemp : 0|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 376 FORD_MUSTANG_2015_178: 8 FORD_MUSTANG_2015
+ SG_ AirTemp : 40|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+ SG_ AirPress : 48|8@1+ (0.0025,0.5) [0.5|1.1375] "bar"  AIM_LOGGER
+
+BO_ 516 FORD_MUSTANG_2015_204: 8 FORD_MUSTANG_2015
+ SG_ PedalPos : 8|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+ SG_ RPM : 32|13@1+ (2,0) [0|16382] "rpm"  AIM_LOGGER
+
+BO_ 535 FORD_MUSTANG_2015_217: 9 FORD_MUSTANG_2015
+ SG_ SpeedFL : 8|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+
+BO_ 560 FORD_MUSTANG_2015_230: 8 FORD_MUSTANG_2015
+ SG_ Gear : 12|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ TxOilTemp : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 949 FORD_MUSTANG_2015_3B5: 9 FORD_MUSTANG_2015
+ SG_ TPMSLF : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSRF : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSRR : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSLR : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 1069 FORD_MUSTANG_2015_42D: 8 FORD_MUSTANG_2015
+ SG_ IAT : 16|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+
+BO_ 1071 FORD_MUSTANG_2015_42F: 8 FORD_MUSTANG_2015
+ SG_ ClutchPerc : 16|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / MUSTANG 2015, driver 02.00.00, bus mode 6";
+CM_ SG_ 342 WaterTemp "AiM channel CC01, 10 Hz, physical = raw*1-60";
+CM_ SG_ 376 AirTemp "AiM channel CC02, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 376 AirPress "AiM channel CC03, 10 Hz, physical = raw*0.0025+0.5";
+CM_ SG_ 516 PedalPos "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 RPM "AiM channel CC04, 10 Hz, physical = raw*2+0";
+CM_ SG_ 535 SpeedFL "AiM channel CC06, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedFR "AiM channel CC07, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedRL "AiM channel CC08, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedRR "AiM channel CC09, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 560 Gear "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 560 TxOilTemp "AiM channel CC12, 10 Hz, physical = raw*1-60";
+CM_ SG_ 949 TPMSLF "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSRF "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSRR "AiM channel CC15, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSLR "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1069 IAT "AiM channel CC17, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 1071 ClutchPerc "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 560 Gear 1 "R" 2 "N" 3 "N" 6 "1" 7 "2" 8 "3" 9 "4" 10 "5" 11 "6" 12 "N" ;
+

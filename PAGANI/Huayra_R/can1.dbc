@@ -1,0 +1,91 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PAGANI_Huayra_R AIM_LOGGER
+
+BO_ 190 PAGANI_Huayra_R_0BE: 8 PAGANI_Huayra_R
+ SG_ P_Brake : 16|8@1+ (0.5,0) [0|127.5] "bar"  AIM_LOGGER
+ SG_ Speed : 32|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ T_Air : 48|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+BO_ 191 PAGANI_Huayra_R_0BF: 8 PAGANI_Huayra_R
+ SG_ Nmot : 0|8@1+ (40,0) [0|10200] "rpm"  AIM_LOGGER
+ SG_ Ath : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 768 PAGANI_Huayra_R_300: 8 PAGANI_Huayra_R
+ SG_ Lap : 8|8@1+ (1,0) [0|255] " "  AIM_LOGGER
+
+BO_ 769 PAGANI_Huayra_R_301: 8 PAGANI_Huayra_R
+ SG_ Lap_Time : 32|32@1+ (1,0) [0|4.29497e+09] "ms"  AIM_LOGGER
+
+BO_ 771 PAGANI_Huayra_R_303: 8 PAGANI_Huayra_R
+ SG_ Best_Lap_Time : 0|32@1+ (1,0) [0|4.29497e+09] " "  AIM_LOGGER
+
+BO_ 777 PAGANI_Huayra_R_309: 8 PAGANI_Huayra_R
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 784 PAGANI_Huayra_R_310: 8 PAGANI_Huayra_R
+ SG_ Lat : 0|32@1+ (0.5,0) [0|2.14748e+09] "deg7"  AIM_LOGGER
+ SG_ Long : 32|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+
+BO_ 1666 PAGANI_Huayra_R_682: 8 PAGANI_Huayra_R
+ SG_ Fan_Stage : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Map_Stage : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Dam_Stage : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1969 PAGANI_Huayra_R_7B1: 8 PAGANI_Huayra_R
+ SG_ ABS_Stage : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TC_Stage : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PAGANI / Huayra R, driver 02.00.00, bus mode 6";
+CM_ SG_ 190 P_Brake "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 190 Speed "AiM channel CC01, 10 Hz, physical = raw*2+0";
+CM_ SG_ 190 T_Air "AiM channel CC03, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 191 Nmot "AiM channel CC04, 10 Hz, physical = raw*40+0";
+CM_ SG_ 191 Ath "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Lap "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Lap_Time "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Best_Lap_Time "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 777 Gear "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 Lat "AiM channel CC10, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 784 Long "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1666 Fan_Stage "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1666 Map_Stage "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1666 Dam_Stage "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1969 ABS_Stage "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1969 TC_Stage "AiM channel CC16, 10 Hz, physical = raw*1+0";
+
+

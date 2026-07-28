@@ -1,0 +1,101 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PEUGEOT_208_Rally4 AIM_LOGGER
+
+BO_ 288 PEUGEOT_208_Rally4_120: 9 PEUGEOT_208_Rally4
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ rPedal : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 289 PEUGEOT_208_Rally4_121: 8 PEUGEOT_208_Rally4
+ SG_ Oil_Press : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 304 PEUGEOT_208_Rally4_130: 9 PEUGEOT_208_Rally4
+ SG_ Water_Temp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Oil_Temp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Ambient_Temp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Air_Temp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 305 PEUGEOT_208_Rally4_131: 9 PEUGEOT_208_Rally4
+ SG_ Gear : 32|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Boost : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Car_Speed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 337 PEUGEOT_208_Rally4_151: 9 PEUGEOT_208_Rally4
+ SG_ PBrake_Front : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ PBrake_Rear : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 368 PEUGEOT_208_Rally4_170: 8 PEUGEOT_208_Rally4
+ SG_ aSteering : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 369 PEUGEOT_208_Rally4_171: 8 PEUGEOT_208_Rally4
+ SG_ Surface_Map : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Map : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Mode : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 370 PEUGEOT_208_Rally4_172: 8 PEUGEOT_208_Rally4
+ SG_ Solenoid_Gear : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 392 PEUGEOT_208_Rally4_188: 9 PEUGEOT_208_Rally4
+ SG_ Wheel_Speed_FL : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FR : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RL : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol PEUGEOT / 208 Rally4, driver 02.00.01, bus mode 6";
+CM_ SG_ 288 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 rPedal "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 289 Oil_Press "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 304 Water_Temp "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 304 Oil_Temp "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 304 Ambient_Temp "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 304 Air_Temp "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 305 Gear "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 305 Boost "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 305 Car_Speed "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 337 PBrake_Front "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 337 PBrake_Rear "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 aSteering "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 369 Surface_Map "AiM channel CC16, 10 Hz, identity";
+CM_ SG_ 369 Map "AiM channel CC15, 10 Hz, identity";
+CM_ SG_ 369 Mode "AiM channel CC14, 10 Hz, identity";
+CM_ SG_ 370 Solenoid_Gear "AiM channel CC17, 10 Hz, identity";
+CM_ SG_ 392 Wheel_Speed_FL "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Wheel_Speed_FR "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Wheel_Speed_RL "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Wheel_Speed_RR "AiM channel CC21, 10 Hz, physical = raw*1+0";
+
+

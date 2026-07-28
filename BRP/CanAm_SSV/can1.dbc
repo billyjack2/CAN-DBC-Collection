@@ -1,0 +1,127 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BRP_CanAm_SSV AIM_LOGGER
+
+BO_ 258 BRP_CanAm_SSV_102: 8 BRP_CanAm_SSV
+ SG_ ECU_RPM : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ ECU_TPS : 16|8@1+ (0.8,0) [0|204] "%"  AIM_LOGGER
+ SG_ ECU_EngineTemp : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ ECU_AmbT : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ ECU_BaroP : 40|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+
+BO_ 259 BRP_CanAm_SSV_103: 8 BRP_CanAm_SSV
+ SG_ ECU_PPS : 0|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+ SG_ ECU_SportM : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 560 BRP_CanAm_SSV_230: 8 BRP_CanAm_SSV
+ SG_ ECU_FuelLv : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 768 BRP_CanAm_SSV_300: 8 BRP_CanAm_SSV
+ SG_ ECU_IstFueFlw : 8|16@1+ (2.77778e-06,0) [0|0.182042] "l/s"  AIM_LOGGER
+ SG_ ECU_BoostP : 32|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ ECU_ManifAirPr : 40|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+BO_ 776 BRP_CanAm_SSV_308: 8 BRP_CanAm_SSV
+ SG_ ECU_ChkEng : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_ChkT : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_Seatbealt : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_CVTBelt : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_Clutch : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_OverRide : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_KeyFlag : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 777 BRP_CanAm_SSV_309: 8 BRP_CanAm_SSV
+ SG_ ECU_Gear_2021 : 8|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ ECU_Brake_Sw2021 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 784 BRP_CanAm_SSV_310: 8 BRP_CanAm_SSV
+ SG_ ECU_Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ ECU_BrakeSw : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_DiffLkRq : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_DiffLkSt : 18|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_DiffLkDrv : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 786 BRP_CanAm_SSV_312: 8 BRP_CanAm_SSV
+ SG_ ECU_VSpeed : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 816 BRP_CanAm_SSV_330: 8 BRP_CanAm_SSV
+ SG_ ECU_DPSCurr : 0|8@1+ (1,0) [0|255] "A"  AIM_LOGGER
+ SG_ ECU_DPSFault : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_DynPow : 25|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 834 BRP_CanAm_SSV_342: 8 BRP_CanAm_SSV
+ SG_ ECU_Battery : 32|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+BO_ 1024 BRP_CanAm_SSV_400: 8 BRP_CanAm_SSV
+ SG_ ECU_Odometer : 16|16@1+ (100,0) [0|6.5535e+06] "m"  AIM_LOGGER
+ SG_ ECU_AWD : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BRP / CanAm SSV, driver 02.00.02, bus mode 6";
+CM_ SG_ 258 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 ECU_TPS "AiM channel CC02, 10 Hz, physical = raw*0.8+0";
+CM_ SG_ 258 ECU_EngineTemp "AiM channel CC03, 10 Hz, physical = raw*1-60";
+CM_ SG_ 258 ECU_AmbT "AiM channel CC04, 10 Hz, physical = raw*1-60";
+CM_ SG_ 258 ECU_BaroP "AiM channel CC05, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 259 ECU_PPS "AiM channel CC07, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 259 ECU_SportM "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 560 ECU_FuelLv "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 ECU_IstFueFlw "AiM channel CC11, 10 Hz, physical = raw*2.77778e-06+0";
+CM_ SG_ 768 ECU_BoostP "AiM channel CC09, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 768 ECU_ManifAirPr "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 776 ECU_ChkEng "AiM channel CC14, 10 Hz, identity";
+CM_ SG_ 776 ECU_ChkT "AiM channel CC18, 10 Hz, identity";
+CM_ SG_ 776 ECU_Seatbealt "AiM channel CC13, 10 Hz, identity";
+CM_ SG_ 776 ECU_CVTBelt "AiM channel CC17, 10 Hz, identity";
+CM_ SG_ 776 ECU_Clutch "AiM channel CC16, 10 Hz, identity";
+CM_ SG_ 776 ECU_OverRide "AiM channel CC12, 10 Hz, identity";
+CM_ SG_ 776 ECU_KeyFlag "AiM channel CC15, 10 Hz, identity";
+CM_ SG_ 777 ECU_Gear_2021 "AiM channel CC19, 10 Hz, identity";
+CM_ SG_ 777 ECU_Brake_Sw2021 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 ECU_Gear "AiM channel CC25, 10 Hz, identity";
+CM_ SG_ 784 ECU_BrakeSw "AiM channel CC21, 10 Hz, identity";
+CM_ SG_ 784 ECU_DiffLkRq "AiM channel CC23, 10 Hz, identity";
+CM_ SG_ 784 ECU_DiffLkSt "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 ECU_DiffLkDrv "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 786 ECU_VSpeed "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 816 ECU_DPSCurr "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 ECU_DPSFault "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 ECU_DynPow "AiM channel CC27, 10 Hz, identity";
+CM_ SG_ 834 ECU_Battery "AiM channel CC30, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1024 ECU_Odometer "AiM channel CC31, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1024 ECU_AWD "AiM channel CC32, 10 Hz, identity";
+
+

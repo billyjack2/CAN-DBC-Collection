@@ -1,0 +1,102 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MERCEDES_C63_AMG AIM_LOGGER
+
+BO_ 3 MERCEDES_C63_AMG_003: 8 MERCEDES_C63_AMG
+ SG_ C63_STEER_ANG : 9|11@1+ (1,0) [0|2047] "deg"  AIM_LOGGER
+ SG_ C63_STEER_SPD : 24|12@1+ (0.5,0) [0|2047.5] "deg/s"  AIM_LOGGER
+
+BO_ 5 MERCEDES_C63_AMG_005: 8 MERCEDES_C63_AMG
+ SG_ C63_BRAKE_POS : 24|12@1+ (0.02442,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 261 MERCEDES_C63_AMG_105: 8 MERCEDES_C63_AMG
+ SG_ C63_KICKDOWN : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ C63_RPM : 8|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ C63_PPS1 : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ C63_PPS2 : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 415 MERCEDES_C63_AMG_19F: 8 MERCEDES_C63_AMG
+ SG_ C63_VEH_SPEED : 8|12@1+ (0.1,0) [0|409.5] ""  AIM_LOGGER
+
+BO_ 515 MERCEDES_C63_AMG_203: 9 MERCEDES_C63_AMG
+ SG_ C63_WH_SP_FR : 8|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ C63_WH_SP_FL : 24|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ C63_WH_SP_RL : 40|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ C63_WH_SP_RR : 56|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 581 MERCEDES_C63_AMG_245: 8 MERCEDES_C63_AMG
+ SG_ C63_GYRO : 8|16@1+ (0.01,-327.7) [-327.7|327.65] ""  AIM_LOGGER
+ SG_ C63_LONG : 32|8@1+ (0.01,-1.28) [-1.28|1.27] "g"  AIM_LOGGER
+ SG_ C63_LAT : 40|8@1+ (0.01,-1.28) [-1.28|1.27] "g"  AIM_LOGGER
+
+BO_ 781 MERCEDES_C63_AMG_30D: 8 MERCEDES_C63_AMG
+ SG_ C63_ECT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ C63_IAT : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ C63_OILT : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ C63_OUT_AIRPRESS : 56|8@1+ (0.0078,0) [0|1.989] "bar"  AIM_LOGGER
+
+BO_ 2024 MERCEDES_C63_AMG_7E8: 8 MERCEDES_C63_AMG
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ C63_MAP m11 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ C63_TPS m17 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ C63_FUEL_LEVEL m47 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MERCEDES / C63_AMG, driver 02.00.00, bus mode 6";
+CM_ SG_ 3 C63_STEER_ANG "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 3 C63_STEER_SPD "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 5 C63_BRAKE_POS "AiM channel CC03, 10 Hz, physical = raw*0.02442+0";
+CM_ SG_ 261 C63_KICKDOWN "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 C63_RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 C63_PPS1 "AiM channel CC05, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 261 C63_PPS2 "AiM channel CC06, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 415 C63_VEH_SPEED "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 515 C63_WH_SP_FR "AiM channel CC09, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 515 C63_WH_SP_FL "AiM channel CC10, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 515 C63_WH_SP_RL "AiM channel CC11, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 515 C63_WH_SP_RR "AiM channel CC12, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 581 C63_GYRO "AiM channel CC13, 10 Hz, physical = raw*0.01-327.7";
+CM_ SG_ 581 C63_LONG "AiM channel CC14, 10 Hz, physical = raw*0.01-1.28";
+CM_ SG_ 581 C63_LAT "AiM channel CC15, 10 Hz, physical = raw*0.01-1.28";
+CM_ SG_ 781 C63_ECT "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 C63_IAT "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 C63_OILT "AiM channel CC18, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 C63_OUT_AIRPRESS "AiM channel CC19, 10 Hz, physical = raw*0.0078+0";
+CM_ SG_ 2024 C63_MAP "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 C63_TPS "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 C63_FUEL_LEVEL "AiM channel CC22, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,144 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_458_SMC AIM_LOGGER
+
+BO_ 70 FERRARI_458_SMC_046: 8 FERRARI_458_SMC
+ SG_ ECU_BRAKE_PRESS : 16|10@1+ (0.25,0) [0|255.75] "bar"  AIM_LOGGER
+ SG_ ECU_YAW_RATE : 40|16@1+ (0.00390625,-128) [-128|127.996] "deg/s"  AIM_LOGGER
+
+BO_ 75 FERRARI_458_SMC_04B: 8 FERRARI_458_SMC
+ SG_ ECU_GEAR : 24|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ ECU_ENG_TQ_REQ : 32|8@1+ (0.1,0) [0|25.5] "Nm"  AIM_LOGGER
+ SG_ ECU_CLUCTH_SW : 48|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 175 FERRARI_458_SMC_0AF: 8 FERRARI_458_SMC
+ SG_ ECU_LONG_ACC : 24|12@1+ (0.00204,-4.177) [-4.177|4.1768] "g"  AIM_LOGGER
+ SG_ ECU_LAT_ACC : 44|12@1+ (0.00204,-4.177) [-4.177|4.1768] "g"  AIM_LOGGER
+
+BO_ 204 FERRARI_458_SMC_0CC: 8 FERRARI_458_SMC
+ SG_ ECU_STEER_SPD : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+ SG_ ECU_STEER_ANGLE : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 345 FERRARI_458_SMC_159: 8 FERRARI_458_SMC
+ SG_ ECU_EDIFF_TQ : 0|8@1+ (0.1,0) [0|25.5] "Nm"  AIM_LOGGER
+ SG_ ECU_EDIFF_PR : 16|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+
+BO_ 699 FERRARI_458_SMC_2BB: 8 FERRARI_458_SMC
+ SG_ ECU_ROLL_RATE : 48|8@1+ (0.248447,-31.8) [-31.8|31.554] "deg/s"  AIM_LOGGER
+ SG_ ECU_PITCH_RATE : 56|8@1+ (0.248447,-31.8) [-31.8|31.554] "deg/s"  AIM_LOGGER
+
+BO_ 865 FERRARI_458_SMC_361: 8 FERRARI_458_SMC
+ SG_ ECU_ENG_TQ_REQ_01 : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECU_RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_ENG_TQ_DRV : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECU_PPS : 56|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+
+BO_ 929 FERRARI_458_SMC_3A1: 8 FERRARI_458_SMC
+ SG_ ECU_BRAKE_SW : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TPS : 32|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+
+BO_ 1376 FERRARI_458_SMC_560: 8 FERRARI_458_SMC
+ SG_ ECU_OUT_AIR_T : 25|7@1+ (1,-40) [-40|87] "C"  AIM_LOGGER
+ SG_ ECU_FUEL_LEV : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 1377 FERRARI_458_SMC_561: 8 FERRARI_458_SMC
+ SG_ ECU_ECT : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_FUEL_CONS : 40|16@1+ (1.22222e-06,0) [0|0.0800983] "l/s"  AIM_LOGGER
+
+BO_ 1382 FERRARI_458_SMC_566: 8 FERRARI_458_SMC
+ SG_ ECU_VDC_INTERV : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TC_INTERV : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCASRControl : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_VEH_SPEED : 24|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 1387 FERRARI_458_SMC_56B: 8 FERRARI_458_SMC
+ SG_ ECU_GEAR_AUTO : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_LAUNCH : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1409 FERRARI_458_SMC_581: 8 FERRARI_458_SMC
+ SG_ ECU_CALC_LOAD : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECU_ABS_LOAD : 32|16@1+ (0.392157,0) [0|25700] "%"  AIM_LOGGER
+
+BO_ 1504 FERRARI_458_SMC_5E0: 8 FERRARI_458_SMC
+ SG_ ECU_ENG_OILT : 8|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ ECU_ENG_OILP : 17|7@1+ (0.1,0) [0|12.7] "bar"  AIM_LOGGER
+ SG_ ECU_SUSP_SET : 60|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 1889 FERRARI_458_SMC_761: 8 FERRARI_458_SMC
+ SG_ ECU_CAT1_TEMP : 0|8@1+ (5,-50) [-50|1225] "C"  AIM_LOGGER
+ SG_ ECU_CAT2_TEMP : 8|8@1+ (5,-50) [-50|1225] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / 458 SMC, driver 02.00.05, bus mode 6";
+CM_ SG_ 70 ECU_BRAKE_PRESS "AiM channel CC02, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 70 ECU_YAW_RATE "AiM channel CC01, 10 Hz, physical = raw*0.00390625-128";
+CM_ SG_ 75 ECU_GEAR "AiM channel CC03, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 75 ECU_ENG_TQ_REQ "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 75 ECU_CLUCTH_SW "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 175 ECU_LONG_ACC "AiM channel CC06, 10 Hz, physical = raw*0.00204-4.177";
+CM_ SG_ 175 ECU_LAT_ACC "AiM channel CC07, 10 Hz, physical = raw*0.00204-4.177";
+CM_ SG_ 204 ECU_STEER_SPD "AiM channel CC08, 10 Hz, physical = raw*4+0";
+CM_ SG_ 204 ECU_STEER_ANGLE "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 345 ECU_EDIFF_TQ "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 345 ECU_EDIFF_PR "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 699 ECU_ROLL_RATE "AiM channel CC16, 10 Hz, physical = raw*0.248447-31.8";
+CM_ SG_ 699 ECU_PITCH_RATE "AiM channel CC17, 10 Hz, physical = raw*0.248447-31.8";
+CM_ SG_ 865 ECU_ENG_TQ_REQ_01 "AiM channel CC19, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 865 ECU_RPM "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 ECU_ENG_TQ_DRV "AiM channel CC21, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 865 ECU_PPS "AiM channel CC20, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 929 ECU_BRAKE_SW "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 929 ECU_TPS "AiM channel CC22, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 1376 ECU_OUT_AIR_T "AiM channel CC24, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1376 ECU_FUEL_LEV "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1377 ECU_ECT "AiM channel CC26, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1377 ECU_FUEL_CONS "AiM channel CC27, 10 Hz, physical = raw*1.22222e-06+0";
+CM_ SG_ 1382 ECU_VDC_INTERV "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1382 ECU_TC_INTERV "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1382 TCASRControl "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1382 ECU_VEH_SPEED "AiM channel CC28, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1387 ECU_GEAR_AUTO "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1387 ECU_LAUNCH "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1409 ECU_CALC_LOAD "AiM channel CC34, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1409 ECU_ABS_LOAD "AiM channel CC35, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1504 ECU_ENG_OILT "AiM channel CC36, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1504 ECU_ENG_OILP "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1504 ECU_SUSP_SET "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1889 ECU_CAT1_TEMP "AiM channel CC41, 10 Hz, physical = raw*5-50";
+CM_ SG_ 1889 ECU_CAT2_TEMP "AiM channel CC40, 10 Hz, physical = raw*5-50";
+
+VAL_ 75 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

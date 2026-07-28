@@ -1,0 +1,129 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: RENAULT_CAN AIM_LOGGER
+
+BO_ 97 RENAULT_CAN_061: 8 RENAULT_CAN
+ SG_ IntakeMainfPress : 32|12@1+ (0.0037,0.103) [0.103|15.2545] "bar"  AIM_LOGGER
+ SG_ IntakeMainfAirT : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 194 RENAULT_CAN_0C2: 8 RENAULT_CAN
+ SG_ SteerAngle : 8|16@1+ (0.1,-3276.7) [-3276.7|3276.8] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 24|16@1+ (0.1,-3276.7) [-3276.7|3276.8] "deg/s"  AIM_LOGGER
+
+BO_ 373 RENAULT_CAN_175: 8 RENAULT_CAN
+ SG_ Torque : 16|8@1+ (0.1,-25) [-25|0.5] "Nm"  AIM_LOGGER
+ SG_ Gear : 36|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 385 RENAULT_CAN_181: 8 RENAULT_CAN
+ SG_ RPM : 11|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+ SG_ BrakeSwitch : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ClutchSwitch : 43|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 672 RENAULT_CAN_2A0: 8 RENAULT_CAN
+ SG_ LonAcc : 0|8@1+ (0.00509,-1.019) [-1.019|0.27895] "g"  AIM_LOGGER
+ SG_ TransAcc : 16|16@1+ (0.004,-131) [-131|131.14] "g"  AIM_LOGGER
+ SG_ YawRate : 32|16@1+ (0.2,-6553.4) [-6553.4|6553.6] "deg/s"  AIM_LOGGER
+
+BO_ 852 RENAULT_CAN_354: 8 RENAULT_CAN
+ SG_ VehicleSpeed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Odometer : 24|16@1+ (0.1,0) [0|6553.5] "m"  AIM_LOGGER
+ SG_ BrakeSwitch_01 : 52|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1361 RENAULT_CAN_551: 8 RENAULT_CAN
+ SG_ ECT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MilLamp : 29|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1477 RENAULT_CAN_5C5: 8 RENAULT_CAN
+ SG_ FuelLevel : 0|8@1+ (1,0) [0|255] "l"  AIM_LOGGER
+
+BO_ 1549 RENAULT_CAN_60D: 8 RENAULT_CAN
+ SG_ ExtTemp : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1573 RENAULT_CAN_625: 8 RENAULT_CAN
+ SG_ HighBeamLight : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LowBeamLight : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PosLight : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressSwitch : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1584 RENAULT_CAN_630: 8 RENAULT_CAN
+ SG_ WheelPressFL : 24|8@1+ (0.013725,0) [0|3.49987] "bar"  AIM_LOGGER
+ SG_ WheelPressFR : 32|8@1+ (0.013725,0) [0|3.49987] "bar"  AIM_LOGGER
+ SG_ WheelPressRR : 40|8@1+ (0.013725,0) [0|3.49987] "bar"  AIM_LOGGER
+ SG_ WheelPressRL : 48|8@1+ (0.013725,0) [0|3.49987] "bar"  AIM_LOGGER
+
+BO_ 1701 RENAULT_CAN_6A5: 8 RENAULT_CAN
+ SG_ TurnRight : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TurnLeft : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2024 RENAULT_CAN_7E8: 8 RENAULT_CAN
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TPS m17 : 24|8@1+ (0.53,0) [0|135.15] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol RENAULT / CAN, driver 02.00.01, bus mode 6";
+CM_ SG_ 97 IntakeMainfPress "AiM channel CC02, 10 Hz, physical = raw*0.0037+0.103";
+CM_ SG_ 97 IntakeMainfAirT "AiM channel CC01, 10 Hz, physical = raw*1-40";
+CM_ SG_ 194 SteerAngle "AiM channel CC03, 10 Hz, physical = raw*0.1-3276.7";
+CM_ SG_ 194 SteerSpeed "AiM channel CC04, 10 Hz, physical = raw*0.1-3276.7";
+CM_ SG_ 373 Torque "AiM channel CC06, 10 Hz, physical = raw*0.1-25";
+CM_ SG_ 373 Gear "AiM channel CC05, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 385 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 385 BrakeSwitch "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 385 ClutchSwitch "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 672 LonAcc "AiM channel CC10, 10 Hz, physical = raw*0.00509-1.019";
+CM_ SG_ 672 TransAcc "AiM channel CC11, 10 Hz, physical = raw*0.004-131";
+CM_ SG_ 672 YawRate "AiM channel CC12, 10 Hz, physical = raw*0.2-6553.4";
+CM_ SG_ 852 VehicleSpeed "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 852 Odometer "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 852 BrakeSwitch_01 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 ECT "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1361 MilLamp "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1477 FuelLevel "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1549 ExtTemp "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1573 HighBeamLight "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1573 LowBeamLight "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1573 PosLight "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1573 OilPressSwitch "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1584 WheelPressFL "AiM channel CC24, 10 Hz, physical = raw*0.013725+0";
+CM_ SG_ 1584 WheelPressFR "AiM channel CC26, 10 Hz, physical = raw*0.013725+0";
+CM_ SG_ 1584 WheelPressRR "AiM channel CC27, 10 Hz, physical = raw*0.013725+0";
+CM_ SG_ 1584 WheelPressRL "AiM channel CC25, 10 Hz, physical = raw*0.013725+0";
+CM_ SG_ 1701 TurnRight "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1701 TurnLeft "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 TPS "AiM channel CC30, 10 Hz, physical = raw*0.53+0";
+
+VAL_ 373 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

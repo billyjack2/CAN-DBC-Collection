@@ -1,0 +1,108 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_SRB_121_1MBIT AIM_LOGGER
+
+BO_ 512 MARELLI_SRB_121_1MBIT_200: 9 MARELLI_SRB_121_1MBIT
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AirP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Baro : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 516 MARELLI_SRB_121_1MBIT_204: 9 MARELLI_SRB_121_1MBIT
+ SG_ QInj : 8|16@1+ (1e-06,0) [0|0.065535] "l"  AIM_LOGGER
+ SG_ TInjH : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ TInjL : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Advance : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 520 MARELLI_SRB_121_1MBIT_208: 9 MARELLI_SRB_121_1MBIT
+ SG_ AdvanceBase : 0|8@1+ (0.1,0) [0|25.5] "deg"  AIM_LOGGER
+ SG_ MapSw : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DWell : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LimIgn : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LimInj : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 524 MARELLI_SRB_121_1MBIT_20C: 9 MARELLI_SRB_121_1MBIT
+ SG_ SyncState : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ OilP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ WaterTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AirTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 528 MARELLI_SRB_121_1MBIT_210: 8 MARELLI_SRB_121_1MBIT
+ SG_ VBatt : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ KAAirTemp : 16|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ KAWaterTemp : 24|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ KAAirPress : 32|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ KJAirPress : 40|8@1+ (0.001,0) [0|0.255] "ms"  AIM_LOGGER
+ SG_ KJBaroPress : 48|8@1+ (0.001,0) [0|0.255] "ms"  AIM_LOGGER
+ SG_ KJAirTemp : 56|8@1+ (0.001,0) [0|0.255] "ms"  AIM_LOGGER
+
+BO_ 536 MARELLI_SRB_121_1MBIT_218: 9 MARELLI_SRB_121_1MBIT
+ SG_ Lambda : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 556 MARELLI_SRB_121_1MBIT_22C: 8 MARELLI_SRB_121_1MBIT
+ SG_ Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / SRB 121 1MBIT, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 AirP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 512 Baro "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 QInj "AiM channel CC05, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 516 TInjH "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 TInjL "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 Advance "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 AdvanceBase "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 MapSw "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 DWell "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 LimIgn "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 LimInj "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 SyncState "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 OilP "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 WaterTemp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 AirTemp "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 VBatt "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 KAAirTemp "AiM channel CC19, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 528 KAWaterTemp "AiM channel CC20, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 528 KAAirPress "AiM channel CC21, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 528 KJAirPress "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 KJBaroPress "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 KJAirTemp "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 536 Lambda "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 556 Gear "AiM channel CC26, 10 Hz, enumeration, see VAL_";
+
+VAL_ 556 Gear 41 "9" 48 "N" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 78 "N" ;
+

@@ -1,0 +1,201 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AIM_CAN_500kbits AIM_LOGGER
+
+BO_ 1520 AIM_CAN_500kbits_5F0: 8 AIM_CAN_500kbits
+ SG_ ECU_RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_TPS : 16|16@1+ (0.00153846,0) [0|100.823] "%"  AIM_LOGGER
+ SG_ ECU_PPS : 32|16@1+ (0.00153846,0) [0|100.823] "%"  AIM_LOGGER
+ SG_ ECU_VEH_SPD : 48|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 1521 AIM_CAN_500kbits_5F1: 8 AIM_CAN_500kbits
+ SG_ ECU_WS_FR : 0|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FL : 16|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 32|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RL : 48|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 1522 AIM_CAN_500kbits_5F2: 8 AIM_CAN_500kbits
+ SG_ ECU_INT_AIR_T : 0|16@1+ (0.00526,-45) [-45|299.714] "C"  AIM_LOGGER
+ SG_ ECU_ENG_T : 16|16@1+ (0.00526,-45) [-45|299.714] "C"  AIM_LOGGER
+ SG_ ECU_FUEL_T : 32|16@1+ (0.00526,-45) [-45|299.714] "C"  AIM_LOGGER
+ SG_ ECU_OIL_T : 48|16@1+ (0.00526,-45) [-45|299.714] "C"  AIM_LOGGER
+
+BO_ 1523 AIM_CAN_500kbits_5F3: 8 AIM_CAN_500kbits
+ SG_ ECU_MAN_AIR_P : 0|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ ECU_BARO : 16|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ ECU_OIL_P : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_FUEL_P : 48|16@1+ (0.05,0) [0|3276.75] "bar"  AIM_LOGGER
+
+BO_ 1524 AIM_CAN_500kbits_5F4: 8 AIM_CAN_500kbits
+ SG_ ECU_BOOST : 0|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ ECU_V_BATT : 16|16@1+ (0.3125,0) [0|20479.7] "mV"  AIM_LOGGER
+ SG_ ECU_FUEL_USE : 32|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ ECU_GEAR : 48|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 1525 AIM_CAN_500kbits_5F5: 8 AIM_CAN_500kbits
+ SG_ ECU_SHIFT_FLAG : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_GEAR_TIME : 16|16@1+ (0.1,0) [0|6553.5] "ms"  AIM_LOGGER
+ SG_ ECU_THRT_VOLT : 32|16@1+ (0.31,0) [0|20315.8] "mV"  AIM_LOGGER
+ SG_ ECU_FUEL_LEV : 48|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+BO_ 1526 AIM_CAN_500kbits_5F6: 8 AIM_CAN_500kbits
+ SG_ ECU_LAMBDA1 : 0|16@1+ (0.0005,0) [0|32.7675] "λ"  AIM_LOGGER
+ SG_ ECU_LAMBDA2 : 16|16@1+ (0.0005,0) [0|32.7675] "λ"  AIM_LOGGER
+ SG_ ECU_LAMB_T1 : 32|16@1+ (0.0166667,-45) [-45|1047.25] "C"  AIM_LOGGER
+ SG_ ECU_LAMB_T2 : 48|16@1+ (0.0166667,-45) [-45|1047.25] "C"  AIM_LOGGER
+
+BO_ 1527 AIM_CAN_500kbits_5F7: 8 AIM_CAN_500kbits
+ SG_ ECU_LAMB1_ERR : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_LAMB2_ERR : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_LAMB1_TARG : 32|16@1+ (0.0005,0) [0|32.7675] "λ"  AIM_LOGGER
+ SG_ ECU_LAMB2_TARG : 48|16@1+ (0.0005,0) [0|32.7675] "λ"  AIM_LOGGER
+
+BO_ 1528 AIM_CAN_500kbits_5F8: 8 AIM_CAN_500kbits
+ SG_ ECU_STEER_POS : 0|16@1+ (0.0333,0) [0|2182.32] "deg"  AIM_LOGGER
+ SG_ ECU_STEER_SPD : 16|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+ SG_ ECU_BRK_P : 32|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+ SG_ ECU_CLUCH_P : 48|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+
+BO_ 1529 AIM_CAN_500kbits_5F9: 8 AIM_CAN_500kbits
+ SG_ ECU_BRK_P_FR : 0|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+ SG_ ECU_BRK_P_FL : 16|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+ SG_ ECU_BRK_P_RR : 32|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+ SG_ ECU_BRK_P_RL : 48|16@1+ (0.00232558,0) [0|152.407] "bar"  AIM_LOGGER
+
+BO_ 1530 AIM_CAN_500kbits_5FA: 8 AIM_CAN_500kbits
+ SG_ ECU_ACC_LAT : 0|16@1+ (0.00031,0) [0|20.3159] "g"  AIM_LOGGER
+ SG_ ECU_ACC_LONG : 16|16@1+ (0.00031,0) [0|20.3159] "g"  AIM_LOGGER
+ SG_ ECU_GYRO : 32|16@1+ (0.00333,0) [0|218.232] "deg/s"  AIM_LOGGER
+ SG_ ECU_GEAR_BOX_T : 48|16@1+ (0.0166667,-45) [-45|1047.25] "C"  AIM_LOGGER
+
+BO_ 1531 AIM_CAN_500kbits_5FB: 8 AIM_CAN_500kbits
+ SG_ ECU_ENG_TORQ : 0|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+ SG_ ECU_SLIP_ANG : 16|16@1+ (0.00153,0) [0|100.269] "%"  AIM_LOGGER
+ SG_ ECU_IGN_ANG1 : 32|16@1+ (0.033,0) [0|2162.66] "deg"  AIM_LOGGER
+ SG_ ECU_IGN_ANG2 : 48|16@1+ (0.033,0) [0|2162.66] ""  AIM_LOGGER
+
+BO_ 1532 AIM_CAN_500kbits_5FC: 8 AIM_CAN_500kbits
+ SG_ ECU_INJ_TIME1 : 0|16@1+ (0.1,0) [0|6553.5] "ms"  AIM_LOGGER
+ SG_ ECU_INJ_TIME2 : 16|16@1+ (0.1,0) [0|6553.5] "ms"  AIM_LOGGER
+ SG_ ECU_INJ_P1 : 32|16@1+ (0.0047619,0) [0|312.071] "bar"  AIM_LOGGER
+ SG_ ECU_INJ_P2 : 48|16@1+ (0.0047619,0) [0|312.071] "bar"  AIM_LOGGER
+
+BO_ 1533 AIM_CAN_500kbits_5FD: 8 AIM_CAN_500kbits
+ SG_ ECU_SPARK_ANG1 : 0|16@1+ (0.0033,0) [0|216.266] "deg"  AIM_LOGGER
+ SG_ ECU_SPARK_ANG2 : 16|16@1+ (0.0033,0) [0|216.266] "deg"  AIM_LOGGER
+ SG_ ECU_SPARK_ADV1 : 32|16@1+ (0.0033,0) [0|216.266] "deg"  AIM_LOGGER
+ SG_ ECU_SPARK_ADV2 : 48|16@1+ (0.0033,0) [0|216.266] "deg"  AIM_LOGGER
+
+BO_ 1534 AIM_CAN_500kbits_5FE: 8 AIM_CAN_500kbits
+ SG_ ECU_USER01 : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ ECU_USER02 : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ ECU_USER03 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ ECU_USER04 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1535 AIM_CAN_500kbits_5FF: 8 AIM_CAN_500kbits
+ SG_ ECU_USER05 : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_USER06 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_USER07 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_USER08 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol AIM / CAN_500kbits, driver 02.00.01, bus mode 6";
+CM_ SG_ 1520 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1520 ECU_TPS "AiM channel CC02, 10 Hz, physical = raw*0.00153846+0";
+CM_ SG_ 1520 ECU_PPS "AiM channel CC03, 10 Hz, physical = raw*0.00153846+0";
+CM_ SG_ 1520 ECU_VEH_SPD "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1521 ECU_WS_FR "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1521 ECU_WS_FL "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1521 ECU_WS_RR "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1521 ECU_WS_RL "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1522 ECU_INT_AIR_T "AiM channel CC09, 10 Hz, physical = raw*0.00526-45";
+CM_ SG_ 1522 ECU_ENG_T "AiM channel CC10, 10 Hz, physical = raw*0.00526-45";
+CM_ SG_ 1522 ECU_FUEL_T "AiM channel CC11, 10 Hz, physical = raw*0.00526-45";
+CM_ SG_ 1522 ECU_OIL_T "AiM channel CC12, 10 Hz, physical = raw*0.00526-45";
+CM_ SG_ 1523 ECU_MAN_AIR_P "AiM channel CC13, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1523 ECU_BARO "AiM channel CC14, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1523 ECU_OIL_P "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1523 ECU_FUEL_P "AiM channel CC16, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1524 ECU_BOOST "AiM channel CC17, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1524 ECU_V_BATT "AiM channel CC18, 10 Hz, physical = raw*0.3125+0";
+CM_ SG_ 1524 ECU_FUEL_USE "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1524 ECU_GEAR "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 ECU_SHIFT_FLAG "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 ECU_GEAR_TIME "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1525 ECU_THRT_VOLT "AiM channel CC23, 10 Hz, physical = raw*0.31+0";
+CM_ SG_ 1525 ECU_FUEL_LEV "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1526 ECU_LAMBDA1 "AiM channel CC25, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 1526 ECU_LAMBDA2 "AiM channel CC26, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 1526 ECU_LAMB_T1 "AiM channel CC27, 10 Hz, physical = raw*0.0166667-45";
+CM_ SG_ 1526 ECU_LAMB_T2 "AiM channel CC28, 10 Hz, physical = raw*0.0166667-45";
+CM_ SG_ 1527 ECU_LAMB1_ERR "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 ECU_LAMB2_ERR "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 ECU_LAMB1_TARG "AiM channel CC31, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 1527 ECU_LAMB2_TARG "AiM channel CC32, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 1528 ECU_STEER_POS "AiM channel CC33, 10 Hz, physical = raw*0.0333+0";
+CM_ SG_ 1528 ECU_STEER_SPD "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1528 ECU_BRK_P "AiM channel CC35, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1528 ECU_CLUCH_P "AiM channel CC36, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1529 ECU_BRK_P_FR "AiM channel CC37, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1529 ECU_BRK_P_FL "AiM channel CC38, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1529 ECU_BRK_P_RR "AiM channel CC39, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1529 ECU_BRK_P_RL "AiM channel CC40, 10 Hz, physical = raw*0.00232558+0";
+CM_ SG_ 1530 ECU_ACC_LAT "AiM channel CC41, 10 Hz, physical = raw*0.00031+0";
+CM_ SG_ 1530 ECU_ACC_LONG "AiM channel CC42, 10 Hz, physical = raw*0.00031+0";
+CM_ SG_ 1530 ECU_GYRO "AiM channel CC43, 10 Hz, physical = raw*0.00333+0";
+CM_ SG_ 1530 ECU_GEAR_BOX_T "AiM channel CC44, 10 Hz, physical = raw*0.0166667-45";
+CM_ SG_ 1531 ECU_ENG_TORQ "AiM channel CC45, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1531 ECU_SLIP_ANG "AiM channel CC46, 10 Hz, physical = raw*0.00153+0";
+CM_ SG_ 1531 ECU_IGN_ANG1 "AiM channel CC47, 10 Hz, physical = raw*0.033+0";
+CM_ SG_ 1531 ECU_IGN_ANG2 "AiM channel CC48, 10 Hz, physical = raw*0.033+0";
+CM_ SG_ 1532 ECU_INJ_TIME1 "AiM channel CC49, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1532 ECU_INJ_TIME2 "AiM channel CC50, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1532 ECU_INJ_P1 "AiM channel CC51, 10 Hz, physical = raw*0.0047619+0";
+CM_ SG_ 1532 ECU_INJ_P2 "AiM channel CC52, 10 Hz, physical = raw*0.0047619+0";
+CM_ SG_ 1533 ECU_SPARK_ANG1 "AiM channel CC53, 10 Hz, physical = raw*0.0033+0";
+CM_ SG_ 1533 ECU_SPARK_ANG2 "AiM channel CC54, 10 Hz, physical = raw*0.0033+0";
+CM_ SG_ 1533 ECU_SPARK_ADV1 "AiM channel CC55, 10 Hz, physical = raw*0.0033+0";
+CM_ SG_ 1533 ECU_SPARK_ADV2 "AiM channel CC56, 10 Hz, physical = raw*0.0033+0";
+CM_ SG_ 1534 ECU_USER01 "AiM channel CC57, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1534 ECU_USER02 "AiM channel CC58, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1534 ECU_USER03 "AiM channel CC59, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1534 ECU_USER04 "AiM channel CC60, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1535 ECU_USER05 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 ECU_USER06 "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 ECU_USER07 "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 ECU_USER08 "AiM channel CC64, 10 Hz, physical = raw*1+0";
+
+

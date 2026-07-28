@@ -1,0 +1,185 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DUCATI_ECU_NEMESIS_2 AIM_LOGGER
+
+BO_ 512 DUCATI_ECU_NEMESIS_2_200: 8 DUCATI_ECU_NEMESIS_2
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 516 DUCATI_ECU_NEMESIS_2_204: 9 DUCATI_ECU_NEMESIS_2
+ SG_ SmotErrors : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GapErrors : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 520 DUCATI_ECU_NEMESIS_2_208: 9 DUCATI_ECU_NEMESIS_2
+ SG_ ThrotPos : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Lambda : 56|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+
+BO_ 524 DUCATI_ECU_NEMESIS_2_20C: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Advance : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Advance2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 532 DUCATI_ECU_NEMESIS_2_214: 8 DUCATI_ECU_NEMESIS_2
+ SG_ TErog1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErog2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 536 DUCATI_ECU_NEMESIS_2_218: 8 DUCATI_ECU_NEMESIS_2
+ SG_ TErogBase1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogBase2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 540 DUCATI_ECU_NEMESIS_2_21C: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Kacyl1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kacyl2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 544 DUCATI_ECU_NEMESIS_2_220: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Kjcl1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Kjcl2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 548 DUCATI_ECU_NEMESIS_2_224: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Kabnc1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kabnc2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 552 DUCATI_ECU_NEMESIS_2_228: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Kjbnc1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Kjbnc2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 556 DUCATI_ECU_NEMESIS_2_22C: 8 DUCATI_ECU_NEMESIS_2
+ SG_ KjCrank : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 560 DUCATI_ECU_NEMESIS_2_230: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Kjbnc : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Kabnc : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kfbnc : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 564 DUCATI_ECU_NEMESIS_2_234: 9 DUCATI_ECU_NEMESIS_2
+ SG_ DjdInt : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ DadInt : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ DjdIntRpm : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ DjdIntH2O : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 568 DUCATI_ECU_NEMESIS_2_238: 8 DUCATI_ECU_NEMESIS_2
+ SG_ TetaBase : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Phase : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ PhaseBase : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 572 DUCATI_ECU_NEMESIS_2_23C: 8 DUCATI_ECU_NEMESIS_2
+ SG_ AdvTrans : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ InjTrans : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 576 DUCATI_ECU_NEMESIS_2_240: 9 DUCATI_ECU_NEMESIS_2
+ SG_ KjTair : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KatAir : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KjtH2O : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KatH2O : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 580 DUCATI_ECU_NEMESIS_2_244: 9 DUCATI_ECU_NEMESIS_2
+ SG_ KjpBaro : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KapBaro : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 584 DUCATI_ECU_NEMESIS_2_248: 8 DUCATI_ECU_NEMESIS_2
+ SG_ IdleRPM : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Step : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 592 DUCATI_ECU_NEMESIS_2_250: 9 DUCATI_ECU_NEMESIS_2
+ SG_ AirTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ WaterTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ BaroPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 600 DUCATI_ECU_NEMESIS_2_258: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Dwell : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Battery : 24|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+
+BO_ 608 DUCATI_ECU_NEMESIS_2_260: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Cranking : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeSwitch : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Neutral : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SideStand : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 616 DUCATI_ECU_NEMESIS_2_268: 8 DUCATI_ECU_NEMESIS_2
+ SG_ Speed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol DUCATI / ECU_NEMESIS_2, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 SmotErrors "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 GapErrors "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 ThrotPos "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Lambda "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 Advance "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 Advance2 "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 TErog1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 TErog2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 TErogBase1 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 TErogBase2 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 Kacyl1 "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 540 Kacyl2 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 Kjcl1 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 Kjcl2 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 Kabnc1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 548 Kabnc2 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 552 Kjbnc1 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 552 Kjbnc2 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 556 KjCrank "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Kjbnc "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Kabnc "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 560 Kfbnc "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 DjdInt "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 564 DadInt "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 DjdIntRpm "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 564 DjdIntH2O "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 568 TetaBase "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 Phase "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 PhaseBase "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 572 AdvTrans "AiM channel CC31, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 572 InjTrans "AiM channel CC32, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 576 KjTair "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 KatAir "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 576 KjtH2O "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 KatH2O "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 580 KjpBaro "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 KapBaro "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 584 IdleRPM "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 584 Step "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 592 AirTemp "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 592 WaterTemp "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 592 BaroPress "AiM channel CC43, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 600 Dwell "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 Battery "AiM channel CC45, 10 Hz, physical = raw*100+0";
+CM_ SG_ 608 Cranking "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 BrakeSwitch "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 Neutral "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 SideStand "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 616 Speed "AiM channel CC50, 10 Hz, physical = raw*0.1+0";
+
+

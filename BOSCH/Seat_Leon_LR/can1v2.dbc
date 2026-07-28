@@ -1,0 +1,104 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_Seat_Leon_LR AIM_LOGGER
+
+BO_ 512 BOSCH_Seat_Leon_LR_200: 8 BOSCH_Seat_Leon_LR
+ SG_ TurboPress : 8|16@1+ (0.0026,0.01) [0.01|170.401] "bar"  AIM_LOGGER
+ SG_ TurboPressHF : 24|16@1+ (0.0026,0.01) [0.01|170.401] "bar"  AIM_LOGGER
+ SG_ TurboPressLF : 40|16@1+ (0.0026,0.01) [0.01|170.401] "bar"  AIM_LOGGER
+
+BO_ 640 BOSCH_Seat_Leon_LR_280: 8 BOSCH_Seat_Leon_LR
+ SG_ RPM : 24|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 648 BOSCH_Seat_Leon_LR_288: 8 BOSCH_Seat_Leon_LR
+ SG_ WaterTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+BO_ 896 BOSCH_Seat_Leon_LR_380: 8 BOSCH_Seat_Leon_LR
+ SG_ AirTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ FootThrottle : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Throttle : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 1088 BOSCH_Seat_Leon_LR_440: 9 BOSCH_Seat_Leon_LR
+ SG_ Status : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ GearBoxTemp : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ AuxValue : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PotiGearbox : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ TempGearbox : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1162 BOSCH_Seat_Leon_LR_48A: 9 BOSCH_Seat_Leon_LR
+ SG_ FuelPressL : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPressH : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Lambda : 41|15@1+ (0.000488288,0) [0|15.9997] "λ"  AIM_LOGGER
+ SG_ AirFlowairf : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1184 BOSCH_Seat_Leon_LR_4A0: 9 BOSCH_Seat_Leon_LR
+ SG_ SpeedFL : 8|16@1+ (0.00525,0) [0|344.059] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.00525,0) [0|344.059] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.00525,0) [0|344.059] "km/h"  AIM_LOGGER
+ SG_ SPeedRR : 56|16@1+ (0.00525,0) [0|344.059] "km/h"  AIM_LOGGER
+
+BO_ 1416 BOSCH_Seat_Leon_LR_588: 8 BOSCH_Seat_Leon_LR
+ SG_ BoostPress : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / Seat_Leon_LR, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 TurboPress "AiM channel CC01, 10 Hz, physical = raw*0.0026+0.01";
+CM_ SG_ 512 TurboPressHF "AiM channel CC02, 10 Hz, physical = raw*0.0026+0.01";
+CM_ SG_ 512 TurboPressLF "AiM channel CC03, 10 Hz, physical = raw*0.0026+0.01";
+CM_ SG_ 640 RPM "AiM channel CC04, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 648 WaterTemp "AiM channel CC05, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 AirTemp "AiM channel CC06, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 FootThrottle "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 896 Throttle "AiM channel CC08, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 1088 Status "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 Gear "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1088 GearBoxTemp "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 AuxValue "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 PotiGearbox "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 TempGearbox "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1162 FuelPressL "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1162 FuelPressH "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1162 Lambda "AiM channel CC17, 10 Hz, physical = raw*0.000488288+0";
+CM_ SG_ 1162 AirFlowairf "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1184 SpeedFL "AiM channel CC22, 10 Hz, physical = raw*0.00525+0";
+CM_ SG_ 1184 SpeedFR "AiM channel CC21, 10 Hz, physical = raw*0.00525+0";
+CM_ SG_ 1184 SpeedRL "AiM channel CC20, 10 Hz, physical = raw*0.00525+0";
+CM_ SG_ 1184 SPeedRR "AiM channel CC19, 10 Hz, physical = raw*0.00525+0";
+CM_ SG_ 1416 BoostPress "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 1088 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

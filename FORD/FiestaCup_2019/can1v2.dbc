@@ -1,0 +1,120 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_FiestaCup_2019 AIM_LOGGER
+
+BO_ 125 FORD_FiestaCup_2019_07D: 8 FORD_FiestaCup_2019
+ SG_ BrakeTq1 : 8|13@1+ (0.04,0) [0|327.64] "Nm"  AIM_LOGGER
+ SG_ BrakeTq2 : 47|13@1+ (0.04,0) [0|327.64] "Nm"  AIM_LOGGER
+
+BO_ 126 FORD_FiestaCup_2019_07E: 8 FORD_FiestaCup_2019
+ SG_ SteerAngle : 8|16@1+ (0.1,-3200) [-3200|3353.5] "deg"  AIM_LOGGER
+
+BO_ 342 FORD_FiestaCup_2019_156: 8 FORD_FiestaCup_2019
+ SG_ WaterTemp : 0|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 376 FORD_FiestaCup_2019_178: 8 FORD_FiestaCup_2019
+ SG_ AirTemp : 40|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+ SG_ AirPress : 48|8@1+ (0.0025,0.5) [0.5|1.1375] "bar"  AIM_LOGGER
+
+BO_ 377 FORD_FiestaCup_2019_179: 9 FORD_FiestaCup_2019
+ SG_ FuelFlow : 56|10@1+ (0.00025,0) [0|0.25575] "l"  AIM_LOGGER
+
+BO_ 516 FORD_FiestaCup_2019_204: 8 FORD_FiestaCup_2019
+ SG_ PedalPos : 8|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+ SG_ RPM : 32|13@1+ (2,0) [0|16382] "rpm"  AIM_LOGGER
+
+BO_ 535 FORD_FiestaCup_2019_217: 9 FORD_FiestaCup_2019
+ SG_ SpeedFL : 8|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|15@1+ (0.012,0) [0|393.204] "km/h"  AIM_LOGGER
+
+BO_ 949 FORD_FiestaCup_2019_3B5: 9 FORD_FiestaCup_2019
+ SG_ TPMSLF : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSRF : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSRR : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ TPMSLR : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 1057 FORD_FiestaCup_2019_421: 8 FORD_FiestaCup_2019
+ SG_ OILPSW : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1071 FORD_FiestaCup_2019_42F: 8 FORD_FiestaCup_2019
+ SG_ ClutchPerc : 16|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+
+BO_ 1072 FORD_FiestaCup_2019_430: 8 FORD_FiestaCup_2019
+ SG_ OdoTot : 24|24@1+ (1000,0) [0|1.67772e+10] "m"  AIM_LOGGER
+
+BO_ 1077 FORD_FiestaCup_2019_435: 8 FORD_FiestaCup_2019
+ SG_ FuelLevel : 32|10@1+ (0.108696,-5.21741) [-5.21741|105.979] "%"  AIM_LOGGER
+
+BO_ 1080 FORD_FiestaCup_2019_438: 8 FORD_FiestaCup_2019
+ SG_ FuelRange : 10|14@1+ (100,0) [0|1.6383e+06] "m"  AIM_LOGGER
+
+BO_ 2024 FORD_FiestaCup_2019_7E8: 8 FORD_FiestaCup_2019
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ IAT m16655 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MAP m16651 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ TPS m16657 : 24|8@1+ (0.537057,-21.912) [-21.912|115.038] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / FiestaCup 2019, driver 2.00.04, bus mode 6";
+CM_ SG_ 125 BrakeTq1 "AiM channel CC01, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 125 BrakeTq2 "AiM channel CC02, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 126 SteerAngle "AiM channel CC03, 10 Hz, physical = raw*0.1-3200";
+CM_ SG_ 342 WaterTemp "AiM channel CC04, 10 Hz, physical = raw*1-60";
+CM_ SG_ 376 AirTemp "AiM channel CC06, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 376 AirPress "AiM channel CC05, 10 Hz, physical = raw*0.0025+0.5";
+CM_ SG_ 377 FuelFlow "AiM channel CC08, 10 Hz, physical = raw*0.00025+0";
+CM_ SG_ 516 PedalPos "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 RPM "AiM channel CC11, 10 Hz, physical = raw*2+0";
+CM_ SG_ 535 SpeedFL "AiM channel CC13, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedFR "AiM channel CC14, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedRL "AiM channel CC15, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 535 SpeedRR "AiM channel CC16, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 949 TPMSLF "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSRF "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSRR "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 949 TPMSLR "AiM channel CC21, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1057 OILPSW "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1071 ClutchPerc "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1072 OdoTot "AiM channel CC27, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1077 FuelLevel "AiM channel CC28, 10 Hz, physical = raw*0.108696-5.21741";
+CM_ SG_ 1080 FuelRange "AiM channel CC29, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2024 IAT "AiM channel CC29, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 MAP "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 TPS "AiM channel CC30, 10 Hz, physical = raw*0.537057-21.912";
+
+

@@ -1,0 +1,142 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SODEMO_EV_11 AIM_LOGGER
+
+BO_ 512 SODEMO_EV_11_200: 9 SODEMO_EV_11
+ SG_ RPM : 8|16@1+ (10,0) [0|655350] "rpm"  AIM_LOGGER
+ SG_ TPSPap : 24|16@1+ (0.0977517,0) [0|6406.16] "%"  AIM_LOGGER
+ SG_ MAPColl : 40|16@1+ (4,0) [0|262140] "bar"  AIM_LOGGER
+ SG_ Rich : 56|16@1+ (0.195503,0) [0|12812.3] ""  AIM_LOGGER
+
+BO_ 516 SODEMO_EV_11_204: 9 SODEMO_EV_11
+ SG_ AirTemp : 8|16@1+ (0.156403,-30) [-30|10219.9] ""  AIM_LOGGER
+ SG_ ExhTemp : 24|16@1+ (1.27077,0) [0|83280.1] "C"  AIM_LOGGER
+ SG_ AccPos : 40|16@1+ (0.0977517,0) [0|6406.16] "%"  AIM_LOGGER
+ SG_ SpeedFL : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 520 SODEMO_EV_11_208: 9 SODEMO_EV_11
+ SG_ SpeedFR : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ TurboSpd1 : 56|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+
+BO_ 524 SODEMO_EV_11_20C: 9 SODEMO_EV_11
+ SG_ TurboSpd2 : 8|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+ SG_ Advance : 24|16@1+ (-1,90) [-65445|90] "deg"  AIM_LOGGER
+ SG_ InjTime : 40|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ ROC1 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 528 SODEMO_EV_11_210: 9 SODEMO_EV_11
+ SG_ WaterTemp : 8|16@1+ (0.156403,-30) [-30|10219.9] "C"  AIM_LOGGER
+ SG_ WaterTemp2 : 24|16@1+ (0.000156403,-0.03) [-0.03|10.2199] "h"  AIM_LOGGER
+ SG_ FuelTemp : 40|16@1+ (0.156403,-30) [-30|10219.9] "C"  AIM_LOGGER
+ SG_ OilTemp : 56|16@1+ (0.156403,0) [0|10249.9] "C"  AIM_LOGGER
+
+BO_ 532 SODEMO_EV_11_214: 9 SODEMO_EV_11
+ SG_ Gear : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ TotKm : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DownFlag : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DownFlag2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 536 SODEMO_EV_11_218: 9 SODEMO_EV_11
+ SG_ AtmPress : 8|16@1+ (0.00124633,0) [0|81.6785] "bar"  AIM_LOGGER
+ SG_ VPotBV : 24|16@1+ (4.88759,0) [0|320308] "V"  AIM_LOGGER
+ SG_ FuelPress : 40|16@1+ (0.0146628,0) [0|960.924] "bar"  AIM_LOGGER
+ SG_ OilPress : 56|16@1+ (0.0146628,0) [0|960.924] "bar"  AIM_LOGGER
+
+BO_ 540 SODEMO_EV_11_21C: 9 SODEMO_EV_11
+ SG_ MAPColl2 : 8|16@1+ (0.004,0) [0|262.14] "bar"  AIM_LOGGER
+ SG_ Rich2 : 24|16@1+ (0.00195503,0) [0|128.123] ""  AIM_LOGGER
+ SG_ AirTemp2 : 40|16@1+ (0.156403,-30) [-30|10219.9] "C"  AIM_LOGGER
+ SG_ ExhTemp2 : 56|16@1+ (1.27077,0) [0|83280.1] "C"  AIM_LOGGER
+
+BO_ 544 SODEMO_EV_11_220: 9 SODEMO_EV_11
+ SG_ BattVolt : 8|16@1+ (20.0215,0) [0|1.31211e+06] "V"  AIM_LOGGER
+ SG_ Fuel : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ InjTime2 : 40|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ ROC2 : 56|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 548 SODEMO_EV_11_224: 9 SODEMO_EV_11
+ SG_ PhaseFlag : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FuelBurned : 24|16@1+ (0.01,0) [0|655.35] "UKgal"  AIM_LOGGER
+ SG_ CorrFlag : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Libre : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SODEMO / EV 11, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*10+0";
+CM_ SG_ 512 TPSPap "AiM channel CC03, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 512 MAPColl "AiM channel CC02, 10 Hz, physical = raw*4+0";
+CM_ SG_ 512 Rich "AiM channel CC04, 10 Hz, physical = raw*0.195503+0";
+CM_ SG_ 516 AirTemp "AiM channel CC08, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 516 ExhTemp "AiM channel CC06, 10 Hz, physical = raw*1.27077+0";
+CM_ SG_ 516 AccPos "AiM channel CC07, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 516 SpeedFL "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 SpeedFR "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 SpeedRL "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 SpeedRR "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 TurboSpd1 "AiM channel CC09, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 524 TurboSpd2 "AiM channel CC13, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 524 Advance "AiM channel CC14, 10 Hz, physical = raw*-1+90";
+CM_ SG_ 524 InjTime "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 ROC1 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 WaterTemp "AiM channel CC17, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 528 WaterTemp2 "AiM channel CC20, 10 Hz, physical = raw*0.000156403-0.03";
+CM_ SG_ 528 FuelTemp "AiM channel CC19, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 528 OilTemp "AiM channel CC18, 10 Hz, physical = raw*0.156403+0";
+CM_ SG_ 532 Gear "AiM channel CC21, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 532 TotKm "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 DownFlag "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 DownFlag2 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 AtmPress "AiM channel CC25, 10 Hz, physical = raw*0.00124633+0";
+CM_ SG_ 536 VPotBV "AiM channel CC28, 10 Hz, physical = raw*4.88759+0";
+CM_ SG_ 536 FuelPress "AiM channel CC26, 10 Hz, physical = raw*0.0146628+0";
+CM_ SG_ 536 OilPress "AiM channel CC27, 10 Hz, physical = raw*0.0146628+0";
+CM_ SG_ 540 MAPColl2 "AiM channel CC29, 10 Hz, physical = raw*0.004+0";
+CM_ SG_ 540 Rich2 "AiM channel CC30, 10 Hz, physical = raw*0.00195503+0";
+CM_ SG_ 540 AirTemp2 "AiM channel CC31, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 540 ExhTemp2 "AiM channel CC32, 10 Hz, physical = raw*1.27077+0";
+CM_ SG_ 544 BattVolt "AiM channel CC34, 10 Hz, physical = raw*20.0215+0";
+CM_ SG_ 544 Fuel "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 InjTime2 "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 544 ROC2 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 PhaseFlag "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 FuelBurned "AiM channel CC37, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 548 CorrFlag "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 Libre "AiM channel CC40, 10 Hz, physical = raw*1+0";
+
+VAL_ 532 Gear 1 "N" 2 "N" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "7" 10 "N" ;
+

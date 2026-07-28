@@ -1,0 +1,65 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BRP_SkiDoo_600RS_G4 AIM_LOGGER
+
+BO_ 258 BRP_SkiDoo_600RS_G4_102: 8 BRP_SkiDoo_600RS_G4
+ SG_ ECU_EngineSpeed : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ ECU_EngineTemp : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ ECU_AirTemp : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 770 BRP_SkiDoo_600RS_G4_302: 8 BRP_SkiDoo_600RS_G4
+ SG_ ECU_TuneTemp : 8|8@1+ (5,-60) [-60|1215] "C"  AIM_LOGGER
+
+BO_ 786 BRP_SkiDoo_600RS_G4_312: 8 BRP_SkiDoo_600RS_G4
+ SG_ ECU_VehSpeedEc : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 848 BRP_SkiDoo_600RS_G4_350: 8 BRP_SkiDoo_600RS_G4
+ SG_ ECU_TPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 862 BRP_SkiDoo_600RS_G4_35E: 8 BRP_SkiDoo_600RS_G4
+ SG_ ECU_AirPressure : 8|16@1+ (0.00039062,0) [0|25.5993] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BRP / SkiDoo 600RS G4, driver 02.00.03, bus mode 6";
+CM_ SG_ 258 ECU_EngineSpeed "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 ECU_EngineTemp "AiM channel CC02, 10 Hz, physical = raw*1-60";
+CM_ SG_ 258 ECU_AirTemp "AiM channel CC03, 10 Hz, physical = raw*1-60";
+CM_ SG_ 770 ECU_TuneTemp "AiM channel CC04, 10 Hz, physical = raw*5-60";
+CM_ SG_ 786 ECU_VehSpeedEc "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 848 ECU_TPS "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 862 ECU_AirPressure "AiM channel CC07, 10 Hz, physical = raw*0.00039062+0";
+
+

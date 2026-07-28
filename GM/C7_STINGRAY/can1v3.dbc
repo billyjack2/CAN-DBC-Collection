@@ -1,0 +1,113 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: GM_C7_STINGRAY AIM_LOGGER
+
+BO_ 201 GM_C7_STINGRAY_0C9: 8 GM_C7_STINGRAY
+ SG_ ECU_OILP_SW : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ ECU_TPS : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECU_BRK_SW : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 485 GM_C7_STINGRAY_1E5: 8 GM_C7_STINGRAY
+ SG_ ECU_STEER_ANG : 20|12@1+ (1,0) [0|4095] "deg"  AIM_LOGGER
+ SG_ STEER_SPD : 32|12@1+ (1,0) [0|4095] "deg/s"  AIM_LOGGER
+
+BO_ 489 GM_C7_STINGRAY_1E9: 8 GM_C7_STINGRAY
+ SG_ ECU_LAT_ACC : 8|12@1+ (0.002,0) [0|8.19] "g"  AIM_LOGGER
+ SG_ ECU_GYRO : 40|12@1+ (0.001,0) [0|4.095] "deg/s"  AIM_LOGGER
+
+BO_ 497 GM_C7_STINGRAY_1F1: 8 GM_C7_STINGRAY
+ SG_ ECU_HANDBRK : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 501 GM_C7_STINGRAY_1F5: 8 GM_C7_STINGRAY
+ SG_ ECU_GEAR : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ ECU_CLUTCH : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 761 GM_C7_STINGRAY_2F9: 8 GM_C7_STINGRAY
+ SG_ ECU_BRK_PRES : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 840 GM_C7_STINGRAY_348: 8 GM_C7_STINGRAY
+ SG_ ECU_SPD_RL : 8|16@1+ (0.031579,0) [0|2069.53] "km/h"  AIM_LOGGER
+ SG_ ECU_SPD_RR : 24|16@1+ (0.031579,0) [0|2069.53] "km/h"  AIM_LOGGER
+
+BO_ 842 GM_C7_STINGRAY_34A: 8 GM_C7_STINGRAY
+ SG_ ECU_SPD_FL : 8|16@1+ (0.031579,0) [0|2069.53] "km/h"  AIM_LOGGER
+ SG_ ECU_SPD_FR : 24|16@1+ (0.031579,0) [0|2069.53] "km/h"  AIM_LOGGER
+
+BO_ 1001 GM_C7_STINGRAY_3E9: 8 GM_C7_STINGRAY
+ SG_ ECU_VEH_SPD : 8|16@1+ (0.015,0) [0|983.025] "km/h"  AIM_LOGGER
+
+BO_ 1217 GM_C7_STINGRAY_4C1: 8 GM_C7_STINGRAY
+ SG_ ECU_ECT : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_IAT : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1225 GM_C7_STINGRAY_4C9: 8 GM_C7_STINGRAY
+ SG_ ECU_TRASM_T : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1233 GM_C7_STINGRAY_4D1: 8 GM_C7_STINGRAY
+ SG_ ECU_OIL_T : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_OIL_P : 16|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ ECU_RED_PW : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_MIL : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol GM / C7_STINGRAY, driver 02.00.04, bus mode 6";
+CM_ SG_ 201 ECU_OILP_SW "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 201 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 201 ECU_TPS "AiM channel CC04, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 201 ECU_BRK_SW "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 485 ECU_STEER_ANG "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 485 STEER_SPD "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 489 ECU_LAT_ACC "AiM channel CC07, 10 Hz, physical = raw*0.002+0";
+CM_ SG_ 489 ECU_GYRO "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 497 ECU_HANDBRK "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 ECU_GEAR "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 501 ECU_CLUTCH "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 761 ECU_BRK_PRES "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 840 ECU_SPD_RL "AiM channel CC13, 10 Hz, physical = raw*0.031579+0";
+CM_ SG_ 840 ECU_SPD_RR "AiM channel CC14, 10 Hz, physical = raw*0.031579+0";
+CM_ SG_ 842 ECU_SPD_FL "AiM channel CC15, 10 Hz, physical = raw*0.031579+0";
+CM_ SG_ 842 ECU_SPD_FR "AiM channel CC16, 10 Hz, physical = raw*0.031579+0";
+CM_ SG_ 1001 ECU_VEH_SPD "AiM channel CC17, 10 Hz, physical = raw*0.015+0";
+CM_ SG_ 1217 ECU_ECT "AiM channel CC18, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1217 ECU_IAT "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1225 ECU_TRASM_T "AiM channel CC20, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1233 ECU_OIL_T "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1233 ECU_OIL_P "AiM channel CC22, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 1233 ECU_RED_PW "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1233 ECU_MIL "AiM channel CC24, 10 Hz, physical = raw*1+0";
+
+

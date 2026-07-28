@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NIRA_EDC_CR AIM_LOGGER
+
+BO_ 2632975360 NIRA_EDC_CR_1CF00400: 8 NIRA_EDC_CR
+ SG_ Torque : 0|8@1+ (1,-125) [-125|130] "%"  AIM_LOGGER
+ SG_ RPM : 32|16@1+ (0.125,0) [0|8191.88] "rpm"  AIM_LOGGER
+
+BO_ 2633947904 NIRA_EDC_CR_1CFEDB00: 8 NIRA_EDC_CR
+ SG_ FuelPress : 24|16@1+ (0.0390625,0) [0|2559.96] "bar"  AIM_LOGGER
+
+BO_ 2633952768 NIRA_EDC_CR_1CFEEE00: 8 NIRA_EDC_CR
+ SG_ EngCoolTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2633953024 NIRA_EDC_CR_1CFEEF00: 8 NIRA_EDC_CR
+ SG_ EngOilPress : 24|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+
+BO_ 2633953792 NIRA_EDC_CR_1CFEF200: 8 NIRA_EDC_CR
+ SG_ ThrottlePos : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2633954816 NIRA_EDC_CR_1CFEF600: 8 NIRA_EDC_CR
+ SG_ BoostPress : 8|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ IntMainfTemp : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2633971968 NIRA_EDC_CR_1CFF3900: 9 NIRA_EDC_CR
+ SG_ FlexportMisc1 : 8|16@1+ (0.0625,-2048) [-2048|2047.94] ""  AIM_LOGGER
+ SG_ FlexportMisc2 : 24|16@1+ (0.0625,-2048) [-2048|2047.94] ""  AIM_LOGGER
+ SG_ FlexportMisc3 : 40|16@1+ (0.0625,-2048) [-2048|2047.94] ""  AIM_LOGGER
+ SG_ FlexportMisc4 : 56|16@1+ (0.0625,-2048) [-2048|2047.94] ""  AIM_LOGGER
+
+BO_ 2633972224 NIRA_EDC_CR_1CFF3A00: 8 NIRA_EDC_CR
+ SG_ BoostRegDem : 0|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ BoostOut1Duty : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ BoostOut2Duty : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ AfrRatio : 24|8@1+ (0.1,0) [0|25.5] "λ"  AIM_LOGGER
+ SG_ FuelCtrlMode : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PwmVcvDuty1 : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ PwmPvcDuty1 : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2633972480 NIRA_EDC_CR_1CFF3B00: 9 NIRA_EDC_CR
+ SG_ MainInjTime : 8|16@1+ (0.001,-32.768) [-32.768|32.767] "ms"  AIM_LOGGER
+ SG_ PostInjTime : 24|16@1+ (0.001,-32.768) [-32.768|32.767] "ms"  AIM_LOGGER
+ SG_ MainInjAngle : 40|16@1+ (1,-32768) [-32768|32767] "deg"  AIM_LOGGER
+ SG_ PostInjAngle : 56|16@1+ (1,-32768) [-32768|32767] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol NIRA / EDC CR, driver 02.00.01, bus mode 6";
+CM_ SG_ 2632975360 Torque "AiM channel CC02, 10 Hz, physical = raw*1-125";
+CM_ SG_ 2632975360 RPM "AiM channel CC01, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 2633947904 FuelPress "AiM channel CC03, 10 Hz, physical = raw*0.0390625+0";
+CM_ SG_ 2633952768 EngCoolTemp "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2633952768 FuelTemp "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2633953024 EngOilPress "AiM channel CC06, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2633953792 ThrottlePos "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633954816 BoostPress "AiM channel CC09, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 2633954816 IntMainfTemp "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2633971968 FlexportMisc1 "AiM channel CC10, 10 Hz, physical = raw*0.0625-2048";
+CM_ SG_ 2633971968 FlexportMisc2 "AiM channel CC11, 10 Hz, physical = raw*0.0625-2048";
+CM_ SG_ 2633971968 FlexportMisc3 "AiM channel CC12, 10 Hz, physical = raw*0.0625-2048";
+CM_ SG_ 2633971968 FlexportMisc4 "AiM channel CC13, 10 Hz, physical = raw*0.0625-2048";
+CM_ SG_ 2633972224 BoostRegDem "AiM channel CC14, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633972224 BoostOut1Duty "AiM channel CC15, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633972224 BoostOut2Duty "AiM channel CC16, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633972224 AfrRatio "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2633972224 FuelCtrlMode "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2633972224 PwmVcvDuty1 "AiM channel CC19, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633972224 PwmPvcDuty1 "AiM channel CC20, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2633972480 MainInjTime "AiM channel CC21, 10 Hz, physical = raw*0.001-32.768";
+CM_ SG_ 2633972480 PostInjTime "AiM channel CC22, 10 Hz, physical = raw*0.001-32.768";
+CM_ SG_ 2633972480 MainInjAngle "AiM channel CC23, 10 Hz, physical = raw*1-32768";
+CM_ SG_ 2633972480 PostInjAngle "AiM channel CC24, 10 Hz, physical = raw*1-32768";
+
+

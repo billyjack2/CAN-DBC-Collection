@@ -1,0 +1,227 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SEAT_SPORT_LCR_CAN1_2016 AIM_LOGGER
+
+BO_ 134 SEAT_SPORT_LCR_CAN1_2016_086: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ A_STE : 16|14@1+ (-0.1,0) [-1638.3|0] ""  AIM_LOGGER
+ SG_ W_STE : 31|9@1+ (5,0) [0|2555] ""  AIM_LOGGER
+
+BO_ 167 SEAT_SPORT_LCR_CAN1_2016_0A7: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ TORQ_ENG_REQ : 12|10@1+ (1,-509) [-509|514] ""  AIM_LOGGER
+ SG_ TORQ_ENG_APP : 22|10@1+ (1,-509) [-509|514] ""  AIM_LOGGER
+
+BO_ 168 SEAT_SPORT_LCR_CAN1_2016_0A8: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ TORQ_ENG_INTEG : 40|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ RPM_ENG : 48|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+
+BO_ 173 SEAT_SPORT_LCR_CAN1_2016_0AD: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ TORQ_ENG_fromGBX : 12|10@1+ (1,-509) [-509|514] ""  AIM_LOGGER
+ SG_ POS_GBX : 42|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ GEAR : 60|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 175 SEAT_SPORT_LCR_CAN1_2016_0AF: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ POS_GBX_LEVER : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 178 SEAT_SPORT_LCR_CAN1_2016_0B2: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ V_WHL_RL : 0|16@1+ (0.0077,0) [0|504.62] ""  AIM_LOGGER
+ SG_ V_WHL_RR : 16|16@1+ (0.0077,0) [0|504.62] ""  AIM_LOGGER
+ SG_ V_WHL_FL : 32|16@1+ (0.0077,0) [0|504.62] ""  AIM_LOGGER
+ SG_ V_WHL_FR : 48|16@1+ (0.0077,0) [0|504.62] ""  AIM_LOGGER
+
+BO_ 253 SEAT_SPORT_LCR_CAN1_2016_0FD: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ TORQ_ESP : 12|10@1+ (1,-509) [-509|514] ""  AIM_LOGGER
+ SG_ V_WHL_REF : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ FLAG_TCS_OFF : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FLAG_ABS : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FLAG_TCS : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FLAG_ESP : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 257 SEAT_SPORT_LCR_CAN1_2016_101: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ G_CH_Y : 16|8@1+ (0.02,-2.54) [-2.54|2.56] ""  AIM_LOGGER
+ SG_ G_CH_X : 24|10@1+ (0.003185,-1.631) [-1.631|1.62725] ""  AIM_LOGGER
+ SG_ W_CH : 40|15@1+ (-0.01,0) [-327.67|0] ""  AIM_LOGGER
+
+BO_ 263 SEAT_SPORT_LCR_CAN1_2016_107: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ P_INTAKE_AIR_REL : 0|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+ SG_ P_TURBO : 39|9@1+ (0.01,0) [0|5.11] ""  AIM_LOGGER
+
+BO_ 289 SEAT_SPORT_LCR_CAN1_2016_121: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ POS_PEDAL : 12|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+
+BO_ 913 SEAT_SPORT_LCR_CAN1_2016_391: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ POS_THROTTLE : 16|8@1+ (0.399999,0) [0|102] ""  AIM_LOGGER
+
+BO_ 958 SEAT_SPORT_LCR_CAN1_2016_3BE: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ FLAG_BRAKE : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 968 SEAT_SPORT_LCR_CAN1_2016_3C8: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ T_GBX_OIL : 56|8@1+ (1,-58) [-58|197] ""  AIM_LOGGER
+
+BO_ 989 SEAT_SPORT_LCR_CAN1_2016_3DD: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ TIP_DOWN : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TIP_UP : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1092 SEAT_SPORT_LCR_CAN1_2016_444: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ FLAG_FBX_5 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_4 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_3 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_2 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_1 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_RELAY2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_FBX_RELAY1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FBX_DEV1 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1093 SEAT_SPORT_LCR_CAN1_2016_445: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ D_ECU_LAMBDA : 8|16@1+ (3.0517e-05,0) [0|1.99993] ""  AIM_LOGGER
+ SG_ P_ECU_RAIL : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ A_ECU_IGN : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ S_ECU_INJ : 48|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+ SG_ A_ECU_THERM : 56|8@1+ (4,0) [0|1020] ""  AIM_LOGGER
+
+BO_ 1094 SEAT_SPORT_LCR_CAN1_2016_446: 9 SEAT_SPORT_LCR_CAN1_2016
+ SG_ P_DSG_CLUTCH1 : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ P_DSG_CLUTCH2 : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ R_DSG_SHAFT1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ R_DSG_SHAFT2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1096 SEAT_SPORT_LCR_CAN1_2016_448: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ I_FBX_MAIN : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ T_FBX_PCB : 16|8@1+ (1,-20) [-20|235] ""  AIM_LOGGER
+ SG_ I_FBX_TURNLIGHT : 24|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+ SG_ FBX_DEV2 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FBX_DEV3 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1098 SEAT_SPORT_LCR_CAN1_2016_44A: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ FUEL_LEVEL : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ FUEL_CONS : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ S_FUEL : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ N_FUEL : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LAP_CONS : 48|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 1600 SEAT_SPORT_LCR_CAN1_2016_640: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ T_ENG_AIR : 8|8@1+ (0.75,-48) [-48|143.25] ""  AIM_LOGGER
+ SG_ T_ENG_OIL : 16|8@1+ (1,-60) [-60|195] ""  AIM_LOGGER
+ SG_ T_ENG_WATER : 24|8@1+ (0.75,-48) [-48|143.25] ""  AIM_LOGGER
+
+BO_ 1626 SEAT_SPORT_LCR_CAN1_2016_65A: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ FLAG_STW_OUT1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FLAG_STW_OUT2 : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ FLAG_STW_MAP : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FLAG_STW_OUT3 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1719 SEAT_SPORT_LCR_CAN1_2016_6B7: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ S_STW_EOT : 20|17@1+ (1,0) [0|131071] ""  AIM_LOGGER
+ SG_ T_AIR : 56|8@1+ (0.5,-50) [-50|77.5] ""  AIM_LOGGER
+
+BO_ 2549088374 SEAT_SPORT_LCR_CAN1_2016_17F00076: 8 SEAT_SPORT_LCR_CAN1_2016
+ SG_ FLAG_ENG_ERR : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SEAT_Sport / LCR_CAN1_2016, driver 00.01.01, bus mode ?";
+CM_ SG_ 134 A_STE "AiM channel ECU 7, 20 Hz, physical = raw*-0.1+0";
+CM_ SG_ 134 W_STE "AiM channel ECU 29, 20 Hz, physical = raw*5+0";
+CM_ SG_ 167 TORQ_ENG_REQ "AiM channel ECU 38, 20 Hz, physical = raw*1-509";
+CM_ SG_ 167 TORQ_ENG_APP "AiM channel ECU 39, 20 Hz, physical = raw*1-509";
+CM_ SG_ 168 TORQ_ENG_INTEG "AiM channel ECU 27, 20 Hz, physical = raw*1+0";
+CM_ SG_ 168 RPM_ENG "AiM channel ECU 1, 20 Hz, physical = raw*0.25+0";
+CM_ SG_ 173 TORQ_ENG_fromGBX "AiM channel ECU 28, 20 Hz, physical = raw*1-509";
+CM_ SG_ 173 POS_GBX "AiM channel ECU 40, 20 Hz, enumeration, see VAL_";
+CM_ SG_ 173 GEAR "AiM channel ECU 6, 20 Hz, enumeration, see VAL_";
+CM_ SG_ 175 POS_GBX_LEVER "AiM channel ECU 8, 20 Hz, physical = raw*1+0";
+CM_ SG_ 178 V_WHL_RL "AiM channel ECU 2, 20 Hz, physical = raw*0.0077+0";
+CM_ SG_ 178 V_WHL_RR "AiM channel ECU 3, 20 Hz, physical = raw*0.0077+0";
+CM_ SG_ 178 V_WHL_FL "AiM channel ECU 4, 20 Hz, physical = raw*0.0077+0";
+CM_ SG_ 178 V_WHL_FR "AiM channel ECU 5, 20 Hz, physical = raw*0.0077+0";
+CM_ SG_ 253 TORQ_ESP "AiM channel ECU 43, 20 Hz, physical = raw*1-509";
+CM_ SG_ 253 V_WHL_REF "AiM channel ECU 44, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 253 FLAG_TCS_OFF "AiM channel ECU 46, 20 Hz, enumeration, see VAL_";
+CM_ SG_ 253 FLAG_ABS "AiM channel ECU 47, 20 Hz, enumeration, see VAL_";
+CM_ SG_ 253 FLAG_TCS "AiM channel ECU 48, 20 Hz, physical = raw*1+0";
+CM_ SG_ 253 FLAG_ESP "AiM channel ECU 45, 20 Hz, physical = raw*1+0";
+CM_ SG_ 257 G_CH_Y "AiM channel ECU 9, 20 Hz, physical = raw*0.02-2.54";
+CM_ SG_ 257 G_CH_X "AiM channel ECU 10, 20 Hz, physical = raw*0.003185-1.631";
+CM_ SG_ 257 W_CH "AiM channel ECU 11, 20 Hz, physical = raw*-0.01+0";
+CM_ SG_ 263 P_INTAKE_AIR_REL "AiM channel ECU 30, 20 Hz, physical = raw*0.4+0";
+CM_ SG_ 263 P_TURBO "AiM channel ECU 13, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 289 POS_PEDAL "AiM channel ECU 12, 20 Hz, physical = raw*0.4+0";
+CM_ SG_ 913 POS_THROTTLE "AiM channel ECU 31, 20 Hz, physical = raw*0.399999+0";
+CM_ SG_ 958 FLAG_BRAKE "AiM channel ECU 14, 20 Hz, physical = raw*1+0";
+CM_ SG_ 968 T_GBX_OIL "AiM channel ECU 32, 20 Hz, physical = raw*1-58";
+CM_ SG_ 989 TIP_DOWN "AiM channel ECU 15, 20 Hz, physical = raw*1+0";
+CM_ SG_ 989 TIP_UP "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_5 "AiM channel ECU 22, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_4 "AiM channel ECU 23, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_3 "AiM channel ECU 24, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_2 "AiM channel ECU 25, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_1 "AiM channel ECU 26, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_RELAY2 "AiM channel ECU 33, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FLAG_FBX_RELAY1 "AiM channel ECU 34, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1092 FBX_DEV1 "AiM channel ECU 55, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1093 D_ECU_LAMBDA "AiM channel ECU 59, 20 Hz, physical = raw*3.0517e-05+0";
+CM_ SG_ 1093 P_ECU_RAIL "AiM channel ECU 60, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1093 A_ECU_IGN "AiM channel ECU 61, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1093 S_ECU_INJ "AiM channel ECU 62, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1093 A_ECU_THERM "AiM channel ECU 63, 20 Hz, physical = raw*4+0";
+CM_ SG_ 1094 P_DSG_CLUTCH1 "AiM channel ECU 64, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1094 P_DSG_CLUTCH2 "AiM channel ECU 65, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1094 R_DSG_SHAFT1 "AiM channel ECU 66, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1094 R_DSG_SHAFT2 "AiM channel ECU 67, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1096 I_FBX_MAIN "AiM channel ECU 21, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 1096 T_FBX_PCB "AiM channel ECU 35, 20 Hz, physical = raw*1-20";
+CM_ SG_ 1096 I_FBX_TURNLIGHT "AiM channel ECU 56, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1096 FBX_DEV2 "AiM channel ECU 57, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1096 FBX_DEV3 "AiM channel ECU 58, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1098 FUEL_LEVEL "AiM channel ECU 49, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1098 FUEL_CONS "AiM channel ECU 50, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 1098 S_FUEL "AiM channel ECU 51, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1098 N_FUEL "AiM channel ECU 54, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1098 LAP_CONS "AiM channel ECU 53, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 1600 T_ENG_AIR "AiM channel ECU 17, 20 Hz, physical = raw*0.75-48";
+CM_ SG_ 1600 T_ENG_OIL "AiM channel ECU 18, 20 Hz, physical = raw*1-60";
+CM_ SG_ 1600 T_ENG_WATER "AiM channel ECU 19, 20 Hz, physical = raw*0.75-48";
+CM_ SG_ 1626 FLAG_STW_OUT1 "AiM channel ECU 41, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1626 FLAG_STW_OUT2 "AiM channel ECU 42, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1626 FLAG_STW_MAP "AiM channel ECU 36, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1626 FLAG_STW_OUT3 "AiM channel ECU 68, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1719 S_STW_EOT "AiM channel ECU 37, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1719 T_AIR "AiM channel ECU 20, 20 Hz, physical = raw*0.5-50";
+CM_ SG_ 2549088374 FLAG_ENG_ERR "AiM channel ECU 52, 20 Hz, physical = raw*1+0";
+
+VAL_ 173 POS_GBX 0 "In" 5 "P" 6 "R" 7 "N" 8 "D" 9 "S" 13 "Ts" 14 "Td" 15 "F" ;
+VAL_ 173 GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "R" 11 "8" 12 "9" 15 " " ;
+VAL_ 253 FLAG_TCS_OFF 0 "ON" 1 "OFF" ;
+VAL_ 253 FLAG_ABS 0 "OFF" 1 "ON" ;
+

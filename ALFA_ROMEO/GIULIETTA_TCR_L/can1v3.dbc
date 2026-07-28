@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ALFA_ROMEO_GIULIETTA_TCR_L AIM_LOGGER
+
+BO_ 1536 ALFA_ROMEO_GIULIETTA_TCR_L_600: 9 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ EngLoad : 24|16@1+ (0.0122,0) [0|799.527] "%"  AIM_LOGGER
+ SG_ BrakePressF : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ BrakePresR : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 1537 ALFA_ROMEO_GIULIETTA_TCR_L_601: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ Lambda : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ IgniAngle : 40|16@1+ (0.03125,0) [0|2047.97] "deg"  AIM_LOGGER
+
+BO_ 1538 ALFA_ROMEO_GIULIETTA_TCR_L_602: 9 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ BaroPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BoostPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ManifAirPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1539 ALFA_ROMEO_GIULIETTA_TCR_L_603: 9 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ ThrotPos : 8|16@1+ (0.0122,0) [0|799.527] "%"  AIM_LOGGER
+ SG_ ThrotPos2 : 24|16@1+ (0.0122,0) [0|799.527] "%"  AIM_LOGGER
+ SG_ PedalPos : 40|16@1+ (0.0122,0) [0|799.527] "%"  AIM_LOGGER
+ SG_ PedalPos2 : 56|16@1+ (0.0122,0) [0|799.527] "%"  AIM_LOGGER
+
+BO_ 1540 ALFA_ROMEO_GIULIETTA_TCR_L_604: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ EngCoolTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1604 ALFA_ROMEO_GIULIETTA_TCR_L_644: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ SpeedFR : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1606 ALFA_ROMEO_GIULIETTA_TCR_L_646: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ SpeedFL : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1792 ALFA_ROMEO_GIULIETTA_TCR_L_700: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ CodeBren : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CodeVer : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CodeRev : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1793 ALFA_ROMEO_GIULIETTA_TCR_L_701: 8 ALFA_ROMEO_GIULIETTA_TCR_L
+ SG_ ClHigh : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CalLow : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CalS : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol ALFA ROMEO / GIULIETTA_TCR_L, driver 02.00.00, bus mode 6";
+CM_ SG_ 1536 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 EngLoad "AiM channel CC02, 10 Hz, physical = raw*0.0122+0";
+CM_ SG_ 1536 BrakePressF "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1536 BrakePresR "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1537 Lambda "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 IgniAngle "AiM channel CC06, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 1538 BaroPress "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 BoostPress "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 ManifAirPress "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1539 ThrotPos "AiM channel CC10, 10 Hz, physical = raw*0.0122+0";
+CM_ SG_ 1539 ThrotPos2 "AiM channel CC11, 10 Hz, physical = raw*0.0122+0";
+CM_ SG_ 1539 PedalPos "AiM channel CC12, 10 Hz, physical = raw*0.0122+0";
+CM_ SG_ 1539 PedalPos2 "AiM channel CC13, 10 Hz, physical = raw*0.0122+0";
+CM_ SG_ 1540 EngCoolTemp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1604 SpeedFR "AiM channel CC16, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1604 SpeedRL "AiM channel CC15, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1606 SpeedFL "AiM channel CC18, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1606 SpeedRR "AiM channel CC17, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1792 CodeBren "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 CodeVer "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 CodeRev "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1793 ClHigh "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1793 CalLow "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1793 CalS "AiM channel CC24, 10 Hz, physical = raw*1+0";
+
+

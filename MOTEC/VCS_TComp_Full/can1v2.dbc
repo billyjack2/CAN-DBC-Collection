@@ -1,0 +1,69 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MOTEC_VCS_TComp_Full AIM_LOGGER
+
+BO_ 31 MOTEC_VCS_TComp_Full_01F: 9 MOTEC_VCS_TComp_Full
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GroundSpeed m0 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ TPS m1 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ GLong m2 : 24|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ RunLapT m3 : 24|16@1+ (0.01,0) [0|655.35] "ms"  AIM_LOGGER
+ SG_ RPM m0 : 40|16@1+ (6,0) [0|393210] "rpm"  AIM_LOGGER
+ SG_ BrakePr m1 : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ GLat m2 : 40|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ LapNum m3 : 40|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ GEAR m0 : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ SteerAng m1 : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ LapDist m2 : 56|16@1+ (1,0) [0|65535] "m"  AIM_LOGGER
+ SG_ LapTime m3 : 56|16@1+ (1,0) [0|65535] "cs"  AIM_LOGGER
+
+
+CM_ "AiM protocol MOTEC / VCS TComp Full, driver 02.00.03, bus mode 6";
+CM_ SG_ 31 GroundSpeed "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 31 TPS "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 31 GLong "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 31 RunLapT "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 31 RPM "AiM channel CC01, 10 Hz, physical = raw*6+0";
+CM_ SG_ 31 BrakePr "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 31 GLat "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 31 LapNum "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 31 GEAR "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 31 SteerAng "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 31 LapDist "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 31 LapTime "AiM channel CC12, 10 Hz, physical = raw*1+0";
+
+VAL_ 31 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

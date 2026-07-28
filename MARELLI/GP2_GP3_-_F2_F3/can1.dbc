@@ -1,0 +1,59 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_GP2_GP3___F2_F3 AIM_LOGGER
+
+BO_ 512 MARELLI_GP2_GP3___F2_F3_200: 8 MARELLI_GP2_GP3___F2_F3
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BrakePressure : 24|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+
+BO_ 516 MARELLI_GP2_GP3___F2_F3_204: 8 MARELLI_GP2_GP3___F2_F3
+ SG_ VehicleSpeed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SteeringAngle : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ PedalPosition : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 768 MARELLI_GP2_GP3___F2_F3_300: 8 MARELLI_GP2_GP3___F2_F3
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / GP2 GP3 - F2 F3, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 BrakePressure "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 VehicleSpeed "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SteeringAngle "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 PedalPosition "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 Gear "AiM channel CC10, 10 Hz, identity";
+
+

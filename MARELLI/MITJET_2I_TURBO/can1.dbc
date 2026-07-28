@@ -1,0 +1,76 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_MITJET_2I_TURBO AIM_LOGGER
+
+BO_ 512 MARELLI_MITJET_2I_TURBO_200: 9 MARELLI_MITJET_2I_TURBO
+ SG_ ECU_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_THROTTLE : 24|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ ECU_AIR_PRES : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_PEDAL_POS : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 516 MARELLI_MITJET_2I_TURBO_204: 9 MARELLI_MITJET_2I_TURBO
+ SG_ ECU_AIR_T : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_OIL_T : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_ENG_T : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_AFR : 56|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+
+BO_ 520 MARELLI_MITJET_2I_TURBO_208: 9 MARELLI_MITJET_2I_TURBO
+ SG_ ECU_BARO : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_GEAR : 16|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ ECU_FUEL_P : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_OIL_P : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 524 MARELLI_MITJET_2I_TURBO_20C: 8 MARELLI_MITJET_2I_TURBO
+ SG_ ECU_BARREL : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / MITJET_2I_TURBO, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ECU_THROTTLE "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ECU_AIR_PRES "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 512 ECU_PEDAL_POS "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_AIR_T "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_OIL_T "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_ENG_T "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_AFR "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 520 ECU_BARO "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 ECU_GEAR "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 520 ECU_FUEL_P "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 ECU_OIL_P "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 ECU_BARREL "AiM channel CC13, 10 Hz, physical = raw*1+0";
+
+VAL_ 520 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" ;
+

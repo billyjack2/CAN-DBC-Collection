@@ -1,0 +1,88 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SUZUKI_SWIFT_2012 AIM_LOGGER
+
+BO_ 288 SUZUKI_SWIFT_2012_120: 8 SUZUKI_SWIFT_2012
+ SG_ MAP1 : 16|16@1+ (0.001,-0.4) [-0.4|65.135] "bar"  AIM_LOGGER
+ SG_ MAP2 : 32|16@1+ (0.001,-0.4) [-0.4|65.135] "bar"  AIM_LOGGER
+
+BO_ 290 SUZUKI_SWIFT_2012_122: 8 SUZUKI_SWIFT_2012
+ SG_ TPS1 : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ TPS2 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ EngLoad : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 292 SUZUKI_SWIFT_2012_124: 8 SUZUKI_SWIFT_2012
+ SG_ RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 431 SUZUKI_SWIFT_2012_1AF: 9 SUZUKI_SWIFT_2012
+ SG_ BrakePress : 56|16@1+ (0.003225,0) [0|211.35] "bar"  AIM_LOGGER
+
+BO_ 440 SUZUKI_SWIFT_2012_1B8: 9 SUZUKI_SWIFT_2012
+ SG_ WheelSpdFR : 8|14@1+ (0.03125,0) [0|511.969] "km/h"  AIM_LOGGER
+ SG_ WheelSpdFL : 24|14@1+ (0.00322581,0) [0|52.8484] "km/h"  AIM_LOGGER
+ SG_ WheelSpdRL : 40|14@1+ (0.00322581,0) [0|52.8484] "km/h"  AIM_LOGGER
+ SG_ WheelSpdRR : 56|14@1+ (0.00322581,0) [0|52.8484] "km/h"  AIM_LOGGER
+
+BO_ 985 SUZUKI_SWIFT_2012_3D9: 8 SUZUKI_SWIFT_2012
+ SG_ BrakeSw : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchSw : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2024 SUZUKI_SWIFT_2012_7E8: 8 SUZUKI_SWIFT_2012
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECT m5 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirT m15 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MAF m16 : 32|16@1+ (1e-05,0) [0|0.65535] "kg/s"  AIM_LOGGER
+
+
+CM_ "AiM protocol SUZUKI / SWIFT_2012, driver 03.00.02, bus mode 6";
+CM_ SG_ 288 MAP1 "AiM channel CC01, 10 Hz, physical = raw*0.001-0.4";
+CM_ SG_ 288 MAP2 "AiM channel CC02, 10 Hz, physical = raw*0.001-0.4";
+CM_ SG_ 290 TPS1 "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 290 TPS2 "AiM channel CC04, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 290 EngLoad "AiM channel CC05, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 292 RPM "AiM channel CC06, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 431 BrakePress "AiM channel CC07, 10 Hz, physical = raw*0.003225+0";
+CM_ SG_ 440 WheelSpdFR "AiM channel CC08, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 440 WheelSpdFL "AiM channel CC09, 10 Hz, physical = raw*0.00322581+0";
+CM_ SG_ 440 WheelSpdRL "AiM channel CC10, 10 Hz, physical = raw*0.00322581+0";
+CM_ SG_ 440 WheelSpdRR "AiM channel CC11, 10 Hz, physical = raw*0.00322581+0";
+CM_ SG_ 985 BrakeSw "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 985 ClutchSw "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 ECT "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 IntakeAirT "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 MAF "AiM channel CC16, 10 Hz, physical = raw*1e-05+0";
+
+

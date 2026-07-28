@@ -1,0 +1,237 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SIMULATORS_AssettoCorsa AIM_LOGGER
+
+BO_ 1520 SIMULATORS_AssettoCorsa_5F0: 8 SIMULATORS_AssettoCorsa
+ SG_ AirDensity : 0|32@1+ (1,0) [0|4.29497e+09] "kg/m3"  AIM_LOGGER
+ SG_ AirTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1521 SIMULATORS_AssettoCorsa_5F1: 8 SIMULATORS_AssettoCorsa
+ SG_ Clutch : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ Brake : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1522 SIMULATORS_AssettoCorsa_5F2: 8 SIMULATORS_AssettoCorsa
+ SG_ Throttle : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ FuelLevel : 32|32@1+ (1,0) [0|4.29497e+09] "l"  AIM_LOGGER
+
+BO_ 1523 SIMULATORS_AssettoCorsa_5F3: 8 SIMULATORS_AssettoCorsa
+ SG_ LatAccel : 0|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+ SG_ LongAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1524 SIMULATORS_AssettoCorsa_5F4: 8 SIMULATORS_AssettoCorsa
+ SG_ PitchRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1525 SIMULATORS_AssettoCorsa_5F5: 8 SIMULATORS_AssettoCorsa
+ SG_ RollRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1526 SIMULATORS_AssettoCorsa_5F6: 8 SIMULATORS_AssettoCorsa
+ SG_ YawRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1527 SIMULATORS_AssettoCorsa_5F7: 8 SIMULATORS_AssettoCorsa
+ SG_ Speed : 0|32@1+ (1,0) [0|4.29497e+09] "km/h"  AIM_LOGGER
+ SG_ RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PlyCarPos : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1528 SIMULATORS_AssettoCorsa_5F8: 8 SIMULATORS_AssettoCorsa
+ SG_ TrackTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FuelLevelPct : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1529 SIMULATORS_AssettoCorsa_5F9: 8 SIMULATORS_AssettoCorsa
+ SG_ BrakeBias : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ VertAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1530 SIMULATORS_AssettoCorsa_5FA: 8 SIMULATORS_AssettoCorsa
+ SG_ SessLapsRemain : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SessNum : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SessTimeRemain : 32|32@1+ (1000,0) [0|4.29497e+12] "s"  AIM_LOGGER
+
+BO_ 1531 SIMULATORS_AssettoCorsa_5FB: 8 SIMULATORS_AssettoCorsa
+ SG_ FLTirePress : 0|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+ SG_ FRTirePress : 32|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+
+BO_ 1532 SIMULATORS_AssettoCorsa_5FC: 8 SIMULATORS_AssettoCorsa
+ SG_ RLTirePress : 0|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+ SG_ RRTirePress : 32|32@1+ (0.0689474,0) [0|2.96127e+08] "psi"  AIM_LOGGER
+
+BO_ 1533 SIMULATORS_AssettoCorsa_5FD: 8 SIMULATORS_AssettoCorsa
+ SG_ FLTireCoreTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FRTireCoreTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1534 SIMULATORS_AssettoCorsa_5FE: 8 SIMULATORS_AssettoCorsa
+ SG_ RLTireCoreTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ RRTireCoreTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1535 SIMULATORS_AssettoCorsa_5FF: 8 SIMULATORS_AssettoCorsa
+ SG_ CarDamageSecA : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ CarDamageSecB : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1536 SIMULATORS_AssettoCorsa_600: 8 SIMULATORS_AssettoCorsa
+ SG_ CarDamageSecC : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ CarDamageSecD : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1537 SIMULATORS_AssettoCorsa_601: 8 SIMULATORS_AssettoCorsa
+ SG_ FLBrakeTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ FRBrakeTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1538 SIMULATORS_AssettoCorsa_602: 8 SIMULATORS_AssettoCorsa
+ SG_ RLBrakeTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ RRBrakeTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1539 SIMULATORS_AssettoCorsa_603: 8 SIMULATORS_AssettoCorsa
+ SG_ TractionControl : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ ABS : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1540 SIMULATORS_AssettoCorsa_604: 8 SIMULATORS_AssettoCorsa
+ SG_ NumTiresOut : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EngineBrake : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ErsRecoveryLev : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ErsPowerLev : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TurboBoost : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1541 SIMULATORS_AssettoCorsa_605: 8 SIMULATORS_AssettoCorsa
+ SG_ KersCharge : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ KersInput : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1542 SIMULATORS_AssettoCorsa_606: 8 SIMULATORS_AssettoCorsa
+ SG_ KersCurrKJ : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ SurfaceGrip : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1543 SIMULATORS_AssettoCorsa_607: 8 SIMULATORS_AssettoCorsa
+ SG_ FLiTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRiTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLiTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRiTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1544 SIMULATORS_AssettoCorsa_608: 8 SIMULATORS_AssettoCorsa
+ SG_ FLmTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRmTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLmTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRmTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1545 SIMULATORS_AssettoCorsa_609: 8 SIMULATORS_AssettoCorsa
+ SG_ FLoTireSurfTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRoTireSurfTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLoTireSurfTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRoTireSurfTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1546 SIMULATORS_AssettoCorsa_60A: 8 SIMULATORS_AssettoCorsa
+ SG_ P2PActivations : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ P2PStatus : 16|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ PenaltyTime : 32|32@1+ (1000,0) [0|4.29497e+12] "s"  AIM_LOGGER
+
+BO_ 1547 SIMULATORS_AssettoCorsa_60B: 8 SIMULATORS_AssettoCorsa
+ SG_ Gear : 0|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ ErsHeatCharging : 16|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ StatusBits : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RaceFlags : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MandatoryPit : 48|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+
+
+CM_ "AiM protocol SIMULATORS / AssettoCorsa, driver 02.00.04, bus mode 6";
+CM_ SG_ 1520 AirDensity "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1520 AirTemp "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 Clutch "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 Brake "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 Throttle "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 FuelLevel "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 LatAccel "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 LongAccel "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1524 PitchRate "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 RollRate "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1526 YawRate "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 Speed "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 RPM "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 PlyCarPos "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 TrackTemp "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 FuelLevelPct "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 BrakeBias "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 VertAccel "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 SessLapsRemain "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 SessNum "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 SessTimeRemain "AiM channel CC26, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1531 FLTirePress "AiM channel CC35, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1531 FRTirePress "AiM channel CC36, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1532 RLTirePress "AiM channel CC37, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1532 RRTirePress "AiM channel CC38, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 1533 FLTireCoreTemp "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 FRTireCoreTemp "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 RLTireCoreTemp "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 RRTireCoreTemp "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecA "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 CarDamageSecB "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecC "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 CarDamageSecD "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 FLBrakeTemp "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 FRBrakeTemp "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 RLBrakeTemp "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 RRBrakeTemp "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 TractionControl "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 ABS "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 NumTiresOut "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 EngineBrake "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 ErsRecoveryLev "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 ErsPowerLev "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 TurboBoost "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 KersCharge "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 KersInput "AiM channel CC83, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 KersCurrKJ "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 SurfaceGrip "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 FLiTireSurfTemp "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 FRiTireSurfTemp "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 RLiTireSurfTemp "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 RRiTireSurfTemp "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FLmTireSurfTemp "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FRmTireSurfTemp "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 RLmTireSurfTemp "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 RRmTireSurfTemp "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FLoTireSurfTemp "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FRoTireSurfTemp "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RLoTireSurfTemp "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RRoTireSurfTemp "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 P2PActivations "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 P2PStatus "AiM channel CC65, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1546 PenaltyTime "AiM channel CC66, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1547 Gear "AiM channel CC88, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1547 ErsHeatCharging "AiM channel CC87, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1547 StatusBits "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 RaceFlags "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 MandatoryPit "AiM channel CC71, 10 Hz, enumeration, see VAL_";
+
+VAL_ 1546 P2PStatus 0 "OFF" 1 "ON" ;
+VAL_ 1547 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+VAL_ 1547 ErsHeatCharging 0 "MOTR" 1 "BATT" ;
+VAL_ 1547 MandatoryPit 0 "NOTD" 1 "DONE" ;
+

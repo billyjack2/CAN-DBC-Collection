@@ -1,0 +1,103 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PERFORMANCE_EL_PE3_1M AIM_LOGGER
+
+BO_ 2365583432 PERFORMANCE_EL_PE3_1M_CFFF048: 8 PERFORMANCE_EL_PE3_1M
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ FuelTime : 32|16@1+ (0.1,0) [0|6553.5] "ms"  AIM_LOGGER
+ SG_ IgnAng : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 2365583688 PERFORMANCE_EL_PE3_1M_CFFF148: 8 PERFORMANCE_EL_PE3_1M
+ SG_ Baro : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Lambda : 32|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+
+BO_ 2365583944 PERFORMANCE_EL_PE3_1M_CFFF248: 8 PERFORMANCE_EL_PE3_1M
+ SG_ AnaIn1 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn2 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn3 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn4 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 2365584200 PERFORMANCE_EL_PE3_1M_CFFF348: 8 PERFORMANCE_EL_PE3_1M
+ SG_ AnaIn5 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn6 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn7 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnaIn8 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 2365584456 PERFORMANCE_EL_PE3_1M_CFFF448: 8 PERFORMANCE_EL_PE3_1M
+ SG_ Freq1 : 0|16@1+ (0.2,0) [0|13107] "Hz"  AIM_LOGGER
+ SG_ Freq2 : 16|16@1+ (0.2,0) [0|13107] "Hz"  AIM_LOGGER
+ SG_ Freq3 : 32|16@1+ (0.2,0) [0|13107] "Hz"  AIM_LOGGER
+ SG_ Freq4 : 48|16@1+ (0.2,0) [0|13107] "Hz"  AIM_LOGGER
+
+BO_ 2365584712 PERFORMANCE_EL_PE3_1M_CFFF548: 8 PERFORMANCE_EL_PE3_1M
+ SG_ BattVolt : 0|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ IAT : 16|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECT : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 2365584968 PERFORMANCE_EL_PE3_1M_CFFF648: 8 PERFORMANCE_EL_PE3_1M
+ SG_ Thermist1 : 0|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Thermist2 : 16|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol PERFORMANCE_EL / PE3_1M, driver 03.00.05, bus mode 6";
+CM_ SG_ 2365583432 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365583432 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365583432 FuelTime "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365583432 IgnAng "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365583688 Baro "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2365583688 MAP "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2365583688 Lambda "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2365583944 AnaIn1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365583944 AnaIn2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365583944 AnaIn3 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365583944 AnaIn4 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365584200 AnaIn5 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365584200 AnaIn6 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365584200 AnaIn7 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365584200 AnaIn8 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365584456 Freq1 "AiM channel CC16, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 2365584456 Freq2 "AiM channel CC17, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 2365584456 Freq3 "AiM channel CC18, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 2365584456 Freq4 "AiM channel CC19, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 2365584712 BattVolt "AiM channel CC22, 10 Hz, physical = raw*10+0";
+CM_ SG_ 2365584712 IAT "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365584712 ECT "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365584968 Thermist1 "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2365584968 Thermist2 "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+
+

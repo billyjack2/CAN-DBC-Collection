@@ -1,0 +1,265 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAXXECU_CAN_1Mbit AIM_LOGGER
+
+BO_ 1312 MAXXECU_CAN_1Mbit_520: 8 MAXXECU_CAN_1Mbit
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ManifPres : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Lambda : 48|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1313 MAXXECU_CAN_1Mbit_521: 8 MAXXECU_CAN_1Mbit
+ SG_ LambA : 0|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ LambB : 16|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ IgnAng : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IgnCut : 48|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 1314 MAXXECU_CAN_1Mbit_522: 8 MAXXECU_CAN_1Mbit
+ SG_ FuelPul : 0|16@1+ (0.01,0) [0|655.35] "ms"  AIM_LOGGER
+ SG_ FuelDut : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ FuelCut : 32|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ VehSpeed : 48|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1315 MAXXECU_CAN_1Mbit_523: 8 MAXXECU_CAN_1Mbit
+ SG_ UdrSpd : 0|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ DrSpd : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WheSlp : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TrgSlp : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1316 MAXXECU_CAN_1Mbit_524: 8 MAXXECU_CAN_1Mbit
+ SG_ TcLim : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ LaCorA : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ LaCorB : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ FirmVer : 48|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 1317 MAXXECU_CAN_1Mbit_525: 8 MAXXECU_CAN_1Mbit
+ SG_ User_ch9 : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch10 : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch11 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch12 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1318 MAXXECU_CAN_1Mbit_526: 8 MAXXECU_CAN_1Mbit
+ SG_ BITMASK1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BITMASK2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SPARE_01 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Rev_Lim_RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ SPARE_02 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1319 MAXXECU_CAN_1Mbit_527: 8 MAXXECU_CAN_1Mbit
+ SG_ Acc_Forword : 0|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ Acc_Right : 16|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ Acc_Up : 32|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ Lambda_target : 48|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+
+BO_ 1320 MAXXECU_CAN_1Mbit_528: 8 MAXXECU_CAN_1Mbit
+ SG_ KnockL_All_peak : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Knock_correction : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Knock_count : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Last_knock_cylin : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1328 MAXXECU_CAN_1Mbit_530: 8 MAXXECU_CAN_1Mbit
+ SG_ VBatt : 0|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ BaroPr : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ IntkAirTemp : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EngCoolTemp : 48|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1329 MAXXECU_CAN_1Mbit_531: 8 MAXXECU_CAN_1Mbit
+ SG_ FuelTrim : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Ethanol : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TotIgn : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ExhGasT1 : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1330 MAXXECU_CAN_1Mbit_532: 8 MAXXECU_CAN_1Mbit
+ SG_ ExhGasT2 : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasT3 : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasT4 : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasT5 : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1331 MAXXECU_CAN_1Mbit_533: 8 MAXXECU_CAN_1Mbit
+ SG_ ExhGasT6 : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasT7 : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasT8 : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhGasHigh : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1332 MAXXECU_CAN_1Mbit_534: 8 MAXXECU_CAN_1Mbit
+ SG_ ExhGasDiff : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ CpuTmp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ Err : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Sync : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1333 MAXXECU_CAN_1Mbit_535: 8 MAXXECU_CAN_1Mbit
+ SG_ Analog1 : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Analog2 : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Analog3 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Analog4 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1334 MAXXECU_CAN_1Mbit_536: 8 MAXXECU_CAN_1Mbit
+ SG_ Gear : 0|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ BoostDty : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Oil_pressure : 32|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+ SG_ Oil_temp : 48|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1335 MAXXECU_CAN_1Mbit_537: 8 MAXXECU_CAN_1Mbit
+ SG_ Fuel_Pressure_1 : 0|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+ SG_ Wastegate_pres : 16|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+ SG_ Coolant_pressure : 32|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+ SG_ Boost_Target : 48|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+
+BO_ 1336 MAXXECU_CAN_1Mbit_538: 8 MAXXECU_CAN_1Mbit
+ SG_ User_ch1 : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch2 : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch3 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch4 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1337 MAXXECU_CAN_1Mbit_539: 8 MAXXECU_CAN_1Mbit
+ SG_ User_ch5 : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch6 : 16|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch7 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ User_ch8 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1344 MAXXECU_CAN_1Mbit_540: 8 MAXXECU_CAN_1Mbit
+ SG_ Active_boost_tab : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Active_Tune_Sel : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Virt_fuel_tank : 16|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ Transmission_tem : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Differential_tem : 48|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1345 MAXXECU_CAN_1Mbit_541: 8 MAXXECU_CAN_1Mbit
+ SG_ VVT_int_cam_1P : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VVT_exhaust_cam_ : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VVT_inc_cam_2P : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VVT_ex_cam_2P : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1346 MAXXECU_CAN_1Mbit_542: 8 MAXXECU_CAN_1Mbit
+ SG_ VVT_in_cam_TP : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VVT_ex_cam_TP : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SPARE_03 : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ SPARE_04 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MAXXECU / CAN 1Mbit, driver 02.00.03, bus mode 6";
+CM_ SG_ 1312 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1312 ThrotPos "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1312 ManifPres "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1312 Lambda "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1313 LambA "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1313 LambB "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1313 IgnAng "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1313 IgnCut "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1314 FuelPul "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1314 FuelDut "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1314 FuelCut "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1314 VehSpeed "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1315 UdrSpd "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1315 DrSpd "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1315 WheSlp "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1315 TrgSlp "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1316 TcLim "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1316 LaCorA "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1316 LaCorB "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1316 FirmVer "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1317 User_ch9 "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1317 User_ch10 "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1317 User_ch11 "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1317 User_ch12 "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1318 BITMASK1 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1318 BITMASK2 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1318 SPARE_01 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1318 Rev_Lim_RPM "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1318 SPARE_02 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1319 Acc_Forword "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1319 Acc_Right "AiM channel CC31, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1319 Acc_Up "AiM channel CC32, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1319 Lambda_target "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1320 KnockL_All_peak "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1320 Knock_correction "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1320 Knock_count "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1320 Last_knock_cylin "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1328 VBatt "AiM channel CC24, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1328 BaroPr "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1328 IntkAirTemp "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1328 EngCoolTemp "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1329 FuelTrim "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1329 Ethanol "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1329 TotIgn "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1329 ExhGasT1 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1330 ExhGasT2 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1330 ExhGasT3 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1330 ExhGasT4 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1330 ExhGasT5 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1331 ExhGasT6 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1331 ExhGasT7 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1331 ExhGasT8 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1331 ExhGasHigh "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1332 ExhGasDiff "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1332 CpuTmp "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1332 Err "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1332 Sync "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1333 Analog1 "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1333 Analog2 "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1333 Analog3 "AiM channel CC43, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1333 Analog4 "AiM channel CC44, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1334 Gear "AiM channel CC45, 10 Hz, identity";
+CM_ SG_ 1334 BoostDty "AiM channel CC46, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1334 Oil_pressure "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1334 Oil_temp "AiM channel CC48, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1335 Fuel_Pressure_1 "AiM channel CC66, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1335 Wastegate_pres "AiM channel CC67, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1335 Coolant_pressure "AiM channel CC68, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1335 Boost_Target "AiM channel CC69, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1336 User_ch1 "AiM channel CC70, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1336 User_ch2 "AiM channel CC71, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1336 User_ch3 "AiM channel CC72, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1336 User_ch4 "AiM channel CC73, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1337 User_ch5 "AiM channel CC74, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1337 User_ch6 "AiM channel CC75, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1337 User_ch7 "AiM channel CC76, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1337 User_ch8 "AiM channel CC77, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1344 Active_boost_tab "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 Active_Tune_Sel "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 Virt_fuel_tank "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 Transmission_tem "AiM channel CC81, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1344 Differential_tem "AiM channel CC82, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1345 VVT_int_cam_1P "AiM channel CC83, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1345 VVT_exhaust_cam_ "AiM channel CC84, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1345 VVT_inc_cam_2P "AiM channel CC85, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1345 VVT_ex_cam_2P "AiM channel CC86, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 VVT_in_cam_TP "AiM channel CC87, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 VVT_ex_cam_TP "AiM channel CC88, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 SPARE_03 "AiM channel CC89, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1346 SPARE_04 "AiM channel CC90, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,173 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PROEFI_128 AIM_LOGGER
+
+BO_ 257 PROEFI_128_101: 8 PROEFI_128
+ SG_ FuelP1 : 32|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+ SG_ FuelP2 : 40|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+ SG_ TPS : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ InjDutyCyc : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 258 PROEFI_128_102: 9 PROEFI_128
+ SG_ ExhaPr : 0|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+ SG_ VehicleSpeed : 8|8@1+ (1.6,0) [0|408] "km/h"  AIM_LOGGER
+ SG_ DrivenWheelSpeed : 16|8@1+ (1.6,0) [0|408] "km/h"  AIM_LOGGER
+ SG_ NoDriveWS : 24|8@1+ (1.6,0) [0|408] "km/h"  AIM_LOGGER
+ SG_ WGateDuty : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ WGateStep : 56|16@1+ (0.07,0) [0|4587.45] "bar"  AIM_LOGGER
+
+BO_ 259 PROEFI_128_103: 8 PROEFI_128
+ SG_ Stg4Eng : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Stg3Eng : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Stg2Eng : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Stg1Eng : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 260 PROEFI_128_104: 8 PROEFI_128
+ SG_ DilLight : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TcActive : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RPMLimit : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ InjDuty2 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 261 PROEFI_128_105: 9 PROEFI_128
+ SG_ Nitro1 : 8|16@1+ (0.7,0) [0|45874.5] ""  AIM_LOGGER
+ SG_ Nitro2 : 24|16@1+ (0.7,0) [0|45874.5] ""  AIM_LOGGER
+ SG_ Nitro3 : 40|16@1+ (0.7,0) [0|45874.5] ""  AIM_LOGGER
+ SG_ Nitro4 : 56|16@1+ (0.7,0) [0|45874.5] ""  AIM_LOGGER
+
+BO_ 264 PROEFI_128_108: 8 PROEFI_128
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ LaunchT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_2FuelA : 48|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+ SG_ O2FuelB : 56|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+
+BO_ 265 PROEFI_128_109: 9 PROEFI_128
+ SG_ EthanConc : 11|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ MIL : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EncodFault : 19|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GEAR : 24|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ ShiftPos : 27|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ OilT : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ TrasmT : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 272 PROEFI_128_110: 8 PROEFI_128
+ SG_ CluchSlip : 0|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ ExhBackP : 16|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+ SG_ RadiP : 24|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+ SG_ OilP : 32|8@1+ (0.07,0) [0|17.85] "bar"  AIM_LOGGER
+
+BO_ 274 PROEFI_128_112: 8 PROEFI_128
+ SG_ RatioP : 40|16@1+ (0.07,0) [0|4587.45] "bar"  AIM_LOGGER
+
+BO_ 280 PROEFI_128_118: 8 PROEFI_128
+ SG_ VBatt : 24|16@1+ (1000,0) [0|6.5535e+07] "mV"  AIM_LOGGER
+ SG_ TCEnabled : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STG4Arm : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STG3Arm : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STG2Arm : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STG1Arm : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IBoostP : 44|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+ SG_ ECT : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ IAT : 56|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 281 PROEFI_128_119: 9 PROEFI_128
+ SG_ EngHP : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BrakePr : 40|16@1+ (0.07,0) [0|4587.45] "bar"  AIM_LOGGER
+ SG_ AFTarget : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 293 PROEFI_128_125: 9 PROEFI_128
+ SG_ IgnT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AF1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AF2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MAP : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol PROEFI / 128, driver 02.00.01, bus mode 6";
+CM_ SG_ 257 FuelP1 "AiM channel CC01, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 257 FuelP2 "AiM channel CC02, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 257 TPS "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 InjDutyCyc "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 ExhaPr "AiM channel CC07, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 258 VehicleSpeed "AiM channel CC05, 10 Hz, physical = raw*1.6+0";
+CM_ SG_ 258 DrivenWheelSpeed "AiM channel CC08, 10 Hz, physical = raw*1.6+0";
+CM_ SG_ 258 NoDriveWS "AiM channel CC09, 10 Hz, physical = raw*1.6+0";
+CM_ SG_ 258 WGateDuty "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 WGateStep "AiM channel CC10, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 259 Stg4Eng "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 Stg3Eng "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 Stg2Eng "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 Stg1Eng "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 DilLight "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TcActive "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 RPMLimit "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 InjDuty2 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 Nitro1 "AiM channel CC19, 10 Hz, physical = raw*0.7+0";
+CM_ SG_ 261 Nitro2 "AiM channel CC20, 10 Hz, physical = raw*0.7+0";
+CM_ SG_ 261 Nitro3 "AiM channel CC21, 10 Hz, physical = raw*0.7+0";
+CM_ SG_ 261 Nitro4 "AiM channel CC22, 10 Hz, physical = raw*0.7+0";
+CM_ SG_ 264 RPM "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 LaunchT "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 S_2FuelA "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 264 O2FuelB "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 265 EthanConc "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 MIL "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 EncodFault "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 GEAR "AiM channel CC27, 10 Hz, identity";
+CM_ SG_ 265 ShiftPos "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 OilT "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 TrasmT "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 CluchSlip "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 ExhBackP "AiM channel CC36, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 272 RadiP "AiM channel CC37, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 272 OilP "AiM channel CC34, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 274 RatioP "AiM channel CC38, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 280 VBatt "AiM channel CC41, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 280 TCEnabled "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 STG4Arm "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 STG3Arm "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 STG2Arm "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 STG1Arm "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 IBoostP "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 ECT "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 IAT "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 281 EngHP "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 281 BrakePr "AiM channel CC49, 10 Hz, physical = raw*0.07+0";
+CM_ SG_ 281 AFTarget "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 IgnT "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 AF1 "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 AF2 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 MAP "AiM channel CC54, 10 Hz, physical = raw*0.01+0";
+
+

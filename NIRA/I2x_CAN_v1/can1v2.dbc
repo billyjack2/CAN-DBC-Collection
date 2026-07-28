@@ -1,0 +1,87 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NIRA_I2x_CAN_v1 AIM_LOGGER
+
+BO_ 768 NIRA_I2x_CAN_v1_300: 8 NIRA_I2x_CAN_v1
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS1 : 24|16@1+ (0.390625,0) [0|25599.6] "%"  AIM_LOGGER
+
+BO_ 770 NIRA_I2x_CAN_v1_302: 8 NIRA_I2x_CAN_v1
+ SG_ MAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Boost : 40|16@1+ (0.001,-1) [-1|64.535] "bar"  AIM_LOGGER
+
+BO_ 771 NIRA_I2x_CAN_v1_303: 8 NIRA_I2x_CAN_v1
+ SG_ Lambda1 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 773 NIRA_I2x_CAN_v1_305: 8 NIRA_I2x_CAN_v1
+ SG_ TInjU : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TInjL : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 775 NIRA_I2x_CAN_v1_307: 9 NIRA_I2x_CAN_v1
+ SG_ SaBase : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ SA : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 777 NIRA_I2x_CAN_v1_309: 9 NIRA_I2x_CAN_v1
+ SG_ BoostTarg : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 778 NIRA_I2x_CAN_v1_30A: 8 NIRA_I2x_CAN_v1
+ SG_ BoostError : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BoostWgOut : 24|16@1+ (0.392157,0) [0|25700] "%"  AIM_LOGGER
+
+BO_ 782 NIRA_I2x_CAN_v1_30E: 9 NIRA_I2x_CAN_v1
+ SG_ TH2O : 24|16@1+ (0.627451,0) [0|41120] "C"  AIM_LOGGER
+ SG_ TAir : 56|16@1+ (0.627451,0) [0|41120] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol NIRA / I2x CAN v1, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 TPS1 "AiM channel CC02, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 770 MAP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 770 Boost "AiM channel CC04, 10 Hz, physical = raw*0.001-1";
+CM_ SG_ 771 Lambda1 "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 Lambda2 "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 TInjU "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TInjL "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 SaBase "AiM channel CC09, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 775 SA "AiM channel CC10, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 777 BoostTarg "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 778 BoostError "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 778 BoostWgOut "AiM channel CC13, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 782 TH2O "AiM channel CC14, 10 Hz, physical = raw*0.627451+0";
+CM_ SG_ 782 TAir "AiM channel CC15, 10 Hz, physical = raw*0.627451+0";
+
+

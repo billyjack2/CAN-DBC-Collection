@@ -1,0 +1,77 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_FIA_TCR_Mar_SC AIM_LOGGER
+
+BO_ 360 MARELLI_FIA_TCR_Mar_SC_168: 8 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_AnaPedal : 8|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 368 MARELLI_FIA_TCR_Mar_SC_170: 8 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_Pbrake_R : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Team_Gear : 61|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+
+BO_ 370 MARELLI_FIA_TCR_Mar_SC_172: 8 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 374 MARELLI_FIA_TCR_Mar_SC_176: 9 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_Wsp_FL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_Wsp_FR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_Wsp_RL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_Wsp_RR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 376 MARELLI_FIA_TCR_Mar_SC_178: 9 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_Steering : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Team_Pbrake_F : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 380 MARELLI_FIA_TCR_Mar_SC_17C: 8 MARELLI_FIA_TCR_Mar_SC
+ SG_ Team_Acc_X : 8|16@1+ (0.1,0) [0|6553.5] "g"  AIM_LOGGER
+ SG_ Team_Acc_Y : 24|16@1+ (0.1,0) [0|6553.5] "g"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / FIA_TCR_Mar_SC, driver 02.00.00, bus mode 6";
+CM_ SG_ 360 Team_AnaPedal "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 Team_Pbrake_R "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 Team_Gear "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 370 Team_RPM "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 374 Team_Wsp_FL "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Team_Wsp_FR "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Team_Wsp_RL "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Team_Wsp_RR "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 376 Team_Steering "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 376 Team_Pbrake_F "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 380 Team_Acc_X "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 380 Team_Acc_Y "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+
+

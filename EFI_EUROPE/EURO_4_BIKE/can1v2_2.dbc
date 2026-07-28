@@ -1,0 +1,132 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EFI_EUROPE_EURO_4_BIKE AIM_LOGGER
+
+BO_ 768 EFI_EUROPE_EURO_4_BIKE_300: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ AFR : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ InjTimeBase : 56|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 769 EFI_EUROPE_EURO_4_BIKE_301: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ InjTime : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ InjTimeUp : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ InjTimeLow : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ InjPhaseUp : 56|16@1+ (2880,0) [0|1.88741e+08] "deg"  AIM_LOGGER
+
+BO_ 770 EFI_EUROPE_EURO_4_BIKE_302: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ InjPhaseLow : 8|16@1+ (2.8125,0) [0|184317] "deg"  AIM_LOGGER
+ SG_ SparkAdvBase : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ SparkAdv : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ OSaSlip : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 771 EFI_EUROPE_EURO_4_BIKE_303: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ SpeedFront : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRear : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Fork : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Shock : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 772 EFI_EUROPE_EURO_4_BIKE_304: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ ThrotPos : 8|16@1+ (0.390625,0) [0|25599.6] "%"  AIM_LOGGER
+ SG_ PedalPos : 24|16@1+ (0.09775,0) [0|6406.05] "%"  AIM_LOGGER
+ SG_ BrakePressF : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BrakePressR : 56|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+
+BO_ 773 EFI_EUROPE_EURO_4_BIKE_305: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ ManifAirPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ SlipCalc : 24|16@1+ (0.1953,0) [0|12799] "%"  AIM_LOGGER
+ SG_ TcCutLevel : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TcTrim : 56|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+
+BO_ 774 EFI_EUROPE_EURO_4_BIKE_306: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ InjRep : 8|16@1+ (0.390625,0) [0|25599.6] "%"  AIM_LOGGER
+ SG_ AedTps : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ DTps : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FuelPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 775 EFI_EUROPE_EURO_4_BIKE_307: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ OilPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OilTemp : 24|16@1+ (0.625,-10) [-10|40949.4] "C"  AIM_LOGGER
+ SG_ WaterTemp : 40|16@1+ (0.625,-10) [-10|40949.4] "C"  AIM_LOGGER
+ SG_ AirTemp : 56|16@1+ (0.625,-10) [-10|40949.4] "C"  AIM_LOGGER
+
+BO_ 776 EFI_EUROPE_EURO_4_BIKE_308: 9 EFI_EUROPE_EURO_4_BIKE
+ SG_ Gear : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ SelMap : 24|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ VBatt : 40|16@1+ (99999.3,0) [0|6.55346e+09] "mV"  AIM_LOGGER
+ SG_ FuelUsed : 56|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+
+CM_ "AiM protocol EFI_EUROPE / EURO_4_BIKE, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 AFR "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 Lambda "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 InjTimeBase "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 InjTime "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 InjTimeUp "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 InjTimeLow "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 InjPhaseUp "AiM channel CC08, 10 Hz, physical = raw*2880+0";
+CM_ SG_ 770 InjPhaseLow "AiM channel CC09, 10 Hz, physical = raw*2.8125+0";
+CM_ SG_ 770 SparkAdvBase "AiM channel CC10, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 770 SparkAdv "AiM channel CC11, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 770 OSaSlip "AiM channel CC12, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 SpeedFront "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 SpeedRear "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Fork "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Shock "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ThrotPos "AiM channel CC17, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 772 PedalPos "AiM channel CC18, 10 Hz, physical = raw*0.09775+0";
+CM_ SG_ 772 BrakePressF "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 BrakePressR "AiM channel CC20, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 773 ManifAirPress "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 SlipCalc "AiM channel CC22, 10 Hz, physical = raw*0.1953+0";
+CM_ SG_ 773 TcCutLevel "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TcTrim "AiM channel CC24, 10 Hz, physical = raw*1-100";
+CM_ SG_ 774 InjRep "AiM channel CC26, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 774 AedTps "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 DTps "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 FuelPress "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 OilPress "AiM channel CC32, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 OilTemp "AiM channel CC29, 10 Hz, physical = raw*0.625-10";
+CM_ SG_ 775 WaterTemp "AiM channel CC30, 10 Hz, physical = raw*0.625-10";
+CM_ SG_ 775 AirTemp "AiM channel CC31, 10 Hz, physical = raw*0.625-10";
+CM_ SG_ 776 Gear "AiM channel CC33, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 776 SelMap "AiM channel CC34, 10 Hz, physical = raw*1+1";
+CM_ SG_ 776 VBatt "AiM channel CC35, 10 Hz, physical = raw*99999.3+0";
+CM_ SG_ 776 FuelUsed "AiM channel CC36, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 776 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

@@ -1,0 +1,346 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MECTRONIK_MKE7_RACECAR AIM_LOGGER
+
+BO_ 512 MECTRONIK_MKE7_RACECAR_200: 8 MECTRONIK_MKE7_RACECAR
+ SG_ DRUMPOS : 0|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ DRUM_VOLT : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ LOADCELL : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ UP_GEAR_SH : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DN_GEAR_SH : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 513 MECTRONIK_MKE7_RACECAR_201: 8 MECTRONIK_MKE7_RACECAR
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ GAS : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ DEMAND : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS_TARG : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 514 MECTRONIK_MKE7_RACECAR_202: 8 MECTRONIK_MKE7_RACECAR
+ SG_ TPS : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TURBO : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CUT_FUNC : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CUT_LEV : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 515 MECTRONIK_MKE7_RACECAR_203: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AUX_SP : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AUX_OUT : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ VVT_POS1 : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VVT_POS2 : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 516 MECTRONIK_MKE7_RACECAR_204: 8 MECTRONIK_MKE7_RACECAR
+ SG_ INT_LAMBDA : 0|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ TEMP_LAMB : 16|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ERR_LAM_PID : 32|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ CORR_LAM : 48|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 517 MECTRONIK_MKE7_RACECAR_205: 8 MECTRONIK_MKE7_RACECAR
+ SG_ LAM_1FLAG : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LAM_2FLAG : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ dTPS : 16|16@1+ (0.1,0) [0|6553.5] "%/s"  AIM_LOGGER
+ SG_ ENG_1FUNC : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_2FUNC : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ STRAT_FUNC : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 518 MECTRONIK_MKE7_RACECAR_206: 8 MECTRONIK_MKE7_RACECAR
+ SG_ OIL_PRESS : 0|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ FUEL_PRESS : 16|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ CLUTCH_SL : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ GEARSH_ST : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GEARSH : 56|8@1+ (0.1,0) [0|25.5] "%"  AIM_LOGGER
+
+BO_ 519 MECTRONIK_MKE7_RACECAR_207: 8 MECTRONIK_MKE7_RACECAR
+ SG_ TURBO_SP : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ WG_OUT : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ WG_SP : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ WG_POS : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 520 MECTRONIK_MKE7_RACECAR_208: 8 MECTRONIK_MKE7_RACECAR
+ SG_ SPEED : 0|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ SLIP_VEH : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ BRK_FRONT : 32|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ BRK_REAR : 48|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 521 MECTRONIK_MKE7_RACECAR_209: 8 MECTRONIK_MKE7_RACECAR
+ SG_ FL_SPD : 0|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ FR_SPD : 16|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ RL_SPD : 32|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ RR_SPD : 48|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 522 MECTRONIK_MKE7_RACECAR_20A: 8 MECTRONIK_MKE7_RACECAR
+ SG_ BATTERY : 0|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ VREF_1 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ VREF_2 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ BAP : 48|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+BO_ 523 MECTRONIK_MKE7_RACECAR_20B: 8 MECTRONIK_MKE7_RACECAR
+ SG_ ECT : 0|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ IN_AIR_TEMP : 16|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OIL_TEMP : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ FUEL_TEMP : 48|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 524 MECTRONIK_MKE7_RACECAR_20C: 8 MECTRONIK_MKE7_RACECAR
+ SG_ YTS : 0|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ WRK_MD_ACT : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TRIM_1 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TRIM_2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 525 MECTRONIK_MKE7_RACECAR_20D: 8 MECTRONIK_MKE7_RACECAR
+ SG_ ENG_1STATE : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_2STATE : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DBW_1STATE : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DBW_2STATE : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ST_1DROPOFF : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ST_2DROPOFF : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MIN_PRES_DROP : 48|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 526 MECTRONIK_MKE7_RACECAR_20E: 8 MECTRONIK_MKE7_RACECAR
+ SG_ INT_VVT_1ST : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ INT_VVT_2ST : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ INT_SIG_ERR : 10|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+ SG_ EXH_VVT_1ST : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EXH_VVT_2ST : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EXH_SIG_ERR : 26|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+ SG_ ENG_TEETH : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TEMP_BOARD : 48|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 527 MECTRONIK_MKE7_RACECAR_20F: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AN_1 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_2 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_3 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_4 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 528 MECTRONIK_MKE7_RACECAR_210: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AN_5 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_6 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_7 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_8 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 529 MECTRONIK_MKE7_RACECAR_211: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AN_9 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_10 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_11 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_12 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 530 MECTRONIK_MKE7_RACECAR_212: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AN_13 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_14 : 16|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ AN_15 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_16 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 531 MECTRONIK_MKE7_RACECAR_213: 8 MECTRONIK_MKE7_RACECAR
+ SG_ AN_17 : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_18 : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_19 : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AN_20 : 48|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 532 MECTRONIK_MKE7_RACECAR_214: 8 MECTRONIK_MKE7_RACECAR
+ SG_ WRK_1MASK : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ WRK_2MASK : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ WRK_3MASK : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DCT_PRES : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LAM_1DIAG : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LAM_2DIAG : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 533 MECTRONIK_MKE7_RACECAR_215: 8 MECTRONIK_MKE7_RACECAR
+ SG_ ENG_REVS : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ BOARD_TIME : 32|32@1+ (1,0) [0|4.29497e+09] "ms"  AIM_LOGGER
+
+BO_ 534 MECTRONIK_MKE7_RACECAR_216: 8 MECTRONIK_MKE7_RACECAR
+ SG_ INJ_1DIAG : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ INJ_2DIAG : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ INJ_3DIAG : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ INJ_4DIAG : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HBR_1DIAG : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HBR_2DIAG : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HBR_3DIAG : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HBR_4DIAG : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 535 MECTRONIK_MKE7_RACECAR_217: 8 MECTRONIK_MKE7_RACECAR
+ SG_ COIL_1DIAG : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ COIL_2DIAG : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ COIL_3DIAG : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ COIL_4DIAG : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MFO_1DIAG : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MFO_2DIAG : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 536 MECTRONIK_MKE7_RACECAR_218: 8 MECTRONIK_MKE7_RACECAR
+ SG_ PWM_A_1DIAG : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_A_2DIAG : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_A_3DIAG : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_A_4DIAG : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_B_1DIAG : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_B_2DIAG : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_B_3DIAG : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PWM_B_4DIAG : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2037 MECTRONIK_MKE7_RACECAR_7F5: 8 MECTRONIK_MKE7_RACECAR
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_MEM m1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ STRAT_MEM m2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ STRAT_CRC m2 : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ ENG_CRC m1 : 32|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MECTRONIK / MKE7_RACECAR, driver 02.00.02, bus mode 6";
+CM_ SG_ 512 DRUMPOS "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 512 DRUM_VOLT "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 LOADCELL "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 UP_GEAR_SH "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 512 DN_GEAR_SH "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 513 RPM "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 GAS "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 513 DEMAND "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 513 TPS_TARG "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 514 TPS "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 514 TURBO "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 514 MAP "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 514 CUT_FUNC "AiM channel CC13, 10 Hz, identity";
+CM_ SG_ 514 CUT_LEV "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 515 AUX_SP "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 515 AUX_OUT "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 515 VVT_POS1 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 515 VVT_POS2 "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 INT_LAMBDA "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 TEMP_LAMB "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ERR_LAM_PID "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 CORR_LAM "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 517 LAM_1FLAG "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 LAM_2FLAG "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 dTPS "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 517 ENG_1FUNC "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 ENG_2FUNC "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 STRAT_FUNC "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 518 OIL_PRESS "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 518 FUEL_PRESS "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 518 CLUTCH_SL "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 518 GEARSH_ST "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 518 GEARSH "AiM channel CC33, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 519 TURBO_SP "AiM channel CC34, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 519 WG_OUT "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 519 WG_SP "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 519 WG_POS "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 SPEED "AiM channel CC38, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 520 SLIP_VEH "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 BRK_FRONT "AiM channel CC40, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 520 BRK_REAR "AiM channel CC41, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 521 FL_SPD "AiM channel CC42, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 521 FR_SPD "AiM channel CC43, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 521 RL_SPD "AiM channel CC44, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 521 RR_SPD "AiM channel CC45, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 522 BATTERY "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 522 VREF_1 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 522 VREF_2 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 522 BAP "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 523 ECT "AiM channel CC50, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 523 IN_AIR_TEMP "AiM channel CC51, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 523 OIL_TEMP "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 523 FUEL_TEMP "AiM channel CC53, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 YTS "AiM channel CC54, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 WRK_MD_ACT "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 TRIM_1 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 TRIM_2 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 ENG_1STATE "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 ENG_2STATE "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 DBW_1STATE "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 DBW_2STATE "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 ST_1DROPOFF "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 ST_2DROPOFF "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 525 MIN_PRES_DROP "AiM channel CC64, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 526 INT_VVT_1ST "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 INT_VVT_2ST "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 INT_SIG_ERR "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 EXH_VVT_1ST "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 EXH_VVT_2ST "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 EXH_SIG_ERR "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 ENG_TEETH "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 526 TEMP_BOARD "AiM channel CC70, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 527 AN_1 "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 527 AN_2 "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 527 AN_3 "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 527 AN_4 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 AN_5 "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 AN_6 "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 AN_7 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 AN_8 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 AN_9 "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 AN_10 "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 AN_11 "AiM channel CC83, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 AN_12 "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 AN_13 "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 AN_14 "AiM channel CC86, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 530 AN_15 "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 AN_16 "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 531 AN_17 "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 531 AN_18 "AiM channel CC90, 10 Hz, physical = raw*1+0";
+CM_ SG_ 531 AN_19 "AiM channel CC91, 10 Hz, physical = raw*1+0";
+CM_ SG_ 531 AN_20 "AiM channel CC92, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 WRK_1MASK "AiM channel CC95, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 WRK_2MASK "AiM channel CC96, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 WRK_3MASK "AiM channel CC97, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 DCT_PRES "AiM channel CC98, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 LAM_1DIAG "AiM channel CC93, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 LAM_2DIAG "AiM channel CC94, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 ENG_REVS "AiM channel CC99, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 BOARD_TIME "AiM channel CC100, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 INJ_1DIAG "AiM channel CC101, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 INJ_2DIAG "AiM channel CC102, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 INJ_3DIAG "AiM channel CC103, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 INJ_4DIAG "AiM channel CC104, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 HBR_1DIAG "AiM channel CC105, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 HBR_2DIAG "AiM channel CC106, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 HBR_3DIAG "AiM channel CC107, 10 Hz, physical = raw*1+0";
+CM_ SG_ 534 HBR_4DIAG "AiM channel CC108, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 COIL_1DIAG "AiM channel CC109, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 COIL_2DIAG "AiM channel CC110, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 COIL_3DIAG "AiM channel CC111, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 COIL_4DIAG "AiM channel CC112, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 MFO_1DIAG "AiM channel CC113, 10 Hz, physical = raw*1+0";
+CM_ SG_ 535 MFO_2DIAG "AiM channel CC114, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_A_1DIAG "AiM channel CC115, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_A_2DIAG "AiM channel CC116, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_A_3DIAG "AiM channel CC117, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_A_4DIAG "AiM channel CC118, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_B_1DIAG "AiM channel CC119, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_B_2DIAG "AiM channel CC120, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_B_3DIAG "AiM channel CC121, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 PWM_B_4DIAG "AiM channel CC122, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2037 ENG_MEM "AiM channel CC123, 10 Hz, identity";
+CM_ SG_ 2037 STRAT_MEM "AiM channel CC125, 10 Hz, identity";
+CM_ SG_ 2037 STRAT_CRC "AiM channel CC126, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2037 ENG_CRC "AiM channel CC124, 10 Hz, physical = raw*1+0";
+
+

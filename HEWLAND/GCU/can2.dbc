@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HEWLAND_GCU AIM_LOGGER
+
+BO_ 1 HEWLAND_GCU_001: 8 HEWLAND_GCU
+ SG_ Shift_Status_Bit : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Shift_Diagnostic : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Status_bit : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Cut_severity : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 2 HEWLAND_GCU_002: 8 HEWLAND_GCU
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Speed : 40|16@1+ (3.6,0) [0|235926] "km/h"  AIM_LOGGER
+ SG_ Err_Status_Bit_1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 5 HEWLAND_GCU_005: 8 HEWLAND_GCU
+ SG_ V_GEAR : 8|16@1+ (1220,0) [0|7.99527e+07] "V"  AIM_LOGGER
+ SG_ Trasm_Ctrl_State : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Upshift_Rev_Limit : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 51 HEWLAND_GCU_033: 8 HEWLAND_GCU
+ SG_ GCU_sens_ERR1 : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Gear : 4|4@1+ (1,-1) [-1|14] "gear"  AIM_LOGGER
+ SG_ Gear_Display : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ GCU_sens_ERR2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GCU_Sw_State : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Shift_Diag_Code : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 66 HEWLAND_GCU_042: 8 HEWLAND_GCU
+ SG_ Gear_ratio : 8|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ Mode_Sw_enum : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ T_SYS : 24|8@1+ (1,-55) [-55|200] "C"  AIM_LOGGER
+ SG_ P_SYS : 40|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+
+BO_ 87 HEWLAND_GCU_057: 9 HEWLAND_GCU
+ SG_ ECU_T : 40|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ V_BATT : 56|16@1+ (1000,0) [0|6.5535e+07] "mV"  AIM_LOGGER
+
+BO_ 256 HEWLAND_GCU_100: 8 HEWLAND_GCU
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ TPS_targ : 24|16@1+ (0.0122,0) [0|799.527] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol HEWLAND / GCU, driver 00.01.02, bus mode 6";
+CM_ SG_ 1 Shift_Status_Bit "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1 Shift_Diagnostic "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1 Status_bit "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1 Cut_severity "AiM channel CC04, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2 RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2 TPS "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2 Speed "AiM channel CC07, 10 Hz, physical = raw*3.6+0";
+CM_ SG_ 2 Err_Status_Bit_1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 5 V_GEAR "AiM channel CC09, 10 Hz, physical = raw*1220+0";
+CM_ SG_ 5 Trasm_Ctrl_State "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 5 Upshift_Rev_Limit "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 51 GCU_sens_ERR1 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 51 Gear "AiM channel CC12, 10 Hz, physical = raw*1-1";
+CM_ SG_ 51 Gear_Display "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 51 GCU_sens_ERR2 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 51 GCU_Sw_State "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 51 Shift_Diag_Code "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 66 Gear_ratio "AiM channel CC16, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 66 Mode_Sw_enum "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 66 T_SYS "AiM channel CC19, 10 Hz, physical = raw*1-55";
+CM_ SG_ 66 P_SYS "AiM channel CC18, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 87 ECU_T "AiM channel CC20, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 87 V_BATT "AiM channel CC21, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 256 PPS "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 256 TPS_targ "AiM channel CC23, 10 Hz, physical = raw*0.0122+0";
+
+VAL_ 51 Gear_Display 0 "R" 1 "N" 2 "1" 3 "2" 4 "3" 5 "4" 6 "5" 7 "6" 8 "7" 9 "8" ;
+VAL_ 66 Mode_Sw_enum 0 "MANU" 1 "DOWN" 2 "UPSH" 3 "CLUT" 4 "DETE" 5 "BLIP" 6 "CLUT" 7 "UNCL" ;
+

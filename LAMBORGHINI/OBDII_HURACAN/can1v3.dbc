@@ -1,0 +1,60 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LAMBORGHINI_OBDII_HURACAN AIM_LOGGER
+
+BO_ 2024 LAMBORGHINI_OBDII_HURACAN_7E8: 8 LAMBORGHINI_OBDII_HURACAN
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SPEED m16653 : 24|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ PPS m16713 : 24|8@1+ (0.496732,-14) [-14|112.667] "%"  AIM_LOGGER
+ SG_ ECT m16645 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IAT m16655 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FUEL_LEV m16687 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ GEAR m6427851 : 32|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ RPM m16652 : 34|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ BRAKE_PRES m6426716 : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol LAMBORGHINI / OBDII HURACAN, driver 03.00.07, bus mode 9";
+CM_ SG_ 2024 SPEED "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 PPS "AiM channel CC04, 10 Hz, physical = raw*0.496732-14";
+CM_ SG_ 2024 ECT "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 IAT "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 FUEL_LEV "AiM channel CC07, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 GEAR "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 2024 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 BRAKE_PRES "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+
+

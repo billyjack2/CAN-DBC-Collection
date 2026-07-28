@@ -1,0 +1,239 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: WOLF_V550 AIM_LOGGER
+
+BO_ 256 WOLF_V550_100: 8 WOLF_V550
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Load : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ TPS : 24|8@1+ (0.416667,0) [0|106.25] "%"  AIM_LOGGER
+ SG_ Boost : 40|16@1+ (0.00689474,0) [0|451.847] "bar"  AIM_LOGGER
+
+BO_ 257 WOLF_V550_101: 8 WOLF_V550
+ SG_ IntMAP : 0|8@1+ (0.416667,0) [0|106.25] "%"  AIM_LOGGER
+ SG_ ExternMAP : 8|8@1+ (0.24,0) [0|61.2] "%"  AIM_LOGGER
+ SG_ IAT : 16|8@1+ (1,-64) [-64|191] "C"  AIM_LOGGER
+ SG_ WaterTemp : 24|8@1+ (1,-64) [-64|191] "C"  AIM_LOGGER
+ SG_ Vehicle_Speed : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 258 WOLF_V550_102: 9 WOLF_V550
+ SG_ BoostCtrl : 8|8@1+ (0.00689474,0) [0|1.75816] "bar"  AIM_LOGGER
+ SG_ IdleCtrl : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AccEnrich : 56|16@1+ (0.125,0) [0|8191.88] ""  AIM_LOGGER
+
+BO_ 259 WOLF_V550_103: 8 WOLF_V550
+ SG_ StepTarg : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ StepACT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ IdleTarg : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 261 WOLF_V550_105: 9 WOLF_V550
+ SG_ IgnDel : 0|8@1+ (0.35,-11.2) [-11.2|78.05] "deg"  AIM_LOGGER
+ SG_ InjTime : 16|16@1+ (0.008,0) [0|524.28] "ms"  AIM_LOGGER
+ SG_ InjDuty : 24|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ CAMIn : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAMIn2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 288 WOLF_V550_120: 8 WOLF_V550
+ SG_ RefPulse : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ NoiseCnt : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ EngRun : 40|16@1+ (0.525,0) [0|34405.9] ""  AIM_LOGGER
+
+BO_ 289 WOLF_V550_121: 8 WOLF_V550
+ SG_ SyncE : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SyncX : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 322 WOLF_V550_142: 8 WOLF_V550
+ SG_ CANOEM : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 352 WOLF_V550_160: 9 WOLF_V550
+ SG_ Lambda1Volt : 0|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ Lambda1 : 8|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ Lambda2Volt : 16|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ Lambda2 : 24|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ CAMOut : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAMOut2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 448 WOLF_V550_1C0: 9 WOLF_V550
+ SG_ AuxLS : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AuxHLL : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AuxHLH : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LS1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LS2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 449 WOLF_V550_1C1: 9 WOLF_V550
+ SG_ LS3 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LS4 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LS5 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LS6 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 450 WOLF_V550_1C2: 9 WOLF_V550
+ SG_ LS7 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LS8 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HL1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HL2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 451 WOLF_V550_1C3: 9 WOLF_V550
+ SG_ HL3 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HL4 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HL5 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HL6 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 496 WOLF_V550_1F0: 8 WOLF_V550
+ SG_ MCO1 : 0|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO2 : 8|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO3 : 16|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO4 : 24|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO5 : 32|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO6 : 40|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO7 : 48|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+ SG_ MCO8 : 56|8@1+ (0.39,0) [0|99.45] ""  AIM_LOGGER
+
+BO_ 576 WOLF_V550_240: 8 WOLF_V550
+ SG_ VBatt : 0|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ S_8V : 8|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ S_5V : 16|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ S_5VMain : 24|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ S_5VSens : 32|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ S_2V6MCU : 40|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+ SG_ S_2V5FPGA : 48|8@1+ (19,0) [0|4845] "V"  AIM_LOGGER
+
+BO_ 768 WOLF_V550_300: 9 WOLF_V550
+ SG_ EGT1A : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT1B : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT1C : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT1D : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 770 WOLF_V550_302: 9 WOLF_V550
+ SG_ EGT2A : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT2B : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT2C : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT2D : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 772 WOLF_V550_304: 9 WOLF_V550
+ SG_ EGT3A : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT3B : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT3C : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT3D : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 774 WOLF_V550_306: 9 WOLF_V550
+ SG_ EGT4A : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT4B : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT4C : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ EGT4D : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol WOLF / V550, driver 02.00.04, bus mode 6";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 Load "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS "AiM channel CC03, 10 Hz, physical = raw*0.416667+0";
+CM_ SG_ 256 Boost "AiM channel CC04, 10 Hz, physical = raw*0.00689474+0";
+CM_ SG_ 257 IntMAP "AiM channel CC05, 10 Hz, physical = raw*0.416667+0";
+CM_ SG_ 257 ExternMAP "AiM channel CC06, 10 Hz, physical = raw*0.24+0";
+CM_ SG_ 257 IAT "AiM channel CC07, 10 Hz, physical = raw*1-64";
+CM_ SG_ 257 WaterTemp "AiM channel CC08, 10 Hz, physical = raw*1-64";
+CM_ SG_ 257 Vehicle_Speed "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 BoostCtrl "AiM channel CC09, 10 Hz, physical = raw*0.00689474+0";
+CM_ SG_ 258 IdleCtrl "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 AccEnrich "AiM channel CC11, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 259 StepTarg "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 StepACT "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 IdleTarg "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 IgnDel "AiM channel CC15, 10 Hz, physical = raw*0.35-11.2";
+CM_ SG_ 261 InjTime "AiM channel CC16, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 261 InjDuty "AiM channel CC17, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 261 CAMIn "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 CAMIn2 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 RefPulse "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 NoiseCnt "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 EngRun "AiM channel CC22, 10 Hz, physical = raw*0.525+0";
+CM_ SG_ 289 SyncE "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 289 SyncX "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 322 CANOEM "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 352 Lambda1Volt "AiM channel CC26, 10 Hz, physical = raw*19+0";
+CM_ SG_ 352 Lambda1 "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 352 Lambda2Volt "AiM channel CC28, 10 Hz, physical = raw*19+0";
+CM_ SG_ 352 Lambda2 "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 352 CAMOut "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 352 CAMOut2 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 AuxLS "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 AuxHLL "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 AuxHLH "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 LS1 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 LS2 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 449 LS3 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 449 LS4 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 449 LS5 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 449 LS6 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 450 LS7 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 450 LS8 "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 450 HL1 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 450 HL2 "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 451 HL3 "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 451 HL4 "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 451 HL5 "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 451 HL6 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 496 MCO1 "AiM channel CC49, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO2 "AiM channel CC50, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO3 "AiM channel CC51, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO4 "AiM channel CC52, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO5 "AiM channel CC53, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO6 "AiM channel CC54, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO7 "AiM channel CC55, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 496 MCO8 "AiM channel CC56, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 576 VBatt "AiM channel CC57, 10 Hz, physical = raw*100+0";
+CM_ SG_ 576 S_8V "AiM channel CC58, 10 Hz, physical = raw*19+0";
+CM_ SG_ 576 S_5V "AiM channel CC59, 10 Hz, physical = raw*19+0";
+CM_ SG_ 576 S_5VMain "AiM channel CC60, 10 Hz, physical = raw*19+0";
+CM_ SG_ 576 S_5VSens "AiM channel CC61, 10 Hz, physical = raw*19+0";
+CM_ SG_ 576 S_2V6MCU "AiM channel CC62, 10 Hz, physical = raw*19+0";
+CM_ SG_ 576 S_2V5FPGA "AiM channel CC63, 10 Hz, physical = raw*19+0";
+CM_ SG_ 768 EGT1A "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 EGT1B "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 EGT1C "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 EGT1D "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 EGT2A "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 EGT2B "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 EGT2C "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 EGT2D "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 EGT3A "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 EGT3B "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 EGT3C "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 EGT3D "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 EGT4A "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 EGT4B "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 EGT4C "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 EGT4D "AiM channel CC79, 10 Hz, physical = raw*1+0";
+
+

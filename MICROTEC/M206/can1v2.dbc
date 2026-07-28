@@ -1,0 +1,178 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICROTEC_M206 AIM_LOGGER
+
+BO_ 512 MICROTEC_M206_200: 9 MICROTEC_M206
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ RPMMean : 24|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+ SG_ ProgRPM : 40|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+ SG_ EngineAcc : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 516 MICROTEC_M206_204: 8 MICROTEC_M206
+ SG_ REV : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SmotErr : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 520 MICROTEC_M206_208: 9 MICROTEC_M206
+ SG_ TErog : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ TErogBase : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Advance : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ TetaBase : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 524 MICROTEC_M206_20C: 9 MICROTEC_M206
+ SG_ KJTH2O : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KATH2O : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KJTAIR : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KATAIR : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 528 MICROTEC_M206_210: 9 MICROTEC_M206
+ SG_ KJPAIR : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KAPAIR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KJAUX : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KAAUX : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 532 MICROTEC_M206_214: 9 MICROTEC_M206
+ SG_ KJGEAR : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KAGEAR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KJACC : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ KAACC : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 536 MICROTEC_M206_218: 8 MICROTEC_M206
+ SG_ KJCRANK : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffsVBatt : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Dwell : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 540 MICROTEC_M206_21C: 9 MICROTEC_M206
+ SG_ DjdIntRPM : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ DjdIntH2O : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ DjdInT : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ DadInT : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 544 MICROTEC_M206_220: 9 MICROTEC_M206
+ SG_ InjTrans : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ AdvTrans : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 548 MICROTEC_M206_224: 8 MICROTEC_M206
+ SG_ Phase : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ PhaseBase : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+BO_ 552 MICROTEC_M206_228: 8 MICROTEC_M206
+ SG_ GEAR : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 556 MICROTEC_M206_22C: 8 MICROTEC_M206
+ SG_ Throttle : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ThrotVar : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+
+BO_ 564 MICROTEC_M206_234: 9 MICROTEC_M206
+ SG_ EngineTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AirTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ BaroPres : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Vacuum : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 580 MICROTEC_M206_244: 9 MICROTEC_M206
+ SG_ MinMapON : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MaxMapON : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MapSadON : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MapIndxON : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 584 MICROTEC_M206_248: 9 MICROTEC_M206
+ SG_ RPMBaro : 8|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+ SG_ TPSBaro : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RawBaro : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ RawBaroAd : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 600 MICROTEC_M206_258: 9 MICROTEC_M206
+ SG_ VcammErr : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VCammAcc : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VCammDec : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MICROTEC / M206, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 RPMMean "AiM channel CC02, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 512 ProgRPM "AiM channel CC03, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 512 EngineAcc "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 REV "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 SmotErr "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 TErog "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 TErogBase "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 Advance "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 TetaBase "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 KJTH2O "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 KATH2O "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 KJTAIR "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 KATAIR "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 KJPAIR "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 KAPAIR "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 KJAUX "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 KAAUX "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 KJGEAR "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 532 KAGEAR "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 KJACC "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 532 KAACC "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 536 KJCRANK "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 536 OffsVBatt "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 536 Dwell "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 540 DjdIntRPM "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 540 DjdIntH2O "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 540 DjdInT "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 540 DadInT "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 InjTrans "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 544 AdvTrans "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 548 Phase "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 PhaseBase "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 552 GEAR "AiM channel CC34, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 556 Throttle "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 556 ThrotVar "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 556 Lambda "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 EngineTemp "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 AirTemp "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 BaroPres "AiM channel CC40, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 564 Vacuum "AiM channel CC41, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 580 MinMapON "AiM channel CC42, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 580 MaxMapON "AiM channel CC43, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 580 MapSadON "AiM channel CC44, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 580 MapIndxON "AiM channel CC45, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 584 RPMBaro "AiM channel CC46, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 584 TPSBaro "AiM channel CC47, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 584 RawBaro "AiM channel CC48, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 584 RawBaroAd "AiM channel CC49, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 600 VcammErr "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 VCammAcc "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 VCammDec "AiM channel CC52, 10 Hz, physical = raw*0.001+0";
+
+VAL_ 552 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

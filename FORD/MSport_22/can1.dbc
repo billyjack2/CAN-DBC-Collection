@@ -1,0 +1,79 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_MSport_22 AIM_LOGGER
+
+BO_ 1572 FORD_MSport_22_624: 9 FORD_MSport_22
+ SG_ Brake_Press_Rr : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Brake_Press_Fr : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Steering_Wheel : 40|16@1+ (0.03125,0) [0|2047.97] "deg"  AIM_LOGGER
+ SG_ Pedal_Pos : 56|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 1573 FORD_MSport_22_625: 9 FORD_MSport_22
+ SG_ Turbo_Speed : 24|16@1+ (0.01,0) [0|655.35] "krpm"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Vehicle_Speed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1574 FORD_MSport_22_626: 9 FORD_MSport_22
+ SG_ ALS_Cal : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Gear_FIA : 24|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+ SG_ Oil_Pressure : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP : 56|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+BO_ 1575 FORD_MSport_22_627: 9 FORD_MSport_22
+ SG_ Engine_Cool_Temp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Air_Charge_Temp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Engine_Oil_Temp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Exhaust_Temp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / MSport 22, driver T0.00.01, bus mode 6";
+CM_ SG_ 1572 Brake_Press_Rr "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1572 Brake_Press_Fr "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1572 Steering_Wheel "AiM channel CC01, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 1572 Pedal_Pos "AiM channel CC02, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1573 Turbo_Speed "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1573 RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1573 Vehicle_Speed "AiM channel CC06, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1574 ALS_Cal "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1574 Gear_FIA "AiM channel CC08, 10 Hz, physical = raw*1-2";
+CM_ SG_ 1574 Oil_Pressure "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1574 MAP "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1575 Engine_Cool_Temp "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1575 Air_Charge_Temp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1575 Engine_Oil_Temp "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1575 Exhaust_Temp "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+
+

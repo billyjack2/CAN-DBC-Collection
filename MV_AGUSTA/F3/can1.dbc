@@ -1,0 +1,74 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MV_AGUSTA_F3 AIM_LOGGER
+
+BO_ 32 MV_AGUSTA_F3_020: 8 MV_AGUSTA_F3
+ SG_ ECU_TRACTION : 28|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 256 MV_AGUSTA_F3_100: 8 MV_AGUSTA_F3
+ SG_ ECU_GEAR : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ ECU_SPEED : 8|11@1+ (0.25,0) [0|511.75] "km/h"  AIM_LOGGER
+ SG_ ECU_RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_MAPS_SW : 61|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 512 MV_AGUSTA_F3_200: 8 MV_AGUSTA_F3
+ SG_ ECU_ENG_TEMP : 0|8@1+ (1,-50) [-50|205] "C"  AIM_LOGGER
+ SG_ ECU_VBATT : 8|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+BO_ 530 MV_AGUSTA_F3_212: 8 MV_AGUSTA_F3
+ SG_ ECU_INT_AIR_TEM : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_MAN_AIR_PRES : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ ECU_ENG_TPS : 32|7@1+ (2,0) [0|254] "%"  AIM_LOGGER
+ SG_ ECU_CLUTCH : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_HAND_TPS : 40|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol MV_AGUSTA / F3, driver 02.00.01, bus mode 6";
+CM_ SG_ 32 ECU_TRACTION "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_GEAR "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 256 ECU_SPEED "AiM channel CC03, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 256 ECU_RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_MAPS_SW "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ECU_ENG_TEMP "AiM channel CC06, 10 Hz, physical = raw*1-50";
+CM_ SG_ 512 ECU_VBATT "AiM channel CC07, 10 Hz, physical = raw*100+0";
+CM_ SG_ 530 ECU_INT_AIR_TEM "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 530 ECU_MAN_AIR_PRES "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 530 ECU_ENG_TPS "AiM channel CC10, 10 Hz, physical = raw*2+0";
+CM_ SG_ 530 ECU_CLUTCH "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 ECU_HAND_TPS "AiM channel CC12, 10 Hz, physical = raw*1+0";
+
+VAL_ 256 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

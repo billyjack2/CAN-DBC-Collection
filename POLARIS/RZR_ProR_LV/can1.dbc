@@ -1,0 +1,195 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: POLARIS_RZR_ProR_LV AIM_LOGGER
+
+BO_ 2164252672 POLARIS_RZR_ProR_LV_FFE000: 8 POLARIS_RZR_ProR_LV
+ SG_ Lambda_Measured : 0|8@1+ (0.064,0) [0|16.32] "lambda"  AIM_LOGGER
+
+BO_ 2164258816 POLARIS_RZR_ProR_LV_FFF800: 8 POLARIS_RZR_ProR_LV
+ SG_ Lambda_Target : 0|8@1+ (0.0078125,0) [0|1.99219] "lambda"  AIM_LOGGER
+
+BO_ 2365447936 POLARIS_RZR_ProR_LV_CFDDF00: 8 POLARIS_RZR_ProR_LV
+ SG_ FrontDriveStatus : 0|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 2365530624 POLARIS_RZR_ProR_LV_CFF2200: 8 POLARIS_RZR_ProR_LV
+ SG_ Pedal_Position : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2365548032 POLARIS_RZR_ProR_LV_CFF6600: 8 POLARIS_RZR_ProR_LV
+ SG_ PolarisEngineRPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ FuelRange : 24|16@1+ (1000,0) [0|6.5535e+07] "m"  AIM_LOGGER
+
+BO_ 2565866752 POLARIS_RZR_ProR_LV_18F00500: 8 POLARIS_RZR_ProR_LV
+ SG_ TransReqGear : 32|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 2565877039 POLARIS_RZR_ProR_LV_18F02D2F: 8 POLARIS_RZR_ProR_LV
+ SG_ LatAccel : 0|16@1+ (0.01,-320) [-320|335.35] "g"  AIM_LOGGER
+ SG_ LongAccel : 16|16@1+ (0.01,-320) [-320|335.35] "g"  AIM_LOGGER
+ SG_ VerticalAccel : 32|16@1+ (0.01,-320) [-320|335.35] "g"  AIM_LOGGER
+
+BO_ 2566825472 POLARIS_RZR_ProR_LV_18FEA600: 8 POLARIS_RZR_ProR_LV
+ SG_ TurboBoostPress : 0|16@1+ (0.00125,0) [0|81.9188] "bar"  AIM_LOGGER
+
+BO_ 2566834688 POLARIS_RZR_ProR_LV_18FECA00: 8 POLARIS_RZR_ProR_LV
+ SG_ Lamp : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LampState : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DTC1 : 16|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 2566843904 POLARIS_RZR_ProR_LV_18FEEE00: 8 POLARIS_RZR_ProR_LV
+ SG_ EngineCoolantTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2566844672 POLARIS_RZR_ProR_LV_18FEF100: 8 POLARIS_RZR_ProR_LV
+ SG_ WheelSpeed : 8|16@1+ (0.00390625,0) [0|255.996] "km/h"  AIM_LOGGER
+ SG_ BrakeSwitch : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2566844928 POLARIS_RZR_ProR_LV_18FEF200: 8 POLARIS_RZR_ProR_LV
+ SG_ EngFuelRate : 0|16@1+ (1.38889e-05,0) [0|0.910208] "l/s"  AIM_LOGGER
+ SG_ InstFuelEcon : 16|16@1+ (2.05372e-06,0) [0|0.13459] "l/s"  AIM_LOGGER
+ SG_ EngineThrottlePo : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566847488 POLARIS_RZR_ProR_LV_18FEFC00: 8 POLARIS_RZR_ProR_LV
+ SG_ FuelLevel : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566874899 POLARIS_RZR_ProR_LV_18FF6713: 8 POLARIS_RZR_ProR_LV
+ SG_ EPSSensedInputTo : 0|16@1+ (0.1,-3200) [-3200|3353.5] "Nm"  AIM_LOGGER
+ SG_ EPSSensedOutputT : 16|16@1+ (0.1,-3200) [-3200|3353.5] "Nm"  AIM_LOGGER
+ SG_ EPSGenCurrentCom : 32|16@1+ (0.0038146,-125) [-125|124.99] "A"  AIM_LOGGER
+ SG_ EPSTemp : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ EPSSteerVelocity : 56|8@1+ (0.5,-64) [-64|63.5] "%/s"  AIM_LOGGER
+
+BO_ 2566887215 POLARIS_RZR_ProR_LV_18FF972F: 8 POLARIS_RZR_ProR_LV
+ SG_ SusDampFL : 0|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SusDampFR : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SusDampRL : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SusDampRR : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SusMode : 32|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Airborne : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Braking : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Cornering : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Accel : 42|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 2566908672 POLARIS_RZR_ProR_LV_18FFEB00: 8 POLARIS_RZR_ProR_LV
+ SG_ PedalPositionVol : 0|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+
+BO_ 2566911232 POLARIS_RZR_ProR_LV_18FFF500: 8 POLARIS_RZR_ProR_LV
+ SG_ FanRelay : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2566911488 POLARIS_RZR_ProR_LV_18FFF600: 8 POLARIS_RZR_ProR_LV
+ SG_ TargetBoostPress : 8|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ BoostCtrlSolnd : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ BoostTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ HighRangeLoad : 32|8@1+ (2,0) [0|510] "%"  AIM_LOGGER
+ SG_ FanDutyCycle : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566913024 POLARIS_RZR_ProR_LV_18FFFC00: 8 POLARIS_RZR_ProR_LV
+ SG_ Injector1PulseW : 0|8@1+ (1,0) [0|255] "ms"  AIM_LOGGER
+ SG_ Ign1Dwell : 8|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ Ign1Timing : 16|8@1+ (1,-128) [-128|127] "deg"  AIM_LOGGER
+ SG_ Injector2PulseW : 32|8@1+ (1,0) [0|255] "ms"  AIM_LOGGER
+ SG_ Ign2Dwell : 40|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ Ign2Timing : 48|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+
+BO_ 2566913280 POLARIS_RZR_ProR_LV_18FFFD00: 8 POLARIS_RZR_ProR_LV
+ SG_ EngineLoad : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ IdleTargetRPM : 32|8@1+ (10,0) [0|2550] "rpm"  AIM_LOGGER
+
+BO_ 2566913536 POLARIS_RZR_ProR_LV_18FFFE00: 8 POLARIS_RZR_ProR_LV
+ SG_ EngineThrottle : 0|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ IntakeAirTemperature : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ManifoldAbsolutePressure : 24|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ BoostPressure : 32|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ BarometricPressure : 40|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ VehicleSpeed : 48|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol POLARIS / RZR ProR LV, driver 02.00.01, bus mode 6";
+CM_ SG_ 2164252672 Lambda_Measured "AiM channel CC01, 10 Hz, physical = raw*0.064+0";
+CM_ SG_ 2164258816 Lambda_Target "AiM channel CC02, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 2365447936 FrontDriveStatus "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365530624 Pedal_Position "AiM channel CC04, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2365548032 PolarisEngineRPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2365548032 FuelRange "AiM channel CC06, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 2565866752 TransReqGear "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 2565877039 LatAccel "AiM channel CC08, 10 Hz, physical = raw*0.01-320";
+CM_ SG_ 2565877039 LongAccel "AiM channel CC09, 10 Hz, physical = raw*0.01-320";
+CM_ SG_ 2565877039 VerticalAccel "AiM channel CC10, 10 Hz, physical = raw*0.01-320";
+CM_ SG_ 2566825472 TurboBoostPress "AiM channel CC11, 10 Hz, physical = raw*0.00125+0";
+CM_ SG_ 2566834688 Lamp "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566834688 LampState "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566834688 DTC1 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566843904 EngineCoolantTemp "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566844672 WheelSpeed "AiM channel CC17, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 2566844672 BrakeSwitch "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566844928 EngFuelRate "AiM channel CC19, 10 Hz, physical = raw*1.38889e-05+0";
+CM_ SG_ 2566844928 InstFuelEcon "AiM channel CC20, 10 Hz, physical = raw*2.05372e-06+0";
+CM_ SG_ 2566844928 EngineThrottlePo "AiM channel CC18, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566847488 FuelLevel "AiM channel CC21, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566874899 EPSSensedInputTo "AiM channel CC22, 10 Hz, physical = raw*0.1-3200";
+CM_ SG_ 2566874899 EPSSensedOutputT "AiM channel CC23, 10 Hz, physical = raw*0.1-3200";
+CM_ SG_ 2566874899 EPSGenCurrentCom "AiM channel CC24, 10 Hz, physical = raw*0.0038146-125";
+CM_ SG_ 2566874899 EPSTemp "AiM channel CC25, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566874899 EPSSteerVelocity "AiM channel CC26, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 2566887215 SusDampFL "AiM channel CC27, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566887215 SusDampFR "AiM channel CC28, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566887215 SusDampRL "AiM channel CC29, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566887215 SusDampRR "AiM channel CC30, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566887215 SusMode "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566887215 Airborne "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566887215 Braking "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566887215 Cornering "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566887215 Accel "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566908672 PedalPositionVol "AiM channel CC36, 10 Hz, physical = raw*10+0";
+CM_ SG_ 2566911232 FanRelay "AiM channel CC37, 10 Hz, identity";
+CM_ SG_ 2566911488 TargetBoostPress "AiM channel CC40, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 2566911488 BoostCtrlSolnd "AiM channel CC41, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566911488 BoostTemp "AiM channel CC42, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566911488 HighRangeLoad "AiM channel CC38, 10 Hz, physical = raw*2+0";
+CM_ SG_ 2566911488 FanDutyCycle "AiM channel CC39, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566913024 Injector1PulseW "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566913024 Ign1Dwell "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566913024 Ign1Timing "AiM channel CC44, 10 Hz, physical = raw*1-128";
+CM_ SG_ 2566913024 Injector2PulseW "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566913024 Ign2Dwell "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566913024 Ign2Timing "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566913280 EngineLoad "AiM channel CC49, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566913280 IdleTargetRPM "AiM channel CC50, 10 Hz, physical = raw*10+0";
+CM_ SG_ 2566913536 EngineThrottle "AiM channel CC55, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566913536 IntakeAirTemperature "AiM channel CC51, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566913536 ManifoldAbsolutePressure "AiM channel CC52, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 2566913536 BoostPressure "AiM channel CC53, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 2566913536 BarometricPressure "AiM channel CC54, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2566913536 VehicleSpeed "AiM channel CC56, 10 Hz, physical = raw*1+0";
+
+

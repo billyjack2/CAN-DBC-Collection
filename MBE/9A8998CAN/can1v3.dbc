@@ -1,0 +1,158 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MBE_9A8998CAN AIM_LOGGER
+
+BO_ 814 MBE_9A8998CAN_32E: 9 MBE_9A8998CAN
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear m2 : 8|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ WaterTemp m1 : 8|8@1+ (0.627451,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ IgnAdvA m3 : 8|8@1+ (-0.470588,80) [-40|80] "deg"  AIM_LOGGER
+ SG_ Lambda m4 : 8|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ LaunchVolt m5 : 8|8@1+ (19.6078,0) [0|5000] "mV"  AIM_LOGGER
+ SG_ RadFan1 m6 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GearVolt m2 : 16|8@1+ (19.6078,0) [0|5000] "mV"  AIM_LOGGER
+ SG_ IgnAdvB m3 : 16|8@1+ (-0.470588,800) [680|800] "deg"  AIM_LOGGER
+ SG_ ManifAirPress m4 : 16|8@1+ (0.0256196,-1) [-1|5.533] "bar"  AIM_LOGGER
+ SG_ RadFan2 m6 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrimInjC m7 : 16|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ TrimInjF m8 : 16|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ RPM m1 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ OilPress m2 : 24|8@1+ (0.256863,0) [0|65.5] "bar"  AIM_LOGGER
+ SG_ InjA m3 : 24|8@1+ (0.411765,0) [0|105] "ms"  AIM_LOGGER
+ SG_ DutyCyA m4 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Limiter m5 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ WatPumpDC m6 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OilTemp m2 : 32|8@1+ (0.627451,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ ThrotVolt m1 : 32|8@1+ (19.6078,0) [0|5000] "mV"  AIM_LOGGER
+ SG_ InjTB m3 : 32|8@1+ (0.411765,0) [0|105] "ms"  AIM_LOGGER
+ SG_ DutyCyB m4 : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ TrimInjD m7 : 32|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ TrimInjG m8 : 32|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ WheelSpeed m5 : 40|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ ThrotSide m1 : 40|8@1+ (0.0627451,0) [0|16] ""  AIM_LOGGER
+ SG_ MapSide m2 : 40|8@1+ (0.0627451,0) [0|16] ""  AIM_LOGGER
+ SG_ InjUpA m3 : 40|8@1+ (0.411765,0) [0|105] "ms"  AIM_LOGGER
+ SG_ TargLambda m4 : 40|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ TrimInjA m6 : 40|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ Battery m1 : 48|8@1+ (78.4314,0) [0|20000] "mV"  AIM_LOGGER
+ SG_ InjUpB m3 : 48|8@1+ (0.411765,0) [0|105] "ms"  AIM_LOGGER
+ SG_ TarBoost m4 : 48|8@1+ (0.025698,-1) [-1|5.553] "bar"  AIM_LOGGER
+ SG_ Shiftl1 m5 : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrimInjE m7 : 48|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ TrimInjH m8 : 48|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ AirTemp m1 : 56|8@1+ (0.627451,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ BaroPress m2 : 56|16@1+ (0.0001,-1) [-1|5.5535] "bar"  AIM_LOGGER
+ SG_ InjSplit m3 : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ LaunchTim m4 : 56|8@1+ (2.63529,0) [0|672] ""  AIM_LOGGER
+ SG_ Shiftl2 m5 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrimInjB m6 : 56|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+
+BO_ 832 MBE_9A8998CAN_340: 8 MBE_9A8998CAN
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FrontAxleSpeed m2 : 16|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ SpeedRR m1 : 16|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ SpeedFL m0 : 16|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ OilPressPsi m3 : 16|16@1+ (0.00101316,0) [0|66.3974] "bar"  AIM_LOGGER
+ SG_ SpeedFR m0 : 32|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ Slip m1 : 32|16@1+ (0.0061037,-100) [-100|300.006] "%"  AIM_LOGGER
+ SG_ FuelPress m2 : 32|16@1+ (0.00101316,0) [0|66.3974] "bar"  AIM_LOGGER
+ SG_ GearPress m3 : 32|16@1+ (0.004884,0) [0|320.073] ""  AIM_LOGGER
+ SG_ GroundSpeed m1 : 48|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ SpeedRL m0 : 48|16@1+ (0.00497452,0) [0|326.005] "km/h"  AIM_LOGGER
+ SG_ OilTemp_01 m2 : 48|16@1+ (0.00244148,-30) [-30|130.002] "C"  AIM_LOGGER
+ SG_ GearSwitch m3 : 48|16@1+ (0.004884,0) [0|320.073] ""  AIM_LOGGER
+ SG_ TargGear m0 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MBE / 9A8998CAN, driver 02.00.01, bus mode 6";
+CM_ SG_ 814 Gear "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 814 WaterTemp "AiM channel CC03, 10 Hz, physical = raw*0.627451-30";
+CM_ SG_ 814 IgnAdvA "AiM channel CC18, 10 Hz, physical = raw*-0.470588+80";
+CM_ SG_ 814 Lambda "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 814 LaunchVolt "AiM channel CC14, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 814 RadFan1 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 GearVolt "AiM channel CC09, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 814 IgnAdvB "AiM channel CC19, 10 Hz, physical = raw*-0.470588+800";
+CM_ SG_ 814 ManifAirPress "AiM channel CC26, 10 Hz, physical = raw*0.0256196-1";
+CM_ SG_ 814 RadFan2 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 TrimInjC "AiM channel CC37, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 TrimInjF "AiM channel CC40, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 OilPress "AiM channel CC10, 10 Hz, physical = raw*0.256863+0";
+CM_ SG_ 814 InjA "AiM channel CC20, 10 Hz, physical = raw*0.411765+0";
+CM_ SG_ 814 DutyCyA "AiM channel CC27, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 814 Limiter "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 WatPumpDC "AiM channel CC34, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 814 OilTemp "AiM channel CC08, 10 Hz, physical = raw*0.627451-30";
+CM_ SG_ 814 ThrotVolt "AiM channel CC04, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 814 InjTB "AiM channel CC21, 10 Hz, physical = raw*0.411765+0";
+CM_ SG_ 814 DutyCyB "AiM channel CC28, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 814 TrimInjD "AiM channel CC38, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 TrimInjG "AiM channel CC41, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 WheelSpeed "AiM channel CC13, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 814 ThrotSide "AiM channel CC05, 10 Hz, physical = raw*0.0627451+0";
+CM_ SG_ 814 MapSide "AiM channel CC11, 10 Hz, physical = raw*0.0627451+0";
+CM_ SG_ 814 InjUpA "AiM channel CC22, 10 Hz, physical = raw*0.411765+0";
+CM_ SG_ 814 TargLambda "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 814 TrimInjA "AiM channel CC35, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 Battery "AiM channel CC06, 10 Hz, physical = raw*78.4314+0";
+CM_ SG_ 814 InjUpB "AiM channel CC23, 10 Hz, physical = raw*0.411765+0";
+CM_ SG_ 814 TarBoost "AiM channel CC30, 10 Hz, physical = raw*0.025698-1";
+CM_ SG_ 814 Shiftl1 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 TrimInjE "AiM channel CC39, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 TrimInjH "AiM channel CC42, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 814 AirTemp "AiM channel CC02, 10 Hz, physical = raw*0.627451-30";
+CM_ SG_ 814 BaroPress "AiM channel CC12, 10 Hz, physical = raw*0.0001-1";
+CM_ SG_ 814 InjSplit "AiM channel CC24, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 814 LaunchTim "AiM channel CC31, 10 Hz, physical = raw*2.63529+0";
+CM_ SG_ 814 Shiftl2 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 TrimInjB "AiM channel CC36, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 832 FrontAxleSpeed "AiM channel CC46, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 SpeedRR "AiM channel CC44, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 SpeedFL "AiM channel CC51, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 OilPressPsi "AiM channel CC53, 10 Hz, physical = raw*0.00101316+0";
+CM_ SG_ 832 SpeedFR "AiM channel CC50, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 Slip "AiM channel CC45, 10 Hz, physical = raw*0.0061037-100";
+CM_ SG_ 832 FuelPress "AiM channel CC48, 10 Hz, physical = raw*0.00101316+0";
+CM_ SG_ 832 GearPress "AiM channel CC54, 10 Hz, physical = raw*0.004884+0";
+CM_ SG_ 832 GroundSpeed "AiM channel CC43, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 SpeedRL "AiM channel CC49, 10 Hz, physical = raw*0.00497452+0";
+CM_ SG_ 832 OilTemp_01 "AiM channel CC47, 10 Hz, physical = raw*0.00244148-30";
+CM_ SG_ 832 GearSwitch "AiM channel CC55, 10 Hz, physical = raw*0.004884+0";
+CM_ SG_ 832 TargGear "AiM channel CC52, 10 Hz, physical = raw*1+0";
+
+VAL_ 814 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" 69 "N" 70 "6" 71 "N" ;
+

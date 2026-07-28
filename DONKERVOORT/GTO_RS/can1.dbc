@@ -1,0 +1,171 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DONKERVOORT_GTO_RS AIM_LOGGER
+
+BO_ 194 DONKERVOORT_GTO_RS_0C2: 8 DONKERVOORT_GTO_RS
+ SG_ STEER_ANGLE : 0|15@1+ (0.0437,0) [0|1431.92] "deg"  AIM_LOGGER
+ SG_ STEER_SIGN : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STEER_SPEED : 16|15@1+ (0.0437,0) [0|1431.92] "deg/s"  AIM_LOGGER
+
+BO_ 416 DONKERVOORT_GTO_RS_1A0: 8 DONKERVOORT_GTO_RS
+ SG_ ASR_ACTIVE : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABS_ACTIVE : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ASR_MOM_SLOW : 32|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ ASR_MOM_FAST : 40|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ ASR_OFF : 62|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 640 DONKERVOORT_GTO_RS_280: 8 DONKERVOORT_GTO_RS
+ SG_ MO1_MO_M_EX : 8|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ MO1_RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ MO1_PEDAL : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ ENG_TORQ_LOSS : 48|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ DES_TORQUE : 56|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 648 DONKERVOORT_GTO_RS_288: 8 DONKERVOORT_GTO_RS
+ SG_ T_WATER : 8|8@1+ (0.75,-47.2) [-47.2|144.05] "C"  AIM_LOGGER
+ SG_ MO2_BLS : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 672 DONKERVOORT_GTO_RS_2A0: 8 DONKERVOORT_GTO_RS
+ SG_ ABS_SWITCH : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 800 DONKERVOORT_GTO_RS_320: 8 DONKERVOORT_GTO_RS
+ SG_ VEH_SPD : 24|16@1+ (0.05,0) [0|3276.75] "km/h"  AIM_LOGGER
+
+BO_ 896 DONKERVOORT_GTO_RS_380: 8 DONKERVOORT_GTO_RS
+ SG_ TAIR : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ LIMITER : 48|8@1+ (2.5,0) [0|637.5] ""  AIM_LOGGER
+ SG_ GEAR : 56|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ LAUNCH_2 : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SHIFT_FUNC : 60|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PROB_LAUNCH : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 906 DONKERVOORT_GTO_RS_38A: 8 DONKERVOORT_GTO_RS
+ SG_ SHIFT_DOWN : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SHIFT_UP : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 912 DONKERVOORT_GTO_RS_390: 8 DONKERVOORT_GTO_RS
+ SG_ BLINKER_LEFT : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BLINKER_RIGHT : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 976 DONKERVOORT_GTO_RS_3D0: 8 DONKERVOORT_GTO_RS
+ SG_ FAULT_LAMP : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ STEER_ERR : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SUP_POW_STEER : 32|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ TSTEER : 40|8@1+ (1,-70) [-70|185] "C"  AIM_LOGGER
+
+BO_ 1088 DONKERVOORT_GTO_RS_440: 8 DONKERVOORT_GTO_RS
+ SG_ GE1_ACTIVE : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GE1_LEV_POS : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ GE1_SOLL_MO : 24|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 1100 DONKERVOORT_GTO_RS_44C: 8 DONKERVOORT_GTO_RS
+ SG_ OIL_TEMP_2 : 24|8@1+ (1,-55) [-55|200] "C"  AIM_LOGGER
+
+BO_ 1152 DONKERVOORT_GTO_RS_480: 8 DONKERVOORT_GTO_RS
+ SG_ MIL : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1184 DONKERVOORT_GTO_RS_4A0: 8 DONKERVOORT_GTO_RS
+ SG_ V_WH_FL : 0|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ V_WH_FR : 16|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ V_WH_RL : 32|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ V_WH_RR : 48|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+
+BO_ 1192 DONKERVOORT_GTO_RS_4A8: 8 DONKERVOORT_GTO_RS
+ SG_ BRAKE_PRESS : 16|11@1+ (0.1,0) [0|204.7] "bar"  AIM_LOGGER
+
+BO_ 1344 DONKERVOORT_GTO_RS_540: 8 DONKERVOORT_GTO_RS
+ SG_ GE2_SYNCDZ : 24|8@1+ (25,0) [0|6374.99] "deg/s"  AIM_LOGGER
+
+BO_ 1416 DONKERVOORT_GTO_RS_588: 8 DONKERVOORT_GTO_RS
+ SG_ BOOST : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ T_OIL : 56|8@1+ (1,-58) [-58|197] "C"  AIM_LOGGER
+
+BO_ 1440 DONKERVOORT_GTO_RS_5A0: 8 DONKERVOORT_GTO_RS
+ SG_ ABS_OFF : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1466 DONKERVOORT_GTO_RS_5BA: 8 DONKERVOORT_GTO_RS
+ SG_ ASR_SWITCH : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol DONKERVOORT / GTO RS, driver 02.00.03, bus mode 6";
+CM_ SG_ 194 STEER_ANGLE "AiM channel CC02, 10 Hz, physical = raw*0.0437+0";
+CM_ SG_ 194 STEER_SIGN "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 194 STEER_SPEED "AiM channel CC01, 10 Hz, physical = raw*0.0437+0";
+CM_ SG_ 416 ASR_ACTIVE "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 ABS_ACTIVE "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 ASR_MOM_SLOW "AiM channel CC08, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 416 ASR_MOM_FAST "AiM channel CC07, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 416 ASR_OFF "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 MO1_MO_M_EX "AiM channel CC09, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 MO1_RPM "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 MO1_PEDAL "AiM channel CC11, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 640 ENG_TORQ_LOSS "AiM channel CC13, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 DES_TORQUE "AiM channel CC12, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 648 T_WATER "AiM channel CC15, 10 Hz, physical = raw*0.75-47.2";
+CM_ SG_ 648 MO2_BLS "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 672 ABS_SWITCH "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 VEH_SPD "AiM channel CC17, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 896 TAIR "AiM channel CC19, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 LIMITER "AiM channel CC20, 10 Hz, physical = raw*2.5+0";
+CM_ SG_ 896 GEAR "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 896 LAUNCH_2 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 896 SHIFT_FUNC "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 896 PROB_LAUNCH "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 906 SHIFT_DOWN "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 906 SHIFT_UP "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 912 BLINKER_LEFT "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 912 BLINKER_RIGHT "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 976 FAULT_LAMP "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 976 STEER_ERR "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 976 SUP_POW_STEER "AiM channel CC29, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 976 TSTEER "AiM channel CC30, 10 Hz, physical = raw*1-70";
+CM_ SG_ 1088 GE1_ACTIVE "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 GE1_LEV_POS "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 GE1_SOLL_MO "AiM channel CC34, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 1100 OIL_TEMP_2 "AiM channel CC35, 10 Hz, physical = raw*1-55";
+CM_ SG_ 1152 MIL "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1184 V_WH_FL "AiM channel CC37, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 V_WH_FR "AiM channel CC38, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 V_WH_RL "AiM channel CC39, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 V_WH_RR "AiM channel CC40, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1192 BRAKE_PRESS "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1344 GE2_SYNCDZ "AiM channel CC42, 10 Hz, physical = raw*25+0";
+CM_ SG_ 1416 BOOST "AiM channel CC44, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1416 T_OIL "AiM channel CC43, 10 Hz, physical = raw*1-58";
+CM_ SG_ 1440 ABS_OFF "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1466 ASR_SWITCH "AiM channel CC46, 10 Hz, physical = raw*1+0";
+
+

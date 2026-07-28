@@ -1,0 +1,97 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_TATUUS_SCam3GP AIM_LOGGER
+
+BO_ 512 MARELLI_TATUUS_SCam3GP_200: 9 MARELLI_TATUUS_SCam3GP
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Brake_Press : 24|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ Lap_Distance : 40|16@1+ (0.1,0) [0|6553.5] "m"  AIM_LOGGER
+ SG_ PPS : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 516 MARELLI_TATUUS_SCam3GP_204: 8 MARELLI_TATUUS_SCam3GP
+ SG_ VehSpeed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SteerAngle : 24|16@1+ (-1,0) [-65535|0] "deg"  AIM_LOGGER
+
+BO_ 524 MARELLI_TATUUS_SCam3GP_20C: 8 MARELLI_TATUUS_SCam3GP
+ SG_ LapTime : 8|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ Delta_Time : 24|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ Running_Time : 40|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ Lap_Num : 48|8@1+ (1,0) [0|255] " "  AIM_LOGGER
+ SG_ Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 528 MARELLI_TATUUS_SCam3GP_210: 8 MARELLI_TATUUS_SCam3GP
+ SG_ ACC_X : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ ACC_Y : 40|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+
+BO_ 770 MARELLI_TATUUS_SCam3GP_302: 11 MARELLI_TATUUS_SCam3GP
+ SG_ GPS_Latitude : 24|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+ SG_ GPS_Longitude : 56|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+
+BO_ 771 MARELLI_TATUUS_SCam3GP_303: 8 MARELLI_TATUUS_SCam3GP
+ SG_ GPS_UtcTime : 24|32@1+ (1,0) [0|4.29497e+09] "s"  AIM_LOGGER
+
+BO_ 772 MARELLI_TATUUS_SCam3GP_304: 8 MARELLI_TATUUS_SCam3GP
+ SG_ GPS_Altitude : 8|16@1+ (0.1,0) [0|6553.5] "m"  AIM_LOGGER
+ SG_ GPS_Speed : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ GPS_Info : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 776 MARELLI_TATUUS_SCam3GP_308: 8 MARELLI_TATUUS_SCam3GP
+ SG_ Temperature : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / TATUUS SCam3GP, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Brake_Press "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Lap_Distance "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 PPS "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 VehSpeed "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SteerAngle "AiM channel CC06, 10 Hz, physical = raw*-1+0";
+CM_ SG_ 524 LapTime "AiM channel CC09, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 Delta_Time "AiM channel CC10, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 Running_Time "AiM channel CC11, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 Lap_Num "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 Gear "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 528 ACC_X "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 ACC_Y "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 770 GPS_Latitude "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 GPS_Longitude "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 GPS_UtcTime "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 GPS_Altitude "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 GPS_Speed "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 GPS_Info "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 Temperature "AiM channel CC20, 10 Hz, physical = raw*1+0";
+
+

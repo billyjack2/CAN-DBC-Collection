@@ -1,0 +1,87 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0 AIM_LOGGER
+
+BO_ 1024 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0_400: 8 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0
+ SG_ HRTDriver : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HRTID : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HRTIdSt : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ HRTValue : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ NumDrvs : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DrvWithPriority : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1025 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0_401: 8 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0
+ SG_ TempDriver : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TempId : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TempIdSt : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TempValue : 40|16@1+ (0.01,0) [0|655.35] "C"  AIM_LOGGER
+ SG_ TempStatus : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1026 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0_402: 9 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0
+ SG_ OxDriver : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MOXId : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MOXIdSt : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TotHemogl : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ OxygenPerc : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1027 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0_403: 8 WIRELESS_MOTORSPORT_BIOTELEMETRY_CAN0
+ SG_ BoardTemp : 24|16@1+ (0.001,0) [0|65.535] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol WIRELESS_MOTORSPORT / BIOTELEMETRY_CAN0, driver 02.00.03, bus mode 6";
+CM_ SG_ 1024 HRTDriver "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 HRTID "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 HRTIdSt "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1024 HRTValue "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 NumDrvs "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 DrvWithPriority "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 TempDriver "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 TempId "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 TempIdSt "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1025 TempValue "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1025 TempStatus "AiM channel CC10, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1026 OxDriver "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1026 MOXId "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1026 MOXIdSt "AiM channel CC16, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1026 TotHemogl "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1026 OxygenPerc "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1027 BoardTemp "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+
+VAL_ 1024 HRTIdSt 0 "Ok" 65534 "Ok" 65535 "NoTx" ;
+VAL_ 1025 TempIdSt 0 "Ok" 65534 "Ok" 65535 "NoTx" ;
+VAL_ 1025 TempStatus 0 "NoCo" 1 "Ok" 2 "RSen" ;
+VAL_ 1026 MOXIdSt 0 "Ok" 65534 "Ok" 65535 "NoTx" ;
+

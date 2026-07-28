@@ -1,0 +1,104 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_FR2000_J AIM_LOGGER
+
+BO_ 336 MARELLI_FR2000_J_150: 9 MARELLI_FR2000_J
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ OilPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BarrelVolt : 56|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+
+BO_ 337 MARELLI_FR2000_J_151: 9 MARELLI_FR2000_J
+ SG_ OverRevCount : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PenaltyRevFlag : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DelayCounter : 40|16@1+ (5,0) [0|327675] ""  AIM_LOGGER
+ SG_ PenaltyCounter : 56|16@1+ (5,0) [0|327675] ""  AIM_LOGGER
+
+BO_ 338 MARELLI_FR2000_J_152: 9 MARELLI_FR2000_J
+ SG_ IntakeAirPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ PenaltyActFlag : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GearEngaged : 40|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ BattVolt : 56|16@1+ (17.5439,0) [0|1.14974e+06] "mV"  AIM_LOGGER
+
+BO_ 339 MARELLI_FR2000_J_153: 8 MARELLI_FR2000_J
+ SG_ WaterTemp : 8|16@1+ (1,-20) [-20|65515] "C"  AIM_LOGGER
+ SG_ AirTemp : 24|16@1+ (1,-20) [-20|65515] "C"  AIM_LOGGER
+ SG_ FuelTankLevel : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ InletPressFail : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AirTempFail : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WatTempAlarm : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressAlarm : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LowBattAlarm : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BarrVoltFail : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ O2Fail : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressFail : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BattFail : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WatTFl : 60|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelPumpCmdFail : 62|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ThrottleFail : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / FR2000_J, driver 02.00.00, bus mode 6";
+CM_ SG_ 336 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 ThrotPos "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 336 OilPress "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 336 BarrelVolt "AiM channel CC04, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 337 OverRevCount "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 337 PenaltyRevFlag "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 337 DelayCounter "AiM channel CC07, 10 Hz, physical = raw*5+0";
+CM_ SG_ 337 PenaltyCounter "AiM channel CC08, 10 Hz, physical = raw*5+0";
+CM_ SG_ 338 IntakeAirPress "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 338 PenaltyActFlag "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 338 GearEngaged "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 338 BattVolt "AiM channel CC12, 10 Hz, physical = raw*17.5439+0";
+CM_ SG_ 339 WaterTemp "AiM channel CC13, 10 Hz, physical = raw*1-20";
+CM_ SG_ 339 AirTemp "AiM channel CC14, 10 Hz, physical = raw*1-20";
+CM_ SG_ 339 FuelTankLevel "AiM channel CC15, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 339 InletPressFail "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 AirTempFail "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 WatTempAlarm "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 OilPressAlarm "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 LowBattAlarm "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 BarrVoltFail "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 O2Fail "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 OilPressFail "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 BattFail "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 WatTFl "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 FuelPumpCmdFail "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 ThrottleFail "AiM channel CC27, 10 Hz, physical = raw*1+0";
+
+VAL_ 338 GearEngaged 48 "N" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 58 "-" ;
+

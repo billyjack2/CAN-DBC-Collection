@@ -1,0 +1,182 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SYVECS_LR_F88_CAN_500k AIM_LOGGER
+
+BO_ 1536 SYVECS_LR_F88_CAN_500k_600: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ F88_PPSA : 24|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+ SG_ F88_VBATT : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ F88_LONG_ACC : 56|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+
+BO_ 1537 SYVECS_LR_F88_CAN_500k_601: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_MAP1 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_OVERBOOST : 8|16@1+ (0.001,-1) [-1|64.535] "bar"  AIM_LOGGER
+ SG_ F88_TRBO_SPD1 : 40|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+ SG_ F88_TPS1 : 56|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 1538 SYVECS_LR_F88_CAN_500k_602: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_MAP2 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_TRBO_SPD2 : 40|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+ SG_ F88_PPSB : 56|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 1539 SYVECS_LR_F88_CAN_500k_603: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_FUEL_PR1 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_AFR_1 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1540 SYVECS_LR_F88_CAN_500k_604: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_FUEL_PR2 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_AFR_2 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1541 SYVECS_LR_F88_CAN_500k_605: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_ACT1 : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_ECT1 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_EGT1 : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_BTMAX : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1542 SYVECS_LR_F88_CAN_500k_606: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_ACT2 : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_ECT2 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_EGT2 : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1543 SYVECS_LR_F88_CAN_500k_607: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_CRANK1_PR : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1544 SYVECS_LR_F88_CAN_500k_608: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_OIL_P1 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_OIL_P2 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_OIL_P3 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_OIL_P4 : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1545 SYVECS_LR_F88_CAN_500k_609: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_EOT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_FUEL_T : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ F88_COOL_PRESS : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ F88_BARO_PR : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1546 SYVECS_LR_F88_CAN_500k_60A: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_ENG_ENABLE : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ F88_CAL_SWITCH : 24|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ F88_TC_SWITCH : 40|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ F88_PIT_SWITCH : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1548 SYVECS_LR_F88_CAN_500k_60C: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_FUEL_CONS : 8|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ F88_ALS_STATE : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1549 SYVECS_LR_F88_CAN_500k_60D: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_DBW_STATUS : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ F88_KNK_STATUS : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1550 SYVECS_LR_F88_CAN_500k_60E: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_GEAR_VOLT : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ F88_GEAR : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ F88_GEAR_PRESS : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1551 SYVECS_LR_F88_CAN_500k_60F: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_SPEED_FL : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ F88_SPEED_FR : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ F88_SPEED_RL : 40|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ F88_SPEED_RR : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1552 SYVECS_LR_F88_CAN_500k_610: 9 SYVECS_LR_F88_CAN_500k
+ SG_ F88_STEER_ANGLE : 13|11@1+ (1,0) [0|2047] "deg"  AIM_LOGGER
+ SG_ F88_LAT_ACC : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ F88_V_SPEED : 40|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ F88_D_SPEED : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1553 SYVECS_LR_F88_CAN_500k_611: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_WHEEL_SPIN : 8|16@1+ (0.0976562,0) [0|6399.9] "%"  AIM_LOGGER
+
+BO_ 1554 SYVECS_LR_F88_CAN_500k_612: 8 SYVECS_LR_F88_CAN_500k
+ SG_ F88_ETOH_CONT : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol SYVECS / LR_F88_CAN_500k, driver 02.00.01, bus mode 6";
+CM_ SG_ 1536 F88_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 F88_PPSA "AiM channel CC02, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1536 F88_VBATT "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 F88_LONG_ACC "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 F88_MAP1 "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 F88_OVERBOOST "AiM channel CC08, 10 Hz, physical = raw*0.001-1";
+CM_ SG_ 1537 F88_TRBO_SPD1 "AiM channel CC06, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 1537 F88_TPS1 "AiM channel CC07, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1538 F88_MAP2 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 F88_TRBO_SPD2 "AiM channel CC10, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 1538 F88_PPSB "AiM channel CC11, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1539 F88_FUEL_PR1 "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1539 F88_AFR_1 "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1540 F88_FUEL_PR2 "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1540 F88_AFR_2 "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1541 F88_ACT1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1541 F88_ECT1 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1541 F88_EGT1 "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1541 F88_BTMAX "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 F88_ACT2 "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 F88_ECT2 "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 F88_EGT2 "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1543 F88_CRANK1_PR "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1544 F88_OIL_P1 "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1544 F88_OIL_P2 "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1544 F88_OIL_P3 "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1544 F88_OIL_P4 "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1545 F88_EOT "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1545 F88_FUEL_T "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1545 F88_COOL_PRESS "AiM channel CC31, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1545 F88_BARO_PR "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1546 F88_ENG_ENABLE "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 F88_CAL_SWITCH "AiM channel CC33, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1546 F88_TC_SWITCH "AiM channel CC34, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1546 F88_PIT_SWITCH "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1548 F88_FUEL_CONS "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1548 F88_ALS_STATE "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1549 F88_DBW_STATUS "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1549 F88_KNK_STATUS "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1550 F88_GEAR_VOLT "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1550 F88_GEAR "AiM channel CC40, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1550 F88_GEAR_PRESS "AiM channel CC42, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1551 F88_SPEED_FL "AiM channel CC43, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1551 F88_SPEED_FR "AiM channel CC44, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1551 F88_SPEED_RL "AiM channel CC45, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1551 F88_SPEED_RR "AiM channel CC46, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1552 F88_STEER_ANGLE "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1552 F88_LAT_ACC "AiM channel CC48, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1552 F88_V_SPEED "AiM channel CC49, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1552 F88_D_SPEED "AiM channel CC50, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1553 F88_WHEEL_SPIN "AiM channel CC51, 10 Hz, physical = raw*0.0976562+0";
+CM_ SG_ 1554 F88_ETOH_CONT "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 1550 F88_GEAR 0 "N" 1 "R" 2 "N" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "7" 10 "8" 11 "9" 12 "-" ;
+

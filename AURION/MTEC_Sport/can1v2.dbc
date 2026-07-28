@@ -1,0 +1,126 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AURION_MTEC_Sport AIM_LOGGER
+
+BO_ 0 AURION_MTEC_Sport_000: 9 AURION_MTEC_Sport
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ManifAirPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CarterPress : 56|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+
+BO_ 1 AURION_MTEC_Sport_001: 9 AURION_MTEC_Sport
+ SG_ KLambda1 : 8|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ KLambda2 : 24|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ KLambda3 : 40|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ KLambda4 : 56|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+
+BO_ 2 AURION_MTEC_Sport_002: 9 AURION_MTEC_Sport
+ SG_ Lambda1 : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda3 : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda4 : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 3 AURION_MTEC_Sport_003: 9 AURION_MTEC_Sport
+ SG_ OilT1 : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilT2 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EngT1 : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EngT2 : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 4 AURION_MTEC_Sport_004: 9 AURION_MTEC_Sport
+ SG_ AirT1 : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AirT2 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ GearT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AuxT : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 5 AURION_MTEC_Sport_005: 9 AURION_MTEC_Sport
+ SG_ OilP1 : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ OilP2 : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ FuelP : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ WaterP : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 6 AURION_MTEC_Sport_006: 9 AURION_MTEC_Sport
+ SG_ GearP : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ AuxP : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BattV : 40|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+ SG_ RpmLimiter : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 7 AURION_MTEC_Sport_007: 9 AURION_MTEC_Sport
+ SG_ Speed1 : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed2 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed3 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed4 : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 8 AURION_MTEC_Sport_008: 8 AURION_MTEC_Sport
+ SG_ Gear : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol AURION / MTEC_Sport, driver 02.00.00, bus mode 6";
+CM_ SG_ 0 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 0 ThrotPos "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 0 ManifAirPress "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 0 CarterPress "AiM channel CC04, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1 KLambda1 "AiM channel CC05, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1 KLambda2 "AiM channel CC06, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1 KLambda3 "AiM channel CC07, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1 KLambda4 "AiM channel CC08, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 2 Lambda1 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2 Lambda2 "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2 Lambda3 "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2 Lambda4 "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 3 OilT1 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 3 OilT2 "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 3 EngT1 "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 3 EngT2 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 4 AirT1 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 4 AirT2 "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 4 GearT "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 4 AuxT "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 5 OilP1 "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 5 OilP2 "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 5 FuelP "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 5 WaterP "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 6 GearP "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 6 AuxP "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 6 BattV "AiM channel CC27, 10 Hz, physical = raw*10+0";
+CM_ SG_ 6 RpmLimiter "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 7 Speed1 "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 7 Speed2 "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 7 Speed3 "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 7 Speed4 "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 8 Gear "AiM channel CC33, 10 Hz, enumeration, see VAL_";
+
+VAL_ 8 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

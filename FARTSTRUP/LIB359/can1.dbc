@@ -1,0 +1,209 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FARTSTRUP_LIB359 AIM_LOGGER
+
+BO_ 768 FARTSTRUP_LIB359_300: 9 FARTSTRUP_LIB359
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Load : 24|16@1+ (0.0002604,0) [0|17.0653] "%"  AIM_LOGGER
+ SG_ Lambda1 : 40|16@1+ (-0.00015625,0.7) [-9.53984|0.7] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 56|16@1+ (-0.00015625,0.7) [-9.53984|0.7] "λ"  AIM_LOGGER
+
+BO_ 769 FARTSTRUP_LIB359_301: 8 FARTSTRUP_LIB359
+ SG_ Speeder1 : 0|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Speeder2 : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Throttle1 : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Throttle2 : 24|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+ SG_ ThrottleSlave1 : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ ThrottleSlave2 : 40|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+ SG_ Intake1CamAngle : 48|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+ SG_ Exhaust1CamAngle : 56|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+
+BO_ 770 FARTSTRUP_LIB359_302: 9 FARTSTRUP_LIB359
+ SG_ Odo : 24|32@1+ (1,0) [0|4.29497e+09] "m"  AIM_LOGGER
+ SG_ MapSensor : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ KL87Volt : 56|16@1+ (0.004762,0) [0|312.078] ""  AIM_LOGGER
+
+BO_ 771 FARTSTRUP_LIB359_303: 9 FARTSTRUP_LIB359
+ SG_ RoadSpeed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedUD_L : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ SpeedUD_R : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Gearing : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 772 FARTSTRUP_LIB359_304: 9 FARTSTRUP_LIB359
+ SG_ Knock1 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Knock2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Igntiming : 40|16@1+ (-0.75,120) [-49031.2|120] ""  AIM_LOGGER
+ SG_ InjTime : 56|16@1+ (0.0008,0) [0|52.428] "ms"  AIM_LOGGER
+
+BO_ 773 FARTSTRUP_LIB359_305: 8 FARTSTRUP_LIB359
+ SG_ OTErrors : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PhaseErrors : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OTSync : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ CamSync : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ F2Fuel : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelCut : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Idle : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WOT : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ InjFullOpen : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ B1S1Ready : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MainRelay : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ KL15On : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelRelay : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABSError : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EVAPOn : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MIL : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BlowOff : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RaceESP : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EWS : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TracInj : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TracEGAS : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrottleError : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpeederError : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EGASError : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ACRelay : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TracIgnActive : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LambdaGuard1 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OverBoostError : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WTempError : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilTempError : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AirTempError : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ShiftLight : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressError : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Lambda2Guard : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ KnockError : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FromCANBus : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EOBDErrors : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Misfire : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MisfirePermanent : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ErrorTestBit : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AUX1_Out : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AUX2_Out : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PowerShift_In : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LambdaB1S2Ready : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 774 FARTSTRUP_LIB359_306: 9 FARTSTRUP_LIB359
+ SG_ WaterTemp : 8|16@1+ (-0.0390625,120) [-2439.96|120] "C"  AIM_LOGGER
+ SG_ AirTemp : 24|16@1+ (-0.0390625,120) [-2439.96|120] "C"  AIM_LOGGER
+ SG_ OilTemp : 40|16@1+ (-0.0390625,120) [-2439.96|120] "C"  AIM_LOGGER
+ SG_ GearTemp : 56|16@1+ (-0.0390625,120) [-2439.96|120] "C"  AIM_LOGGER
+
+BO_ 775 FARTSTRUP_LIB359_307: 9 FARTSTRUP_LIB359
+ SG_ Lambda1Mult : 0|8@1+ (0.78,-99.06) [-99.06|99.84] "%"  AIM_LOGGER
+ SG_ Lambda2Mult : 8|8@1+ (0.78,-99) [-99|99.9] "%"  AIM_LOGGER
+ SG_ Pressure1 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Pressure2 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OilPressure : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol FARTSTRUP / LIB359, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Load "AiM channel CC02, 10 Hz, physical = raw*0.0002604+0";
+CM_ SG_ 768 Lambda1 "AiM channel CC03, 10 Hz, physical = raw*-0.00015625+0.7";
+CM_ SG_ 768 Lambda2 "AiM channel CC04, 10 Hz, physical = raw*-0.00015625+0.7";
+CM_ SG_ 769 Speeder1 "AiM channel CC09, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 Speeder2 "AiM channel CC10, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 Throttle1 "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 Throttle2 "AiM channel CC11, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 ThrottleSlave1 "AiM channel CC08, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 ThrottleSlave2 "AiM channel CC12, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 769 Intake1CamAngle "AiM channel CC05, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 769 Exhaust1CamAngle "AiM channel CC06, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 770 Odo "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 MapSensor "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 770 KL87Volt "AiM channel CC15, 10 Hz, physical = raw*0.004762+0";
+CM_ SG_ 771 RoadSpeed "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 771 SpeedUD_L "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 771 SpeedUD_R "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 771 Gearing "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Knock1 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Knock2 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Igntiming "AiM channel CC22, 10 Hz, physical = raw*-0.75+120";
+CM_ SG_ 772 InjTime "AiM channel CC20, 10 Hz, physical = raw*0.0008+0";
+CM_ SG_ 773 OTErrors "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 PhaseErrors "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 OTSync "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 CamSync "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 F2Fuel "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 FuelCut "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Idle "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 WOT "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 InjFullOpen "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 B1S1Ready "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 MainRelay "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 KL15On "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 FuelRelay "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ABSError "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 EVAPOn "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 MIL "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 BlowOff "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 RaceESP "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 EWS "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TracInj "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TracEGAS "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TrottleError "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 SpeederError "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 EGASError "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ACRelay "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 TracIgnActive "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 LambdaGuard1 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 OverBoostError "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 WTempError "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 OilTempError "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 AirTempError "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ShiftLight "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 OilPressError "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Lambda2Guard "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 KnockError "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 FromCANBus "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 EOBDErrors "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Misfire "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 MisfirePermanent "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ErrorTestBit "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 AUX1_Out "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 AUX2_Out "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 PowerShift_In "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 LambdaB1S2Ready "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 WaterTemp "AiM channel CC68, 10 Hz, physical = raw*-0.0390625+120";
+CM_ SG_ 774 AirTemp "AiM channel CC69, 10 Hz, physical = raw*-0.0390625+120";
+CM_ SG_ 774 OilTemp "AiM channel CC70, 10 Hz, physical = raw*-0.0390625+120";
+CM_ SG_ 774 GearTemp "AiM channel CC71, 10 Hz, physical = raw*-0.0390625+120";
+CM_ SG_ 775 Lambda1Mult "AiM channel CC75, 10 Hz, physical = raw*0.78-99.06";
+CM_ SG_ 775 Lambda2Mult "AiM channel CC76, 10 Hz, physical = raw*0.78-99";
+CM_ SG_ 775 Pressure1 "AiM channel CC73, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 Pressure2 "AiM channel CC74, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 OilPressure "AiM channel CC72, 10 Hz, physical = raw*0.001+0";
+
+

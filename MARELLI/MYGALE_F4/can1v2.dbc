@@ -1,0 +1,108 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_MYGALE_F4 AIM_LOGGER
+
+BO_ 512 MARELLI_MYGALE_F4_200: 9 MARELLI_MYGALE_F4
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotPos1 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ PedalPos1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ENgCoolTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 516 MARELLI_MYGALE_F4_204: 9 MARELLI_MYGALE_F4
+ SG_ OilPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OilTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ CFuelPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BaroPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 520 MARELLI_MYGALE_F4_208: 9 MARELLI_MYGALE_F4
+ SG_ ManifAirPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ AirTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (4.87805,0) [0|319683] "λ"  AIM_LOGGER
+ SG_ Advance : 56|16@1+ (0.5,0) [0|32767.5] "deg"  AIM_LOGGER
+
+BO_ 524 MARELLI_MYGALE_F4_20C: 9 MARELLI_MYGALE_F4
+ SG_ ThrotPos2 : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ PedalPos2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ThrotPos : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Tck1 : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 528 MARELLI_MYGALE_F4_210: 9 MARELLI_MYGALE_F4
+ SG_ Barrell : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LambdaVolt : 24|16@1+ (4878.05,0) [0|3.19683e+08] "mV"  AIM_LOGGER
+ SG_ Gear : 32|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ PitLimiter : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VBatt : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 532 MARELLI_MYGALE_F4_214: 9 MARELLI_MYGALE_F4
+ SG_ FuelLev : 8|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ VctTarg : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ VctIn : 40|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ SwJKill : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 536 MARELLI_MYGALE_F4_218: 8 MARELLI_MYGALE_F4
+ SG_ WheSpeed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / MYGALE_F4, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ThrotPos1 "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 PedalPos1 "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 ENgCoolTemp "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 OilPress "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 OilTemp "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 CFuelPress "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 BaroPress "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 ManifAirPress "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 AirTemp "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Lambda "AiM channel CC11, 10 Hz, physical = raw*4.87805+0";
+CM_ SG_ 520 Advance "AiM channel CC12, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 524 ThrotPos2 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 PedalPos2 "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 ThrotPos "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 Tck1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 Barrell "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 LambdaVolt "AiM channel CC19, 10 Hz, physical = raw*4878.05+0";
+CM_ SG_ 528 Gear "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 528 PitLimiter "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 VBatt "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 FuelLev "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 VctTarg "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 VctIn "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 SwJKill "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 WheSpeed "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 528 Gear -1 "-" 0 "R" 1 "N" 2 "1" 3 "2" 4 "3" 5 "4" 6 "5" 7 "6" 8 "7" 9 "8" 10 "-" ;
+

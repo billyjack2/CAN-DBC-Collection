@@ -1,0 +1,65 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: RENAULT_CLIO_5_RALLY4 AIM_LOGGER
+
+BO_ 1536 RENAULT_CLIO_5_RALLY4_600: 9 RENAULT_CLIO_5_RALLY4
+ SG_ Gear : 40|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+ SG_ VehicleSpeed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1540 RENAULT_CLIO_5_RALLY4_604: 9 RENAULT_CLIO_5_RALLY4
+ SG_ CalSelect : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PedalPosFinal : 56|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+
+BO_ 1541 RENAULT_CLIO_5_RALLY4_605: 8 RENAULT_CLIO_5_RALLY4
+ SG_ BrakePressFront : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 1543 RENAULT_CLIO_5_RALLY4_607: 9 RENAULT_CLIO_5_RALLY4
+ SG_ SteerWheelAngle : 56|16@1+ (-0.03125,0) [-2047.97|0] "deg"  AIM_LOGGER
+
+BO_ 1547 RENAULT_CLIO_5_RALLY4_60B: 9 RENAULT_CLIO_5_RALLY4
+ SG_ RPM : 56|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+
+CM_ "AiM protocol RENAULT / CLIO 5 RALLY4, driver 02.00.01, bus mode 6";
+CM_ SG_ 1536 Gear "AiM channel CC01, 10 Hz, physical = raw*1-2";
+CM_ SG_ 1536 VehicleSpeed "AiM channel CC02, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1540 CalSelect "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 PedalPosFinal "AiM channel CC03, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1541 BrakePressFront "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1543 SteerWheelAngle "AiM channel CC06, 10 Hz, physical = raw*-0.03125+0";
+CM_ SG_ 1547 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+
+

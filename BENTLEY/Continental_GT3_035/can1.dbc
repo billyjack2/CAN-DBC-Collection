@@ -1,0 +1,125 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BENTLEY_Continental_GT3_035 AIM_LOGGER
+
+BO_ 768 BENTLEY_Continental_GT3_035_300: 9 BENTLEY_Continental_GT3_035
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ PPS_2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS_2 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 769 BENTLEY_Continental_GT3_035_301: 9 BENTLEY_Continental_GT3_035
+ SG_ Brake_press_FL : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Brake_press_FR : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Brake_press_RL : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Brake_press_RR : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 770 BENTLEY_Continental_GT3_035_302: 9 BENTLEY_Continental_GT3_035
+ SG_ Water_temp : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Fuel_cons : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Mapping : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Baro_press : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 771 BENTLEY_Continental_GT3_035_303: 9 BENTLEY_Continental_GT3_035
+ SG_ Speed_fl : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_fr : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rl : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rr : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 772 BENTLEY_Continental_GT3_035_304: 8 BENTLEY_Continental_GT3_035
+ SG_ Fuel_press : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Igni_angle : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 773 BENTLEY_Continental_GT3_035_305: 9 BENTLEY_Continental_GT3_035
+ SG_ Lambda : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Lambda_2 : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ MAP_press : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ MAP_press_2 : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 774 BENTLEY_Continental_GT3_035_306: 9 BENTLEY_Continental_GT3_035
+ SG_ EG_press : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ EG_press_2 : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Air_temp : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Gear : 56|16@1+ (1,-1) [-1|65534] ""  AIM_LOGGER
+
+BO_ 775 BENTLEY_Continental_GT3_035_307: 9 BENTLEY_Continental_GT3_035
+ SG_ CAM_IN1 : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ CAM_IN2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ CAM_OUT1 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ CAM_OUT2 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 777 BENTLEY_Continental_GT3_035_309: 8 BENTLEY_Continental_GT3_035
+ SG_ EGT : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ EGT_2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BENTLEY / Continental_GT3_035, driver 00.01.01, bus mode ?";
+CM_ SG_ 768 PPS "AiM channel ECU 4, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 PPS_2 "AiM channel ECU 5, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 TPS "AiM channel ECU 6, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 TPS_2 "AiM channel ECU 7, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Brake_press_FL "AiM channel ECU 8, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Brake_press_FR "AiM channel ECU 9, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Brake_press_RL "AiM channel ECU 10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Brake_press_RR "AiM channel ECU 11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Water_temp "AiM channel ECU 12, 20 Hz, physical = raw*1+0";
+CM_ SG_ 770 Fuel_cons "AiM channel ECU 13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 770 Mapping "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 Baro_press "AiM channel ECU 15, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 Speed_fl "AiM channel ECU 16, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Speed_fr "AiM channel ECU 17, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Speed_rl "AiM channel ECU 18, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Speed_rr "AiM channel ECU 19, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 Fuel_press "AiM channel ECU 2, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 772 Igni_angle "AiM channel ECU 3, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 Lambda "AiM channel ECU 20, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 Lambda_2 "AiM channel ECU 21, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 MAP_press "AiM channel ECU 22, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 MAP_press_2 "AiM channel ECU 23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 EG_press "AiM channel ECU 24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 EG_press_2 "AiM channel ECU 25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 Air_temp "AiM channel ECU 26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 Gear "AiM channel ECU 27, 20 Hz, physical = raw*1-1";
+CM_ SG_ 775 CAM_IN1 "AiM channel ECU 28, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 CAM_IN2 "AiM channel ECU 29, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 CAM_OUT1 "AiM channel ECU 30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 CAM_OUT2 "AiM channel ECU 31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 777 EGT "AiM channel ECU 32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 777 EGT_2 "AiM channel ECU 33, 10 Hz, physical = raw*0.1+0";
+
+

@@ -1,0 +1,225 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AIM_TECH_BlinkMarine_Keypad AIM_LOGGER
+
+BO_ 405 AIM_TECH_BlinkMarine_Keypad_195: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_01 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_02 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_03 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_04 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_05 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_06 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_07 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_08 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 406 AIM_TECH_BlinkMarine_Keypad_196: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_09 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_10 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_11 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_12 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_13 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_14 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_15 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_16 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 407 AIM_TECH_BlinkMarine_Keypad_197: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_17 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_18 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_19 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_20 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_21 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_22 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_23 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_24 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 408 AIM_TECH_BlinkMarine_Keypad_198: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_25 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_26 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_27 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_28 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_29 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_30 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_31 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_32 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 409 AIM_TECH_BlinkMarine_Keypad_199: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_33 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_34 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_35 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_36 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_37 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_38 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_39 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_40 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_41 m0 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_42 m0 : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_43 m0 : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_44 m0 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 410 AIM_TECH_BlinkMarine_Keypad_19A: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_45 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_46 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_47 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_48 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_49 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_50 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_51 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_52 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_53 m0 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_54 m0 : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_55 m0 : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_56 m0 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 411 AIM_TECH_BlinkMarine_Keypad_19B: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_57 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_58 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_59 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_60 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_61 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_62 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_63 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_64 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_65 m0 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_66 m0 : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_67 m0 : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_68 m0 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 412 AIM_TECH_BlinkMarine_Keypad_19C: 8 AIM_TECH_BlinkMarine_Keypad
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Key_69 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_70 m0 : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_71 m0 : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_72 m0 : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_73 m0 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_74 m0 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_75 m0 : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_76 m0 : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_77 m0 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_78 m0 : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_79 m0 : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Key_80 m0 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol AIM_TECH / BlinkMarine_Keypad, driver 02.00.10, bus mode 6";
+CM_ SG_ 405 Key_01 "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_02 "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_03 "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_04 "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_05 "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_06 "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_07 "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 405 Key_08 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_09 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_10 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_11 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_12 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_13 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_14 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_15 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 406 Key_16 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_17 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_18 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_19 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_20 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_21 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_22 "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_23 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 407 Key_24 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_25 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_26 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_27 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_28 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_29 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_30 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_31 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 Key_32 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_33 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_34 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_35 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_36 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_37 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_38 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_39 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_40 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_41 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_42 "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_43 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Key_44 "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_45 "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_46 "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_47 "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_48 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_49 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_50 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_51 "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_52 "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_53 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_54 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_55 "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 410 Key_56 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_57 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_58 "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_59 "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_60 "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_61 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_62 "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_63 "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_64 "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_65 "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_66 "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_67 "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 411 Key_68 "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_69 "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_70 "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_71 "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_72 "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_73 "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_74 "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_75 "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_76 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_77 "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_78 "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_79 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 412 Key_80 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,63 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_Alpine_a110 AIM_LOGGER
+
+BO_ 360 MARELLI_Alpine_a110_168: 8 MARELLI_Alpine_a110
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 424 MARELLI_Alpine_a110_1A8: 9 MARELLI_Alpine_a110
+ SG_ PbrakeF : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ PbrakeR : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Pedal_Acc : 56|16@1+ (2.54,0) [0|166459] "in"  AIM_LOGGER
+
+BO_ 512 MARELLI_Alpine_a110_200: 8 MARELLI_Alpine_a110
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Gear : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 532 MARELLI_Alpine_a110_214: 9 MARELLI_Alpine_a110
+ SG_ ABS_speedFR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / Alpine a110, driver 02.00.00, bus mode 6";
+CM_ SG_ 360 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 PbrakeF "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 424 PbrakeR "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 424 Pedal_Acc "AiM channel CC02, 10 Hz, physical = raw*2.54+0";
+CM_ SG_ 512 ECT "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 Gear "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 ABS_speedFR "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+
+

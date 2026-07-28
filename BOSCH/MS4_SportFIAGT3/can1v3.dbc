@@ -1,0 +1,136 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS4_SportFIAGT3 AIM_LOGGER
+
+BO_ 1905 BOSCH_MS4_SportFIAGT3_771: 8 BOSCH_MS4_SportFIAGT3
+ SG_ InjOff : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1907 BOSCH_MS4_SportFIAGT3_773: 8 BOSCH_MS4_SportFIAGT3
+ SG_ RPM : 33|15@1+ (1,0) [0|32767] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 1908 BOSCH_MS4_SportFIAGT3_774: 8 BOSCH_MS4_SportFIAGT3
+ SG_ Lambda1 : 32|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+
+BO_ 1909 BOSCH_MS4_SportFIAGT3_775: 8 BOSCH_MS4_SportFIAGT3
+ SG_ Speed : 8|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 16|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 40|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+
+BO_ 1911 BOSCH_MS4_SportFIAGT3_777: 8 BOSCH_MS4_SportFIAGT3
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ GearCutV : 24|8@1+ (19.6078,0) [0|5000] "mV"  AIM_LOGGER
+ SG_ AccXFw : 40|8@1+ (0.0313725,0) [0|8] "g"  AIM_LOGGER
+ SG_ AccYFw : 48|8@1+ (0.0313725,0) [0|8] "g"  AIM_LOGGER
+
+BO_ 1912 BOSCH_MS4_SportFIAGT3_778: 8 BOSCH_MS4_SportFIAGT3
+ SG_ TCSw : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SiraSlip : 24|8@1+ (0.0784314,0) [0|20] "%"  AIM_LOGGER
+
+BO_ 1914 BOSCH_MS4_SportFIAGT3_77A: 8 BOSCH_MS4_SportFIAGT3
+ SG_ TCB : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ CGearCutB : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpeedLim : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PhSokB : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RpmLim : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1915 BOSCH_MS4_SportFIAGT3_77B: 8 BOSCH_MS4_SportFIAGT3
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CrankPress m0 : 8|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ OilPress m0 : 16|8@1+ (0.0513725,0) [0|13.1] "bar"  AIM_LOGGER
+ SG_ WaterTemp m3 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTank m2 : 32|16@1+ (0.00572,0) [0|374.86] "l"  AIM_LOGGER
+ SG_ AirTemp m2 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AirPress m0 : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ FuelPress m0 : 48|8@1+ (0.0513725,0) [0|13.1] "bar"  AIM_LOGGER
+ SG_ OilTemp m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MapPos m0 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GearPotVolt m4 : 56|8@1+ (19.6078,0) [0|5000] "mV"  AIM_LOGGER
+
+BO_ 1916 BOSCH_MS4_SportFIAGT3_77C: 8 BOSCH_MS4_SportFIAGT3
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BrakePrFront : 8|8@1+ (1.285,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ BrakePrRear : 16|8@1+ (1.285,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ SteerSpeed : 32|16@1+ (0.10045,0) [0|6582.99] "deg/s"  AIM_LOGGER
+ SG_ Yaw : 48|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+ SG_ GearTemp m1 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AxleTemp m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS4 SportFIAGT3, driver 02.00.01, bus mode 6";
+CM_ SG_ 1905 InjOff "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 ThrotPos "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1908 Lambda1 "AiM channel CC04, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1908 Lambda2 "AiM channel CC05, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1909 Speed "AiM channel CC06, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SpeedFL "AiM channel CC07, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedFR "AiM channel CC08, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRL "AiM channel CC09, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRR "AiM channel CC10, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1911 Gear "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1911 GearCutV "AiM channel CC12, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 1911 AccXFw "AiM channel CC13, 10 Hz, physical = raw*0.0313725+0";
+CM_ SG_ 1911 AccYFw "AiM channel CC14, 10 Hz, physical = raw*0.0313725+0";
+CM_ SG_ 1912 TCSw "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1912 SiraSlip "AiM channel CC16, 10 Hz, physical = raw*0.0784314+0";
+CM_ SG_ 1914 TCB "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 CGearCutB "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 SpeedLim "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 PhSokB "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 RpmLim "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1915 CrankPress "AiM channel CC29, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1915 OilPress "AiM channel CC26, 10 Hz, physical = raw*0.0513725+0";
+CM_ SG_ 1915 WaterTemp "AiM channel CC25, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 FuelTank "AiM channel CC24, 10 Hz, physical = raw*0.00572+0";
+CM_ SG_ 1915 AirTemp "AiM channel CC22, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 AirPress "AiM channel CC27, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1915 FuelPress "AiM channel CC28, 10 Hz, physical = raw*0.0513725+0";
+CM_ SG_ 1915 OilTemp "AiM channel CC23, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 MapPos "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1915 GearPotVolt "AiM channel CC31, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 1916 BrakePrFront "AiM channel CC34, 10 Hz, physical = raw*1.285+0";
+CM_ SG_ 1916 BrakePrRear "AiM channel CC35, 10 Hz, physical = raw*1.285+0";
+CM_ SG_ 1916 SteerSpeed "AiM channel CC36, 10 Hz, physical = raw*0.10045+0";
+CM_ SG_ 1916 Yaw "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1916 GearTemp "AiM channel CC32, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1916 AxleTemp "AiM channel CC33, 10 Hz, physical = raw*1-40";
+
+VAL_ 1911 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

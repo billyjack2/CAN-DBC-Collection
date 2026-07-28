@@ -1,0 +1,135 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_296_GTB AIM_LOGGER
+
+BO_ 76 FERRARI_296_GTB_04C: 8 FERRARI_296_GTB
+ SG_ ActGearRatio : 16|10@1+ (0.025,0) [0|25.575] ""  AIM_LOGGER
+ SG_ Gear : 24|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ FtrGear : 28|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 175 FERRARI_296_GTB_0AF: 8 FERRARI_296_GTB
+ SG_ LonAcc : 24|12@1+ (0.00203943,-4.17676) [-4.17676|4.17472] "g"  AIM_LOGGER
+ SG_ LatAcc : 44|12@1+ (0.00203943,-4.17676) [-4.17676|4.17472] "g"  AIM_LOGGER
+ SG_ YawRate : 48|12@1+ (0.08,-163.84) [-163.84|163.76] "deg/s"  AIM_LOGGER
+
+BO_ 204 FERRARI_296_GTB_0CC: 8 FERRARI_296_GTB
+ SG_ SteerSpeed : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+ SG_ SteerAngle : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 518 FERRARI_296_GTB_206: 8 FERRARI_296_GTB
+ SG_ SpdRR : 16|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ SpdRL : 40|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 524 FERRARI_296_GTB_20C: 8 FERRARI_296_GTB
+ SG_ VSpeed : 26|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 550 FERRARI_296_GTB_226: 8 FERRARI_296_GTB
+ SG_ SpdFR : 16|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ SpdFL : 40|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 865 FERRARI_296_GTB_361: 8 FERRARI_296_GTB
+ SG_ VehDrvReqTrq : 8|9@1+ (4,-508) [-508|1536] "Nm"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PPS : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 929 FERRARI_296_GTB_3A1: 8 FERRARI_296_GTB
+ SG_ MaxEngTrq : 15|9@1+ (4,-508) [-508|1536] "Nm"  AIM_LOGGER
+ SG_ EngTrqDrvReq : 16|9@1+ (5,-508) [-508|2047] "Nm"  AIM_LOGGER
+ SG_ EngTrq : 52|9@1+ (4,-508) [-508|1536] "Nm"  AIM_LOGGER
+
+BO_ 1318 FERRARI_296_GTB_526: 8 FERRARI_296_GTB
+ SG_ BrakePressTgt : 14|10@1+ (0.25,0) [0|255.75] "bar"  AIM_LOGGER
+ SG_ BrakePressReq : 20|10@1+ (0.25,0) [0|255.75] "bar"  AIM_LOGGER
+ SG_ BrakePressWhl : 26|10@1+ (0.25,0) [0|255.75] "bar"  AIM_LOGGER
+ SG_ BrakePedalPos : 32|7@1+ (0.2,0) [0|25.4] "mm"  AIM_LOGGER
+
+BO_ 1376 FERRARI_296_GTB_560: 8 FERRARI_296_GTB
+ SG_ ExtAirTemp : 25|7@1+ (1,-40) [-40|87] "C"  AIM_LOGGER
+ SG_ FuelLevel : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 1377 FERRARI_296_GTB_561: 8 FERRARI_296_GTB
+ SG_ EngCoolTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelCons : 40|16@1+ (1.22222e-06,0) [0|0.0800983] "ml/s"  AIM_LOGGER
+
+BO_ 1409 FERRARI_296_GTB_581: 8 FERRARI_296_GTB
+ SG_ CalcLoad : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ThrottlePos : 16|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+ SG_ AbsLoad : 32|16@1+ (0.392157,0) [0|25700] "%"  AIM_LOGGER
+
+BO_ 1441 FERRARI_296_GTB_5A1: 8 FERRARI_296_GTB
+ SG_ OverBoost : 9|5@1+ (0.1,0) [0|3.1] "bar"  AIM_LOGGER
+
+BO_ 1504 FERRARI_296_GTB_5E0: 8 FERRARI_296_GTB
+ SG_ EngOilTemp : 8|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ OilPress : 18|6@1+ (0.2,0) [0|12.6] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / 296 GTB, driver 02.00.00, bus mode 6";
+CM_ SG_ 76 ActGearRatio "AiM channel CC04, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 76 Gear "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 76 FtrGear "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 175 LonAcc "AiM channel CC09, 10 Hz, physical = raw*0.00203943-4.17676";
+CM_ SG_ 175 LatAcc "AiM channel CC10, 10 Hz, physical = raw*0.00203943-4.17676";
+CM_ SG_ 175 YawRate "AiM channel CC11, 10 Hz, physical = raw*0.08-163.84";
+CM_ SG_ 204 SteerSpeed "AiM channel CC12, 10 Hz, physical = raw*4+0";
+CM_ SG_ 204 SteerAngle "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 518 SpdRR "AiM channel CC15, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 518 SpdRL "AiM channel CC14, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 524 VSpeed "AiM channel CC16, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 550 SpdFR "AiM channel CC18, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 550 SpdFL "AiM channel CC17, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 865 VehDrvReqTrq "AiM channel CC21, 10 Hz, physical = raw*4-508";
+CM_ SG_ 865 RPM "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 PPS "AiM channel CC20, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 929 MaxEngTrq "AiM channel CC23, 10 Hz, physical = raw*4-508";
+CM_ SG_ 929 EngTrqDrvReq "AiM channel CC24, 10 Hz, physical = raw*5-508";
+CM_ SG_ 929 EngTrq "AiM channel CC22, 10 Hz, physical = raw*4-508";
+CM_ SG_ 1318 BrakePressTgt "AiM channel CC27, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1318 BrakePressReq "AiM channel CC25, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1318 BrakePressWhl "AiM channel CC26, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1318 BrakePedalPos "AiM channel CC28, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1376 ExtAirTemp "AiM channel CC29, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1376 FuelLevel "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1377 EngCoolTemp "AiM channel CC32, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1377 FuelCons "AiM channel CC31, 10 Hz, physical = raw*1.22222e-06+0";
+CM_ SG_ 1409 CalcLoad "AiM channel CC34, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1409 ThrottlePos "AiM channel CC33, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 1409 AbsLoad "AiM channel CC35, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1441 OverBoost "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1504 EngOilTemp "AiM channel CC37, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1504 OilPress "AiM channel CC38, 10 Hz, physical = raw*0.2+0";
+
+

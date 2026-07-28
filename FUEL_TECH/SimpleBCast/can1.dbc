@@ -1,0 +1,117 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FUEL_TECH_SimpleBCast AIM_LOGGER
+
+BO_ 2483553792 FUEL_TECH_SimpleBCast_14080600: 9 FUEL_TECH_SimpleBCast
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ MAP : 24|16@1+ (6.89474e-05,0) [0|4.51847] "bar"  AIM_LOGGER
+ SG_ Air_Temp : 40|16@1+ (0.0555556,-17.7778) [-17.7778|3623.06] "C"  AIM_LOGGER
+ SG_ Engine_Temp : 56|16@1+ (0.0555556,-17.7778) [-17.7778|3623.06] "C"  AIM_LOGGER
+
+BO_ 2483553793 FUEL_TECH_SimpleBCast_14080601: 9 FUEL_TECH_SimpleBCast
+ SG_ Oil_Pressure : 8|16@1+ (6.89474e-05,0) [0|4.51847] "bar"  AIM_LOGGER
+ SG_ Fuel_Pressure : 24|16@1+ (6.89474e-05,0) [0|4.51847] "bar"  AIM_LOGGER
+ SG_ Water_Pressure : 40|16@1+ (6.89474e-05,0) [0|4.51847] "bar"  AIM_LOGGER
+ SG_ Gear : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 2483553794 FUEL_TECH_SimpleBCast_14080602: 9 FUEL_TECH_SimpleBCast
+ SG_ O2_General : 8|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Oil_Temperature : 40|16@1+ (0.0555556,-17.7778) [-17.7778|3623.06] "C"  AIM_LOGGER
+ SG_ Pit_Limit : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2483553795 FUEL_TECH_SimpleBCast_14080603: 9 FUEL_TECH_SimpleBCast
+ SG_ Wheel_Speed_FR : 8|16@1+ (1.60934,0) [0|105468] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FL : 24|16@1+ (1.60934,0) [0|105468] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 40|16@1+ (1.60934,0) [0|105468] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RL : 56|16@1+ (1.60934,0) [0|105468] "km/h"  AIM_LOGGER
+
+BO_ 2483553796 FUEL_TECH_SimpleBCast_14080604: 9 FUEL_TECH_SimpleBCast
+ SG_ Traction_Slip : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TC_Retard : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ TC_Cut : 40|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ Heading : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2483553797 FUEL_TECH_SimpleBCast_14080605: 9 FUEL_TECH_SimpleBCast
+ SG_ Shock_Travel_FR : 8|16@1+ (0.254,0) [0|16645.9] "in"  AIM_LOGGER
+ SG_ Shock_Travel_FL : 24|16@1+ (0.254,0) [0|16645.9] "in"  AIM_LOGGER
+ SG_ Shock_Travel_RR : 40|16@1+ (0.254,0) [0|16645.9] "in"  AIM_LOGGER
+ SG_ Shock_Travel_RL : 56|16@1+ (0.254,0) [0|16645.9] "in"  AIM_LOGGER
+
+BO_ 2483553798 FUEL_TECH_SimpleBCast_14080606: 9 FUEL_TECH_SimpleBCast
+ SG_ Accel_G : 8|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ Lateral_G : 24|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ Yaw_Rate_Frontal : 40|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+ SG_ Yaw_Rate_Lateral : 56|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+
+BO_ 2483553799 FUEL_TECH_SimpleBCast_14080607: 8 FUEL_TECH_SimpleBCast
+ SG_ O2_Correction : 8|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ Fuel_Flow_Total : 24|16@1+ (0.000277778,0) [0|18.2042] "UKgal/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol FUEL_TECH / SimpleBCast, driver 02.00.01, bus mode 6";
+CM_ SG_ 2483553792 TPS "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2483553792 MAP "AiM channel CC02, 10 Hz, physical = raw*6.89474e-05+0";
+CM_ SG_ 2483553792 Air_Temp "AiM channel CC03, 10 Hz, physical = raw*0.0555556-17.7778";
+CM_ SG_ 2483553792 Engine_Temp "AiM channel CC04, 10 Hz, physical = raw*0.0555556-17.7778";
+CM_ SG_ 2483553793 Oil_Pressure "AiM channel CC05, 10 Hz, physical = raw*6.89474e-05+0";
+CM_ SG_ 2483553793 Fuel_Pressure "AiM channel CC06, 10 Hz, physical = raw*6.89474e-05+0";
+CM_ SG_ 2483553793 Water_Pressure "AiM channel CC07, 10 Hz, physical = raw*6.89474e-05+0";
+CM_ SG_ 2483553793 Gear "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2483553794 O2_General "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2483553794 RPM "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2483553794 Oil_Temperature "AiM channel CC11, 10 Hz, physical = raw*0.0555556-17.7778";
+CM_ SG_ 2483553794 Pit_Limit "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2483553795 Wheel_Speed_FR "AiM channel CC13, 10 Hz, physical = raw*1.60934+0";
+CM_ SG_ 2483553795 Wheel_Speed_FL "AiM channel CC14, 10 Hz, physical = raw*1.60934+0";
+CM_ SG_ 2483553795 Wheel_Speed_RR "AiM channel CC15, 10 Hz, physical = raw*1.60934+0";
+CM_ SG_ 2483553795 Wheel_Speed_RL "AiM channel CC16, 10 Hz, physical = raw*1.60934+0";
+CM_ SG_ 2483553796 Traction_Slip "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2483553796 TC_Retard "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2483553796 TC_Cut "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2483553796 Heading "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2483553797 Shock_Travel_FR "AiM channel CC21, 10 Hz, physical = raw*0.254+0";
+CM_ SG_ 2483553797 Shock_Travel_FL "AiM channel CC22, 10 Hz, physical = raw*0.254+0";
+CM_ SG_ 2483553797 Shock_Travel_RR "AiM channel CC23, 10 Hz, physical = raw*0.254+0";
+CM_ SG_ 2483553797 Shock_Travel_RL "AiM channel CC24, 10 Hz, physical = raw*0.254+0";
+CM_ SG_ 2483553798 Accel_G "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2483553798 Lateral_G "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2483553798 Yaw_Rate_Frontal "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2483553798 Yaw_Rate_Lateral "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2483553799 O2_Correction "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2483553799 Fuel_Flow_Total "AiM channel CC30, 10 Hz, physical = raw*0.000277778+0";
+
+

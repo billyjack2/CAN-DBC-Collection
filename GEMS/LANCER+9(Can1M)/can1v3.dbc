@@ -1,0 +1,104 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: GEMS_LANCER_9_Can1M_ AIM_LOGGER
+
+BO_ 1196 GEMS_LANCER_9_Can1M__4AC: 8 GEMS_LANCER_9_Can1M_
+ SG_ SpeedFL : 0|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 8|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 16|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 24|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ CamPRaw : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CntDem : 40|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+ SG_ CVlvAmp : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AccPrs : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1204 GEMS_LANCER_9_Can1M__4B4: 8 GEMS_LANCER_9_Can1M_
+ SG_ RoadSpeed : 0|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ Lambda1 : 8|8@1+ (0.04575,0.732) [0.732|12.3982] "λ"  AIM_LOGGER
+ SG_ SparkOut : 16|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ Function2 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AltMode : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AlsAct : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IcSpraying : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FansInhib : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SprayAuto : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IcSpray : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Launch : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AIT : 32|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ PlenumTemp : 40|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ CoolantTemp : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 1212 GEMS_LANCER_9_Can1M__4BC: 8 GEMS_LANCER_9_Can1M_
+ SG_ EngineSpeed : 8|16@1+ (0.390625,0) [0|25599.6] "rpm"  AIM_LOGGER
+ SG_ EngineLoad : 24|16@1+ (4.57817e-05,0) [0|3.0003] "bar"  AIM_LOGGER
+ SG_ Throttle : 40|16@1+ (0.0015261,0) [0|100.013] "%"  AIM_LOGGER
+ SG_ Battery : 48|8@1+ (62.5,0) [0|15937.5] "mV"  AIM_LOGGER
+ SG_ Knock : 56|8@1+ (19.5312,0) [0|4980.47] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol GEMS / LANCER+9(Can1M), driver 02.00.00, bus mode 6";
+CM_ SG_ 1196 SpeedFL "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 SpeedRL "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 SpeedFR "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 SpeedRR "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 CamPRaw "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 CntDem "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1196 CVlvAmp "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1196 AccPrs "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 RoadSpeed "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 Lambda1 "AiM channel CC14, 10 Hz, physical = raw*0.04575+0.732";
+CM_ SG_ 1204 SparkOut "AiM channel CC15, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 1204 Function2 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 AltMode "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 AlsAct "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 IcSpraying "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 FansInhib "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 SprayAuto "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 IcSpray "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 Launch "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 AIT "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 PlenumTemp "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 CoolantTemp "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1204 Gear "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1212 EngineSpeed "AiM channel CC24, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 1212 EngineLoad "AiM channel CC25, 10 Hz, physical = raw*4.57817e-05+0";
+CM_ SG_ 1212 Throttle "AiM channel CC26, 10 Hz, physical = raw*0.0015261+0";
+CM_ SG_ 1212 Battery "AiM channel CC27, 10 Hz, physical = raw*62.5+0";
+CM_ SG_ 1212 Knock "AiM channel CC28, 10 Hz, physical = raw*19.5312+0";
+
+VAL_ 1204 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

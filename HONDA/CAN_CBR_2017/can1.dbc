@@ -1,0 +1,263 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HONDA_CAN_CBR_2017 AIM_LOGGER
+
+BO_ 343 HONDA_CAN_CBR_2017_157: 8 HONDA_CAN_CBR_2017
+ SG_ Indicators : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Fr_Speed : 16|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Rr_Speed : 32|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Gear : 44|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Brake_Switch : 54|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 344 HONDA_CAN_CBR_2017_158: 8 HONDA_CAN_CBR_2017
+ SG_ S_158N0 : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Output_Lev_0 : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_158N1 : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCS_Level_01 : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_158N2 : 16|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Brake_Level_ : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ SpeedLimit : 28|4@1+ (1,0) [0|15] "km/h"  AIM_LOGGER
+ SG_ SpeedLimReq : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ StartMode : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ QS_Strain : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ QS_Stroke : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ QuickShift : 46|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ DTC_Reset : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 347 HONDA_CAN_CBR_2017_15B: 8 HONDA_CAN_CBR_2017
+ SG_ S_15BN0 : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Output_Lev : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_15BN1 : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCS_Level : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_15BN2 : 16|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Brake_Level : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ QS_FAT_Status : 24|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ QS_FAT_Perm : 28|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ Start_Mode : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_15BB5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SpeedLim : 53|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ Speed_Warning : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 362 HONDA_CAN_CBR_2017_16A: 8 HONDA_CAN_CBR_2017
+ SG_ Lean_Angle : 15|9@1+ (0.5,-90) [-90|165.5] "deg"  AIM_LOGGER
+ SG_ S_16AB1 : 22|9@1+ (1,0) [0|511] ""  AIM_LOGGER
+ SG_ Acceleration : 30|8@1+ (0.1,-4.1) [-4.1|21.4] "g"  AIM_LOGGER
+ SG_ Throttle : 36|10@1+ (0.1,0) [0|102.3] "deg"  AIM_LOGGER
+ SG_ ACP : 42|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+ SG_ Slip : 48|10@1+ (0.1,-102.6) [-102.6|-0.3] "%"  AIM_LOGGER
+ SG_ TC_Percentage : 57|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+
+BO_ 372 HONDA_CAN_CBR_2017_174: 8 HONDA_CAN_CBR_2017
+ SG_ GyroZ : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ AccY : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.17662] "g"  AIM_LOGGER
+
+BO_ 376 HONDA_CAN_CBR_2017_178: 8 HONDA_CAN_CBR_2017
+ SG_ GyroX : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ AccX : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.17662] "g"  AIM_LOGGER
+
+BO_ 380 HONDA_CAN_CBR_2017_17C: 8 HONDA_CAN_CBR_2017
+ SG_ AccZ : 32|16@1+ (0.000127465,-4.1768) [-4.1768|4.17662] "g"  AIM_LOGGER
+
+BO_ 389 HONDA_CAN_CBR_2017_185: 8 HONDA_CAN_CBR_2017
+ SG_ S_185C0 : 12|12@1+ (1,-2048) [-2048|2047] ""  AIM_LOGGER
+ SG_ S_185C2 : 28|12@1+ (1,-2048) [-2048|2047] ""  AIM_LOGGER
+ SG_ S_185C4 : 44|12@1+ (1,-2048) [-2048|2047] ""  AIM_LOGGER
+
+BO_ 390 HONDA_CAN_CBR_2017_186: 8 HONDA_CAN_CBR_2017
+ SG_ S_186B4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 392 HONDA_CAN_CBR_2017_188: 9 HONDA_CAN_CBR_2017
+ SG_ AuxAD1_KIT : 0|8@1+ (20,0) [0|5100] "V"  AIM_LOGGER
+ SG_ AuxAD2_KIT : 8|8@1+ (20,0) [0|5100] "V"  AIM_LOGGER
+ SG_ AuxAD3_KIT : 16|8@1+ (20,0) [0|5100] "V"  AIM_LOGGER
+ SG_ AuxAD4_KIT : 24|8@1+ (20,0) [0|5100] "V"  AIM_LOGGER
+ SG_ Lambda_AD_KIT : 32|8@1+ (20,0) [0|5100] "V"  AIM_LOGGER
+ SG_ Lambda_AFR_KIT : 40|8@1+ (0.036,9) [9|18.18] "A/F"  AIM_LOGGER
+ SG_ Delta_Slip : 56|16@1+ (0.01526,-500) [-500|500.064] "%"  AIM_LOGGER
+
+BO_ 403 HONDA_CAN_CBR_2017_193: 8 HONDA_CAN_CBR_2017
+ SG_ Speed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 409 HONDA_CAN_CBR_2017_199: 8 HONDA_CAN_CBR_2017
+ SG_ DrumAngle_KIT : 8|16@1+ (0.011,-360) [-360|360.885] "deg"  AIM_LOGGER
+ SG_ FS_AD_KIT : 16|8@1+ (20,0) [0|5100] "mV"  AIM_LOGGER
+ SG_ IgnitionCut_KIT : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_199B3 : 25|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ SRC_Level : 32|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Engine_Level_KIT : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Wheel_Level_KIT : 40|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCS_Level_KIT : 44|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_SlipLev_KIT : 48|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Brake_KIT : 52|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Map_Sw_KIT : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FInj_mapsel_KIT : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Ignit_mapsel_KIT : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Trq_Manip_Status : 59|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Trq_IgRtd_Status : 61|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 476 HONDA_CAN_CBR_2017_1DC: 8 HONDA_CAN_CBR_2017
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 481 HONDA_CAN_CBR_2017_1E1: 8 HONDA_CAN_CBR_2017
+ SG_ QS_Offset : 40|16@1+ (4.883,0) [0|320007] "V"  AIM_LOGGER
+
+BO_ 512 HONDA_CAN_CBR_2017_200: 8 HONDA_CAN_CBR_2017
+ SG_ Smtec_RideMode : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Smtec_Mode : 6|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Smtec_Par1 : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Smtec_Par0 : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Smtec_Par3 : 16|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Smtec_Par2 : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Smtec_Reb_Front : 34|5@1+ (5,0) [0|155] "%"  AIM_LOGGER
+ SG_ Smtec_Comp_Front : 39|5@1+ (5,0) [0|155] "%"  AIM_LOGGER
+ SG_ Smtec_Reb_Rear : 40|5@1+ (5,0) [0|155] "%"  AIM_LOGGER
+ SG_ Smtec_Comp_Rear : 45|5@1+ (5,0) [0|155] "%"  AIM_LOGGER
+ SG_ S_200B6 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 582 HONDA_CAN_CBR_2017_246: 9 HONDA_CAN_CBR_2017
+ SG_ Coolant_Temp : 22|10@1+ (0.5,-40) [-40|471.5] "C"  AIM_LOGGER
+ SG_ Fuel_Cons_Pulse : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DTC : 63|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 784 HONDA_CAN_CBR_2017_310: 9 HONDA_CAN_CBR_2017
+ SG_ FR_Tooth : 2|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ RR_Tooth : 5|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ RR_Diam : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ FR_Diam : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Odometer : 32|24@1+ (1,0) [0|1.67772e+07] ""  AIM_LOGGER
+ SG_ Meter_Units : 45|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ Instant_Fuel_Eco : 62|10@1+ (0.1,0) [0|102.3] ""  AIM_LOGGER
+
+BO_ 804 HONDA_CAN_CBR_2017_324: 8 HONDA_CAN_CBR_2017
+ SG_ FI_System_flag : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol HONDA / CAN CBR 2017, driver 02.00.03, bus mode 6";
+CM_ SG_ 343 Indicators "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 343 Fr_Speed "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 343 Rr_Speed "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 343 Gear "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 343 Brake_Switch "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 S_158N0 "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 Eng_Output_Lev_0 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 S_158N1 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 TCS_Level_01 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 S_158N2 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 Eng_Brake_Level_ "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 SpeedLimit "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 SpeedLimReq "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 StartMode "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 QS_Strain "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 QS_Stroke "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 QuickShift "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 344 DTC_Reset "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 S_15BN0 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 Eng_Output_Lev "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 S_15BN1 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 TCS_Level "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 S_15BN2 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 Eng_Brake_Level "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 QS_FAT_Status "AiM channel CC30, 10 Hz, identity";
+CM_ SG_ 347 QS_FAT_Perm "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 Start_Mode "AiM channel CC21, 10 Hz, identity";
+CM_ SG_ 347 S_15BB5 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 347 SpeedLim "AiM channel CC19, 10 Hz, identity";
+CM_ SG_ 347 Speed_Warning "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 362 Lean_Angle "AiM channel CC34, 10 Hz, physical = raw*0.5-90";
+CM_ SG_ 362 S_16AB1 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 362 Acceleration "AiM channel CC33, 10 Hz, physical = raw*0.1-4.1";
+CM_ SG_ 362 Throttle "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 362 ACP "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 362 Slip "AiM channel CC35, 10 Hz, physical = raw*0.1-102.6";
+CM_ SG_ 362 TC_Percentage "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 372 GyroZ "AiM channel CC39, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 372 AccY "AiM channel CC38, 10 Hz, physical = raw*0.000127465-4.1768";
+CM_ SG_ 376 GyroX "AiM channel CC41, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 376 AccX "AiM channel CC40, 10 Hz, physical = raw*0.000127465-4.1768";
+CM_ SG_ 380 AccZ "AiM channel CC42, 10 Hz, physical = raw*0.000127465-4.1768";
+CM_ SG_ 389 S_185C0 "AiM channel CC43, 10 Hz, physical = raw*1-2048";
+CM_ SG_ 389 S_185C2 "AiM channel CC44, 10 Hz, physical = raw*1-2048";
+CM_ SG_ 389 S_185C4 "AiM channel CC45, 10 Hz, physical = raw*1-2048";
+CM_ SG_ 390 S_186B4 "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 AuxAD1_KIT "AiM channel CC50, 10 Hz, physical = raw*20+0";
+CM_ SG_ 392 AuxAD2_KIT "AiM channel CC49, 10 Hz, physical = raw*20+0";
+CM_ SG_ 392 AuxAD3_KIT "AiM channel CC48, 10 Hz, physical = raw*20+0";
+CM_ SG_ 392 AuxAD4_KIT "AiM channel CC51, 10 Hz, physical = raw*20+0";
+CM_ SG_ 392 Lambda_AD_KIT "AiM channel CC52, 10 Hz, physical = raw*20+0";
+CM_ SG_ 392 Lambda_AFR_KIT "AiM channel CC53, 10 Hz, physical = raw*0.036+9";
+CM_ SG_ 392 Delta_Slip "AiM channel CC47, 10 Hz, physical = raw*0.01526-500";
+CM_ SG_ 403 Speed "AiM channel CC54, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 409 DrumAngle_KIT "AiM channel CC55, 10 Hz, physical = raw*0.011-360";
+CM_ SG_ 409 FS_AD_KIT "AiM channel CC56, 10 Hz, physical = raw*20+0";
+CM_ SG_ 409 IgnitionCut_KIT "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 S_199B3 "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 SRC_Level "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Engine_Level_KIT "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Wheel_Level_KIT "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 TCS_Level_KIT "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Eng_SlipLev_KIT "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Eng_Brake_KIT "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Map_Sw_KIT "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 FInj_mapsel_KIT "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Ignit_mapsel_KIT "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Trq_Manip_Status "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Trq_IgRtd_Status "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 476 RPM "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 481 QS_Offset "AiM channel CC71, 10 Hz, physical = raw*4.883+0";
+CM_ SG_ 512 Smtec_RideMode "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Mode "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Par1 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Par0 "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Par3 "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Par2 "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 Smtec_Reb_Front "AiM channel CC73, 10 Hz, physical = raw*5+0";
+CM_ SG_ 512 Smtec_Comp_Front "AiM channel CC72, 10 Hz, physical = raw*5+0";
+CM_ SG_ 512 Smtec_Reb_Rear "AiM channel CC74, 10 Hz, physical = raw*5+0";
+CM_ SG_ 512 Smtec_Comp_Rear "AiM channel CC75, 10 Hz, physical = raw*5+0";
+CM_ SG_ 512 S_200B6 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 582 Coolant_Temp "AiM channel CC83, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 582 Fuel_Cons_Pulse "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 582 DTC "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 FR_Tooth "AiM channel CC91, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 RR_Tooth "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 RR_Diam "AiM channel CC92, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 FR_Diam "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 Odometer "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 Meter_Units "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 Instant_Fuel_Eco "AiM channel CC90, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 804 FI_System_flag "AiM channel CC93, 10 Hz, physical = raw*1+0";
+
+

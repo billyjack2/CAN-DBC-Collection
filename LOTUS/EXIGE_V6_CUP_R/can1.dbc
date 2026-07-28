@@ -1,0 +1,322 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LOTUS_EXIGE_V6_CUP_R AIM_LOGGER
+
+BO_ 112 LOTUS_EXIGE_V6_CUP_R_070: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ YawRate : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ AccY1 : 32|16@1+ (0.00012742,-4.1768) [-4.1768|4.17367] "g"  AIM_LOGGER
+
+BO_ 128 LOTUS_EXIGE_V6_CUP_R_080: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ YawAcc : 0|16@1+ (0.125,-4096) [-4096|4095.88] ""  AIM_LOGGER
+ SG_ AccX1 : 32|16@1+ (0.00012742,-4.1768) [-4.1768|4.17367] "g"  AIM_LOGGER
+
+BO_ 133 LOTUS_EXIGE_V6_CUP_R_085: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ SteerWheelAng : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SteerWheelSpd : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+ SG_ SAS_flags : 24|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 162 LOTUS_EXIGE_V6_CUP_R_0A2: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WheelSpeed_FL : 0|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ WheelSpeed_FR : 14|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ VehicleSpeed_ABS : 28|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 164 LOTUS_EXIGE_V6_CUP_R_0A4: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WheelSpeed_RL : 0|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ WheelSpeed_RR : 14|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ BrakeLightSwitch : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 168 LOTUS_EXIGE_V6_CUP_R_0A8: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ ESP_flags1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SystemState : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ESP_flags2 : 10|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 183 LOTUS_EXIGE_V6_CUP_R_0B7: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ TrqReduction_ASR : 0|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ TrqIncrease_ASR : 12|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ Status_ASR : 24|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 215 LOTUS_EXIGE_V6_CUP_R_0D7: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ TrqReductionReq : 0|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ TrqIncreaseReq : 12|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ Trq_Enabled_flag : 24|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ TrqReserveReq : 32|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+
+BO_ 258 LOTUS_EXIGE_V6_CUP_R_102: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ IndicatedDriverT : 0|12@1+ (0.25,0) [0|1023.75] "Nm"  AIM_LOGGER
+ SG_ CombustionTorque : 12|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+
+BO_ 276 LOTUS_EXIGE_V6_CUP_R_114: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ EngineSpeed : 0|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ CalcAccPedalPos : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Switches_1 : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ CruiseContStatus : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ClutchPedStatus : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Switches_2 : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ BrakeSwitch : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ SportSwFitted : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 320 LOTUS_EXIGE_V6_CUP_R_140: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WS_FL : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 322 LOTUS_EXIGE_V6_CUP_R_142: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WS_FR : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 586 LOTUS_EXIGE_V6_CUP_R_24A: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WS_FL_01 : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WS_FR_01 : 16|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WS_RL_01 : 32|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WS_RR_01 : 48|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 771 LOTUS_EXIGE_V6_CUP_R_303: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ YRS_Data_flag : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ YRS_YRS_Stat : 10|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ YRS_AYS_Stat : 12|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ YRS_LatAcc : 44|12@1+ (0.0020385,-4.1768) [-4.1768|4.17086] "g"  AIM_LOGGER
+ SG_ YRS_YawRate : 48|12@1+ (0.08,-163.84) [-163.84|163.76] "deg/s"  AIM_LOGGER
+
+BO_ 832 LOTUS_EXIGE_V6_CUP_R_340: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WS_RL : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 834 LOTUS_EXIGE_V6_CUP_R_342: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ WS_RR : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 1024 LOTUS_EXIGE_V6_CUP_R_400: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ Fuel_Cons : 12|12@1+ (10,0) [0|40950] "l/s"  AIM_LOGGER
+ SG_ Fuel_Lamp : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fuel_Level : 32|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+ SG_ Coolant_Temp : 40|8@1+ (0.625,-40) [-40|119.375] "C"  AIM_LOGGER
+ SG_ DashLamp : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1472 LOTUS_EXIGE_V6_CUP_R_5C0: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ SwitchState : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BrakePress : 8|16@1+ (0.0153,0) [0|1002.69] "bar"  AIM_LOGGER
+ SG_ Brake_Status : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1808 LOTUS_EXIGE_V6_CUP_R_710: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ Airbox_Temp : 0|8@1+ (0.625,-40) [-40|119.375] "C"  AIM_LOGGER
+ SG_ Coolant_Temp_01 : 8|8@1+ (0.625,-40) [-40|119.375] "C"  AIM_LOGGER
+ SG_ Baro_Press : 24|8@1+ (0.002,0.6) [0.6|1.11] "bar"  AIM_LOGGER
+ SG_ Fault_Code : 32|14@1+ (1,0) [0|16383] ""  AIM_LOGGER
+ SG_ Fault_Code_Type : 46|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Clutch_Pos : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Oil_Temp : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1824 LOTUS_EXIGE_V6_CUP_R_720: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ CamAngleInlSetPt : 0|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ CamAngleExhSetPt : 8|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ CamAngleInlB1 : 16|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ CamAngleInlB2 : 24|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ CamAngleExhB1 : 32|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ CamAngleExhB2 : 40|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ Base_AFR : 56|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+
+BO_ 1840 LOTUS_EXIGE_V6_CUP_R_730: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ Perc_Load : 0|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ TCPerc_Slip : 8|8@1+ (0.1,0) [0|25.5] "%"  AIM_LOGGER
+ SG_ TCTarget_Slip : 16|8@1+ (0.1,0) [0|25.5] "%"  AIM_LOGGER
+ SG_ Mass_Air_Flow : 24|16@1+ (10,0) [0|655350] "kg/s"  AIM_LOGGER
+ SG_ Throttle_Pos : 40|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+ SG_ Teta1 : 48|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ Oil_Pres : 56|8@1+ (0.032,0) [0|8.16] "bar"  AIM_LOGGER
+
+BO_ 1856 LOTUS_EXIGE_V6_CUP_R_740: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ OctaneScalerCyl1 : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OctaneScalerCyl2 : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OctaneScalerCyl3 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OctaneScalerCyl4 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OctaneScalerCyl5 : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OctaneScalerCyl6 : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 1861 LOTUS_EXIGE_V6_CUP_R_745: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ SAKnockRetdCyl1 : 0|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetdCyl2 : 8|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetdCyl3 : 16|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetdCyl4 : 24|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetdCyl5 : 32|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetdCyl6 : 40|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+
+BO_ 1872 LOTUS_EXIGE_V6_CUP_R_750: 9 LOTUS_EXIGE_V6_CUP_R
+ SG_ Gear_Pos : 8|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ AvR_wspd : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Load_Cell_Raw : 40|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ System_Pres : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 1888 LOTUS_EXIGE_V6_CUP_R_760: 9 LOTUS_EXIGE_V6_CUP_R
+ SG_ Diag1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Torque_Out : 24|16@1+ (0.25,-2100) [-2100|14283.8] "Nm"  AIM_LOGGER
+ SG_ ERPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Torque_Actual : 56|16@1+ (0.25,-2100) [-2100|14283.8] "Nm"  AIM_LOGGER
+
+BO_ 1904 LOTUS_EXIGE_V6_CUP_R_770: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ Detent_Sw : 8|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ Battery : 24|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+ SG_ Gear : 40|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ Fail_flags : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1920 LOTUS_EXIGE_V6_CUP_R_780: 9 LOTUS_EXIGE_V6_CUP_R
+ SG_ Torque_Red_TC : 8|16@1+ (0.396,0) [0|25951.9] "Nm"  AIM_LOGGER
+ SG_ Gear_Pos_Dem : 24|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ Torque_driver : 40|16@1+ (0.25,-2100) [-2100|14283.8] "Nm"  AIM_LOGGER
+ SG_ FF_wspd : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 1936 LOTUS_EXIGE_V6_CUP_R_790: 9 LOTUS_EXIGE_V6_CUP_R
+ SG_ TCSlip : 8|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ TCSlip_Dem : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TCSlip_Err : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AvR_wspd_01 : 56|16@1+ (1.5259,0) [0|100000] "km/h"  AIM_LOGGER
+
+BO_ 1941 LOTUS_EXIGE_V6_CUP_R_795: 8 LOTUS_EXIGE_V6_CUP_R
+ SG_ CLC1 : 0|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ CLC2 : 16|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ Lambda1 : 32|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ Lambda2 : 48|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol LOTUS / EXIGE_V6_CUP_R, driver 02.00.03, bus mode 6";
+CM_ SG_ 112 YawRate "AiM channel CC01, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 112 AccY1 "AiM channel CC02, 10 Hz, physical = raw*0.00012742-4.1768";
+CM_ SG_ 128 YawAcc "AiM channel CC03, 10 Hz, physical = raw*0.125-4096";
+CM_ SG_ 128 AccX1 "AiM channel CC04, 10 Hz, physical = raw*0.00012742-4.1768";
+CM_ SG_ 133 SteerWheelAng "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 133 SteerWheelSpd "AiM channel CC06, 10 Hz, physical = raw*4+0";
+CM_ SG_ 133 SAS_flags "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 162 WheelSpeed_FL "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 162 WheelSpeed_FR "AiM channel CC09, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 162 VehicleSpeed_ABS "AiM channel CC10, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 WheelSpeed_RL "AiM channel CC11, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 WheelSpeed_RR "AiM channel CC12, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 BrakeLightSwitch "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ESP_flags1 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 SystemState "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ESP_flags2 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 183 TrqReduction_ASR "AiM channel CC17, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 183 TrqIncrease_ASR "AiM channel CC18, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 183 Status_ASR "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 215 TrqReductionReq "AiM channel CC20, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 215 TrqIncreaseReq "AiM channel CC21, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 215 Trq_Enabled_flag "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 215 TrqReserveReq "AiM channel CC23, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 258 IndicatedDriverT "AiM channel CC24, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 CombustionTorque "AiM channel CC25, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 276 EngineSpeed "AiM channel CC26, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 276 CalcAccPedalPos "AiM channel CC27, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 276 Switches_1 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 CruiseContStatus "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ClutchPedStatus "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 Switches_2 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 BrakeSwitch "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 SportSwFitted "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 320 WS_FL "AiM channel CC34, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 322 WS_FR "AiM channel CC35, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WS_FL_01 "AiM channel CC36, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WS_FR_01 "AiM channel CC37, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WS_RL_01 "AiM channel CC38, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WS_RR_01 "AiM channel CC39, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 771 YRS_Data_flag "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 YRS_YRS_Stat "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 YRS_AYS_Stat "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 YRS_LatAcc "AiM channel CC43, 10 Hz, physical = raw*0.0020385-4.1768";
+CM_ SG_ 771 YRS_YawRate "AiM channel CC44, 10 Hz, physical = raw*0.08-163.84";
+CM_ SG_ 832 WS_RL "AiM channel CC45, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 834 WS_RR "AiM channel CC46, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 1024 Fuel_Cons "AiM channel CC47, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1024 Fuel_Lamp "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 Fuel_Level "AiM channel CC49, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 1024 Coolant_Temp "AiM channel CC50, 10 Hz, physical = raw*0.625-40";
+CM_ SG_ 1024 DashLamp "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 SwitchState "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 BrakePress "AiM channel CC53, 10 Hz, physical = raw*0.0153+0";
+CM_ SG_ 1472 Brake_Status "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1808 Airbox_Temp "AiM channel CC55, 10 Hz, physical = raw*0.625-40";
+CM_ SG_ 1808 Coolant_Temp_01 "AiM channel CC56, 10 Hz, physical = raw*0.625-40";
+CM_ SG_ 1808 Baro_Press "AiM channel CC57, 10 Hz, physical = raw*0.002+0.6";
+CM_ SG_ 1808 Fault_Code "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1808 Fault_Code_Type "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1808 Clutch_Pos "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1808 Oil_Temp "AiM channel CC61, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1824 CamAngleInlSetPt "AiM channel CC62, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 CamAngleExhSetPt "AiM channel CC63, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 CamAngleInlB1 "AiM channel CC64, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 CamAngleInlB2 "AiM channel CC65, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 CamAngleExhB1 "AiM channel CC66, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 CamAngleExhB2 "AiM channel CC67, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1824 Base_AFR "AiM channel CC68, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1840 Perc_Load "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1840 TCPerc_Slip "AiM channel CC70, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1840 TCTarget_Slip "AiM channel CC71, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1840 Mass_Air_Flow "AiM channel CC72, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1840 Throttle_Pos "AiM channel CC73, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 1840 Teta1 "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1840 Oil_Pres "AiM channel CC75, 10 Hz, physical = raw*0.032+0";
+CM_ SG_ 1856 OctaneScalerCyl1 "AiM channel CC76, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1856 OctaneScalerCyl2 "AiM channel CC77, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1856 OctaneScalerCyl3 "AiM channel CC78, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1856 OctaneScalerCyl4 "AiM channel CC79, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1856 OctaneScalerCyl5 "AiM channel CC80, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1856 OctaneScalerCyl6 "AiM channel CC81, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1861 SAKnockRetdCyl1 "AiM channel CC82, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1861 SAKnockRetdCyl2 "AiM channel CC83, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1861 SAKnockRetdCyl3 "AiM channel CC84, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1861 SAKnockRetdCyl4 "AiM channel CC85, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1861 SAKnockRetdCyl5 "AiM channel CC86, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1861 SAKnockRetdCyl6 "AiM channel CC87, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1872 Gear_Pos "AiM channel CC88, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1872 AvR_wspd "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1872 Load_Cell_Raw "AiM channel CC90, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1872 System_Pres "AiM channel CC91, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1888 Diag1 "AiM channel CC92, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1888 Torque_Out "AiM channel CC93, 10 Hz, physical = raw*0.25-2100";
+CM_ SG_ 1888 ERPM "AiM channel CC94, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1888 Torque_Actual "AiM channel CC95, 10 Hz, physical = raw*0.25-2100";
+CM_ SG_ 1904 Detent_Sw "AiM channel CC96, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1904 Battery "AiM channel CC97, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1904 Gear "AiM channel CC98, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1904 Fail_flags "AiM channel CC99, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1920 Torque_Red_TC "AiM channel CC100, 10 Hz, physical = raw*0.396+0";
+CM_ SG_ 1920 Gear_Pos_Dem "AiM channel CC101, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1920 Torque_driver "AiM channel CC102, 10 Hz, physical = raw*0.25-2100";
+CM_ SG_ 1920 FF_wspd "AiM channel CC103, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1936 TCSlip "AiM channel CC104, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1936 TCSlip_Dem "AiM channel CC105, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1936 TCSlip_Err "AiM channel CC106, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1936 AvR_wspd_01 "AiM channel CC107, 10 Hz, physical = raw*1.5259+0";
+CM_ SG_ 1941 CLC1 "AiM channel CC108, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1941 CLC2 "AiM channel CC109, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1941 Lambda1 "AiM channel CC110, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1941 Lambda2 "AiM channel CC111, 10 Hz, physical = raw*4.88281+0";
+
+VAL_ 1904 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 9 "R" ;
+

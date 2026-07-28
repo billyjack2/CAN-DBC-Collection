@@ -1,0 +1,123 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DUCATI_PANIGALE AIM_LOGGER
+
+BO_ 24 DUCATI_PANIGALE_018: 9 DUCATI_PANIGALE
+ SG_ ECU_DTC_RDC : 1|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ ECU_DTC_PERC : 9|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ ECU_GEAR : 37|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ ECU_NEUTRAL_SW : 37|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ ECU_SPD_REAR : 40|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ ECU_DTC_LEV : 56|3@1+ (1,-1) [-1|6] ""  AIM_LOGGER
+ SG_ ECU_SPD_FRONT : 59|13@1+ (0.06,0) [0|491.46] "km/h"  AIM_LOGGER
+
+BO_ 32 DUCATI_PANIGALE_020: 8 DUCATI_PANIGALE
+ SG_ ECU_BRAKE_SW : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TURN_LEFT : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TURN_RIGHT : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_SW_BEAM : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_SW_ENG_MAP : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 34 DUCATI_PANIGALE_022: 9 DUCATI_PANIGALE
+ SG_ ECU_BRK_FRONT : 52|12@1+ (0.01,0) [0|40.95] "bar"  AIM_LOGGER
+ SG_ ECU_BRK_REAR : 56|12@1+ (0.01,0) [0|40.95] "bar"  AIM_LOGGER
+
+BO_ 128 DUCATI_PANIGALE_080: 8 DUCATI_PANIGALE
+ SG_ ECU_CLUTCH_SW : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TPS1_ENG : 1|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ ECU_TPS2_ENG : 9|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ ECU_TPS_HAND : 32|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ ECU_RPM : 48|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 256 DUCATI_PANIGALE_100: 8 DUCATI_PANIGALE
+ SG_ ECU_OILP_SW : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_WATER_T : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_BATTERY : 32|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+ SG_ ECU_INT_AIR_TEMP : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 288 DUCATI_PANIGALE_120: 8 DUCATI_PANIGALE
+ SG_ ECU_BARO : 2|10@1+ (0.001,0) [0|1.023] "bar"  AIM_LOGGER
+
+BO_ 768 DUCATI_PANIGALE_300: 8 DUCATI_PANIGALE
+ SG_ ECU_MAP_SELCT : 62|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1616 DUCATI_PANIGALE_650: 8 DUCATI_PANIGALE
+ SG_ ECU_AFR_HOR : 0|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ ECU_LAMB_TEMP_H : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_DIAG_H : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1617 DUCATI_PANIGALE_651: 8 DUCATI_PANIGALE
+ SG_ ECU_AFR_VER : 0|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ ECU_LAMB_TEMP_V : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_DIAG_V : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol DUCATI / PANIGALE, driver 02.00.02, bus mode 6";
+CM_ SG_ 24 ECU_DTC_RDC "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 24 ECU_DTC_PERC "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 24 ECU_GEAR "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 24 ECU_NEUTRAL_SW "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 24 ECU_SPD_REAR "AiM channel CC03, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 24 ECU_DTC_LEV "AiM channel CC05, 10 Hz, physical = raw*1-1";
+CM_ SG_ 24 ECU_SPD_FRONT "AiM channel CC04, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 32 ECU_BRAKE_SW "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 32 ECU_TURN_LEFT "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 32 ECU_TURN_RIGHT "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 32 ECU_SW_BEAM "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 32 ECU_SW_ENG_MAP "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 ECU_BRK_FRONT "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 34 ECU_BRK_REAR "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 128 ECU_CLUTCH_SW "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 ECU_TPS1_ENG "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 ECU_TPS2_ENG "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 ECU_TPS_HAND "AiM channel CC19, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 128 ECU_RPM "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_OILP_SW "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_WATER_T "AiM channel CC20, 10 Hz, physical = raw*1-40";
+CM_ SG_ 256 ECU_BATTERY "AiM channel CC22, 10 Hz, physical = raw*100+0";
+CM_ SG_ 256 ECU_INT_AIR_TEMP "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 288 ECU_BARO "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 ECU_MAP_SELCT "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1616 ECU_AFR_HOR "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1616 ECU_LAMB_TEMP_H "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1616 ECU_DIAG_H "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1617 ECU_AFR_VER "AiM channel CC29, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1617 ECU_LAMB_TEMP_V "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1617 ECU_DIAG_V "AiM channel CC31, 10 Hz, physical = raw*1+0";
+
+VAL_ 24 ECU_GEAR 0 "-" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" 8 "-" ;
+VAL_ 24 ECU_NEUTRAL_SW 6 "1" 7 "0" ;
+

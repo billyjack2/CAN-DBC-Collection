@@ -1,0 +1,228 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICROTEC_M172_M205 AIM_LOGGER
+
+BO_ 256 MICROTEC_M172_M205_100: 9 MICROTEC_M172_M205
+ SG_ RPMIst : 8|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ SmotE : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ScamE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 257 MICROTEC_M172_M205_101: 9 MICROTEC_M172_M205
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Lam1 : 24|16@1+ (0.1,0) [0|6553.5] "λ"  AIM_LOGGER
+ SG_ BattVolt : 40|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+ SG_ Milliseconds : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 258 MICROTEC_M172_M205_102: 9 MICROTEC_M172_M205
+ SG_ GearPot : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GEAR : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ AirboxP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BaroP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 259 MICROTEC_M172_M205_103: 9 MICROTEC_M172_M205
+ SG_ Advance1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Advance2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Advance3 : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Advance4 : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 260 MICROTEC_M172_M205_104: 9 MICROTEC_M172_M205
+ SG_ TErogH1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TerogH2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogH3 : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogH4 : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 261 MICROTEC_M172_M205_105: 9 MICROTEC_M172_M205
+ SG_ TErogL1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogL2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogL3 : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogL4 : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 262 MICROTEC_M172_M205_106: 9 MICROTEC_M172_M205
+ SG_ TErogB1 : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogB2 : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogB3 : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ TErogB4 : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 263 MICROTEC_M172_M205_107: 9 MICROTEC_M172_M205
+ SG_ Kacyl1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kacyl2 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kacyl3 : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Kacyl4 : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 264 MICROTEC_M172_M205_108: 9 MICROTEC_M172_M205
+ SG_ Kjcyl1 : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Kjcl2 : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Kjcl3 : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Kjcl4 : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 265 MICROTEC_M172_M205_109: 9 MICROTEC_M172_M205
+ SG_ DadInt : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ DjdInt : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ DjdIntRpm : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ DjdIntH2O : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 266 MICROTEC_M172_M205_10A: 9 MICROTEC_M172_M205
+ SG_ TetaBase : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Phase : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ FaseBase : 40|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ MapSel : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 267 MICROTEC_M172_M205_10B: 9 MICROTEC_M172_M205
+ SG_ AdvTrans : 8|16@1+ (0.0001,0) [0|6.5535] "deg/s"  AIM_LOGGER
+ SG_ InjTrans : 24|16@1+ (0.0001,0) [0|6.5535] "deg/s"  AIM_LOGGER
+ SG_ ValvePos : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ DwellT : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 268 MICROTEC_M172_M205_10C: 9 MICROTEC_M172_M205
+ SG_ KjtAir : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KjtH2O : 24|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KjpAirbox : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KjpBaro : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 269 MICROTEC_M172_M205_10D: 9 MICROTEC_M172_M205
+ SG_ KatAir : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KatH2O : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KapAirbox : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ KapBaro : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 270 MICROTEC_M172_M205_10E: 9 MICROTEC_M172_M205
+ SG_ KjGear : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ KaGear : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ AirT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECT : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 271 MICROTEC_M172_M205_10F: 9 MICROTEC_M172_M205
+ SG_ FuelCal1 : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ FuelCal2 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ OffSvBatH : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ OffSvBatL : 56|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 272 MICROTEC_M172_M205_110: 9 MICROTEC_M172_M205
+ SG_ FlagMotore : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SegnaliIn : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SegnaliOut : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagStato : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagCambiata : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ InjErr : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagReset : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 273 MICROTEC_M172_M205_111: 9 MICROTEC_M172_M205
+ SG_ SpdFront : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ SpdRear : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ SpaceFront : 40|16@1+ (1,0) [0|65535] "m"  AIM_LOGGER
+ SG_ SpaceRear : 56|16@1+ (1,0) [0|65535] "m"  AIM_LOGGER
+
+
+CM_ "AiM protocol MICROTEC / M172 M205, driver 02.00.00, bus mode 6";
+CM_ SG_ 256 RPMIst "AiM channel CC02, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 SmotE "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ScamE "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 TPS "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 257 Lam1 "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 257 BattVolt "AiM channel CC07, 10 Hz, physical = raw*100+0";
+CM_ SG_ 257 Milliseconds "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 GearPot "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 GEAR "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 258 AirboxP "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 BaroP "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 259 Advance1 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Advance2 "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Advance3 "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Advance4 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 TErogH1 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TerogH2 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TErogH3 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TErogH4 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 TErogL1 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 TErogL2 "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 TErogL3 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 TErogL4 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TErogB1 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TErogB2 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TErogB3 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TErogB4 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 Kacyl1 "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 263 Kacyl2 "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 263 Kacyl3 "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 263 Kacyl4 "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 Kjcyl1 "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 264 Kjcl2 "AiM channel CC34, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 264 Kjcl3 "AiM channel CC35, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 264 Kjcl4 "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 265 DadInt "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 DjdInt "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 DjdIntRpm "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 265 DjdIntH2O "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 266 TetaBase "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 266 Phase "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 266 FaseBase "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 266 MapSel "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 267 AdvTrans "AiM channel CC45, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 267 InjTrans "AiM channel CC46, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 267 ValvePos "AiM channel CC47, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 267 DwellT "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 KjtAir "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 KjtH2O "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 KjpAirbox "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 KjpBaro "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 KatAir "AiM channel CC53, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 269 KatH2O "AiM channel CC54, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 269 KapAirbox "AiM channel CC55, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 269 KapBaro "AiM channel CC56, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 270 KjGear "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 270 KaGear "AiM channel CC60, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 270 AirT "AiM channel CC57, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 270 ECT "AiM channel CC58, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 271 FuelCal1 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 271 FuelCal2 "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 271 OffSvBatH "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 271 OffSvBatL "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 FlagMotore "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 SegnaliIn "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 SegnaliOut "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 FlagStato "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 FlagCambiata "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 InjErr "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 FlagReset "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 SpdFront "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 SpdRear "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 SpaceFront "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 SpaceRear "AiM channel CC75, 10 Hz, physical = raw*1+0";
+
+VAL_ 258 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

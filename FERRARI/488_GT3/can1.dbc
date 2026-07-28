@@ -1,0 +1,75 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_488_GT3 AIM_LOGGER
+
+BO_ 1280 FERRARI_488_GT3_500: 8 FERRARI_488_GT3
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ VehSpeed : 16|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 1284 FERRARI_488_GT3_504: 8 FERRARI_488_GT3
+ SG_ PPS : 48|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+
+BO_ 1285 FERRARI_488_GT3_505: 8 FERRARI_488_GT3
+ SG_ AccX : 0|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ AccY : 16|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ Yaw : 48|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+
+BO_ 1286 FERRARI_488_GT3_506: 8 FERRARI_488_GT3
+ SG_ LapTime : 32|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ BeaconECU : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1289 FERRARI_488_GT3_509: 8 FERRARI_488_GT3
+ SG_ PBrakeF : 0|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ SteerAng : 48|16@1+ (0.01,0) [0|655.35] "deg"  AIM_LOGGER
+
+BO_ 1293 FERRARI_488_GT3_50D: 8 FERRARI_488_GT3
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / 488 GT3, driver 02.00.01, bus mode 6";
+CM_ SG_ 1280 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 VehSpeed "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1284 PPS "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1285 AccX "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1285 AccY "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1285 Yaw "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1286 LapTime "AiM channel CC07, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1286 BeaconECU "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1289 PBrakeF "AiM channel CC09, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1289 SteerAng "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1293 Gear "AiM channel CC11, 10 Hz, identity";
+
+

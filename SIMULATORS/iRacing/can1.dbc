@@ -1,0 +1,242 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SIMULATORS_iRacing AIM_LOGGER
+
+BO_ 1520 SIMULATORS_iRacing_5F0: 8 SIMULATORS_iRacing
+ SG_ AirDensity : 0|32@1+ (1,0) [0|4.29497e+09] "kg/m3"  AIM_LOGGER
+ SG_ AirPressure : 32|32@1+ (1,0) [0|4.29497e+09] "bar"  AIM_LOGGER
+
+BO_ 1521 SIMULATORS_iRacing_5F1: 8 SIMULATORS_iRacing
+ SG_ AirTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ Brake : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1522 SIMULATORS_iRacing_5F2: 8 SIMULATORS_iRacing
+ SG_ Clutch : 0|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+ SG_ ABS : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FrontAntiRoll : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1523 SIMULATORS_iRacing_5F3: 8 SIMULATORS_iRacing
+ SG_ FuelLevel : 0|32@1+ (1,0) [0|4.29497e+09] "l"  AIM_LOGGER
+ SG_ FuelLevelPct : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1524 SIMULATORS_iRacing_5F4: 8 SIMULATORS_iRacing
+ SG_ FuelPress : 0|32@1+ (1,0) [0|4.29497e+09] "bar"  AIM_LOGGER
+ SG_ FuelUsePerHour : 32|32@1+ (0.000277778,0) [0|1.19305e+06] "l/h"  AIM_LOGGER
+
+BO_ 1525 SIMULATORS_iRacing_5F5: 8 SIMULATORS_iRacing
+ SG_ LatAccel : 0|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+ SG_ LongAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1526 SIMULATORS_iRacing_5F6: 8 SIMULATORS_iRacing
+ SG_ ManifoldPress : 0|32@1+ (1,0) [0|4.29497e+09] "bar"  AIM_LOGGER
+ SG_ OilLevel : 32|32@1+ (1,0) [0|4.29497e+09] "l"  AIM_LOGGER
+
+BO_ 1527 SIMULATORS_iRacing_5F7: 8 SIMULATORS_iRacing
+ SG_ OilPress : 0|32@1+ (1,0) [0|4.29497e+09] "bar"  AIM_LOGGER
+ SG_ OilTemp : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1528 SIMULATORS_iRacing_5F8: 8 SIMULATORS_iRacing
+ SG_ RearAntiRoll : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BoostLevel : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PitchRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1529 SIMULATORS_iRacing_5F9: 8 SIMULATORS_iRacing
+ SG_ PitSvLFP : 0|32@1+ (0.01,0) [0|4.29497e+07] "kPa"  AIM_LOGGER
+ SG_ PitSvLRP : 32|32@1+ (0.01,0) [0|4.29497e+07] "kPa"  AIM_LOGGER
+
+BO_ 1530 SIMULATORS_iRacing_5FA: 8 SIMULATORS_iRacing
+ SG_ PitSvRFP : 0|32@1+ (0.01,0) [0|4.29497e+07] "kPa"  AIM_LOGGER
+ SG_ PitSvRRP : 32|32@1+ (0.01,0) [0|4.29497e+07] "kPa"  AIM_LOGGER
+
+BO_ 1531 SIMULATORS_iRacing_5FB: 8 SIMULATORS_iRacing
+ SG_ BrakeBias : 0|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ EngineBraking : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RollRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1532 SIMULATORS_iRacing_5FC: 8 SIMULATORS_iRacing
+ SG_ Speed : 0|32@1+ (1,0) [0|4.29497e+09] "km/h"  AIM_LOGGER
+ SG_ Throttle : 32|32@1+ (1,0) [0|4.29497e+09] "%"  AIM_LOGGER
+
+BO_ 1533 SIMULATORS_iRacing_5FD: 8 SIMULATORS_iRacing
+ SG_ TrackTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TrackTempCrew : 32|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 1535 SIMULATORS_iRacing_5FF: 8 SIMULATORS_iRacing
+ SG_ EnginePower : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TractionCtrlON : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VertAccel : 32|32@1+ (1,0) [0|4.29497e+09] "g"  AIM_LOGGER
+
+BO_ 1536 SIMULATORS_iRacing_600: 8 SIMULATORS_iRacing
+ SG_ Voltage : 0|32@1+ (1000,0) [0|4.29497e+12] "V"  AIM_LOGGER
+ SG_ WaterLevel : 32|32@1+ (1,0) [0|4.29497e+09] "l"  AIM_LOGGER
+
+BO_ 1537 SIMULATORS_iRacing_601: 8 SIMULATORS_iRacing
+ SG_ WaterTemp : 0|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TractionCtrl : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TractionCtrl2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1538 SIMULATORS_iRacing_602: 8 SIMULATORS_iRacing
+ SG_ FrontWing : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RearWing : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1539 SIMULATORS_iRacing_603: 8 SIMULATORS_iRacing
+ SG_ YawRate : 32|32@1+ (1,0) [0|4.29497e+09] "deg/s"  AIM_LOGGER
+
+BO_ 1540 SIMULATORS_iRacing_604: 8 SIMULATORS_iRacing
+ SG_ SessLapsRemain : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SessNum : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SessTime : 32|32@1+ (1000,0) [0|4.29497e+12] "s"  AIM_LOGGER
+
+BO_ 1541 SIMULATORS_iRacing_605: 8 SIMULATORS_iRacing
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ShiftGrindRPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PitOptRepairLeft : 32|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+ SG_ PitRepairLeft : 48|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+
+BO_ 1542 SIMULATORS_iRacing_606: 8 SIMULATORS_iRacing
+ SG_ PlyCarClassPos : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PlyCarPos : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SessTimeRemain : 32|32@1+ (1000,0) [0|4.29497e+12] "s"  AIM_LOGGER
+
+BO_ 1543 SIMULATORS_iRacing_607: 8 SIMULATORS_iRacing
+ SG_ RaceLaps : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ShiftPowerPct : 48|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 1544 SIMULATORS_iRacing_608: 8 SIMULATORS_iRacing
+ SG_ FLoTireCoreTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FLmTireCoreTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FLiTireCoreTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLoTireCoreTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1545 SIMULATORS_iRacing_609: 8 SIMULATORS_iRacing
+ SG_ RLmTireCoreTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RLiTireCoreTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRiTireCoreTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ FRmTireCoreTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1546 SIMULATORS_iRacing_60A: 8 SIMULATORS_iRacing
+ SG_ FRoTireCoreTemp : 0|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRiTireCoreTemp : 16|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRmTireCoreTemp : 32|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RRoTireCoreTemp : 48|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1547 SIMULATORS_iRacing_60B: 8 SIMULATORS_iRacing
+ SG_ Gear : 0|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ EngineWarnings : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PitSvFlags : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SessFlags1 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SessFlags2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SessFlags3 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SessFlags4 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SIMULATORS / iRacing, driver 02.00.05, bus mode 6";
+CM_ SG_ 1520 AirDensity "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1520 AirPressure "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 AirTemp "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1521 Brake "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 Clutch "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 ABS "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1522 FrontAntiRoll "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 FuelLevel "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1523 FuelLevelPct "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1524 FuelPress "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1524 FuelUsePerHour "AiM channel CC10, 10 Hz, physical = raw*0.000277778+0";
+CM_ SG_ 1525 LatAccel "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1525 LongAccel "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1526 ManifoldPress "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1526 OilLevel "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 OilPress "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1527 OilTemp "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 RearAntiRoll "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 BoostLevel "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1528 PitchRate "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 PitSvLFP "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1529 PitSvLRP "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1530 PitSvRFP "AiM channel CC21, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1530 PitSvRRP "AiM channel CC22, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1531 BrakeBias "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 EngineBraking "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 RollRate "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 Speed "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 Throttle "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 TrackTemp "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 TrackTempCrew "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 EnginePower "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 TractionCtrlON "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 VertAccel "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 Voltage "AiM channel CC35, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1536 WaterLevel "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 WaterTemp "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 TractionCtrl "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 TractionCtrl2 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 FrontWing "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 RearWing "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 YawRate "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 SessLapsRemain "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 SessNum "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 SessTime "AiM channel CC54, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1541 RPM "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 ShiftGrindRPM "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 PitOptRepairLeft "AiM channel CC45, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1541 PitRepairLeft "AiM channel CC46, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1542 PlyCarClassPos "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 PlyCarPos "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 SessTimeRemain "AiM channel CC49, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1543 RaceLaps "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 ShiftPowerPct "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FLoTireCoreTemp "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FLmTireCoreTemp "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 FLiTireCoreTemp "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 RLoTireCoreTemp "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RLmTireCoreTemp "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 RLiTireCoreTemp "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FRiTireCoreTemp "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1545 FRmTireCoreTemp "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 FRoTireCoreTemp "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 RRiTireCoreTemp "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 RRmTireCoreTemp "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1546 RRoTireCoreTemp "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 Gear "AiM channel CC58, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1547 EngineWarnings "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 PitSvFlags "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 SessFlags1 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 SessFlags2 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 SessFlags3 "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 SessFlags4 "AiM channel CC59, 10 Hz, physical = raw*1+0";
+
+VAL_ 1547 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

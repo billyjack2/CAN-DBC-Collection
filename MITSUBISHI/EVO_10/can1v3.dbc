@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MITSUBISHI_EVO_10 AIM_LOGGER
+
+BO_ 512 MITSUBISHI_EVO_10_200: 8 MITSUBISHI_EVO_10
+ SG_ SpeedFL : 24|12@1+ (0.0625,0) [0|255.938] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 40|12@1+ (0.0625,0) [0|255.938] "km/h"  AIM_LOGGER
+
+BO_ 520 MITSUBISHI_EVO_10_208: 9 MITSUBISHI_EVO_10
+ SG_ SpeedRR : 40|12@1+ (0.0625,0) [0|255.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 56|12@1+ (0.0625,0) [0|255.938] "km/h"  AIM_LOGGER
+
+BO_ 528 MITSUBISHI_EVO_10_210: 8 MITSUBISHI_EVO_10
+ SG_ PPS : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 530 MITSUBISHI_EVO_10_212: 8 MITSUBISHI_EVO_10
+ SG_ TurboPress : 24|12@1+ (0.0005,0) [0|2.0475] "bar"  AIM_LOGGER
+
+BO_ 533 MITSUBISHI_EVO_10_215: 8 MITSUBISHI_EVO_10
+ SG_ Speed : 8|16@1+ (0.008,0) [0|524.28] "km/h"  AIM_LOGGER
+
+BO_ 566 MITSUBISHI_EVO_10_236: 8 MITSUBISHI_EVO_10
+ SG_ SteerAngle : 8|13@1+ (0.5,-2048) [-2048|2047.5] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 24|13@1+ (2.286,-9362) [-9362|9362.63] "deg/s"  AIM_LOGGER
+
+BO_ 776 MITSUBISHI_EVO_10_308: 8 MITSUBISHI_EVO_10
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 1184 MITSUBISHI_EVO_10_4A0: 8 MITSUBISHI_EVO_10
+ SG_ TPS : 0|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ TPSIn : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ BrakeSwitch : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1544 MITSUBISHI_EVO_10_608: 8 MITSUBISHI_EVO_10
+ SG_ EngTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MAF : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MITSUBISHI / EVO 10, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 SpeedFL "AiM channel CC01, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 512 SpeedFR "AiM channel CC02, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 520 SpeedRR "AiM channel CC04, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 520 SpeedRL "AiM channel CC03, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 528 PPS "AiM channel CC05, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 530 TurboPress "AiM channel CC06, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 533 Speed "AiM channel CC07, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 566 SteerAngle "AiM channel CC08, 10 Hz, physical = raw*0.5-2048";
+CM_ SG_ 566 SteerSpeed "AiM channel CC09, 10 Hz, physical = raw*2.286-9362";
+CM_ SG_ 776 RPM "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1184 TPS "AiM channel CC11, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 1184 TPSIn "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1184 BrakeSwitch "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 EngTemp "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1544 MAF "AiM channel CC15, 10 Hz, physical = raw*1+0";
+
+

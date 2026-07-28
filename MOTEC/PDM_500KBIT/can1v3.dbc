@@ -1,0 +1,471 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MOTEC_PDM_500KBIT AIM_LOGGER
+
+BO_ 1280 MOTEC_PDM_500KBIT_500: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ IN_1 m0 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_9 m1 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_17 m2 : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_2 m0 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_10 m1 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_18 m2 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ INT_TEMP m3 : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ IN_3 m0 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_11 m1 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_19 m2 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BATTERY m3 : 16|8@1+ (121.569,0) [0|31000] "mV"  AIM_LOGGER
+ SG_ IN_4 m0 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_12 m1 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_20 m2 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GLB_ERR m3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IN_5 m0 : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_13 m1 : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_21 m2 : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TOT_CURRENT m3 : 32|8@1+ (1,0) [0|255] "A"  AIM_LOGGER
+ SG_ IN_6 m0 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_14 m1 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_22 m2 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_9V5_VOLT m3 : 40|8@1+ (61.4902,0) [0|15680] "mV"  AIM_LOGGER
+ SG_ IN_7 m0 : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_15 m1 : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_23 m2 : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_8 m0 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IN_16 m1 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1281 MOTEC_PDM_500KBIT_501: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_1_CUR m0 : 8|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_8_CUR m1 : 8|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_15_CUR m2 : 8|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_22_CUR m3 : 8|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_29_CUR m4 : 8|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_2_CUR m0 : 16|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_9_CUR m1 : 16|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_16_CUR m2 : 16|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_23_CUR m3 : 16|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_30_CUR m4 : 16|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_3_CUR m0 : 24|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_10_CUR m1 : 24|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_17_CUR m2 : 24|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_24_CUR m3 : 24|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_31_CUR m4 : 24|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_4_CUR m0 : 32|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_11_CUR m1 : 32|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_18_CUR m2 : 32|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_25_CUR m3 : 32|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_32_CUR m4 : 32|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_5_CUR m0 : 40|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_12_CUR m1 : 40|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_19_CUR m2 : 40|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_26_CUR m3 : 40|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_6_CUR m0 : 48|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_13_CUR m1 : 48|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_20_CUR m2 : 48|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_27_CUR m3 : 48|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_7_CUR m0 : 56|8@1+ (0.5,0) [0|127.5] "A"  AIM_LOGGER
+ SG_ OUT_14_CUR m1 : 56|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_21_CUR m2 : 56|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_28_CUR m3 : 56|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+
+BO_ 1282 MOTEC_PDM_500KBIT_502: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_1_LOAD m0 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_8_LOAD m1 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_15_LOAD m2 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_22_LOAD m3 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_29_LOAD m4 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_2_LOAD m0 : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_9_LOAD m1 : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_16_LOAD m2 : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_23_LOAD m3 : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_30_LOAD m4 : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_3_LOAD m0 : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_10_LOAD m1 : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_17_LOAD m2 : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_24_LOAD m3 : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_31_LOAD m4 : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_4_LOAD m0 : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_11_LOAD m1 : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_18_LOAD m2 : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_25_LOAD m3 : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_32_LOAD m4 : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_5_LOAD m0 : 40|8@1+ (0.2,0) [0|51] "A"  AIM_LOGGER
+ SG_ OUT_12_LOAD m1 : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_19_LOAD m2 : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_26_LOAD m3 : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_6_LOAD m0 : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_13_LOAD m1 : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_20_LOAD m2 : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_27_LOAD m3 : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_7_LOAD m0 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_14_LOAD m1 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_21_LOAD m2 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ OUT_28_LOAD m3 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 1283 MOTEC_PDM_500KBIT_503: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_1_VOLT m0 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_8_VOLT m1 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_15_VOLT m2 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_22_VOLT m3 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_29_VOLT m4 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_2_VOLT m0 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_9_VOLT m1 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_16_VOLT m2 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_23_VOLT m3 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_30_VOLT m4 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_3_VOLT m0 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_10_VOLT m1 : 24|8@1+ (224,0) [0|57120] "mV"  AIM_LOGGER
+ SG_ OUT_17_VOLT m2 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_24_VOLT m3 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_31_VOLT m4 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_4_VOLT m0 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_11_VOLT m1 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_18_VOLT m2 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_25_VOLT m3 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_32_VOLT m4 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_5_VOLT m0 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_12_VOLT m1 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_19_VOLT m2 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_26_VOLT m3 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_6_VOLT m0 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_13_VOLT m1 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_20_VOLT m2 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_27_VOLT m3 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_7_VOLT m0 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_14_VOLT m1 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_21_VOLT m2 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ OUT_28_VOLT m3 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+
+BO_ 1284 MOTEC_PDM_500KBIT_504: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 6|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ OUT_1 m0 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ OUT_9 m1 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ OUT_17 m2 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ OUT_25 m3 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ OUT_2 m0 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_10 m1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_18 m2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_26 m3 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_3 m0 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_11 m1 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_19 m2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_27 m3 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_4 m0 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_12 m1 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_20 m2 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_28 m3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_5 m0 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_13 m1 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_21 m2 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_29 m3 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_6 m0 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_14 m1 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_22 m2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_30 m3 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_7 m0 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_15 m1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_23 m2 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_31 m3 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_8 m0 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_16 m1 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_24 m2 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_32 m3 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1285 MOTEC_PDM_500KBIT_505: 8 MOTEC_PDM_500KBIT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IN_1_VOLT m0 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_8_VOLT m1 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_15_VOLT m2 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_22_VOLT m3 : 8|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_2_VOLT m0 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_9_VOLT m1 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_16_VOLT m2 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_23_VOLT m3 : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_3_VOLT m0 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_10_VOLT m1 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_17_VOLT m2 : 24|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_4_VOLT m0 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_11_VOLT m1 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_18_VOLT m2 : 32|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_5_VOLT m0 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_12_VOLT m1 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_19_VOLT m2 : 40|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_6_VOLT m0 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_13_VOLT m1 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_20_VOLT m2 : 48|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_7_VOLT m0 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_14_VOLT m1 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ IN_21_VOLT m2 : 56|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol MOTEC / PDM_500KBIT, driver 02.00.02, bus mode 6";
+CM_ SG_ 1280 IN_1 "AiM channel CC01, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_9 "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_17 "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_2 "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_10 "AiM channel CC10, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_18 "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 INT_TEMP "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 IN_3 "AiM channel CC03, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_11 "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_19 "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 BATTERY "AiM channel CC25, 10 Hz, physical = raw*121.569+0";
+CM_ SG_ 1280 IN_4 "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_12 "AiM channel CC12, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_20 "AiM channel CC20, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 GLB_ERR "AiM channel CC26, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_5 "AiM channel CC05, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_13 "AiM channel CC13, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_21 "AiM channel CC21, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 TOT_CURRENT "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 IN_6 "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_14 "AiM channel CC14, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_22 "AiM channel CC22, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 S_9V5_VOLT "AiM channel CC28, 10 Hz, physical = raw*61.4902+0";
+CM_ SG_ 1280 IN_7 "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_15 "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_23 "AiM channel CC23, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_8 "AiM channel CC08, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 IN_16 "AiM channel CC16, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1281 OUT_1_CUR "AiM channel CC30, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_8_CUR "AiM channel CC37, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_15_CUR "AiM channel CC44, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_22_CUR "AiM channel CC51, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_29_CUR "AiM channel CC58, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_2_CUR "AiM channel CC31, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_9_CUR "AiM channel CC38, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_16_CUR "AiM channel CC45, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_23_CUR "AiM channel CC52, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_30_CUR "AiM channel CC59, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_3_CUR "AiM channel CC32, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_10_CUR "AiM channel CC39, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_17_CUR "AiM channel CC46, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_24_CUR "AiM channel CC53, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_31_CUR "AiM channel CC60, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_4_CUR "AiM channel CC33, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_11_CUR "AiM channel CC40, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_18_CUR "AiM channel CC47, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_25_CUR "AiM channel CC54, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_32_CUR "AiM channel CC61, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_5_CUR "AiM channel CC34, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_12_CUR "AiM channel CC41, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_19_CUR "AiM channel CC48, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_26_CUR "AiM channel CC55, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_6_CUR "AiM channel CC35, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_13_CUR "AiM channel CC42, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_20_CUR "AiM channel CC49, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_27_CUR "AiM channel CC56, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_7_CUR "AiM channel CC36, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1281 OUT_14_CUR "AiM channel CC43, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_21_CUR "AiM channel CC50, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1281 OUT_28_CUR "AiM channel CC57, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1282 OUT_1_LOAD "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_8_LOAD "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_15_LOAD "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_22_LOAD "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_29_LOAD "AiM channel CC91, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_2_LOAD "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_9_LOAD "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_16_LOAD "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_23_LOAD "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_30_LOAD "AiM channel CC92, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_3_LOAD "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_10_LOAD "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_17_LOAD "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_24_LOAD "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_31_LOAD "AiM channel CC93, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_4_LOAD "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_11_LOAD "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_18_LOAD "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_25_LOAD "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_32_LOAD "AiM channel CC94, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_5_LOAD "AiM channel CC67, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1282 OUT_12_LOAD "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_19_LOAD "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_26_LOAD "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_6_LOAD "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_13_LOAD "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_20_LOAD "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_27_LOAD "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_7_LOAD "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_14_LOAD "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_21_LOAD "AiM channel CC83, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1282 OUT_28_LOAD "AiM channel CC90, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1283 OUT_1_VOLT "AiM channel CC96, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_8_VOLT "AiM channel CC103, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_15_VOLT "AiM channel CC110, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_22_VOLT "AiM channel CC117, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_29_VOLT "AiM channel CC124, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_2_VOLT "AiM channel CC97, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_9_VOLT "AiM channel CC104, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_16_VOLT "AiM channel CC111, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_23_VOLT "AiM channel CC118, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_30_VOLT "AiM channel CC125, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_3_VOLT "AiM channel CC98, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_10_VOLT "AiM channel CC105, 10 Hz, physical = raw*224+0";
+CM_ SG_ 1283 OUT_17_VOLT "AiM channel CC112, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_24_VOLT "AiM channel CC119, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_31_VOLT "AiM channel CC126, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_4_VOLT "AiM channel CC99, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_11_VOLT "AiM channel CC106, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_18_VOLT "AiM channel CC113, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_25_VOLT "AiM channel CC120, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_32_VOLT "AiM channel CC127, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_5_VOLT "AiM channel CC100, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_12_VOLT "AiM channel CC107, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_19_VOLT "AiM channel CC114, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_26_VOLT "AiM channel CC121, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_6_VOLT "AiM channel CC101, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_13_VOLT "AiM channel CC108, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_20_VOLT "AiM channel CC115, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_27_VOLT "AiM channel CC122, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_7_VOLT "AiM channel CC102, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_14_VOLT "AiM channel CC109, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_21_VOLT "AiM channel CC116, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1283 OUT_28_VOLT "AiM channel CC123, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1284 OUT_1 "AiM channel CC129, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_9 "AiM channel CC137, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_17 "AiM channel CC145, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_25 "AiM channel CC153, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_2 "AiM channel CC130, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_10 "AiM channel CC138, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_18 "AiM channel CC146, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_26 "AiM channel CC154, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1284 OUT_3 "AiM channel CC136, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_11 "AiM channel CC139, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_19 "AiM channel CC147, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_27 "AiM channel CC155, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_4 "AiM channel CC131, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_12 "AiM channel CC140, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_20 "AiM channel CC148, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_28 "AiM channel CC156, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_5 "AiM channel CC132, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_13 "AiM channel CC141, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_21 "AiM channel CC149, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_29 "AiM channel CC157, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_6 "AiM channel CC133, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_14 "AiM channel CC142, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_22 "AiM channel CC150, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_30 "AiM channel CC158, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_7 "AiM channel CC134, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_15 "AiM channel CC143, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_23 "AiM channel CC151, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1284 OUT_31 "AiM channel CC159, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_8 "AiM channel CC135, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_16 "AiM channel CC144, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_24 "AiM channel CC152, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1284 OUT_32 "AiM channel CC160, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1285 IN_1_VOLT "AiM channel CC162, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_8_VOLT "AiM channel CC169, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_15_VOLT "AiM channel CC176, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_22_VOLT "AiM channel CC183, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_2_VOLT "AiM channel CC163, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_9_VOLT "AiM channel CC170, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_16_VOLT "AiM channel CC177, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_23_VOLT "AiM channel CC184, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_3_VOLT "AiM channel CC164, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_10_VOLT "AiM channel CC171, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_17_VOLT "AiM channel CC178, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_4_VOLT "AiM channel CC165, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_11_VOLT "AiM channel CC172, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_18_VOLT "AiM channel CC179, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_5_VOLT "AiM channel CC166, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_12_VOLT "AiM channel CC173, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_19_VOLT "AiM channel CC180, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_6_VOLT "AiM channel CC167, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_13_VOLT "AiM channel CC174, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_20_VOLT "AiM channel CC181, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_7_VOLT "AiM channel CC168, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_14_VOLT "AiM channel CC175, 10 Hz, physical = raw*200+0";
+CM_ SG_ 1285 IN_21_VOLT "AiM channel CC182, 10 Hz, physical = raw*200+0";
+
+VAL_ 1280 IN_1 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_9 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_17 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_2 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_10 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_18 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_3 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_11 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_19 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_4 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_12 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_20 0 "OFF" 1 "ON" ;
+VAL_ 1280 GLB_ERR 0 "OK" 1 "ERR" ;
+VAL_ 1280 IN_5 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_13 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_21 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_6 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_14 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_22 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_7 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_15 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_23 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_8 0 "OFF" 1 "ON" ;
+VAL_ 1280 IN_16 0 "OFF" 1 "ON" ;
+VAL_ 1284 OUT_1 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_9 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_17 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_25 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_2 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_10 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_18 0 "OFF" 1 "ON" 2 "OVER" 3 "FAUL" ;
+VAL_ 1284 OUT_3 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_11 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_19 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_27 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_4 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_12 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_20 0 "OFF" 1 "ON" 2 "OVER" 3 "FAUL" ;
+VAL_ 1284 OUT_28 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_5 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_13 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_21 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_29 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_6 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_14 0 "OFF" 1 "ON" 2 "OVER" 3 "FAUL" ;
+VAL_ 1284 OUT_22 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_30 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_7 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_15 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_31 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_8 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_16 0 "OFF" 1 "ON" 2 "OVER" 3 "FAUL" ;
+VAL_ 1284 OUT_24 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+VAL_ 1284 OUT_32 0 "OFF" 1 "ON" 2 "OVER" 4 "FAUL" ;
+

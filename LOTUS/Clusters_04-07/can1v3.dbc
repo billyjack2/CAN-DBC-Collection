@@ -1,0 +1,76 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LOTUS_Clusters_04_07 AIM_LOGGER
+
+BO_ 1024 LOTUS_Clusters_04_07_400: 8 LOTUS_Clusters_04_07
+ SG_ SpeedVeh : 0|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ FuelAver : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ FuelIst : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ WaterTemp : 40|8@1+ (0.555556,-25.5556) [-25.5556|116.111] "C"  AIM_LOGGER
+ SG_ Bitfield : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1025 LOTUS_Clusters_04_07_401: 8 LOTUS_Clusters_04_07
+ SG_ TXT_ON : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LTC : 1|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ Char1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char6 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char7 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol LOTUS / Clusters_04-07, driver 03.00.01, bus mode 6";
+CM_ SG_ 1024 SpeedVeh "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 FuelAver "AiM channel CC06, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1024 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 FuelIst "AiM channel CC04, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1024 WaterTemp "AiM channel CC03, 10 Hz, physical = raw*0.555556-25.5556";
+CM_ SG_ 1024 Bitfield "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 TXT_ON "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 LTC "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1025 Char1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char3 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char4 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char5 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char6 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char7 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+
+VAL_ 1025 LTC 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 126 "OFF" ;
+

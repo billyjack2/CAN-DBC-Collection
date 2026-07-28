@@ -1,0 +1,110 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MOTEC_SDC3 AIM_LOGGER
+
+BO_ 500 MOTEC_SDC3_1F4: 9 MOTEC_SDC3
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Throttle_Pos m4 : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Diff_Pos_Voltage m3 : 8|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ Diff_Neg_Voltage m5 : 8|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ Diff_Current_Avg m0 : 8|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ Diff_Current_Min m1 : 8|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ Diff_Current_Max m2 : 8|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ Fault_Codes2 m3 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Ground_Speed m0 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Desired_Slip m5 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Yaw_Rate m1 : 24|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+ SG_ PercSlipDiffLock m2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ DiffControl_Duty m4 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Fault_Codes1 m3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Diagnostic_Flags m3 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Front_WheelSpeed m0 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ FR_Wheel_Speed m4 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ RR_Wheel_Speed m5 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Lateral_G m1 : 40|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ PercDiffLock m2 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Fault_Codes3 m3 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Rear_WheelSpeed m0 : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ FL_Wheel_Speed m4 : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ RL_Wheel_Speed m5 : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Longitudinal_G m1 : 56|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ Steering_Angle m2 : 56|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ Selected_Mode m3 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 501 MOTEC_SDC3_1F5: 9 MOTEC_SDC3
+ SG_ MUX M : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ SpdSens_NoiseFau m1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Aux_5V_Output m0 : 24|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ Battery_Voltage m0 : 40|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ SDC3_Temp m0 : 56|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ SDC3_FW_vers m1 : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MOTEC / SDC3, driver 02.00.00, bus mode 6";
+CM_ SG_ 500 Throttle_Pos "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Diff_Pos_Voltage "AiM channel CC13, 10 Hz, physical = raw*100+0";
+CM_ SG_ 500 Diff_Neg_Voltage "AiM channel CC23, 10 Hz, physical = raw*100+0";
+CM_ SG_ 500 Diff_Current_Avg "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Diff_Current_Min "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Diff_Current_Max "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Fault_Codes2 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Ground_Speed "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Desired_Slip "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Yaw_Rate "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 PercSlipDiffLock "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 DiffControl_Duty "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Fault_Codes1 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Diagnostic_Flags "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Front_WheelSpeed "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 FR_Wheel_Speed "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 RR_Wheel_Speed "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Lateral_G "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 500 PercDiffLock "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Fault_Codes3 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Rear_WheelSpeed "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 FL_Wheel_Speed "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 RL_Wheel_Speed "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 Longitudinal_G "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 500 Steering_Angle "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 500 Selected_Mode "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 501 SpdSens_NoiseFau "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 Aux_5V_Output "AiM channel CC27, 10 Hz, physical = raw*10+0";
+CM_ SG_ 501 Battery_Voltage "AiM channel CC28, 10 Hz, physical = raw*10+0";
+CM_ SG_ 501 SDC3_Temp "AiM channel CC29, 10 Hz, physical = raw*1-50";
+CM_ SG_ 501 SDC3_FW_vers "AiM channel CC31, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 500 Selected_Mode 0 "OPEN" 1 "1" 2 "2" 3 "3" 4 "4" 5 "LOCK" ;
+

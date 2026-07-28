@@ -1,0 +1,55 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MASERATI_4200 AIM_LOGGER
+
+BO_ 892 MASERATI_4200_37C: 8 MASERATI_4200
+ SG_ MAF : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 1311 MASERATI_4200_51F: 8 MASERATI_4200
+ SG_ PPS : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECT : 48|8@1+ (0.74,-46) [-46|142.7] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MASERATI / 4200, driver 02.00.00, bus mode 6";
+CM_ SG_ 892 MAF "AiM channel CC01, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 892 RPM "AiM channel CC02, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1311 PPS "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1311 TPS "AiM channel CC04, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1311 ECT "AiM channel CC05, 10 Hz, physical = raw*0.74-46";
+
+

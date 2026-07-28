@@ -1,0 +1,3730 @@
+<canali_ecu>
+  <e c="ElencoGConf" i="ElencoGConf.1">
+    <p n="SELECTED_CONF">GConfParam.1.1</p>
+    <p n="VerECUxml">1</p>
+    <p n="verapi">02.00.00</p>
+    <e c="GConfParam" i="GConfParam.1.1">
+      <p n="CANIDMask">0x1fffffff</p>
+      <p n="CONF_NAME">Ftr_20191017_124914_08</p>
+      <p n="CustCANUnID" />
+      <p n="CustECUNote" />
+      <p n="DATE_TIME">Thu Oct 17 12:49:41 2019</p>
+      <p n="LicName" />
+      <p n="MaxMetaCanali">43</p>
+      <p n="R120abil">1</p>
+      <p n="disclaimer" />
+      <p n="drvtype">CAN</p>
+      <p n="lkn">7325464</p>
+      <p n="lku">1687364085</p>
+      <p n="mancode">10</p>
+      <p n="manlabel">MOTEC</p>
+      <p n="manname">MOTEC</p>
+      <p n="modcode">9</p>
+      <p n="modlabel">M800-Lancer_EvoX</p>
+      <p n="modname">M800-Lancer_EvoX</p>
+      <p n="nlc">534925980</p>
+      <p n="tipocan">8</p>
+      <p n="ulv">0</p>
+      <p n="verdate">20230426</p>
+      <p n="verdrv">03.00.00</p>
+      <e c="ElencoMetaCanali" i="ElencoMetaCanali.1.1.1">
+        <e c="MetaCanale" i="MetaCanale.1.1.1.1">
+          <p n="IDFisicoStart">0</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.1.1">
+            <e c="Canale" i="Canale.1.1.1.1.1.1">
+              <p n="CHID">ECU 1</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">4</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">15</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">0</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 RPM</p>
+              <p n="LabelShortName">RPM</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_RPM</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">RPM</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">rpm</p>
+              <e c="SENS" i="SN_ECU_RPM">
+                <p n="Gain">1</p>
+                <p n="Hi">40000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_RPM</p>
+                <p n="Type">undef</p>
+                <p n="UIB">rpm</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_RPM</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.2">
+          <p n="IDFisicoStart">1</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.2.1">
+            <e c="Canale" i="Canale.1.1.1.2.1.1">
+              <p n="CHID">ECU 2</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">3713</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">1</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 THROTPOS</p>
+              <p n="LabelShortName">THRT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_THROTPOS</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">THRT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">%</p>
+              <e c="SENS" i="SN_ECU_PERC_X10">
+                <p n="Gain">1</p>
+                <p n="Hi">1000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_THROTTLE_LOAD</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PERCENT</p>
+                <p n="Type">undef</p>
+                <p n="UIB">%</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PERC_X10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.3">
+          <p n="IDFisicoStart">2</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.3.1">
+            <e c="Canale" i="Canale.1.1.1.3.1.1">
+              <p n="CHID">ECU 3</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2130062</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">2</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 MANIFPRES</p>
+              <p n="LabelShortName">MNFP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_MANIFPRES</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">MNFP</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_ECU_PRESS_KPAX10">
+                <p n="Gain">1</p>
+                <p n="Hi">510</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_AIR</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">kPa</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PRESS_KPAX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.4">
+          <p n="IDFisicoStart">3</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.4.1">
+            <e c="Canale" i="Canale.1.1.1.4.1.1">
+              <p n="CHID">ECU 4</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2130065</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">3</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 AIRTEMP</p>
+              <p n="LabelShortName">AIRT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_AIRTEMP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">AIRT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">15</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_AIR</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.5">
+          <p n="IDFisicoStart">4</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.5.1">
+            <e c="Canale" i="Canale.1.1.1.5.1.1">
+              <p n="CHID">ECU 5</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">4241</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">4</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 ENGINE TEMP</p>
+              <p n="LabelShortName">ENGT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_ENGINE_TEMP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">ENGT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">-60</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_WATER</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.6">
+          <p n="IDFisicoStart">5</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.6.1">
+            <e c="Canale" i="Canale.1.1.1.6.1.1">
+              <p n="CHID">ECU 6</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">264478</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">5</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 LAMBDA1</p>
+              <p n="LabelShortName">LMB1</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_LAMBDA1</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">LMB1</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">&#955;</p>
+              <e c="SENS" i="SN_ECU_LAMBDA100_X1000">
+                <p n="Gain">1</p>
+                <p n="Hi">3</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0.25</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_LAMBDA</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_LAMBDA</p>
+                <p n="Type">undef</p>
+                <p n="UIB">lambda</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_LAMBDA100_X1000</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.7">
+          <p n="IDFisicoStart">6</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.7.1">
+            <e c="Canale" i="Canale.1.1.1.7.1.1">
+              <p n="CHID">ECU 7</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">264478</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">6</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 LAMBDA2</p>
+              <p n="LabelShortName">LMB2</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_LAMBDA2</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">LMB2</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">&#955;</p>
+              <e c="SENS" i="SN_ECU_LAMBDA100_X1000">
+                <p n="Gain">1</p>
+                <p n="Hi">3</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0.25</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_LAMBDA</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_LAMBDA</p>
+                <p n="Type">undef</p>
+                <p n="UIB">lambda</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_LAMBDA100_X1000</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.8">
+          <p n="IDFisicoStart">7</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.8.1">
+            <e c="Canale" i="Canale.1.1.1.8.1.1">
+              <p n="CHID">ECU 8</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">262158</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">7</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 EXHAUST PRESS</p>
+              <p n="LabelShortName">EXHP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_EXHAUST_PRESS</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">EXHP</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_ECU_PRESS_KPAX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">kPa</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PRESS_KPAX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.9">
+          <p n="IDFisicoStart">8</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.9.1">
+            <e c="Canale" i="Canale.1.1.1.9.1.1">
+              <p n="CHID">ECU 9</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">33793</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">8</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 AIR CHARGE</p>
+              <p n="LabelShortName">AIRC</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_AIR_CHARGE</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">AIRC</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">%</p>
+              <e c="SENS" i="SN_ECU_PERC">
+                <p n="Gain">1</p>
+                <p n="Hi">380</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_ENGINE_LOAD</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PERCENT</p>
+                <p n="Type">undef</p>
+                <p n="UIB">%</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PERC</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.10">
+          <p n="IDFisicoStart">9</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.10.1">
+            <e c="Canale" i="Canale.1.1.1.10.1.1">
+              <p n="CHID">ECU 10</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">198033</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">9</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 FUELTEMP</p>
+              <p n="LabelShortName">FT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_FUELTEMP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">FT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_FUEL</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.11">
+          <p n="IDFisicoStart">10</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.11.1">
+            <e c="Canale" i="Canale.1.1.1.11.1.1">
+              <p n="CHID">ECU 11</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">198030</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">10</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 FUELPRESS</p>
+              <p n="LabelShortName">FP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_FUELPRESS</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">FP</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_ECU_PRESS_BX1000">
+                <p n="Gain">1</p>
+                <p n="Hi">10</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_FUEL</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PRESS_BX1000</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.12">
+          <p n="IDFisicoStart">11</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.12.1">
+            <e c="Canale" i="Canale.1.1.1.12.1.1">
+              <p n="CHID">ECU 12</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2961</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">11</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 OILTEMP</p>
+              <p n="LabelShortName">OILT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_OILTEMP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">OILT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_OIL</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.13">
+          <p n="IDFisicoStart">12</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.13.1">
+            <e c="Canale" i="Canale.1.1.1.13.1.1">
+              <p n="CHID">ECU 13</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2958</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">12</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 OILPRESS</p>
+              <p n="LabelShortName">OILP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_OILPRESS</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">OILP</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_ECU_PRESS_BX1000">
+                <p n="Gain">1</p>
+                <p n="Hi">10</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_OIL</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PRESS_BX1000</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.14">
+          <p n="IDFisicoStart">13</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.14.1">
+            <e c="Canale" i="Canale.1.1.1.14.1.1">
+              <p n="CHID">ECU 14</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">21</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">13</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 GEARVOLT</p>
+              <p n="LabelShortName">GEAR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_GEARVOLT</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">GEAR</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">mV</p>
+              <e c="SENS" i="SN_ECU_TENS_VOLTX100">
+                <p n="Gain">1</p>
+                <p n="Hi">30</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_VOLTAGE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">V</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TENS_VOLTX100</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">10</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.15">
+          <p n="IDFisicoStart">14</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.15.1">
+            <e c="Canale" i="Canale.1.1.1.15.1.1">
+              <p n="CHID">ECU 15</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">197525</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">14</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 KNOCKVOLT</p>
+              <p n="LabelShortName">KNCK</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_KNOCKVOLT</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">KNCK</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">mV</p>
+              <e c="SENS" i="SN_ECU_TENS_VOLTX100">
+                <p n="Gain">1</p>
+                <p n="Hi">30</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_DETONATION</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_VOLTAGE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">V</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TENS_VOLTX100</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">10</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.16">
+          <p n="IDFisicoStart">15</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.16.1">
+            <e c="Canale" i="Canale.1.1.1.16.1.1">
+              <p n="CHID">ECU 16</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">4</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">14</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">15</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 GEARSHIFTFORCE</p>
+              <p n="LabelShortName">GSF</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_GEARSHIFTFORCE</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">GSF</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_ECU_PRESS_KPAX10">
+                <p n="Gain">1</p>
+                <p n="Hi">300</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">kPa</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_PRESS_KPAX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.001</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.17">
+          <p n="IDFisicoStart">16</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.17.1">
+            <e c="Canale" i="Canale.1.1.1.17.1.1">
+              <p n="CHID">ECU 17</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">262289</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">16</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 EXHTEMP1</p>
+              <p n="LabelShortName">EXT1</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_EXHTEMP1</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">EXT1</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_AIR</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.18">
+          <p n="IDFisicoStart">17</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.18.1">
+            <e c="Canale" i="Canale.1.1.1.18.1.1">
+              <p n="CHID">ECU 18</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">262289</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">17</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 EXHTEMP2</p>
+              <p n="LabelShortName">EXT2</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_EXHTEMP2</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">EXT2</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_AIR</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.19">
+          <p n="IDFisicoStart">18</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.19.1">
+            <e c="Canale" i="Canale.1.1.1.19.1.1">
+              <p n="CHID">ECU 19</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">1</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">18</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 CHANN1</p>
+              <p n="LabelShortName">CHN1</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_CHANN1</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">CHN1</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPURO">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.20">
+          <p n="IDFisicoStart">19</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.20.1">
+            <e c="Canale" i="Canale.1.1.1.20.1.1">
+              <p n="CHID">ECU 20</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">1</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">19</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 CHANN2</p>
+              <p n="LabelShortName">CHN2</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_CHANN2</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">CHN2</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPURO">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.21">
+          <p n="IDFisicoStart">20</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.21.1">
+            <e c="Canale" i="Canale.1.1.1.21.1.1">
+              <p n="CHID">ECU 21</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">1</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">20</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 CHANN3</p>
+              <p n="LabelShortName">CHN3</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_CHANN3</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">CHN3</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPURO">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.22">
+          <p n="IDFisicoStart">21</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.22.1">
+            <e c="Canale" i="Canale.1.1.1.22.1.1">
+              <p n="CHID">ECU 22</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">1</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">21</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 CHANN4</p>
+              <p n="LabelShortName">CHN4</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_CHANN4</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">CHN4</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPURO">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.23">
+          <p n="IDFisicoStart">22</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.23.1">
+            <e c="Canale" i="Canale.1.1.1.23.1.1">
+              <p n="CHID">ECU 23</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">405</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">22</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 BATTVOLT</p>
+              <p n="LabelShortName">BATT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_BATTVOLT</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">BATT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">V</p>
+              <e c="SENS" i="SN_ECU_TENS_VOLTX100">
+                <p n="Gain">1</p>
+                <p n="Hi">30</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_BATTERY</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_VOLTAGE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">V</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TENS_VOLTX100</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">10</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.24">
+          <p n="IDFisicoStart">23</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.24.1">
+            <e c="Canale" i="Canale.1.1.1.24.1.1">
+              <p n="CHID">ECU 24</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">17</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">23</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 ECUTEMP</p>
+              <p n="LabelShortName">ECUT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_ECUTEMP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">ECUT</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_ECU_TEMP_CX10">
+                <p n="Gain">1</p>
+                <p n="Hi">2000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_TEMP_CX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.25">
+          <p n="IDFisicoStart">24</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.25.1">
+            <e c="Canale" i="Canale.1.1.1.25.1.1">
+              <p n="CHID">ECU 25</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">458768</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">24</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SPEED1</p>
+              <p n="LabelShortName">SPD1</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SPEED1</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPD1</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.26">
+          <p n="IDFisicoStart">25</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.26.1">
+            <e c="Canale" i="Canale.1.1.1.26.1.1">
+              <p n="CHID">ECU 26</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">458768</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">25</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SPEED2</p>
+              <p n="LabelShortName">SPD2</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SPEED2</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPD2</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.27">
+          <p n="IDFisicoStart">26</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.27.1">
+            <e c="Canale" i="Canale.1.1.1.27.1.1">
+              <p n="CHID">ECU 27</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">458768</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">26</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SPEED3</p>
+              <p n="LabelShortName">SPD3</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SPEED3</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPD3</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.28">
+          <p n="IDFisicoStart">27</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.28.1">
+            <e c="Canale" i="Canale.1.1.1.28.1.1">
+              <p n="CHID">ECU 28</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">458768</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">27</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SPEED4</p>
+              <p n="LabelShortName">SPD4</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SPEED4</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPD4</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.29">
+          <p n="IDFisicoStart">28</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.29.1">
+            <e c="Canale" i="Canale.1.1.1.29.1.1">
+              <p n="CHID">ECU 29</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">426000</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">28</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 GROUNDSPEED</p>
+              <p n="LabelShortName">GRNS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_GROUNDSPEED</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">GRNS</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.30">
+          <p n="IDFisicoStart">29</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.30.1">
+            <e c="Canale" i="Canale.1.1.1.30.1.1">
+              <p n="CHID">ECU 30</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">426000</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">29</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 DRIVESPEED</p>
+              <p n="LabelShortName">DRVS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_DRIVESPEED</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">DRVS</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">700</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.31">
+          <p n="IDFisicoStart">30</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.31.1">
+            <e c="Canale" i="Canale.1.1.1.31.1.1">
+              <p n="CHID">ECU 31</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">30</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SLIP</p>
+              <p n="LabelShortName">SLIP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SLIP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SLIP</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPUROX10">
+                <p n="Gain">1</p>
+                <p n="Hi">200</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPUROX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.32">
+          <p n="IDFisicoStart">31</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.32.1">
+            <e c="Canale" i="Canale.1.1.1.32.1.1">
+              <p n="CHID">ECU 32</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">31</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 AIMSLIP</p>
+              <p n="LabelShortName">AIMS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_AIMSLIP</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">AIMS</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPUROX10">
+                <p n="Gain">1</p>
+                <p n="Hi">200</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPUROX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.33">
+          <p n="IDFisicoStart">32</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.33.1">
+            <e c="Canale" i="Canale.1.1.1.33.1.1">
+              <p n="CHID">ECU 33</p>
+              <p n="ChAbil">0</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">4</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">15</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">32</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 LAUNCHRPM</p>
+              <p n="LabelShortName">LRPM</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_LAUNCHRPM</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">LRPM</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">rpm</p>
+              <e c="SENS" i="SN_ECU_RPM">
+                <p n="Gain">1</p>
+                <p n="Hi">40000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_RPM</p>
+                <p n="Type">undef</p>
+                <p n="UIB">rpm</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_RPM</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.34">
+          <p n="IDFisicoStart">33</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.34.1">
+            <e c="Canale" i="Canale.1.1.1.34.1.1">
+              <p n="CHID">ECU 34</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">11</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">1567</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">33</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 GEAR</p>
+              <p n="LabelShortName">GEAR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_GEAR</p>
+              <p n="MaxFreqIus">20000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">GEAR</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">gear</p>
+              <e c="SENS" i="SN_ECU_GEAR">
+                <p n="Gain">1</p>
+                <p n="Hi">20</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_GEAR</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_GEAR</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_GEAR</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+
+        <e c="MetaCanale" i="MetaCanale.1.1.1.37">
+          <p n="IDFisicoStart">34</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.37.1">
+            <e c="Canale" i="Canale.1.1.1.37.1.1">
+              <p n="CHID">ECU 35</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">4</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">34</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 SEL MAP</p>
+              <p n="LabelShortName">SELM</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_SEL_MAP</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SELM</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_ECU_NUMPURO">
+                <p n="Gain">1</p>
+                <p n="Hi">20</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_NUMPURO</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.38">
+          <p n="IDFisicoStart">35</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.38.1">
+            <e c="Canale" i="Canale.1.1.1.38.1.1">
+              <p n="CHID">ECU 36</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">3460</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">35</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 STEER ANG</p>
+              <p n="LabelShortName">STEER</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_STEER_ANG</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">STEER</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">deg</p>
+              <e c="SENS" i="SN_ECU_ANG_DEGX2">
+                <p n="Gain">1</p>
+                <p n="Hi">1000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">-1000</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_STEERING</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_ANGLE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">deg</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_ANG_DEGX2</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.5</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.39">
+          <p n="IDFisicoStart">36</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.39.1">
+            <e c="Canale" i="Canale.1.1.1.39.1.1">
+              <p n="CHID">ECU 37</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">331141</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">36</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 STEER SPD</p>
+              <p n="LabelShortName">STRS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_STEER_SPD</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">STRS</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">deg/s</p>
+              <e c="SENS" i="SN_ECU_VANG_SEAT_STRSPD">
+                <p n="Gain">1</p>
+                <p n="Hi">3000</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">-3000</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_STEERING</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_ANGLE_SEC_RATIO</p>
+                <p n="Type">undef</p>
+                <p n="UIB">deg/s</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VANG_SEAT_STRSPD</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.04375</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.40">
+          <p n="IDFisicoStart">37</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.40.1">
+            <e c="Canale" i="Canale.1.1.1.40.1.1">
+              <p n="CHID">ECU 38</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">84344848</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">37</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 WH SPD FL</p>
+              <p n="LabelShortName">SPFL</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_WH_SPD_FL</p>
+              <p n="MaxFreqIus">50000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPFL</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">600</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.41">
+          <p n="IDFisicoStart">38</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.41.1">
+            <e c="Canale" i="Canale.1.1.1.41.1.1">
+              <p n="CHID">ECU 39</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">75956240</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">38</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 WH SPD FR</p>
+              <p n="LabelShortName">SPFR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_WH_SPD_FR</p>
+              <p n="MaxFreqIus">50000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPFR</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">600</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.42">
+          <p n="IDFisicoStart">39</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.42.1">
+            <e c="Canale" i="Canale.1.1.1.42.1.1">
+              <p n="CHID">ECU 40</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">50790416</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">39</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 WH SPD RL</p>
+              <p n="LabelShortName">SPRL</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_WH_SPD_RL</p>
+              <p n="MaxFreqIus">50000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPRL</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">600</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.1.43">
+          <p n="IDFisicoStart">40</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer" />
+          <p n="SceltaDUsoMetaCanale">MCCAN1001Default</p>
+          <p n="TipoMetaCanale">203</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.1.43.1">
+            <e c="Canale" i="Canale.1.1.1.43.1.1">
+              <p n="CHID">ECU 41</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC">0</p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High" />
+              <p n="ChDgtBiStatusUsrLbl_Low" />
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">20</p>
+              <p n="ChIntero">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">1</p>
+              <p n="ChTipoDevCont">16</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">28</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRef">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">42401808</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">9</p>
+              <p n="IDFis">40</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">M800 WH SPD RR</p>
+              <p n="LabelShortName">SPRR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">M800_WH_SPD_RR</p>
+              <p n="MaxFreqIus">50000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="ShortName">SPRR</p>
+              <p n="SwTipoCanale">38</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_ECU_VEL_KMHX10">
+                <p n="Gain">1</p>
+                <p n="Hi">600</p>
+                <p n="In">mV</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">1000</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">0.001</p>
+                <p n="PartNumber" />
+                <p n="PathImg" />
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">SN_ECU_VEL_KMHX10</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig" />
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="1">0.1</p>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+      </e>
+      <e c="BusConfiguration" i="BusConfiguration.1.1.4">
+        <p n="bitrate">500000</p>
+        <p n="mode">6</p>
+        <p n="drvname">motLaX</p>
+      </e>
+    </e>
+  </e>
+</canali_ecu>

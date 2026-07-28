@@ -1,0 +1,67 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: RACETECH_EM46_EMX01_03 AIM_LOGGER
+
+BO_ 1680 RACETECH_EM46_EMX01_03_690: 8 RACETECH_EM46_EMX01_03
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Baro : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IAT : 32|8@1+ (1,-50) [-50|205] "C"  AIM_LOGGER
+ SG_ ECT : 40|8@1+ (1,-50) [-50|205] "C"  AIM_LOGGER
+ SG_ Battery : 48|8@1+ (82.19,700) [700|21658.5] "mV"  AIM_LOGGER
+ SG_ Lambda : 56|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+
+BO_ 1681 RACETECH_EM46_EMX01_03_691: 9 RACETECH_EM46_EMX01_03
+ SG_ InjTime : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Speed1 : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ IgnAdv : 40|16@1+ (0.1,-50) [-50|6503.5] "deg"  AIM_LOGGER
+ SG_ Speed2 : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol RACETECH / EM46 EMX01-03, driver 02.00.00, bus mode 6";
+CM_ SG_ 1680 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1680 TPS "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1680 Baro "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1680 IAT "AiM channel CC02, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1680 ECT "AiM channel CC03, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1680 Battery "AiM channel CC07, 10 Hz, physical = raw*82.19+700";
+CM_ SG_ 1680 Lambda "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1681 InjTime "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1681 Speed1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1681 IgnAdv "AiM channel CC11, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1681 Speed2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+
+

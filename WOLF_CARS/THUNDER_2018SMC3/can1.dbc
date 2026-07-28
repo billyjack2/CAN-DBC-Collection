@@ -1,0 +1,177 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: WOLF_CARS_THUNDER_2018SMC3 AIM_LOGGER
+
+BO_ 384 WOLF_CARS_THUNDER_2018SMC3_180: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ GearshiftState : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GearUpshiftOut : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GearDownshiftOut : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ NeutralHalfshift : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 512 WOLF_CARS_THUNDER_2018SMC3_200: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS1 : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ ChangeLightState : 40|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ PitLimitActive : 56|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+
+BO_ 516 WOLF_CARS_THUNDER_2018SMC3_204: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ ECT1 : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EOT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EOP1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FP1 : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 520 WOLF_CARS_THUNDER_2018SMC3_208: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ FuelConsVolLR : 8|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ BrakePressFront : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ BrakePressRear : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ SWA : 56|16@1+ (0.03125,0) [0|2047.97] "deg"  AIM_LOGGER
+
+BO_ 524 WOLF_CARS_THUNDER_2018SMC3_20C: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ LastLapTime : 8|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ LapTimePred : 24|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ LapTime : 40|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ LapNum : 56|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+
+BO_ 528 WOLF_CARS_THUNDER_2018SMC3_210: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ Gear : 8|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+ SG_ GearDash : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ GearVolt : 24|16@1+ (0.0763685,0) [0|5004.81] "V"  AIM_LOGGER
+ SG_ Lam1 : 40|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ VBatt : 56|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 552 WOLF_CARS_THUNDER_2018SMC3_228: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ AirChargeTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ VehSpeed : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ FuelPump1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Fan1 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 556 WOLF_CARS_THUNDER_2018SMC3_22C: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ CalSw : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LimpMode : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MAP1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Fan3Duty : 56|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 560 WOLF_CARS_THUNDER_2018SMC3_230: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ GearblipState : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GearcutState : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PaddleSw : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrFlagsL : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 576 WOLF_CARS_THUNDER_2018SMC3_240: 9 WOLF_CARS_THUNDER_2018SMC3
+ SG_ Spare3 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RevLimitRPM : 24|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+ SG_ SyncState : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Spare4 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 580 WOLF_CARS_THUNDER_2018SMC3_244: 8 WOLF_CARS_THUNDER_2018SMC3
+ SG_ DriverPedalPos : 8|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 1665 WOLF_CARS_THUNDER_2018SMC3_681: 8 WOLF_CARS_THUNDER_2018SMC3
+ SG_ HEADING_GPS : 8|16@1+ (0.01,0) [0|655.35] "deg"  AIM_LOGGER
+ SG_ GPS_SPEED : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ GPS_ALTITUDE : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1667 WOLF_CARS_THUNDER_2018SMC3_683: 8 WOLF_CARS_THUNDER_2018SMC3
+ SG_ ACC_Y : 8|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ ACC_X : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ ACC_Z : 40|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+
+BO_ 1669 WOLF_CARS_THUNDER_2018SMC3_685: 8 WOLF_CARS_THUNDER_2018SMC3
+ SG_ GPS_SAT_NUMB : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1792 WOLF_CARS_THUNDER_2018SMC3_700: 11 WOLF_CARS_THUNDER_2018SMC3
+ SG_ GPS_LATITUDE : 24|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+ SG_ GPS_LONGITUDE : 56|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+
+BO_ 1793 WOLF_CARS_THUNDER_2018SMC3_701: 8 WOLF_CARS_THUNDER_2018SMC3
+ SG_ GPS_UTC_TIME : 24|32@1+ (1,0) [0|4.29497e+09] "s"  AIM_LOGGER
+
+
+CM_ "AiM protocol WOLF CARS / THUNDER 2018SMC3, driver 02.00.03, bus mode 6";
+CM_ SG_ 384 GearshiftState "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 384 GearUpshiftOut "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 384 GearDownshiftOut "AiM channel CC02, 10 Hz, identity";
+CM_ SG_ 384 NeutralHalfshift "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TPS1 "AiM channel CC06, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 512 ChangeLightState "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 PitLimitActive "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 ECT1 "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 EOT "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 EOP1 "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 FP1 "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 FuelConsVolLR "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 BrakePressFront "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 520 BrakePressRear "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 520 SWA "AiM channel CC15, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 524 LastLapTime "AiM channel CC19, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 LapTimePred "AiM channel CC18, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 LapTime "AiM channel CC17, 10 Hz, physical = raw*10+0";
+CM_ SG_ 524 LapNum "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 Gear "AiM channel CC25, 10 Hz, physical = raw*1-2";
+CM_ SG_ 528 GearDash "AiM channel CC22, 10 Hz, identity";
+CM_ SG_ 528 GearVolt "AiM channel CC21, 10 Hz, physical = raw*0.0763685+0";
+CM_ SG_ 528 Lam1 "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 VBatt "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 552 AirChargeTemp "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 552 VehSpeed "AiM channel CC26, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 552 FuelPump1 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 552 Fan1 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 556 CalSw "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 556 LimpMode "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 556 MAP1 "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 556 Fan3Duty "AiM channel CC31, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 560 GearblipState "AiM channel CC34, 10 Hz, identity";
+CM_ SG_ 560 GearcutState "AiM channel CC35, 10 Hz, identity";
+CM_ SG_ 560 PaddleSw "AiM channel CC37, 10 Hz, identity";
+CM_ SG_ 560 ErrFlagsL "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 Spare3 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 RevLimitRPM "AiM channel CC38, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 576 SyncState "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 Spare4 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 DriverPedalPos "AiM channel CC42, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1665 HEADING_GPS "AiM channel CC44, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1665 GPS_SPEED "AiM channel CC43, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1665 GPS_ALTITUDE "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1667 ACC_Y "AiM channel CC46, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1667 ACC_X "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1667 ACC_Z "AiM channel CC48, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1669 GPS_SAT_NUMB "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 GPS_LATITUDE "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 GPS_LONGITUDE "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1793 GPS_UTC_TIME "AiM channel CC52, 10 Hz, physical = raw*1+0";
+
+

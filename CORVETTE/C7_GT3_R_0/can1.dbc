@@ -1,0 +1,101 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: CORVETTE_C7_GT3_R_0 AIM_LOGGER
+
+BO_ 360 CORVETTE_C7_GT3_R_0_168: 9 CORVETTE_C7_GT3_R_0
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Lambda : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 361 CORVETTE_C7_GT3_R_0_169: 9 CORVETTE_C7_GT3_R_0
+ SG_ MAP_press : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Lambda_2 : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Brake_press_FR : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Brake_press_FL : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 368 CORVETTE_C7_GT3_R_0_170: 9 CORVETTE_C7_GT3_R_0
+ SG_ Brake_press_F : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Brake_press_RL : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Brake_press_R : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Brake_press_RR : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 370 CORVETTE_C7_GT3_R_0_172: 9 CORVETTE_C7_GT3_R_0
+ SG_ Water_temp : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Air_temp : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Baro_press : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 372 CORVETTE_C7_GT3_R_0_174: 9 CORVETTE_C7_GT3_R_0
+ SG_ Speed_fr : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_fl : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rl : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Speed_rr : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 374 CORVETTE_C7_GT3_R_0_176: 9 CORVETTE_C7_GT3_R_0
+ SG_ Inje_quanti : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Steer_angle : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Mapping : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Igni_angle : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol CORVETTE / C7_GT3_R_0, driver 00.01.01, bus mode ?";
+CM_ SG_ 360 PPS "AiM channel ECU 3, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 TPS "AiM channel ECU 2, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 360 Lambda "AiM channel ECU 4, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 361 MAP_press "AiM channel ECU 6, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 Lambda_2 "AiM channel ECU 5, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 361 Brake_press_FR "AiM channel ECU 7, 20 Hz, physical = raw*1+0";
+CM_ SG_ 361 Brake_press_FL "AiM channel ECU 8, 20 Hz, physical = raw*1+0";
+CM_ SG_ 368 Brake_press_F "AiM channel ECU 11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 Brake_press_RL "AiM channel ECU 10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 Brake_press_R "AiM channel ECU 12, 20 Hz, physical = raw*1+0";
+CM_ SG_ 368 Brake_press_RR "AiM channel ECU 9, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 Water_temp "AiM channel ECU 13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 Air_temp "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 Gear "AiM channel ECU 15, 20 Hz, physical = raw*1+0";
+CM_ SG_ 370 Baro_press "AiM channel ECU 16, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 372 Speed_fr "AiM channel ECU 17, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_fl "AiM channel ECU 18, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_rl "AiM channel ECU 19, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_rr "AiM channel ECU 20, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Inje_quanti "AiM channel ECU 21, 20 Hz, physical = raw*1+0";
+CM_ SG_ 374 Steer_angle "AiM channel ECU 22, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Mapping "AiM channel ECU 23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 374 Igni_angle "AiM channel ECU 24, 10 Hz, physical = raw*0.1+0";
+
+

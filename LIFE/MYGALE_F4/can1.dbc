@@ -1,0 +1,116 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LIFE_MYGALE_F4 AIM_LOGGER
+
+BO_ 1536 LIFE_MYGALE_F4_600: 9 LIFE_MYGALE_F4
+ SG_ ManifoldPress1Ds : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS1 : 40|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+ SG_ VehSpeed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1537 LIFE_MYGALE_F4_601: 9 LIFE_MYGALE_F4
+ SG_ HighFuelPresDIP1 : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ EnginOilPresEOP1 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelFeedPresFP1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ GearSysPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1538 LIFE_MYGALE_F4_602: 9 LIFE_MYGALE_F4
+ SG_ AirChargeTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ WaterTemp1 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EnginOilTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Spare1 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1539 LIFE_MYGALE_F4_603: 9 LIFE_MYGALE_F4
+ SG_ PedalPosition : 8|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+ SG_ LapNum : 24|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ RollingLapTime : 40|16@1+ (10,0) [0|655350] "ms"  AIM_LOGGER
+ SG_ LastLapTime : 56|16@1+ (1,0) [0|65535] "cs"  AIM_LOGGER
+
+BO_ 1540 LIFE_MYGALE_F4_604: 9 LIFE_MYGALE_F4
+ SG_ EngineEnableStat : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LimpMode : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PedalFault : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS1Fault : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1541 LIFE_MYGALE_F4_605: 9 LIFE_MYGALE_F4
+ SG_ Gear : 8|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+ SG_ GearVoltage : 24|16@1+ (0.763685,0) [0|50048.1] "V"  AIM_LOGGER
+ SG_ PitLimitActive : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VBat : 56|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 1542 LIFE_MYGALE_F4_606: 9 LIFE_MYGALE_F4
+ SG_ BrakePressFront : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ BrakePressRear : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ SteerWheelAngle : 40|16@1+ (0.03125,0) [0|2047.97] "deg"  AIM_LOGGER
+ SG_ Spare2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol LIFE / MYGALE F4, driver 02.00.02, bus mode 6";
+CM_ SG_ 1536 ManifoldPress1Ds "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1536 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 TPS1 "AiM channel CC04, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1536 VehSpeed "AiM channel CC02, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1537 HighFuelPresDIP1 "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 EnginOilPresEOP1 "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 FuelFeedPresFP1 "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 GearSysPress "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 AirChargeTemp "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 WaterTemp1 "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 EnginOilTemp "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 Spare1 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 PedalPosition "AiM channel CC13, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1539 LapNum "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 RollingLapTime "AiM channel CC14, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1539 LastLapTime "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 EngineEnableStat "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1540 LimpMode "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1540 PedalFault "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1540 TPS1Fault "AiM channel CC20, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1541 Gear "AiM channel CC21, 10 Hz, physical = raw*1-2";
+CM_ SG_ 1541 GearVoltage "AiM channel CC22, 10 Hz, physical = raw*0.763685+0";
+CM_ SG_ 1541 PitLimitActive "AiM channel CC24, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1541 VBat "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 BrakePressFront "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1542 BrakePressRear "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1542 SteerWheelAngle "AiM channel CC27, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 1542 Spare2 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+
+VAL_ 1540 EngineEnableStat 0 "OK" 1 "OFF" 2 "-" 3 "-" 4 "HBAT" 5 "-" 6 "-" 7 "TPSS" 100 "EOPT" 102 "EOTT" 103 "ECTT" 104 "FPT" 106 "TBAT" 107 "LEAT" ;
+VAL_ 1540 LimpMode 0 "OFF" 2 "ECTL" 3 "EOTL" 100 "EOPT" 102 "KNKS" 103 "EOTT" 104 "ECTT" 105 "FPT" 106 "PRES" 110 "TBAT" 111 "LEAT" ;
+VAL_ 1540 PedalFault 0 "NO" 1 "YES" ;
+VAL_ 1540 TPS1Fault 0 "NO" 1 "YES" ;
+VAL_ 1541 PitLimitActive 0 "IDLE" 1 "ACT" ;
+

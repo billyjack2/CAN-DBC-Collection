@@ -1,0 +1,161 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_FIA_R4_Oreca AIM_LOGGER
+
+BO_ 280 MARELLI_FIA_R4_Oreca_118: 9 MARELLI_FIA_R4_Oreca
+ SG_ pRailDiag : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ pWater : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ LambdaTgt : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ p21Tgt_Base : 56|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+BO_ 284 MARELLI_FIA_R4_Oreca_11C: 9 MARELLI_FIA_R4_Oreca
+ SG_ EngKillSts : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DgCoil_SC : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DgCoil_OC : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CarSpeed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 288 MARELLI_FIA_R4_Oreca_120: 9 MARELLI_FIA_R4_Oreca
+ SG_ Lambda1Out : 8|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ Gear : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ ErrConfig : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ EngState : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 292 MARELLI_FIA_R4_Oreca_124: 9 MARELLI_FIA_R4_Oreca
+ SG_ p21 : 8|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ nTurbo : 24|16@1+ (0.1,0) [0|6553.5] "krpm"  AIM_LOGGER
+ SG_ MAPsel : 40|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ LaunchActive : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 296 MARELLI_FIA_R4_Oreca_128: 9 MARELLI_FIA_R4_Oreca
+ SG_ pOil : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ pInlet : 24|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ pBaro : 40|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ PartialTripDist : 56|16@1+ (1000,0) [0|6.5535e+07] "km"  AIM_LOGGER
+
+BO_ 300 MARELLI_FIA_R4_Oreca_12C: 9 MARELLI_FIA_R4_Oreca
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ rPedal : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RotLaunchPos : 40|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ pRail : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 304 MARELLI_FIA_R4_Oreca_130: 9 MARELLI_FIA_R4_Oreca
+ SG_ SyncDiag : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SwUpshiftState : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ WG_p21_CmdPID : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ rThrottle : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 308 MARELLI_FIA_R4_Oreca_134: 9 MARELLI_FIA_R4_Oreca
+ SG_ tOil : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tExhaust : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ tAir : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ SyncState : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 312 MARELLI_FIA_R4_Oreca_138: 9 MARELLI_FIA_R4_Oreca
+ SG_ tWater : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tRearDiff : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ TotalTripDist : 40|16@1+ (1000,0) [0|6.5535e+07] "km"  AIM_LOGGER
+ SG_ tOilGbx : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 316 MARELLI_FIA_R4_Oreca_13C: 9 MARELLI_FIA_R4_Oreca
+ SG_ WG_Cmd : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ vFuelCons : 24|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ vBatt : 40|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ vBarrel : 56|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 320 MARELLI_FIA_R4_Oreca_140: 9 MARELLI_FIA_R4_Oreca
+ SG_ SwLaunch_State : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ WG_AdaptOffset : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ VVT1_Diag : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VVT2_Diag : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 324 MARELLI_FIA_R4_Oreca_144: 9 MARELLI_FIA_R4_Oreca
+ SG_ PedThrLearnState : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ EngineCoolFan1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Fuel_Pump : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SwFuelPumpState : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / FIA R4 Oreca, driver 02.00.00, bus mode 6";
+CM_ SG_ 280 pRailDiag "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 280 pWater "AiM channel CC01, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 280 LambdaTgt "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 280 p21Tgt_Base "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 284 EngKillSts "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 284 DgCoil_SC "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 284 DgCoil_OC "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 284 CarSpeed "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 288 Lambda1Out "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 288 Gear "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 ErrConfig "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 EngState "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 292 p21 "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 292 nTurbo "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 MAPsel "AiM channel CC07, 10 Hz, physical = raw*1+1";
+CM_ SG_ 292 LaunchActive "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 296 pOil "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 296 pInlet "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 pBaro "AiM channel CC01, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 PartialTripDist "AiM channel CC14, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 300 RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 300 rPedal "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 300 RotLaunchPos "AiM channel CC18, 10 Hz, physical = raw*1+1";
+CM_ SG_ 300 pRail "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 304 SyncDiag "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 304 SwUpshiftState "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 304 WG_p21_CmdPID "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 304 rThrottle "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 308 tOil "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 308 tExhaust "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 308 tAir "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 308 SyncState "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 312 tWater "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 tRearDiff "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 TotalTripDist "AiM channel CC30, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 312 tOilGbx "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 316 WG_Cmd "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 316 vFuelCons "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 316 vBatt "AiM channel CC31, 10 Hz, physical = raw*10+0";
+CM_ SG_ 316 vBarrel "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 320 SwLaunch_State "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 320 WG_AdaptOffset "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 320 VVT1_Diag "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 320 VVT2_Diag "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 324 PedThrLearnState "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 324 EngineCoolFan1 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 324 Fuel_Pump "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 324 SwFuelPumpState "AiM channel CC46, 10 Hz, physical = raw*1+0";
+
+

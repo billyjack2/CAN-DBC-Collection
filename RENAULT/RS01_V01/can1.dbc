@@ -1,0 +1,55 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: RENAULT_RS01_V01 AIM_LOGGER
+
+BO_ 201 RENAULT_RS01_V01_0C9: 8 RENAULT_RS01_V01
+ SG_ RPM : 0|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.395,0) [0|100.725] "%"  AIM_LOGGER
+
+BO_ 241 RENAULT_RS01_V01_0F1: 8 RENAULT_RS01_V01
+ SG_ Brake_Press : 16|8@1+ (0.39,0) [0|99.45] "bar"  AIM_LOGGER
+
+BO_ 501 RENAULT_RS01_V01_1F5: 8 RENAULT_RS01_V01
+ SG_ GEAR : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol RENAULT / RS01_V01, driver 02.00.01, bus mode 6";
+CM_ SG_ 201 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 201 TPS "AiM channel CC02, 10 Hz, physical = raw*0.395+0";
+CM_ SG_ 241 Brake_Press "AiM channel CC03, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 501 GEAR "AiM channel CC02, 10 Hz, physical = raw*1+0";
+
+

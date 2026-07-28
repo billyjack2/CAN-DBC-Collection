@@ -1,0 +1,84 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KAWASAKI_KRX_1000 AIM_LOGGER
+
+BO_ 256 KAWASAKI_KRX_1000_100: 8 KAWASAKI_KRX_1000
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 275 KAWASAKI_KRX_1000_113: 8 KAWASAKI_KRX_1000
+ SG_ VehicleSpeed : 8|16@1+ (0.0117328,0) [0|768.909] "mph"  AIM_LOGGER
+
+BO_ 288 KAWASAKI_KRX_1000_120: 8 KAWASAKI_KRX_1000
+ SG_ WaterTemp : 8|16@1+ (0.5,-60) [-60|32707.5] "C"  AIM_LOGGER
+ SG_ CVTAirTemp : 32|16@1+ (1,-60) [-60|65475] "F"  AIM_LOGGER
+
+BO_ 289 KAWASAKI_KRX_1000_121: 8 KAWASAKI_KRX_1000
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 521 KAWASAKI_KRX_1000_209: 8 KAWASAKI_KRX_1000
+ SG_ Steering_Angle : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 522 KAWASAKI_KRX_1000_20A: 8 KAWASAKI_KRX_1000
+ SG_ AllWheelDrive : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 556 KAWASAKI_KRX_1000_22C: 8 KAWASAKI_KRX_1000
+ SG_ LowEngaged : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2024 KAWASAKI_KRX_1000_7E8: 8 KAWASAKI_KRX_1000
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OBDII_EngineLoad m4 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ OBDII_MAP m11 : 24|8@1+ (0.01,0) [0|2.55] "psi"  AIM_LOGGER
+ SG_ OBDII_TIming_Adv m14 : 24|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ OBDII_IntakeAirT m15 : 24|8@1+ (1,-40) [-40|215] "F"  AIM_LOGGER
+ SG_ OBDII_TPS m17 : 24|8@1+ (0.392157,0) [0|100] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KAWASAKI / KRX_1000, driver 03.00.01, bus mode 6";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 275 VehicleSpeed "AiM channel CC02, 10 Hz, physical = raw*0.0117328+0";
+CM_ SG_ 288 WaterTemp "AiM channel CC03, 10 Hz, physical = raw*0.5-60";
+CM_ SG_ 288 CVTAirTemp "AiM channel CC04, 10 Hz, physical = raw*1-60";
+CM_ SG_ 289 Gear "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 521 Steering_Angle "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 522 AllWheelDrive "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 556 LowEngaged "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 2024 OBDII_EngineLoad "AiM channel CC09, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 OBDII_MAP "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 OBDII_TIming_Adv "AiM channel CC11, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 2024 OBDII_IntakeAirT "AiM channel CC12, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 OBDII_TPS "AiM channel CC13, 10 Hz, physical = raw*0.392157+0";
+
+

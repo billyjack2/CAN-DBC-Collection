@@ -1,0 +1,116 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LINK_CAN_FULL_LCC AIM_LOGGER
+
+BO_ 1000 LINK_CAN_FULL_LCC_3E8: 9 LINK_CAN_FULL_LCC
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM m0 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Speed3 m6 : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ At2 m7 : 24|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ Iat m2 : 24|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ Egt m8 : 24|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ InjDc m1 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ InjTim m3 : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ AfrTarget m4 : 24|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+ SG_ OilPress m5 : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ CrankPr m9 : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ DigIn5 m16 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DigIn8 m17 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Speed1 m5 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed4 m6 : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ DiffTemp m9 : 40|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ At3 m7 : 40|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ Map m0 : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Tps m1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ BattVolt m2 : 40|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+ SG_ IgnTim m3 : 40|16@1+ (1,-100) [-100|65435] "deg"  AIM_LOGGER
+ SG_ FuelPress m4 : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ EngCoolP m8 : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ DigIn6 m16 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DigIn9 m17 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Gear m2 : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ Speed2 m5 : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ At4 m7 : 56|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ OilT m4 : 56|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ Ect m1 : 56|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ At1 m6 : 56|16@1+ (1,-50) [-50|65485] "C"  AIM_LOGGER
+ SG_ Mgp m0 : 56|16@1+ (0.01,-1) [-1|654.35] "bar"  AIM_LOGGER
+ SG_ Wbo2Lam1 m3 : 56|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+ SG_ ExhBackPress m8 : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ AnVolt11 m9 : 56|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+ SG_ DigIn7 m16 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DigIn10 m17 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ SG_ 1000 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 Speed3 "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 At2 "AiM channel CC14, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 Iat "AiM channel CC05, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 Egt "AiM channel CC22, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 InjDc "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 InjTim "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 AfrTarget "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 OilPress "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 CrankPr "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 DigIn5 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 DigIn8 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 Speed1 "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 Speed4 "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 DiffTemp "AiM channel CC25, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 At3 "AiM channel CC15, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 Map "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 Tps "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 BattVolt "AiM channel CC06, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1000 IgnTim "AiM channel CC29, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1000 FuelPress "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 EngCoolP "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 DigIn6 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 DigIn9 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 Gear "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1000 Speed2 "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1000 At4 "AiM channel CC13, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 OilT "AiM channel CC16, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 Ect "AiM channel CC19, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 At1 "AiM channel CC12, 10 Hz, physical = raw*1-50";
+CM_ SG_ 1000 Mgp "AiM channel CC03, 10 Hz, physical = raw*0.01-1";
+CM_ SG_ 1000 Wbo2Lam1 "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 ExhBackPress "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1000 AnVolt11 "AiM channel CC27, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1000 DigIn7 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1000 DigIn10 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+
+VAL_ 1000 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

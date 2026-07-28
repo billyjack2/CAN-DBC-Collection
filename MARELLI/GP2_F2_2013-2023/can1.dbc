@@ -1,0 +1,74 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_GP2_F2_2013_2023 AIM_LOGGER
+
+BO_ 771 MARELLI_GP2_F2_2013_2023_303: 9 MARELLI_GP2_F2_2013_2023
+ SG_ MUX M : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OilPress m3 : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ RPM m1 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ VehicleSpeed m2 : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Conso m7 : 24|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ FrontBrakePress m2 : 32|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ RearBrakePress m2 : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Battery m1 : 40|16@1+ (1000,0) [0|6.5535e+07] "V"  AIM_LOGGER
+ SG_ HydroPress m3 : 40|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ Gear m1 : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ OilTemp m3 : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ WaterTemp m2 : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ ManifoldPress m4 : 48|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ ThrottlePos m1 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Barrel m7 : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AirTemp m2 : 56|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / GP2 F2 2013-2023, driver 02.00.01, bus mode 6";
+CM_ SG_ 771 OilPress "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 VehicleSpeed "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Conso "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 FrontBrakePress "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 RearBrakePress "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Battery "AiM channel CC02, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 771 HydroPress "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Gear "AiM channel CC03, 10 Hz, identity";
+CM_ SG_ 771 OilTemp "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 WaterTemp "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 ManifoldPress "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 ThrottlePos "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Barrel "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 AirTemp "AiM channel CC09, 10 Hz, physical = raw*1+0";
+
+

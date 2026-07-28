@@ -1,0 +1,138 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_MUSTANG_2010 AIM_LOGGER
+
+BO_ 115 FORD_MUSTANG_2010_073: 8 FORD_MUSTANG_2010
+ SG_ YawRate : 8|15@1+ (0.1,-360) [-360|2916.7] "deg/s"  AIM_LOGGER
+ SG_ LateralAcc : 25|14@1+ (0.00101937,-3.0581) [-3.0581|13.6422] "g"  AIM_LOGGER
+
+BO_ 128 FORD_MUSTANG_2010_080: 8 FORD_MUSTANG_2010
+ SG_ SWAngle : 9|14@1+ (1,-1000) [-1000|15383] "deg"  AIM_LOGGER
+
+BO_ 340 FORD_MUSTANG_2010_154: 8 FORD_MUSTANG_2010
+ SG_ TurboBoost : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 512 FORD_MUSTANG_2010_200: 8 FORD_MUSTANG_2010
+ SG_ TrqAct : 8|16@1+ (1,-10000) [-10000|55535] "Nm"  AIM_LOGGER
+ SG_ BrakeLampSw : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrqSource : 51|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+
+BO_ 513 FORD_MUSTANG_2010_201: 8 FORD_MUSTANG_2010
+ SG_ RPM : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ SpeedVeh : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ PedalPosition : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 529 FORD_MUSTANG_2010_211: 8 FORD_MUSTANG_2010
+ SG_ ABSEvent : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESPEvent : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 533 FORD_MUSTANG_2010_215: 9 FORD_MUSTANG_2010
+ SG_ SpeedFL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+BO_ 560 FORD_MUSTANG_2010_230: 8 FORD_MUSTANG_2010
+ SG_ Gear : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1045 FORD_MUSTANG_2010_415: 8 FORD_MUSTANG_2010
+ SG_ ABSTelTal : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ BrakeWrnTelTal : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ TyreSize : 56|8@1+ (0.00285714,0) [0|0.728571] ""  AIM_LOGGER
+
+BO_ 1047 FORD_MUSTANG_2010_417: 8 FORD_MUSTANG_2010
+ SG_ TCSEngEvent : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCSBrakeEvent : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ StabCtrlMTXT : 11|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ StabCtrlTeltal : 14|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1056 FORD_MUSTANG_2010_420: 8 FORD_MUSTANG_2010
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelFlow : 16|8@1+ (7.88501e-06,0) [0|0.00201068] "l"  AIM_LOGGER
+ SG_ FailSafeCool : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MILTelTal : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ETCTelTal : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchPedalSw : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1072 FORD_MUSTANG_2010_430: 8 FORD_MUSTANG_2010
+ SG_ FuelLevelMean : 0|8@1+ (0.435223,-5.2) [-5.2|105.782] "%"  AIM_LOGGER
+ SG_ FuelInst1 : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ FuelInst2 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 1279 FORD_MUSTANG_2010_4FF: 8 FORD_MUSTANG_2010
+ SG_ TyreRvMile : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AxleRatio : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / MUSTANG 2010, driver 02.00.00, bus mode 6";
+CM_ SG_ 115 YawRate "AiM channel CC01, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 115 LateralAcc "AiM channel CC02, 10 Hz, physical = raw*0.00101937-3.0581";
+CM_ SG_ 128 SWAngle "AiM channel CC03, 10 Hz, physical = raw*1-1000";
+CM_ SG_ 340 TurboBoost "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TrqAct "AiM channel CC05, 10 Hz, physical = raw*1-10000";
+CM_ SG_ 512 BrakeLampSw "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TrqSource "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 RPM "AiM channel CC08, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 513 SpeedVeh "AiM channel CC09, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 513 PedalPosition "AiM channel CC10, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 529 ABSEvent "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 ESPEvent "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 SpeedFL "AiM channel CC13, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedFR "AiM channel CC14, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedRL "AiM channel CC15, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedRR "AiM channel CC16, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 560 Gear "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1045 ABSTelTal "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1045 BrakeWrnTelTal "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1045 TyreSize "AiM channel CC18, 10 Hz, physical = raw*0.00285714+0";
+CM_ SG_ 1047 TCSEngEvent "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1047 TCSBrakeEvent "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1047 StabCtrlMTXT "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1047 StabCtrlTeltal "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 WaterTemp "AiM channel CC25, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 FuelFlow "AiM channel CC26, 10 Hz, physical = raw*7.88501e-06+0";
+CM_ SG_ 1056 FailSafeCool "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 MILTelTal "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ETCTelTal "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ClutchPedalSw "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1072 FuelLevelMean "AiM channel CC31, 10 Hz, physical = raw*0.435223-5.2";
+CM_ SG_ 1072 FuelInst1 "AiM channel CC32, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1072 FuelInst2 "AiM channel CC33, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1279 TyreRvMile "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1279 AxleRatio "AiM channel CC35, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 560 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" ;
+

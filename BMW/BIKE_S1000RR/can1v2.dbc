@@ -1,0 +1,142 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_BIKE_S1000RR AIM_LOGGER
+
+BO_ 268 BMW_BIKE_S1000RR_10C: 8 BMW_BIKE_S1000RR
+ SG_ TPS : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Clutch : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SideStandSw : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PPS : 48|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 304 BMW_BIKE_S1000RR_130: 8 BMW_BIKE_S1000RR
+ SG_ BrakeR : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BrakeF : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 372 BMW_BIKE_S1000RR_174: 8 BMW_BIKE_S1000RR
+ SG_ RollRate : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ LatAcc : 32|16@1+ (0.0001274,-4.17464) [-4.17464|4.17452] "g"  AIM_LOGGER
+
+BO_ 376 BMW_BIKE_S1000RR_178: 8 BMW_BIKE_S1000RR
+ SG_ YawRate : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ VertAcc : 32|16@1+ (0.0001274,-4.17464) [-4.17464|4.17452] "g"  AIM_LOGGER
+
+BO_ 380 BMW_BIKE_S1000RR_17C: 8 BMW_BIKE_S1000RR
+ SG_ HP4LongAcc : 16|16@1+ (-0.0001274,0) [-8.34916|0] "g"  AIM_LOGGER
+
+BO_ 660 BMW_BIKE_S1000RR_294: 8 BMW_BIKE_S1000RR
+ SG_ SpeedF : 16|16@1+ (0.0625,0) [0|4095.94] "km/h"  AIM_LOGGER
+ SG_ ABSOff : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 668 BMW_BIKE_S1000RR_29C: 8 BMW_BIKE_S1000RR
+ SG_ HP4PotF : 40|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ HP4PotR : 52|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+
+BO_ 672 BMW_BIKE_S1000RR_2A0: 8 BMW_BIKE_S1000RR
+ SG_ HP4Banking : 8|16@1+ (0.00271739,0) [0|178.084] "deg"  AIM_LOGGER
+
+BO_ 676 BMW_BIKE_S1000RR_2A4: 8 BMW_BIKE_S1000RR
+ SG_ HP4SpeedR2 : 24|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ HP4SpeedBike : 36|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ HP4SpeedF2 : 48|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+
+BO_ 680 BMW_BIKE_S1000RR_2A8: 8 BMW_BIKE_S1000RR
+ SG_ BrkFail : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpeedR : 16|16@1+ (0.0643,0) [0|4213.9] "km/h"  AIM_LOGGER
+
+BO_ 684 BMW_BIKE_S1000RR_2AC: 8 BMW_BIKE_S1000RR
+ SG_ TCOff : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCact : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ HP4SelTC : 16|4@1+ (1,-7) [-7|8] ""  AIM_LOGGER
+ SG_ HP4LaunchCtrl : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 700 BMW_BIKE_S1000RR_2BC: 8 BMW_BIKE_S1000RR
+ SG_ ChkEngine : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressSw : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WaterTemp : 16|8@1+ (0.75,-25) [-25|166.25] "C"  AIM_LOGGER
+ SG_ EWSCtrl : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gear : 44|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Neutral : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IntakeAirTemp : 56|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+BO_ 736 BMW_BIKE_S1000RR_2E0: 8 BMW_BIKE_S1000RR
+ SG_ SelMap : 16|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ MapMenu : 19|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 1982 BMW_BIKE_S1000RR_7BE: 8 BMW_BIKE_S1000RR
+ SG_ LongAcc : 48|16@1+ (0.001,-32.768) [-32.768|32.767] "g"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / BIKE S1000RR, driver 02.00.13, bus mode 6";
+CM_ SG_ 268 TPS "AiM channel CC02, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 268 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 Clutch "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 SideStandSw "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 PPS "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 304 BrakeR "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 304 BrakeF "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 372 RollRate "AiM channel CC09, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 372 LatAcc "AiM channel CC08, 10 Hz, physical = raw*0.0001274-4.17464";
+CM_ SG_ 376 YawRate "AiM channel CC11, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 376 VertAcc "AiM channel CC10, 10 Hz, physical = raw*0.0001274-4.17464";
+CM_ SG_ 380 HP4LongAcc "AiM channel CC12, 10 Hz, physical = raw*-0.0001274+0";
+CM_ SG_ 660 SpeedF "AiM channel CC13, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 660 ABSOff "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 668 HP4PotF "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 668 HP4PotR "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 672 HP4Banking "AiM channel CC17, 10 Hz, physical = raw*0.00271739+0";
+CM_ SG_ 676 HP4SpeedR2 "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 676 HP4SpeedBike "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 676 HP4SpeedF2 "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 680 BrkFail "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 680 SpeedR "AiM channel CC21, 10 Hz, physical = raw*0.0643+0";
+CM_ SG_ 684 TCOff "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 684 TCact "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 684 HP4SelTC "AiM channel CC24, 10 Hz, physical = raw*1-7";
+CM_ SG_ 684 HP4LaunchCtrl "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 ChkEngine "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 OilPressSw "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 WaterTemp "AiM channel CC28, 10 Hz, physical = raw*0.75-25";
+CM_ SG_ 700 EWSCtrl "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 Gear "AiM channel CC27, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 700 Neutral "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 IntakeAirTemp "AiM channel CC29, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 736 SelMap "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 736 MapMenu "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1982 LongAcc "AiM channel CC36, 10 Hz, physical = raw*0.001-32.768";
+
+VAL_ 700 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "-" 15 "-" ;
+

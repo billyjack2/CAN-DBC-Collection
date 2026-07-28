@@ -1,0 +1,147 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: A_RACER_RC_Super2_ECU AIM_LOGGER
+
+BO_ 64 A_RACER_RC_Super2_ECU_040: 11 A_RACER_RC_Super2_ECU
+ SG_ MUX M : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Bit_Group_1 m512 : 16|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Bat m514 : 16|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ Inj m521 : 16|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+ SG_ Bit_Group_1_Log m1536 : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MapNum m1537 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Bit_Group_6 m515 : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Bit_Group_2 m512 : 24|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ CL m513 : 24|16@1+ (0.195312,-100) [-100|12699.8] "%"  AIM_LOGGER
+ SG_ TEng m514 : 24|8@1+ (1,-28) [-28|227] "C"  AIM_LOGGER
+ SG_ Bit_Group_7 m515 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ O2V m516 : 24|16@1+ (4.90196,0) [0|321250] "V"  AIM_LOGGER
+ SG_ VS m518 : 24|16@1+ (0.00390625,0) [0|255.996] "km/h"  AIM_LOGGER
+ SG_ MiniProductID m522 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TC_VSSFRRate m1536 : 24|8@1+ (0.78125,0) [0|199.219] "%"  AIM_LOGGER
+ SG_ Engine_Brake m1537 : 24|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+ SG_ Bit_Group_3 m512 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TAir m513 : 32|8@1+ (1,-28) [-28|227] "C"  AIM_LOGGER
+ SG_ TPS m514 : 32|8@1+ (0.00392157,0) [0|1] "%"  AIM_LOGGER
+ SG_ At m515 : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ Bit_Group_8 m516 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Bit_Group_10 m520 : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ FA m521 : 32|16@1+ (0.78125,0) [0|51199.2] "%"  AIM_LOGGER
+ SG_ ISC m522 : 32|8@1+ (0.00390625,0) [0|0.996094] "%"  AIM_LOGGER
+ SG_ Bit_Group_4 m512 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SA m513 : 40|8@1+ (1,-128) [-128|127] ""  AIM_LOGGER
+ SG_ TF m517 : 40|32@1+ (3.90625e-06,0) [0|16777.2] "l"  AIM_LOGGER
+ SG_ AF m519 : 40|32@1+ (1.52588e-05,0) [0|65536] ""  AIM_LOGGER
+ SG_ MisC m522 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Cyl1ExpectMAP m1536 : 40|16@1+ (3.90625e-05,0) [0|2.55996] "bar"  AIM_LOGGER
+ SG_ Bit_Group_11 m520 : 44|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ AFR m512 : 48|8@1+ (0.1,0) [0|25.5] "A/F"  AIM_LOGGER
+ SG_ PW m514 : 48|16@1+ (0.00533333,0) [0|349.52] "ms"  AIM_LOGGER
+ SG_ AP m515 : 48|16@1+ (3.90625e-05,0) [0|2.55996] "bar"  AIM_LOGGER
+ SG_ VM m516 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LRPM m521 : 48|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+ SG_ AEMULT m522 : 48|8@1+ (0.0078125,0) [0|1.99219] ""  AIM_LOGGER
+ SG_ Gear m1536 : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ BL m512 : 56|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ RPM m513 : 56|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Bit_Group_5 m514 : 56|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ IdleA m515 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Bit_Group_9 m516 : 56|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+ SG_ AvF m517 : 56|16@1+ (3.91236e-06,0) [0|0.256397] "UKgal/h"  AIM_LOGGER
+ SG_ IF m518 : 56|32@1+ (1.52588e-05,0) [0|65536] ""  AIM_LOGGER
+ SG_ WAF m520 : 56|16@1+ (0.01,0) [0|655.35] "A/F"  AIM_LOGGER
+ SG_ TPS_idx m522 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Bit_Group_2_Log m1536 : 56|5@1+ (1,0) [0|31] ""  AIM_LOGGER
+
+BO_ 256 A_RACER_RC_Super2_ECU_100: 8 A_RACER_RC_Super2_ECU
+ SG_ Dis : 24|32@1+ (1,0) [0|4.29497e+09] "ft"  AIM_LOGGER
+
+BO_ 257 A_RACER_RC_Super2_ECU_101: 8 A_RACER_RC_Super2_ECU
+ SG_ VRPM : 8|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+
+
+CM_ "AiM protocol A-RACER / RC Super2 ECU, driver 02.00.04, bus mode 6";
+CM_ SG_ 64 Bit_Group_1 "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bat "AiM channel CC11, 10 Hz, physical = raw*100+0";
+CM_ SG_ 64 Inj "AiM channel CC33, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 64 Bit_Group_1_Log "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 MapNum "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_6 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_2 "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 CL "AiM channel CC07, 10 Hz, physical = raw*0.195312-100";
+CM_ SG_ 64 TEng "AiM channel CC12, 10 Hz, physical = raw*1-28";
+CM_ SG_ 64 Bit_Group_7 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 O2V "AiM channel CC21, 10 Hz, physical = raw*4.90196+0";
+CM_ SG_ 64 VS "AiM channel CC27, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 64 MiniProductID "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 TC_VSSFRRate "AiM channel CC43, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 64 Engine_Brake "AiM channel CC49, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 64 Bit_Group_3 "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 TAir "AiM channel CC08, 10 Hz, physical = raw*1-28";
+CM_ SG_ 64 TPS "AiM channel CC13, 10 Hz, physical = raw*0.00392157+0";
+CM_ SG_ 64 At "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 64 Bit_Group_8 "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_10 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 FA "AiM channel CC34, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 64 ISC "AiM channel CC37, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 64 Bit_Group_4 "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 SA "AiM channel CC09, 10 Hz, physical = raw*1-128";
+CM_ SG_ 64 TF "AiM channel CC25, 10 Hz, physical = raw*3.90625e-06+0";
+CM_ SG_ 64 AF "AiM channel CC29, 10 Hz, physical = raw*1.52588e-05+0";
+CM_ SG_ 64 MisC "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Cyl1ExpectMAP "AiM channel CC44, 10 Hz, physical = raw*3.90625e-05+0";
+CM_ SG_ 64 Bit_Group_11 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 AFR "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 64 PW "AiM channel CC14, 10 Hz, physical = raw*0.00533333+0";
+CM_ SG_ 64 AP "AiM channel CC19, 10 Hz, physical = raw*3.90625e-05+0";
+CM_ SG_ 64 VM "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 LRPM "AiM channel CC35, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 64 AEMULT "AiM channel CC39, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 64 Gear "AiM channel CC45, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 64 BL "AiM channel CC06, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 64 RPM "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_5 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 IdleA "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_9 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 AvF "AiM channel CC26, 10 Hz, physical = raw*3.91236e-06+0";
+CM_ SG_ 64 IF "AiM channel CC28, 10 Hz, physical = raw*1.52588e-05+0";
+CM_ SG_ 64 WAF "AiM channel CC32, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 64 TPS_idx "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 Bit_Group_2_Log "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 Dis "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 VRPM "AiM channel CC52, 10 Hz, physical = raw*5.99999+0";
+
+VAL_ 64 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

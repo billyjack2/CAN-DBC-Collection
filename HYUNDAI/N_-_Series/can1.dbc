@@ -1,0 +1,180 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HYUNDAI_N___Series AIM_LOGGER
+
+BO_ 339 HYUNDAI_N___Series_153: 8 HYUNDAI_N___Series
+ SG_ ECU_ABS_ACT : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 399 HYUNDAI_N___Series_18F: 8 HYUNDAI_N___Series
+ SG_ ECU_AMB_T : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ S_18FB2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_18FB5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 512 HYUNDAI_N___Series_200: 8 HYUNDAI_N___Series
+ SG_ ECU_MAF : 0|16@1+ (0.166667,0) [0|10922.5] "kg/s"  AIM_LOGGER
+
+BO_ 544 HYUNDAI_N___Series_220: 8 HYUNDAI_N___Series
+ SG_ ECU_LAT_g : 0|12@1+ (0.001,-1.025) [-1.025|3.07] "g"  AIM_LOGGER
+ SG_ ECU_LONG_g : 12|12@1+ (0.0005,-1.028) [-1.028|1.0195] "g"  AIM_LOGGER
+ SG_ ECU_BRK_PRESS : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ ECU_BRK_PRESS1 : 26|12@1+ (0.1,0) [0|409.5] "bar"  AIM_LOGGER
+
+BO_ 608 HYUNDAI_N___Series_260: 8 HYUNDAI_N___Series
+ SG_ S_260B0 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_260B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_260B2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_260B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 688 HYUNDAI_N___Series_2B0: 8 HYUNDAI_N___Series
+ SG_ ECU_STEER_ANGLE : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ECU_STEER_SPD : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+
+BO_ 790 HYUNDAI_N___Series_316: 8 HYUNDAI_N___Series
+ SG_ S_316B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ S_316B4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_316B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 809 HYUNDAI_N___Series_329: 8 HYUNDAI_N___Series
+ SG_ ECU_ENG_TEMP1 : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ ECU_OIL_T : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_SWITCHES : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_BRK_SW : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_329B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_PEDAL : 48|8@1+ (0.3906,0) [0|99.603] "%"  AIM_LOGGER
+
+BO_ 899 HYUNDAI_N___Series_383: 8 HYUNDAI_N___Series
+ SG_ S_383B4_FuelPerc : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 902 HYUNDAI_N___Series_386: 8 HYUNDAI_N___Series
+ SG_ ECU_WS_FL : 0|14@1+ (0.03125,0) [0|511.969] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FR : 16|14@1+ (0.03125,0) [0|511.969] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RL : 32|14@1+ (0.03125,0) [0|511.969] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 48|14@1+ (0.03125,0) [0|511.969] "km/h"  AIM_LOGGER
+
+BO_ 1008 HYUNDAI_N___Series_3F0: 8 HYUNDAI_N___Series
+ SG_ ECU_LSD_TQC_CUR : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1170 HYUNDAI_N___Series_492: 8 HYUNDAI_N___Series
+ SG_ ECU_BST_PRE : 20|12@1+ (0.001322,0) [0|5.41359] "bar"  AIM_LOGGER
+ SG_ ECU_ENG_OIL_T : 32|8@1+ (0.75,-40) [-40|151.25] "C"  AIM_LOGGER
+ SG_ ECU_GEAR : 43|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+
+BO_ 1287 HYUNDAI_N___Series_507: 8 HYUNDAI_N___Series
+ SG_ ECU_HILL_DESCEND : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_DYN_CTRL : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1345 HYUNDAI_N___Series_541: 8 HYUNDAI_N___Series
+ SG_ ECU_DASH_LIGHT1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_DASH_LIGHT2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_DASH_LIGHT4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_DASH_LIGHT5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_DASH_LIGHT7 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1349 HYUNDAI_N___Series_545: 8 HYUNDAI_N___Series
+ SG_ ECU_V_BATTERY : 24|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+BO_ 1351 HYUNDAI_N___Series_547: 8 HYUNDAI_N___Series
+ SG_ ECU_IAT : 16|8@1+ (0.75,-48) [-48|143.25] ""  AIM_LOGGER
+
+BO_ 1353 HYUNDAI_N___Series_549: 8 HYUNDAI_N___Series
+ SG_ S_549B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_549C3 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1366 HYUNDAI_N___Series_556: 8 HYUNDAI_N___Series
+ SG_ ECU_THROTTLE : 0|8@1+ (0.393701,0) [0|100.394] "%"  AIM_LOGGER
+ SG_ ECU_ENG_TMP : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ RPM_01 : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ S_556B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1367 HYUNDAI_N___Series_557: 8 HYUNDAI_N___Series
+ SG_ S_557B4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol HYUNDAI / N - Series, driver 02.00.06, bus mode 6";
+CM_ SG_ 339 ECU_ABS_ACT "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 399 ECU_AMB_T "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 399 S_18FB2 "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 399 S_18FB5 "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ECU_MAF "AiM channel CC05, 10 Hz, physical = raw*0.166667+0";
+CM_ SG_ 544 ECU_LAT_g "AiM channel CC08, 10 Hz, physical = raw*0.001-1.025";
+CM_ SG_ 544 ECU_LONG_g "AiM channel CC09, 10 Hz, physical = raw*0.0005-1.028";
+CM_ SG_ 544 ECU_BRK_PRESS "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 544 ECU_BRK_PRESS1 "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 608 S_260B0 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 S_260B1 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 S_260B2 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 S_260B5 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 688 ECU_STEER_ANGLE "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 688 ECU_STEER_SPD "AiM channel CC15, 10 Hz, physical = raw*4+0";
+CM_ SG_ 790 S_316B1 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 790 ECU_RPM "AiM channel CC16, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 790 S_316B4 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 790 S_316B5 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 ECU_ENG_TEMP1 "AiM channel CC20, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 809 ECU_OIL_T "AiM channel CC24, 10 Hz, physical = raw*1-40";
+CM_ SG_ 809 ECU_SWITCHES "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 ECU_BRK_SW "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 S_329B5 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 ECU_PEDAL "AiM channel CC21, 10 Hz, physical = raw*0.3906+0";
+CM_ SG_ 899 S_383B4_FuelPerc "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 902 ECU_WS_FL "AiM channel CC27, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 902 ECU_WS_FR "AiM channel CC28, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 902 ECU_WS_RL "AiM channel CC29, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 902 ECU_WS_RR "AiM channel CC30, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 1008 ECU_LSD_TQC_CUR "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1170 ECU_BST_PRE "AiM channel CC34, 10 Hz, physical = raw*0.001322+0";
+CM_ SG_ 1170 ECU_ENG_OIL_T "AiM channel CC32, 10 Hz, physical = raw*0.75-40";
+CM_ SG_ 1170 ECU_GEAR "AiM channel CC33, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1287 ECU_HILL_DESCEND "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1287 ECU_DYN_CTRL "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1345 ECU_DASH_LIGHT1 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1345 ECU_DASH_LIGHT2 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1345 ECU_DASH_LIGHT4 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1345 ECU_DASH_LIGHT5 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1345 ECU_DASH_LIGHT7 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1349 ECU_V_BATTERY "AiM channel CC42, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1351 ECU_IAT "AiM channel CC43, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 1353 S_549B1 "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1353 S_549C3 "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1366 ECU_THROTTLE "AiM channel CC47, 10 Hz, physical = raw*0.393701+0";
+CM_ SG_ 1366 ECU_ENG_TMP "AiM channel CC46, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1366 RPM_01 "AiM channel CC48, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1366 S_556B5 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1367 S_557B4 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+
+VAL_ 1170 ECU_GEAR 0 "-" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" 8 "-" ;
+

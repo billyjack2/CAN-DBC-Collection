@@ -1,0 +1,140 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_FunCup_40VWHX3A2 AIM_LOGGER
+
+BO_ 256 BOSCH_FunCup_40VWHX3A2_100: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_GEARGCU : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1904 BOSCH_FunCup_40VWHX3A2_770: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_TI1 : 0|8@1+ (1,0) [0|255] "ms"  AIM_LOGGER
+
+BO_ 1905 BOSCH_FunCup_40VWHX3A2_771: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_TIBASE : 0|8@1+ (1,0) [0|255] "ms"  AIM_LOGGER
+ SG_ MS4_TIPRAIL : 8|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ MS4_LAMCTRL : 40|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ MS4_RAIL_PRESS : 56|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 1906 BOSCH_FunCup_40VWHX3A2_772: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_IGN_ANG : 0|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+
+BO_ 1907 BOSCH_FunCup_40VWHX3A2_773: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_IGN_BASE : 0|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+ SG_ MS4_RPM : 33|15@1+ (1,0) [0|32767] "rpm"  AIM_LOGGER
+ SG_ MS4_ATH : 40|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 1908 BOSCH_FunCup_40VWHX3A2_774: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_LAMBDA1 : 32|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+
+BO_ 1911 BOSCH_FunCup_40VWHX3A2_777: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_GEAR : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ MS4_GEARCUTSTATE : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MS4_GEAR_CUT : 24|8@1+ (196,0) [0|49980] "mV"  AIM_LOGGER
+
+BO_ 1913 BOSCH_FunCup_40VWHX3A2_779: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MS4_ETB : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ MS4_ETBSP : 8|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ MS4_APS : 16|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ MS4_P1 : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MS4_CAMSHPOS : 40|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ MS4_BATT : 48|8@1+ (70.4,0) [0|17952] "V"  AIM_LOGGER
+
+BO_ 1914 BOSCH_FunCup_40VWHX3A2_77A: 8 BOSCH_FunCup_40VWHX3A2
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MS4_TC_ACT : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_GEARCUT : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_LAMCTRL_01 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_INJCUT : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_SPEEDLIMIT : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_ETBSYS : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_KNOCKENABLE : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_STARTENDB : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_REVLIMIT : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_REVB : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_IGNOff : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MS4_TMOT m5 : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MS4_TOIL m4 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MS4_POIL m1 : 40|8@1+ (0.0514,0) [0|13.107] "bar"  AIM_LOGGER
+ SG_ MS4_PAMB m2 : 40|16@1+ (0.0001,0) [0|6.5535] "mbar"  AIM_LOGGER
+ SG_ MS4_FUELLAMP m3 : 40|16@1+ (0.00357143,0) [0|234.054] "l"  AIM_LOGGER
+ SG_ MS4_TLA1 m4 : 48|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ MS4_MAPPOS m2 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MS4_TAIR m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MS4_PFUEL m1 : 56|8@1+ (0.0514,0) [0|13.107] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / FunCup 40VWHX3A2, driver 02.00.03, bus mode 6";
+CM_ SG_ 256 MS4_GEARGCU "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1904 MS4_TI1 "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1905 MS4_TIBASE "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1905 MS4_TIPRAIL "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1905 MS4_LAMCTRL "AiM channel CC06, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1905 MS4_RAIL_PRESS "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1906 MS4_IGN_ANG "AiM channel CC07, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 1907 MS4_IGN_BASE "AiM channel CC09, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 1907 MS4_RPM "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 MS4_ATH "AiM channel CC10, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 1908 MS4_LAMBDA1 "AiM channel CC11, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1911 MS4_GEAR "AiM channel CC12, 10 Hz, identity";
+CM_ SG_ 1911 MS4_GEARCUTSTATE "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1911 MS4_GEAR_CUT "AiM channel CC14, 10 Hz, physical = raw*196+0";
+CM_ SG_ 1913 MS4_ETB "AiM channel CC15, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 MS4_ETBSP "AiM channel CC16, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 MS4_APS "AiM channel CC17, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 MS4_P1 "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1913 MS4_CAMSHPOS "AiM channel CC19, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 MS4_BATT "AiM channel CC20, 10 Hz, physical = raw*70.4+0";
+CM_ SG_ 1914 MS4_TC_ACT "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_GEARCUT "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_LAMCTRL_01 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_INJCUT "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_SPEEDLIMIT "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_ETBSYS "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_KNOCKENABLE "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_STARTENDB "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_REVLIMIT "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_REVB "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_IGNOff "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_TMOT "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1914 MS4_TOIL "AiM channel CC39, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1914 MS4_POIL "AiM channel CC33, 10 Hz, physical = raw*0.0514+0";
+CM_ SG_ 1914 MS4_PAMB "AiM channel CC35, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1914 MS4_FUELLAMP "AiM channel CC38, 10 Hz, physical = raw*0.00357143+0";
+CM_ SG_ 1914 MS4_TLA1 "AiM channel CC40, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1914 MS4_MAPPOS "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MS4_TAIR "AiM channel CC37, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1914 MS4_PFUEL "AiM channel CC34, 10 Hz, physical = raw*0.0514+0";
+
+

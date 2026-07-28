@@ -1,0 +1,69 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_SRA_EDL8 AIM_LOGGER
+
+BO_ 257 MARELLI_SRA_EDL8_101: 9 MARELLI_SRA_EDL8
+ SG_ MUX M : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ EDL8_RPM m27 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ EDL8_ECT m283 : 24|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ EDL8_BATTV m539 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ EDL8_MAP m795 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EDL8_TPS m27 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ EDL8_FUELP m283 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EDL8_GEAR m539 : 40|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ EDL8_AIR_T m795 : 40|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ EDL8_OILP m27 : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EDL8_OILT m283 : 56|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ EDL8_SPEED m539 : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ EDL8_LAMBDA m795 : 56|16@1+ (0.000488281,0) [0|31.9995] "λ"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / SRA_EDL8, driver 02.00.00, bus mode 6";
+CM_ SG_ 257 EDL8_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 EDL8_ECT "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 EDL8_BATTV "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 EDL8_MAP "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 257 EDL8_TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 257 EDL8_FUELP "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 257 EDL8_GEAR "AiM channel CC08, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 257 EDL8_AIR_T "AiM channel CC11, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 EDL8_OILP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 257 EDL8_OILT "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 EDL8_SPEED "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 EDL8_LAMBDA "AiM channel CC12, 10 Hz, physical = raw*0.000488281+0";
+
+VAL_ 257 EDL8_GEAR 48 "-" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "-" 78 "N" ;
+

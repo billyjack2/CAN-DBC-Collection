@@ -1,0 +1,193 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FAST_XFI AIM_LOGGER
+
+BO_ 2680160256 FAST_XFI_1FC00000: 8 FAST_XFI
+ SG_ AccX : 40|8@1+ (0.03125,-4) [-4|3.96875] "g"  AIM_LOGGER
+ SG_ AccY : 48|8@1+ (0.03125,-4) [-4|3.96875] "g"  AIM_LOGGER
+ SG_ AccZ : 56|8@1+ (0.03125,-4) [-4|3.96875] "g"  AIM_LOGGER
+
+BO_ 2680160257 FAST_XFI_1FC00001: 8 FAST_XFI
+ SG_ TroubleC1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TroubleC2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PaPw : 48|16@1+ (0.008,0) [0|524.28] "ms"  AIM_LOGGER
+ SG_ FuelEco : 56|8@1+ (0.0078125,0) [0|1.99219] ""  AIM_LOGGER
+
+BO_ 2680160258 FAST_XFI_1FC00002: 8 FAST_XFI
+ SG_ TargetAFR : 0|8@1+ (0.0625,0) [0|15.9375] "A/F"  AIM_LOGGER
+ SG_ PaFlags : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Flag1 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Flag2 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2680160260 FAST_XFI_1FC00004: 8 FAST_XFI
+ SG_ TPSRaw : 16|8@1+ (19.6078,0) [0|5000] "V"  AIM_LOGGER
+ SG_ CTSRaw : 24|8@1+ (19.6078,0) [0|5000] "V"  AIM_LOGGER
+ SG_ IGNVolt : 48|8@1+ (108,0) [0|27540] "V"  AIM_LOGGER
+
+BO_ 2680160262 FAST_XFI_1FC00006: 8 FAST_XFI
+ SG_ InjPw : 32|16@1+ (0.008,0) [0|524.28] ""  AIM_LOGGER
+
+BO_ 2680160265 FAST_XFI_1FC00009: 8 FAST_XFI
+ SG_ CTSCorr : 8|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ O2Corr : 16|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ AfterStartC : 24|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ ATSCorr : 32|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ BattCorr : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ BaroCorr : 48|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+ SG_ GrossCorr : 56|8@1+ (0.78125,-100) [-100|99.2188] "%"  AIM_LOGGER
+
+BO_ 2680160267 FAST_XFI_1FC0000B: 8 FAST_XFI
+ SG_ Speed : 16|8@1+ (1.6,0) [0|408] "km/h"  AIM_LOGGER
+ SG_ GrosPw : 32|16@1+ (0.008,0) [0|524.28] "ms"  AIM_LOGGER
+ SG_ BasePw : 48|16@1+ (0.008,0) [0|524.28] "ms"  AIM_LOGGER
+
+BO_ 2680160268 FAST_XFI_1FC0000C: 8 FAST_XFI
+ SG_ Baro : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+BO_ 2680160269 FAST_XFI_1FC0000D: 9 FAST_XFI
+ SG_ EGR : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MPG : 16|8@1+ (0.25,0) [0|63.75] ""  AIM_LOGGER
+ SG_ OnTimeS : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2680160271 FAST_XFI_1FC0000F: 8 FAST_XFI
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 2680160272 FAST_XFI_1FC00010: 8 FAST_XFI
+ SG_ SparkAdv : 24|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+
+BO_ 2680160273 FAST_XFI_1FC00011: 8 FAST_XFI
+ SG_ VolEfficen : 32|8@1+ (0.78125,0) [0|199.219] "%"  AIM_LOGGER
+
+BO_ 2680160274 FAST_XFI_1FC00012: 8 FAST_XFI
+ SG_ ATSSparkTrim : 8|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+ SG_ TargAFRGasol : 16|8@1+ (0.0625,0) [0|15.9375] "A/F"  AIM_LOGGER
+ SG_ ActualAFR : 48|8@1+ (0.0625,0) [0|15.9375] "A/F"  AIM_LOGGER
+ SG_ OilPress : 56|8@1+ (0.0270382,0) [0|6.89474] "psi"  AIM_LOGGER
+
+BO_ 2680160275 FAST_XFI_1FC00013: 8 FAST_XFI
+ SG_ H2OPress : 0|8@1+ (0.0270382,0) [0|6.89474] "psi"  AIM_LOGGER
+ SG_ FuelPress : 8|8@1+ (0.0270382,0) [0|6.89474] "psi"  AIM_LOGGER
+ SG_ InjPress : 16|8@1+ (0.0270382,0) [0|6.89474] "psi"  AIM_LOGGER
+ SG_ FuelPCorr : 24|8@1+ (0.78125,-100) [-100|99.2188] ""  AIM_LOGGER
+ SG_ EGT1 : 40|8@1+ (4.4,-32) [-32|1090] "C"  AIM_LOGGER
+ SG_ EGT2 : 48|8@1+ (0.78125,-32) [-32|167.219] "C"  AIM_LOGGER
+
+BO_ 2680160276 FAST_XFI_1FC00014: 8 FAST_XFI
+ SG_ MAP : 40|8@1+ (2,0) [0|510] "bar"  AIM_LOGGER
+
+BO_ 2680160277 FAST_XFI_1FC00015: 8 FAST_XFI
+ SG_ CalibCTS : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 2680160284 FAST_XFI_1FC0001C: 8 FAST_XFI
+ SG_ AuxAnalog1 : 32|8@1+ (19.6721,0) [0|5016.39] "V"  AIM_LOGGER
+ SG_ AuxAnalog2 : 48|8@1+ (19.6721,0) [0|5016.39] "V"  AIM_LOGGER
+
+BO_ 2680160285 FAST_XFI_1FC0001D: 8 FAST_XFI
+ SG_ AuxAnalog3 : 0|8@1+ (19.6721,0) [0|5016.39] "V"  AIM_LOGGER
+ SG_ AuxAnalog4 : 16|8@1+ (19.6721,0) [0|5016.39] "V"  AIM_LOGGER
+ SG_ AuxAnalog5 : 32|8@1+ (19.6721,0) [0|5016.39] "V"  AIM_LOGGER
+ SG_ AuxAnalog6 : 48|8@1+ (0.0196721,0) [0|5.01639] ""  AIM_LOGGER
+
+BO_ 2680160286 FAST_XFI_1FC0001E: 8 FAST_XFI
+ SG_ AuxAnalog7 : 0|8@1+ (0.0196721,0) [0|5.01639] ""  AIM_LOGGER
+ SG_ AuxAnalog8 : 16|8@1+ (0.0196721,0) [0|5.01639] ""  AIM_LOGGER
+ SG_ CrankErr : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ UegoAF : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2680160287 FAST_XFI_1FC0001F: 8 FAST_XFI
+ SG_ CTSSparkTrim : 8|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+ SG_ CTSAFTrim : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol FAST / XFI, driver 02.00.00, bus mode 6";
+CM_ SG_ 2680160256 AccX "AiM channel CC01, 10 Hz, physical = raw*0.03125-4";
+CM_ SG_ 2680160256 AccY "AiM channel CC02, 10 Hz, physical = raw*0.03125-4";
+CM_ SG_ 2680160256 AccZ "AiM channel CC03, 10 Hz, physical = raw*0.03125-4";
+CM_ SG_ 2680160257 TroubleC1 "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160257 TroubleC2 "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160257 PaPw "AiM channel CC04, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 2680160257 FuelEco "AiM channel CC05, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 2680160258 TargetAFR "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2680160258 PaFlags "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160258 Flag1 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160258 Flag2 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160260 TPSRaw "AiM channel CC13, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 2680160260 CTSRaw "AiM channel CC14, 10 Hz, physical = raw*19.6078+0";
+CM_ SG_ 2680160260 IGNVolt "AiM channel CC12, 10 Hz, physical = raw*108+0";
+CM_ SG_ 2680160262 InjPw "AiM channel CC15, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 2680160265 CTSCorr "AiM channel CC17, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160265 O2Corr "AiM channel CC18, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160265 AfterStartC "AiM channel CC19, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160265 ATSCorr "AiM channel CC20, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160265 BattCorr "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160265 BaroCorr "AiM channel CC22, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160265 GrossCorr "AiM channel CC16, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160267 Speed "AiM channel CC23, 10 Hz, physical = raw*1.6+0";
+CM_ SG_ 2680160267 GrosPw "AiM channel CC24, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 2680160267 BasePw "AiM channel CC25, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 2680160268 Baro "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2680160269 EGR "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160269 MPG "AiM channel CC28, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2680160269 OnTimeS "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160271 RPM "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160272 SparkAdv "AiM channel CC31, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2680160273 VolEfficen "AiM channel CC32, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 2680160274 ATSSparkTrim "AiM channel CC34, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 2680160274 TargAFRGasol "AiM channel CC35, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2680160274 ActualAFR "AiM channel CC36, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2680160274 OilPress "AiM channel CC33, 10 Hz, physical = raw*0.0270382+0";
+CM_ SG_ 2680160275 H2OPress "AiM channel CC41, 10 Hz, physical = raw*0.0270382+0";
+CM_ SG_ 2680160275 FuelPress "AiM channel CC39, 10 Hz, physical = raw*0.0270382+0";
+CM_ SG_ 2680160275 InjPress "AiM channel CC40, 10 Hz, physical = raw*0.0270382+0";
+CM_ SG_ 2680160275 FuelPCorr "AiM channel CC42, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 2680160275 EGT1 "AiM channel CC38, 10 Hz, physical = raw*4.4-32";
+CM_ SG_ 2680160275 EGT2 "AiM channel CC37, 10 Hz, physical = raw*0.78125-32";
+CM_ SG_ 2680160276 MAP "AiM channel CC43, 10 Hz, physical = raw*2+0";
+CM_ SG_ 2680160277 CalibCTS "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160284 AuxAnalog1 "AiM channel CC45, 10 Hz, physical = raw*19.6721+0";
+CM_ SG_ 2680160284 AuxAnalog2 "AiM channel CC46, 10 Hz, physical = raw*19.6721+0";
+CM_ SG_ 2680160285 AuxAnalog3 "AiM channel CC48, 10 Hz, physical = raw*19.6721+0";
+CM_ SG_ 2680160285 AuxAnalog4 "AiM channel CC49, 10 Hz, physical = raw*19.6721+0";
+CM_ SG_ 2680160285 AuxAnalog5 "AiM channel CC47, 10 Hz, physical = raw*19.6721+0";
+CM_ SG_ 2680160285 AuxAnalog6 "AiM channel CC50, 10 Hz, physical = raw*0.0196721+0";
+CM_ SG_ 2680160286 AuxAnalog7 "AiM channel CC51, 10 Hz, physical = raw*0.0196721+0";
+CM_ SG_ 2680160286 AuxAnalog8 "AiM channel CC52, 10 Hz, physical = raw*0.0196721+0";
+CM_ SG_ 2680160286 CrankErr "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160286 UegoAF "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2680160287 CTSSparkTrim "AiM channel CC55, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 2680160287 CTSAFTrim "AiM channel CC56, 10 Hz, physical = raw*1+0";
+
+

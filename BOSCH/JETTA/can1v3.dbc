@@ -1,0 +1,124 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_JETTA AIM_LOGGER
+
+BO_ 194 BOSCH_JETTA_0C2: 8 BOSCH_JETTA
+ SG_ SteerAngle : 0|16@1+ (0.04375,0) [0|2867.16] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 16|15@1+ (0.04375,0) [0|1433.56] "deg/s"  AIM_LOGGER
+
+BO_ 416 BOSCH_JETTA_1A0: 8 BOSCH_JETTA
+ SG_ Speed2 : 16|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+
+BO_ 640 BOSCH_JETTA_280: 8 BOSCH_JETTA
+ SG_ Clutch : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EngineMoment : 8|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ GasPerc : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 648 BOSCH_JETTA_288: 8 BOSCH_JETTA
+ SG_ WaterTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ Brake : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Speed1 : 24|8@1+ (1.28,0) [0|326.4] "km/h"  AIM_LOGGER
+
+BO_ 800 BOSCH_JETTA_320: 8 BOSCH_JETTA
+ SG_ Fuel : 16|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ SpeedDash : 40|14@1+ (0.005,0) [0|81.915] "km/h"  AIM_LOGGER
+
+BO_ 896 BOSCH_JETTA_380: 8 BOSCH_JETTA
+ SG_ AirTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ ThrotPos : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 978 BOSCH_JETTA_3D2: 8 BOSCH_JETTA
+ SG_ SteerMoment : 0|10@1+ (0.0147,0) [0|15.0381] "Nm"  AIM_LOGGER
+
+BO_ 1056 BOSCH_JETTA_420: 8 BOSCH_JETTA
+ SG_ AtmTemp : 16|8@1+ (0.5,-50) [-50|77.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1088 BOSCH_JETTA_440: 8 BOSCH_JETTA
+ SG_ Gear : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ EngMoment : 24|8@1+ (0.39,0) [0|99.45] "Nm"  AIM_LOGGER
+
+BO_ 1184 BOSCH_JETTA_4A0: 8 BOSCH_JETTA
+ SG_ SpeedFL : 0|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 16|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 48|16@1+ (0.005,0) [0|327.675] "km/h"  AIM_LOGGER
+
+BO_ 1192 BOSCH_JETTA_4A8: 8 BOSCH_JETTA
+ SG_ YawRate : 0|14@1+ (0.01,0) [0|163.83] "deg/s"  AIM_LOGGER
+ SG_ BrakePress : 16|12@1+ (0.1,0) [0|409.5] "bar"  AIM_LOGGER
+
+BO_ 1416 BOSCH_JETTA_588: 8 BOSCH_JETTA
+ SG_ BoostPress : 40|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ EngOilTemp : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1440 BOSCH_JETTA_5A0: 8 BOSCH_JETTA
+ SG_ AccLat : 0|8@1+ (0.01,0) [0|2.55] "g"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / JETTA, driver 02.00.00, bus mode 6";
+CM_ SG_ 194 SteerAngle "AiM channel CC01, 10 Hz, physical = raw*0.04375+0";
+CM_ SG_ 194 SteerSpeed "AiM channel CC02, 10 Hz, physical = raw*0.04375+0";
+CM_ SG_ 416 Speed2 "AiM channel CC03, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 640 Clutch "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 EngineMoment "AiM channel CC05, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 RPM "AiM channel CC04, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 640 GasPerc "AiM channel CC06, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 648 WaterTemp "AiM channel CC09, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 648 Brake "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 648 Speed1 "AiM channel CC08, 10 Hz, physical = raw*1.28+0";
+CM_ SG_ 800 Fuel "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 SpeedDash "AiM channel CC11, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 896 AirTemp "AiM channel CC13, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 ThrotPos "AiM channel CC14, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 978 SteerMoment "AiM channel CC15, 10 Hz, physical = raw*0.0147+0";
+CM_ SG_ 1056 AtmTemp "AiM channel CC17, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 1056 OilTemp "AiM channel CC16, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1088 Gear "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1088 EngMoment "AiM channel CC19, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 1184 SpeedFL "AiM channel CC20, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 SpeedFR "AiM channel CC21, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 SpeedRL "AiM channel CC22, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 SpeedRR "AiM channel CC23, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1192 YawRate "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1192 BrakePress "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1416 BoostPress "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1416 EngOilTemp "AiM channel CC26, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1440 AccLat "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 1088 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

@@ -1,0 +1,84 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_MINI_CHALLANGE_2016 AIM_LOGGER
+
+BO_ 512 BMW_MINI_CHALLANGE_2016_200: 8 BMW_MINI_CHALLANGE_2016
+ SG_ THROTTLE : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ PEDAL : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ P_OIL : 32|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ T_WATER : 40|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ RPM : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 513 BMW_MINI_CHALLANGE_2016_201: 8 BMW_MINI_CHALLANGE_2016
+ SG_ LAMBDA : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ AIR_TEMP : 16|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ FUEL_RAIL_P : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ GEAR : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 514 BMW_MINI_CHALLANGE_2016_202: 8 BMW_MINI_CHALLANGE_2016
+ SG_ MAP_UP : 0|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ MAP_DW : 16|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ BARO : 32|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ V_BATT : 48|8@1+ (100,0) [0|25500] ""  AIM_LOGGER
+ SG_ OIL_T : 56|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+
+BO_ 515 BMW_MINI_CHALLANGE_2016_203: 8 BMW_MINI_CHALLANGE_2016
+ SG_ GEAR_SENS : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BOOST_POT : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VEH_SPD : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / MINI_CHALLANGE_2016, driver 00.01.01, bus mode ?";
+CM_ SG_ 512 THROTTLE "AiM channel ECU 3, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 PEDAL "AiM channel ECU 2, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 P_OIL "AiM channel ECU 13, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 512 T_WATER "AiM channel ECU 5, 10 Hz, physical = raw*1-40";
+CM_ SG_ 512 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 513 LAMBDA "AiM channel ECU 11, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 513 AIR_TEMP "AiM channel ECU 6, 10 Hz, physical = raw*1-40";
+CM_ SG_ 513 FUEL_RAIL_P "AiM channel ECU 9, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 513 GEAR "AiM channel ECU 8, 20 Hz, enumeration, see VAL_";
+CM_ SG_ 514 MAP_UP "AiM channel ECU 15, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 514 MAP_DW "AiM channel ECU 16, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 514 BARO "AiM channel ECU 14, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 514 V_BATT "AiM channel ECU 12, 10 Hz, physical = raw*100+0";
+CM_ SG_ 514 OIL_T "AiM channel ECU 7, 10 Hz, physical = raw*1-40";
+CM_ SG_ 515 GEAR_SENS "AiM channel ECU 4, 20 Hz, physical = raw*1+0";
+CM_ SG_ 515 BOOST_POT "AiM channel ECU 17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 515 VEH_SPD "AiM channel ECU 10, 20 Hz, physical = raw*0.1+0";
+
+VAL_ 513 GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" ;
+

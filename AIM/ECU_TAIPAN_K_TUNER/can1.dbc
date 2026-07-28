@@ -1,0 +1,281 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AIM_ECU_TAIPAN_K_TUNER AIM_LOGGER
+
+BO_ 80 AIM_ECU_TAIPAN_K_TUNER_050: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ COMP : 8|16@1+ (0.0001,0) [0|6.5535] "mbar"  AIM_LOGGER
+ SG_ ANG_COEF : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MED_PRESS : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BLOCKP_DERIV : 56|16@1+ (0.0001,0) [0|6.5535] "mbar"  AIM_LOGGER
+
+BO_ 1024 AIM_ECU_TAIPAN_K_TUNER_400: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ BLOCK_P_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS_CNT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BATTERY_CNT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECT_CNT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1025 AIM_ECU_TAIPAN_K_TUNER_401: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ BARO_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ IAT_CNT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ INJ_BP_CORR : 56|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+BO_ 1026 AIM_ECU_TAIPAN_K_TUNER_402: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ BLOCK_P : 8|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ BARO : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ RPM_360 : 56|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 1027 AIM_ECU_TAIPAN_K_TUNER_403: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ BATTERY : 8|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ INJ_FLOOD_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ VREF : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1028 AIM_ECU_TAIPAN_K_TUNER_404: 8 AIM_ECU_TAIPAN_K_TUNER
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ IAT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_T : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1029 AIM_ECU_TAIPAN_K_TUNER_405: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ IGN_ADV : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_BASE_ADV : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_TIME : 56|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+
+BO_ 1030 AIM_ECU_TAIPAN_K_TUNER_406: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ IGN_ECT_CORR : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_IAT_CORR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_ECT_CORR : 40|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ INJ_IAT_CORR : 56|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+BO_ 1031 AIM_ECU_TAIPAN_K_TUNER_407: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ INJ1_BASE_PHASE : 8|16@1+ (0.1,-360) [-360|6193.5] "deg"  AIM_LOGGER
+ SG_ INJ_BASE_TIME : 24|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ INJ1_PHASE : 40|16@1+ (0.1,-360) [-360|6193.5] "deg"  AIM_LOGGER
+ SG_ INJ1_TIME : 56|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+
+BO_ 1032 AIM_ECU_TAIPAN_K_TUNER_408: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ SMOT_ERR_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ INJ_CRANK_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ INJ1_BATT_CORR : 40|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ TRIM_CORR : 56|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+BO_ 1033 AIM_ECU_TAIPAN_K_TUNER_409: 11 AIM_ECU_TAIPAN_K_TUNER
+ SG_ IGN_BAP_CORR : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_BAP_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ ECU_Serial_N : 56|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1034 AIM_ECU_TAIPAN_K_TUNER_40A: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ INJ1_PERC : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ INJ2_PERC : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TC_ACTIVATION : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ INJ2_PHASE : 56|16@1+ (0.1,-360) [-360|6193.5] "deg"  AIM_LOGGER
+
+BO_ 1035 AIM_ECU_TAIPAN_K_TUNER_40B: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ INJ2_TIME : 8|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ INJ2_BATT_CORR : 24|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ USAGE_TIME_SEC : 40|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+ SG_ USAGE_TIME_MIN : 56|16@1+ (59999.9,0) [0|3.93209e+09] "min"  AIM_LOGGER
+
+BO_ 1036 AIM_ECU_TAIPAN_K_TUNER_40C: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ DTPS : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ INJ_TRANS_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ IGN_TRANS_CORR : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ENG_FLAG : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1037 AIM_ECU_TAIPAN_K_TUNER_40D: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ IGN_TC_CORR : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_TC_CORR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ENG_POS : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ENG_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1038 AIM_ECU_TAIPAN_K_TUNER_40E: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ REF_TIME : 24|32@1+ (1,0) [0|4.29497e+09] "us"  AIM_LOGGER
+ SG_ MAP_SEL : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LAUNCH_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1039 AIM_ECU_TAIPAN_K_TUNER_40F: 8 AIM_ECU_TAIPAN_K_TUNER
+ SG_ ENG_DIAG_HH : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_HL : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_LH : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_LL : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_HH : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_HL : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_LH : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_LL : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1040 AIM_ECU_TAIPAN_K_TUNER_410: 11 AIM_ECU_TAIPAN_K_TUNER
+ SG_ ENG_REV : 24|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ RPM_MEAN_ACC : 56|32@1+ (1,0) [0|4.29497e+09] "rpm/s"  AIM_LOGGER
+
+BO_ 1041 AIM_ECU_TAIPAN_K_TUNER_411: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ DROP_V : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ SPARE_CH_1 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ SPARE_CH_2 : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ EXH_VLV_OPEN : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1042 AIM_ECU_TAIPAN_K_TUNER_412: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ LAMBDA : 8|16@1+ (0.001,0.001) [0.001|65.536] "lambda"  AIM_LOGGER
+ SG_ INJ_USER_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ IGN_USER_CORR : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ TC_MAP_LEV : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1043 AIM_ECU_TAIPAN_K_TUNER_413: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ ROLL : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ PITCH : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ EXH_VALVE_FB_FQ : 40|16@1+ (1,0) [0|65535] "Hz"  AIM_LOGGER
+ SG_ EXH_VLV_FB_DUTY : 56|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 1800 AIM_ECU_TAIPAN_K_TUNER_708: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ EXH_VLV_DUTY : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ DUTY_EWP : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1809 AIM_ECU_TAIPAN_K_TUNER_711: 8 AIM_ECU_TAIPAN_K_TUNER
+ SG_ ACCX : 8|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ ACCY : 24|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ ACCZ : 40|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+
+BO_ 1810 AIM_ECU_TAIPAN_K_TUNER_712: 8 AIM_ECU_TAIPAN_K_TUNER
+ SG_ GYROX : 8|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ GYROY : 24|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ GYROZ : 40|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+
+BO_ 1811 AIM_ECU_TAIPAN_K_TUNER_713: 9 AIM_ECU_TAIPAN_K_TUNER
+ SG_ quat_0 : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ quat_1 : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ quat_2 : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ quat_3 : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 1812 AIM_ECU_TAIPAN_K_TUNER_714: 11 AIM_ECU_TAIPAN_K_TUNER
+ SG_ VIRTUAL_RPM : 56|32@1+ (1,0) [0|4.29497e+09] "rpm"  AIM_LOGGER
+
+
+CM_ "AiM protocol AIM / ECU TAIPAN K TUNER, driver 02.00.06, bus mode 4";
+CM_ SG_ 80 COMP "AiM channel CC01, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 80 ANG_COEF "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 80 MED_PRESS "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 80 BLOCKP_DERIV "AiM channel CC04, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1024 BLOCK_P_CNT "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 TPS_CNT "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 BATTERY_CNT "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 ECT_CNT "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 BARO_CNT "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 IAT_CNT "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 INJ_BP_CORR "AiM channel CC12, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1026 BLOCK_P "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1026 TPS "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1026 BARO "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1026 RPM_360 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1027 BATTERY "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1027 INJ_FLOOD_CORR "AiM channel CC19, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1027 VREF "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1028 ECT "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1028 IAT "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1028 ECU_T "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1029 RPM "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1029 IGN_ADV "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1029 IGN_BASE_ADV "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1029 INJ_TIME "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1030 IGN_ECT_CORR "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1030 IGN_IAT_CORR "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1030 INJ_ECT_CORR "AiM channel CC33, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1030 INJ_IAT_CORR "AiM channel CC34, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1031 INJ1_BASE_PHASE "AiM channel CC36, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 1031 INJ_BASE_TIME "AiM channel CC35, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1031 INJ1_PHASE "AiM channel CC37, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 1031 INJ1_TIME "AiM channel CC38, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1032 SMOT_ERR_CNT "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1032 INJ_CRANK_CORR "AiM channel CC40, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1032 INJ1_BATT_CORR "AiM channel CC42, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1032 TRIM_CORR "AiM channel CC41, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1033 IGN_BAP_CORR "AiM channel CC43, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1033 INJ_BAP_CORR "AiM channel CC44, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1033 ECU_Serial_N "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1034 INJ1_PERC "AiM channel CC46, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1034 INJ2_PERC "AiM channel CC47, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1034 TC_ACTIVATION "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1034 INJ2_PHASE "AiM channel CC48, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 1035 INJ2_TIME "AiM channel CC53, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1035 INJ2_BATT_CORR "AiM channel CC52, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1035 USAGE_TIME_SEC "AiM channel CC51, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1035 USAGE_TIME_MIN "AiM channel CC50, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 1036 DTPS "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1036 INJ_TRANS_CORR "AiM channel CC57, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1036 IGN_TRANS_CORR "AiM channel CC56, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1036 ENG_FLAG "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1037 IGN_TC_CORR "AiM channel CC60, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1037 INJ_TC_CORR "AiM channel CC61, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1037 ENG_POS "AiM channel CC58, 10 Hz, identity";
+CM_ SG_ 1037 ENG_STATE "AiM channel CC59, 10 Hz, identity";
+CM_ SG_ 1038 REF_TIME "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1038 MAP_SEL "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1038 LAUNCH_STATE "AiM channel CC64, 10 Hz, identity";
+CM_ SG_ 1039 ENG_DIAG_HH "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_HL "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_LH "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_LL "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_HH "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_HL "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_LH "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_LL "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1040 ENG_REV "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1040 RPM_MEAN_ACC "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 DROP_V "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 SPARE_CH_1 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 SPARE_CH_2 "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 EXH_VLV_OPEN "AiM channel CC78, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1042 LAMBDA "AiM channel CC82, 10 Hz, physical = raw*0.001+0.001";
+CM_ SG_ 1042 INJ_USER_CORR "AiM channel CC81, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1042 IGN_USER_CORR "AiM channel CC80, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1042 TC_MAP_LEV "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1043 ROLL "AiM channel CC83, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1043 PITCH "AiM channel CC84, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1043 EXH_VALVE_FB_FQ "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1043 EXH_VLV_FB_DUTY "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 EXH_VLV_DUTY "AiM channel CC86, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1800 DUTY_EWP "AiM channel CC87, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 ACCX "AiM channel CC88, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1809 ACCY "AiM channel CC89, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1809 ACCZ "AiM channel CC90, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROX "AiM channel CC93, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROY "AiM channel CC92, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROZ "AiM channel CC91, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1811 quat_0 "AiM channel CC96, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1811 quat_1 "AiM channel CC94, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1811 quat_2 "AiM channel CC95, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1811 quat_3 "AiM channel CC97, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1812 VIRTUAL_RPM "AiM channel CC98, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_296_GT3 AIM_LOGGER
+
+BO_ 257 FERRARI_296_GT3_101: 8 FERRARI_296_GT3
+ SG_ Engine_Oil_T : 56|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 258 FERRARI_296_GT3_102: 8 FERRARI_296_GT3
+ SG_ Engine_Coolant_T : 47|7@1+ (1,0) [0|127] "C"  AIM_LOGGER
+
+BO_ 259 FERRARI_296_GT3_103: 8 FERRARI_296_GT3
+ SG_ Ambient_Press : 0|14@1+ (0.0001,0) [0|1.6383] "bar"  AIM_LOGGER
+ SG_ Oil_Press : 48|7@1+ (0.1,0) [0|12.7] "bar"  AIM_LOGGER
+
+BO_ 260 FERRARI_296_GT3_104: 8 FERRARI_296_GT3
+ SG_ Water_Press : 42|7@1+ (0.1,0) [0|12.7] "bar"  AIM_LOGGER
+
+BO_ 272 FERRARI_296_GT3_110: 8 FERRARI_296_GT3
+ SG_ Throttle_Pos : 14|14@1+ (0.01,0) [0|163.83] "%"  AIM_LOGGER
+ SG_ Engine_RPM : 42|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+
+BO_ 368 FERRARI_296_GT3_170: 8 FERRARI_296_GT3
+ SG_ TCStage1 : 38|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCStage2 : 42|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCStage3 : 46|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 369 FERRARI_296_GT3_171: 8 FERRARI_296_GT3
+ SG_ ABS_SwPos : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 384 FERRARI_296_GT3_180: 8 FERRARI_296_GT3
+ SG_ Brake_Press_F : 13|14@1+ (0.01,0) [0|163.83] "bar"  AIM_LOGGER
+ SG_ Brake_Press_R : 27|14@1+ (0.01,0) [0|163.83] "bar"  AIM_LOGGER
+
+BO_ 385 FERRARI_296_GT3_181: 8 FERRARI_296_GT3
+ SG_ VSpeed : 0|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Fuel_Level : 17|7@1+ (0.1,0) [0|12.7] "l"  AIM_LOGGER
+ SG_ Steer_Angle : 40|16@1+ (-0.1,0) [-6553.5|0] "deg"  AIM_LOGGER
+ SG_ Battery_Voltage : 56|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+
+BO_ 387 FERRARI_296_GT3_183: 8 FERRARI_296_GT3
+ SG_ Acc_X : 0|13@1+ (0.001,0) [0|8.191] "g"  AIM_LOGGER
+ SG_ Acc_Y : 13|13@1+ (0.001,0) [0|8.191] "g"  AIM_LOGGER
+
+BO_ 392 FERRARI_296_GT3_188: 8 FERRARI_296_GT3
+ SG_ Gear : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ APS_SwPos : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Pedal_Pos : 8|11@1+ (0.1,0) [0|204.7] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / 296 GT3, driver 02.00.01, bus mode 6";
+CM_ SG_ 257 Engine_Oil_T "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 Engine_Coolant_T "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 Ambient_Press "AiM channel CC04, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 259 Oil_Press "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 Water_Press "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 Throttle_Pos "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 272 Engine_RPM "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 TCStage1 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 TCStage2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 TCStage3 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 369 ABS_SwPos "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 Brake_Press_F "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 Brake_Press_R "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 385 VSpeed "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 385 Fuel_Level "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 385 Steer_Angle "AiM channel CC15, 10 Hz, physical = raw*-0.1+0";
+CM_ SG_ 385 Battery_Voltage "AiM channel CC17, 10 Hz, physical = raw*100+0";
+CM_ SG_ 387 Acc_X "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 387 Acc_Y "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 392 Gear "AiM channel CC20, 10 Hz, identity";
+CM_ SG_ 392 APS_SwPos "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Pedal_Pos "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+
+

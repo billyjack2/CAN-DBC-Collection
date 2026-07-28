@@ -1,0 +1,92 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: OPEL_CAN AIM_LOGGER
+
+BO_ 201 OPEL_CAN_0C9: 8 OPEL_CAN
+ SG_ OilPressSw : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.3921,0) [0|99.9855] "%"  AIM_LOGGER
+ SG_ BrakeSw : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 444 OPEL_CAN_1BC: 8 OPEL_CAN
+ SG_ PPS : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 485 OPEL_CAN_1E5: 8 OPEL_CAN
+ SG_ SteerAngle : 20|12@1+ (1,0) [0|4095] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 32|12@1+ (1,0) [0|4095] "deg/s"  AIM_LOGGER
+
+BO_ 497 OPEL_CAN_1F1: 8 OPEL_CAN
+ SG_ HandBrake : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 501 OPEL_CAN_1F5: 8 OPEL_CAN
+ SG_ ClutchSw : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 865 OPEL_CAN_361: 8 OPEL_CAN
+ SG_ LowBeam : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TurnLeft : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TurnRight : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1001 OPEL_CAN_3E9: 8 OPEL_CAN
+ SG_ VehicleSpeed : 8|16@1+ (0.015,0) [0|983.025] "km/h"  AIM_LOGGER
+
+BO_ 1217 OPEL_CAN_4C1: 8 OPEL_CAN
+ SG_ ECT : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirT : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2024 OPEL_CAN_7E8: 8 OPEL_CAN
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MAP m11 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol OPEL / CAN, driver 03.00.02, bus mode 6";
+CM_ SG_ 201 OilPressSw "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 201 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 201 TPS "AiM channel CC02, 10 Hz, physical = raw*0.3921+0";
+CM_ SG_ 201 BrakeSw "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 444 PPS "AiM channel CC05, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 485 SteerAngle "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 485 SteerSpeed "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 497 HandBrake "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 ClutchSw "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 LowBeam "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 TurnLeft "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 865 TurnRight "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1001 VehicleSpeed "AiM channel CC13, 10 Hz, physical = raw*0.015+0";
+CM_ SG_ 1217 ECT "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1217 IntakeAirT "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 MAP "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+
+

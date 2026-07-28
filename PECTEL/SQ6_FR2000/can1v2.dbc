@@ -1,0 +1,111 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PECTEL_SQ6_FR2000 AIM_LOGGER
+
+BO_ 1280 PECTEL_SQ6_FR2000_500: 8 PECTEL_SQ6_FR2000
+ SG_ BrakeF : 8|16@1+ (0.0306035,0) [0|2005.6] "bar"  AIM_LOGGER
+ SG_ BrakeR : 24|16@1+ (0.0306035,0) [0|2005.6] "bar"  AIM_LOGGER
+ SG_ BrakeBal : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1282 PECTEL_SQ6_FR2000_502: 8 PECTEL_SQ6_FR2000
+ SG_ SteerAng : 8|16@1+ (6,0) [0|393210] "deg"  AIM_LOGGER
+ SG_ AccX : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ AccY : 40|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+
+BO_ 1283 PECTEL_SQ6_FR2000_503: 9 PECTEL_SQ6_FR2000
+ SG_ PotWheF : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Roll : 24|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ PotWheRL : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ PotWheRR : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 1538 PECTEL_SQ6_FR2000_602: 9 PECTEL_SQ6_FR2000
+ SG_ OilP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1539 PECTEL_SQ6_FR2000_603: 9 PECTEL_SQ6_FR2000
+ SG_ WheSpdFL : 8|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ WheSpdFR : 24|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ TPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ PPS : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1540 PECTEL_SQ6_FR2000_604: 9 PECTEL_SQ6_FR2000
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ VehicleSpeed : 24|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ MAP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1541 PECTEL_SQ6_FR2000_605: 8 PECTEL_SQ6_FR2000
+ SG_ Lambda1 : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1543 PECTEL_SQ6_FR2000_607: 8 PECTEL_SQ6_FR2000
+ SG_ Gear : 0|8@1+ (1,-1) [-1|254] "gear"  AIM_LOGGER
+
+BO_ 1544 PECTEL_SQ6_FR2000_608: 9 PECTEL_SQ6_FR2000
+ SG_ IntakeAirT : 8|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ ECT : 24|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ OilT : 40|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ VBattery : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol PECTEL / SQ6 FR2000, driver 02.00.00, bus mode 6";
+CM_ SG_ 1280 BrakeF "AiM channel CC01, 10 Hz, physical = raw*0.0306035+0";
+CM_ SG_ 1280 BrakeR "AiM channel CC02, 10 Hz, physical = raw*0.0306035+0";
+CM_ SG_ 1280 BrakeBal "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1282 SteerAng "AiM channel CC04, 10 Hz, physical = raw*6+0";
+CM_ SG_ 1282 AccX "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1282 AccY "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1283 PotWheF "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1283 Roll "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1283 PotWheRL "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1283 PotWheRR "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1538 OilP "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 FuelP "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1539 WheSpdFL "AiM channel CC15, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 1539 WheSpdFR "AiM channel CC16, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 1539 TPS "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1539 PPS "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1540 RPM "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 VehicleSpeed "AiM channel CC18, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 1540 MAP "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1541 Lambda1 "AiM channel CC20, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1541 Lambda2 "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1543 Gear "AiM channel CC22, 10 Hz, physical = raw*1-1";
+CM_ SG_ 1544 IntakeAirT "AiM channel CC25, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1544 ECT "AiM channel CC24, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1544 OilT "AiM channel CC23, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1544 VBattery "AiM channel CC26, 10 Hz, physical = raw*1+0";
+
+

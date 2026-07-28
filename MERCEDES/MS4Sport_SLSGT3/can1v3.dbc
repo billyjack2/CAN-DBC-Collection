@@ -1,0 +1,182 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MERCEDES_MS4Sport_SLSGT3 AIM_LOGGER
+
+BO_ 1472 MERCEDES_MS4Sport_SLSGT3_5C0: 9 MERCEDES_MS4Sport_SLSGT3
+ SG_ BrakePress : 16|16@1+ (0.0153,0) [0|1002.69] "bar"  AIM_LOGGER
+ SG_ BrakeSw : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AccX : 40|16@1+ (0.0001274,-0.4177) [-0.4177|7.93146] "g"  AIM_LOGGER
+ SG_ AccY : 56|16@1+ (0.0001274,-0.4177) [-0.4177|7.93146] "g"  AIM_LOGGER
+
+BO_ 1905 MERCEDES_MS4Sport_SLSGT3_771: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ InjCorr : 0|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ InjBat : 8|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ InjMap : 16|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ TracContr : 24|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+ SG_ ICol : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LCF : 40|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ LCF2 : 48|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ InjGse : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1907 MERCEDES_MS4Sport_SLSGT3_773: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ InjAngBa : 0|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+ SG_ Slip : 16|16@1+ (0.0030518,0) [0|200] "%"  AIM_LOGGER
+ SG_ RPM : 32|16@1+ (0.5,0) [0|32767.5] "rpm"  AIM_LOGGER
+ SG_ ThrotPos : 40|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+ SG_ TpsGrad : 48|8@1+ (12,0) [0|3060] "%"  AIM_LOGGER
+
+BO_ 1908 MERCEDES_MS4Sport_SLSGT3_774: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ LCI : 0|8@1+ (0.25,0) [0|63.75] "%"  AIM_LOGGER
+ SG_ LCI2 : 8|8@1+ (0.25,0) [0|63.75] "%"  AIM_LOGGER
+ SG_ LCP : 16|8@1+ (0.25,0) [0|63.75] "%"  AIM_LOGGER
+ SG_ LCP2 : 24|8@1+ (0.25,0) [0|63.75] "%"  AIM_LOGGER
+ SG_ Lambda : 32|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ LCRM : 48|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ LambdaGse : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1909 MERCEDES_MS4Sport_SLSGT3_775: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ Speed : 8|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SPeedFL : 16|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 40|8@1+ (2,0) [0|510] "km/h"  AIM_LOGGER
+
+BO_ 1913 MERCEDES_MS4Sport_SLSGT3_779: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ EThrPos : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ EThrPosSet : 8|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ PedalPos : 16|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ AirPress : 32|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ CamPos : 40|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+
+BO_ 1915 MERCEDES_MS4Sport_SLSGT3_77B: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LambdaTem m3 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ CrankPress m1 : 8|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ Lambda2Temp m3 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ OilPress m1 : 16|8@1+ (0.0514118,0) [0|13.11] "bar"  AIM_LOGGER
+ SG_ FuelLap m2 : 16|16@1+ (0.00035791,0) [0|23.4556] "l"  AIM_LOGGER
+ SG_ PedaqlPosVolt m4 : 16|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ FuelTot m7 : 16|16@1+ (0.0458085,0) [0|3002.06] "l"  AIM_LOGGER
+ SG_ WaterTemp m3 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ExhGasTemp m3 : 32|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ FuelTank m2 : 32|16@1+ (0.00572656,0) [0|375.29] "l"  AIM_LOGGER
+ SG_ FuelRefu m7 : 32|16@1+ (0.00572656,0) [0|375.29] "l"  AIM_LOGGER
+ SG_ IntkAirTemp m2 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ExhGasTemp2 m3 : 40|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ AmbPress m1 : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ FuelTemp m2 : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelPress m1 : 48|8@1+ (0.0514118,0) [0|13.11] "bar"  AIM_LOGGER
+ SG_ FuelPrev m7 : 48|16@1+ (0.00035791,0) [0|23.4556] "l"  AIM_LOGGER
+ SG_ OilTemp m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MAP m1 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1917 MERCEDES_MS4Sport_SLSGT3_77D: 8 MERCEDES_MS4Sport_SLSGT3
+ SG_ CamIn1 : 0|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamOut1 : 8|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamIn2 : 16|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamOut2 : 24|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamIn1In : 32|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamOut1In : 40|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamIn2In : 48|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ CamOut2In : 56|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol MERCEDES / MS4Sport_SLSGT3, driver 02.00.01, bus mode 6";
+CM_ SG_ 1472 BrakePress "AiM channel CC04, 10 Hz, physical = raw*0.0153+0";
+CM_ SG_ 1472 BrakeSw "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 AccX "AiM channel CC01, 10 Hz, physical = raw*0.0001274-0.4177";
+CM_ SG_ 1472 AccY "AiM channel CC02, 10 Hz, physical = raw*0.0001274-0.4177";
+CM_ SG_ 1905 InjCorr "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1905 InjBat "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1905 InjMap "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1905 TracContr "AiM channel CC08, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 1905 ICol "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1905 LCF "AiM channel CC10, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1905 LCF2 "AiM channel CC11, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1905 InjGse "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 InjAngBa "AiM channel CC14, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 1907 Slip "AiM channel CC15, 10 Hz, physical = raw*0.0030518+0";
+CM_ SG_ 1907 RPM "AiM channel CC13, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1907 ThrotPos "AiM channel CC16, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 1907 TpsGrad "AiM channel CC17, 10 Hz, physical = raw*12+0";
+CM_ SG_ 1908 LCI "AiM channel CC18, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1908 LCI2 "AiM channel CC19, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1908 LCP "AiM channel CC20, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1908 LCP2 "AiM channel CC21, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1908 Lambda "AiM channel CC22, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1908 Lambda2 "AiM channel CC23, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1908 LCRM "AiM channel CC24, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 1908 LambdaGse "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1909 Speed "AiM channel CC26, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SPeedFL "AiM channel CC27, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedFR "AiM channel CC28, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRL "AiM channel CC29, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1909 SpeedRR "AiM channel CC30, 10 Hz, physical = raw*2+0";
+CM_ SG_ 1913 EThrPos "AiM channel CC31, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 EThrPosSet "AiM channel CC32, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 PedalPos "AiM channel CC33, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 AirPress "AiM channel CC34, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1913 CamPos "AiM channel CC35, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1915 LambdaTem "AiM channel CC45, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 CrankPress "AiM channel CC46, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1915 Lambda2Temp "AiM channel CC44, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 OilPress "AiM channel CC47, 10 Hz, physical = raw*0.0514118+0";
+CM_ SG_ 1915 FuelLap "AiM channel CC39, 10 Hz, physical = raw*0.00035791+0";
+CM_ SG_ 1915 PedaqlPosVolt "AiM channel CC51, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 1915 FuelTot "AiM channel CC52, 10 Hz, physical = raw*0.0458085+0";
+CM_ SG_ 1915 WaterTemp "AiM channel CC41, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 ExhGasTemp "AiM channel CC42, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 FuelTank "AiM channel CC40, 10 Hz, physical = raw*0.00572656+0";
+CM_ SG_ 1915 FuelRefu "AiM channel CC53, 10 Hz, physical = raw*0.00572656+0";
+CM_ SG_ 1915 IntkAirTemp "AiM channel CC36, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 ExhGasTemp2 "AiM channel CC43, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 AmbPress "AiM channel CC48, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1915 FuelTemp "AiM channel CC37, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 FuelPress "AiM channel CC49, 10 Hz, physical = raw*0.0514118+0";
+CM_ SG_ 1915 FuelPrev "AiM channel CC54, 10 Hz, physical = raw*0.00035791+0";
+CM_ SG_ 1915 OilTemp "AiM channel CC38, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 MAP "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1917 CamIn1 "AiM channel CC55, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamOut1 "AiM channel CC56, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamIn2 "AiM channel CC57, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamOut2 "AiM channel CC58, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamIn1In "AiM channel CC59, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamOut1In "AiM channel CC60, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamIn2In "AiM channel CC61, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1917 CamOut2In "AiM channel CC62, 10 Hz, physical = raw*0.5+0";
+
+

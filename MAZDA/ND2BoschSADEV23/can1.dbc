@@ -1,0 +1,211 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAZDA_ND2BoschSADEV23 AIM_LOGGER
+
+BO_ 1689 MAZDA_ND2BoschSADEV23_699: 8 MAZDA_ND2BoschSADEV23
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Gear_Pos_Volts : 16|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ Gear_Shift_Volts : 32|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ Gear_Phase : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Blipper : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1792 MAZDA_ND2BoschSADEV23_700: 8 MAZDA_ND2BoschSADEV23
+ SG_ Lambda_Target : 0|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ Lambda_Control : 8|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+ SG_ AIT : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ Fuel_Rail_Press : 48|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 1793 MAZDA_ND2BoschSADEV23_701: 8 MAZDA_ND2BoschSADEV23
+ SG_ Tar_Fuel_Rail_Pr : 0|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Error_Knck_Sens : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Water_Temp : 24|8@1+ (1,-40) [-40|215] "F"  AIM_LOGGER
+ SG_ Gear_Position : 32|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Vehicle_Speed : 40|16@1+ (0.1,0) [0|6553.5] "mph"  AIM_LOGGER
+ SG_ Fuel_Map_Switch : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1794 MAZDA_ND2BoschSADEV23_702: 8 MAZDA_ND2BoschSADEV23
+ SG_ Wheel_Speed_FL : 0|16@1+ (0.1,0) [0|6553.5] "mph"  AIM_LOGGER
+ SG_ Wheel_Speed_FR : 16|16@1+ (0.1,0) [0|6553.5] "mph"  AIM_LOGGER
+ SG_ Wheel_Speed_RL : 32|16@1+ (0.1,0) [0|6553.5] "mph"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 48|16@1+ (0.1,0) [0|6553.5] "mph"  AIM_LOGGER
+
+BO_ 1795 MAZDA_ND2BoschSADEV23_703: 8 MAZDA_ND2BoschSADEV23
+ SG_ ACTUAL_THROTTLE : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ACC_LON : 16|16@1+ (0.005,-40) [-40|287.675] "g"  AIM_LOGGER
+ SG_ MX5_ABS_Active : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Engine_Load_Rel : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1796 MAZDA_ND2BoschSADEV23_704: 8 MAZDA_ND2BoschSADEV23
+ SG_ Steering_Angle : 0|16@1+ (0.1,-1600) [-1600|4953.5] "deg"  AIM_LOGGER
+ SG_ ACC_LAT : 16|16@1+ (0.005,-40) [-40|287.675] "g"  AIM_LOGGER
+ SG_ Pedal : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Brake_Pressure : 48|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 1797 MAZDA_ND2BoschSADEV23_705: 8 MAZDA_ND2BoschSADEV23
+ SG_ LAMBDA : 0|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+ SG_ Error_ABS : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchPedalIn : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Knock : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Knock_Severe : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Knock_Control : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Pit_Speed_Switch : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Pit_Speed : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EX_VOLTAGE : 24|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+ SG_ Pit_Speed_Limit : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Oil_Pressure_SW : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1798 MAZDA_ND2BoschSADEV23_706: 8 MAZDA_ND2BoschSADEV23
+ SG_ Ignition_Time_01 : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Ignition_Time_02 : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Ignition_Time_03 : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Ignition_Time_04 : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1799 MAZDA_ND2BoschSADEV23_707: 8 MAZDA_ND2BoschSADEV23
+ SG_ Error_O2 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ErrorO2_Heater : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_MAP : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Throt_Bod : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Pedal : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_IAT : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Water_Temp : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Rail_PSI : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1800 MAZDA_ND2BoschSADEV23_708: 8 MAZDA_ND2BoschSADEV23
+ SG_ Fuel_Counter : 0|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ Fuel_Total : 16|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ Error_Ignition_1 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Ignition_2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Ignition_3 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Ignition_4 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1801 MAZDA_ND2BoschSADEV23_709: 8 MAZDA_ND2BoschSADEV23
+ SG_ Error_Injector_1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Injector_2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Injector_3 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Error_Injector_4 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Pressure_Ambient : 32|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ Error_Gear_Pot : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1808 MAZDA_ND2BoschSADEV23_710: 8 MAZDA_ND2BoschSADEV23
+ SG_ ign_act : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Intake_Cam_Pos : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Exhaust_Cam_Pos : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1809 MAZDA_ND2BoschSADEV23_711: 8 MAZDA_ND2BoschSADEV23
+ SG_ InCAMtarget : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ExCAMdiff : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ InCAMdiff : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ExCAMtarget : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1811 MAZDA_ND2BoschSADEV23_713: 8 MAZDA_ND2BoschSADEV23
+ SG_ MX5_YAW : 0|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ EX_CAM_Fail : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MAZDA / ND2BoschSADEV23, driver 02.00.06, bus mode 6";
+CM_ SG_ 1689 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1689 Gear_Pos_Volts "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1689 Gear_Shift_Volts "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1689 Gear_Phase "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1689 Blipper "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 Lambda_Target "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1792 Lambda_Control "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1792 AIT "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1792 Fuel_Rail_Press "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1793 Tar_Fuel_Rail_Pr "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1793 Error_Knck_Sens "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1793 Water_Temp "AiM channel CC12, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1793 Gear_Position "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 1793 Vehicle_Speed "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1793 Fuel_Map_Switch "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1794 Wheel_Speed_FL "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 Wheel_Speed_FR "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 Wheel_Speed_RL "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 Wheel_Speed_RR "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1795 ACTUAL_THROTTLE "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1795 ACC_LON "AiM channel CC20, 10 Hz, physical = raw*0.005-40";
+CM_ SG_ 1795 MX5_ABS_Active "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1795 Engine_Load_Rel "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1796 Steering_Angle "AiM channel CC26, 10 Hz, physical = raw*0.1-1600";
+CM_ SG_ 1796 ACC_LAT "AiM channel CC24, 10 Hz, physical = raw*0.005-40";
+CM_ SG_ 1796 Pedal "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1796 Brake_Pressure "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1797 LAMBDA "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1797 Error_ABS "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 ClutchPedalIn "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Knock "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Knock_Severe "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Knock_Control "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Pit_Speed_Switch "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Pit_Speed "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 EX_VOLTAGE "AiM channel CC29, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1797 Pit_Speed_Limit "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 Oil_Pressure_SW "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1798 Ignition_Time_01 "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1798 Ignition_Time_02 "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1798 Ignition_Time_03 "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1798 Ignition_Time_04 "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1799 Error_O2 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 ErrorO2_Heater "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_MAP "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_Throt_Bod "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_Pedal "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_IAT "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_Water_Temp "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 Error_Rail_PSI "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 Fuel_Counter "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1800 Fuel_Total "AiM channel CC51, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1800 Error_Ignition_1 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 Error_Ignition_2 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 Error_Ignition_3 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 Error_Ignition_4 "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1801 Error_Injector_1 "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1801 Error_Injector_2 "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1801 Error_Injector_3 "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1801 Error_Injector_4 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1801 Pressure_Ambient "AiM channel CC57, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1801 Error_Gear_Pot "AiM channel CC62, 10 Hz, identity";
+CM_ SG_ 1808 ign_act "AiM channel CC63, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1808 Intake_Cam_Pos "AiM channel CC64, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1808 Exhaust_Cam_Pos "AiM channel CC65, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 InCAMtarget "AiM channel CC66, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 ExCAMdiff "AiM channel CC68, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 InCAMdiff "AiM channel CC69, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 ExCAMtarget "AiM channel CC67, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1811 MX5_YAW "AiM channel CC70, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1811 EX_CAM_Fail "AiM channel CC71, 10 Hz, physical = raw*1+0";
+
+

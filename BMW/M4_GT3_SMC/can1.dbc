@@ -1,0 +1,93 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_M4_GT3_SMC AIM_LOGGER
+
+BO_ 360 BMW_M4_GT3_SMC_168: 8 BMW_M4_GT3_SMC
+ SG_ Team_AnaPedal : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Team_Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 361 BMW_M4_GT3_SMC_169: 9 BMW_M4_GT3_SMC
+ SG_ Team_WspFL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspFR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 370 BMW_M4_GT3_SMC_172: 9 BMW_M4_GT3_SMC
+ SG_ Team_Pbrake_FL : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Team_Pbrake_FR : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Team_Pbrake_RL : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Team_Pbrake_RR : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 374 BMW_M4_GT3_SMC_176: 9 BMW_M4_GT3_SMC
+ SG_ Team_Steering : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Team_RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Team_Speed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 375 BMW_M4_GT3_SMC_177: 8 BMW_M4_GT3_SMC
+ SG_ Team_Twater : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 377 BMW_M4_GT3_SMC_179: 8 BMW_M4_GT3_SMC
+ SG_ Team_FuelCons : 40|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+BO_ 384 BMW_M4_GT3_SMC_180: 8 BMW_M4_GT3_SMC
+ SG_ Team_TP_FL : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ Team_TP_FR : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ Team_TP_RL : 40|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ Team_TP_RR : 48|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / M4_GT3_SMC, driver 02.00.02, bus mode 6";
+CM_ SG_ 360 Team_AnaPedal "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 Team_Gear "AiM channel CC02, 10 Hz, identity";
+CM_ SG_ 361 Team_WspFL "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 361 Team_WspFR "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 361 Team_WspRL "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 361 Team_WspRR "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 Team_Pbrake_FL "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 Team_Pbrake_FR "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 Team_Pbrake_RL "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 Team_Pbrake_RR "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Team_Steering "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 Team_RPM "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 374 Team_Speed "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 375 Team_Twater "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 377 Team_FuelCons "AiM channel CC15, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 Team_TP_FL "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 Team_TP_FR "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 Team_TP_RL "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 Team_TP_RR "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+
+

@@ -1,0 +1,58 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_390_CAN_OBD AIM_LOGGER
+
+BO_ 2016 KTM_390_CAN_OBD_7E0: 8 KTM_390_CAN_OBD
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GEAR m24883 : 24|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ OBDII_SPD m16653 : 24|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ OBDII_ECT m16645 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OBDII_IAT m16655 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OBDII_MAP m16651 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ OBDII_TPS m16657 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ RPM m24865 : 34|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / 390_CAN_OBD, driver 03.00.03, bus mode 6";
+CM_ SG_ 2016 GEAR "AiM channel CC02, 10 Hz, identity";
+CM_ SG_ 2016 OBDII_SPD "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2016 OBDII_ECT "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2016 OBDII_IAT "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2016 OBDII_MAP "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2016 OBDII_TPS "AiM channel CC07, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2016 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+
+

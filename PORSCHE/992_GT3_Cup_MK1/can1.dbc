@@ -1,0 +1,197 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PORSCHE_992_GT3_Cup_MK1 AIM_LOGGER
+
+BO_ 497 PORSCHE_992_GT3_Cup_MK1_1F1: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Gear : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ TPS : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ PBrakeF : 32|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ ASteer : 48|16@1+ (0.0625,0) [0|4095.94] "deg"  AIM_LOGGER
+
+BO_ 498 PORSCHE_992_GT3_Cup_MK1_1F2: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ LongAcc : 0|16@1+ (0.025,0) [0|1638.38] "g"  AIM_LOGGER
+ SG_ LatAcc : 16|16@1+ (0.025,0) [0|1638.38] "g"  AIM_LOGGER
+ SG_ VertAcc : 32|16@1+ (0.025,0) [0|1638.38] "g"  AIM_LOGGER
+ SG_ YawRate : 48|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+
+BO_ 499 PORSCHE_992_GT3_Cup_MK1_1F3: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ BrkBias : 40|8@1+ (0.25,0) [0|63.75] "%"  AIM_LOGGER
+
+BO_ 500 PORSCHE_992_GT3_Cup_MK1_1F4: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ WheelSpeedFL : 0|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WheelSpeedFR : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WheelSpeedRL : 32|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WheelSpeedRR : 48|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 501 PORSCHE_992_GT3_Cup_MK1_1F5: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ PBrakeR : 0|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ FuelLevel : 16|8@1+ (1,0) [0|255] "l"  AIM_LOGGER
+ SG_ BrkSw : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Lambda : 32|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ Lambda2 : 48|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+
+BO_ 502 PORSCHE_992_GT3_Cup_MK1_1F6: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ ACamCtrl : 0|16@1+ (0.02,0) [0|1310.7] "deg"  AIM_LOGGER
+ SG_ ACamCtrl2 : 16|16@1+ (0.02,0) [0|1310.7] "deg"  AIM_LOGGER
+ SG_ IgnOut : 32|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ MapPos : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TE : 48|16@1+ (0.01,0) [0|655.35] "ms"  AIM_LOGGER
+
+BO_ 503 PORSCHE_992_GT3_Cup_MK1_1F7: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ P22 : 0|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ PAmb : 16|16@1+ (0.0001,0) [0|6.5535] "mbar"  AIM_LOGGER
+ SG_ PFuel : 32|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ PRail : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ PRail2 : 48|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ PClutch : 56|8@1+ (0.5,0) [0|127.5] "bar"  AIM_LOGGER
+
+BO_ 504 PORSCHE_992_GT3_Cup_MK1_1F8: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ APS : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ TInt : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelCons : 16|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ VSpeed : 32|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ TMot : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ TOil : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 505 PORSCHE_992_GT3_Cup_MK1_1F9: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ POil : 0|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ PWater : 8|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ PCrank : 16|16@1+ (0.0001,0) [0|6.5535] "mbar"  AIM_LOGGER
+ SG_ PGear : 32|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ TGear : 40|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ BPadUp : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BPadDn : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilLevelProp : 56|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 506 PORSCHE_992_GT3_Cup_MK1_1FA: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ TPMSPressFL : 0|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ TPMSPressFR : 8|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ TPMSPressRL : 16|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ TPMSPressRR : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ TPMSTempFL : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMSTempFR : 40|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMSTempRL : 48|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMSTempRR : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 507 PORSCHE_992_GT3_Cup_MK1_1FB: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ LogABSPos : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ LogAthPos : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ LogDimPos : 24|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ LogTCPos : 32|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ PCUStateTyre : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ PCUStateTCWet : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ PCUStateLTmode : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ LogACModel : 44|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ LogSetup : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 509 PORSCHE_992_GT3_Cup_MK1_1FD: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ LogAlarmStatus1 : 0|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ LogAlarmStatus2 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 510 PORSCHE_992_GT3_Cup_MK1_1FE: 8 PORSCHE_992_GT3_Cup_MK1
+ SG_ FLC : 0|8@1+ (0.005,0.4) [0.4|1.675] ""  AIM_LOGGER
+ SG_ FLC2 : 8|8@1+ (0.005,0.4) [0.4|1.675] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PORSCHE / 992 GT3 Cup MK1, driver 02.00.01, bus mode 6";
+CM_ SG_ 497 RPM "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 497 Gear "AiM channel CC47, 10 Hz, identity";
+CM_ SG_ 497 TPS "AiM channel CC48, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 497 PBrakeF "AiM channel CC49, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 497 ASteer "AiM channel CC50, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 498 LongAcc "AiM channel CC51, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 498 LatAcc "AiM channel CC52, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 498 VertAcc "AiM channel CC53, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 498 YawRate "AiM channel CC54, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 499 BrkBias "AiM channel CC57, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 500 WheelSpeedFL "AiM channel CC58, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 WheelSpeedFR "AiM channel CC59, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 WheelSpeedRL "AiM channel CC60, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 500 WheelSpeedRR "AiM channel CC61, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 501 PBrakeR "AiM channel CC62, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 501 FuelLevel "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 BrkSw "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 Lambda "AiM channel CC65, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 501 Lambda2 "AiM channel CC66, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 502 ACamCtrl "AiM channel CC67, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 502 ACamCtrl2 "AiM channel CC68, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 502 IgnOut "AiM channel CC69, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 502 MapPos "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 502 TE "AiM channel CC71, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 503 P22 "AiM channel CC72, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 503 PAmb "AiM channel CC73, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 503 PFuel "AiM channel CC74, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 503 PRail "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 503 PRail2 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 503 PClutch "AiM channel CC77, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 504 APS "AiM channel CC78, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 504 TInt "AiM channel CC79, 10 Hz, physical = raw*1-40";
+CM_ SG_ 504 FuelCons "AiM channel CC80, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 504 VSpeed "AiM channel CC81, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 504 TMot "AiM channel CC82, 10 Hz, physical = raw*1-40";
+CM_ SG_ 504 TOil "AiM channel CC83, 10 Hz, physical = raw*1-40";
+CM_ SG_ 505 POil "AiM channel CC87, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 505 PWater "AiM channel CC86, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 505 PCrank "AiM channel CC89, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 505 PGear "AiM channel CC91, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 505 TGear "AiM channel CC90, 10 Hz, physical = raw*1+0";
+CM_ SG_ 505 BPadUp "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 505 BPadDn "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 505 OilLevelProp "AiM channel CC84, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 506 TPMSPressFL "AiM channel CC99, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 506 TPMSPressFR "AiM channel CC98, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 506 TPMSPressRL "AiM channel CC97, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 506 TPMSPressRR "AiM channel CC96, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 506 TPMSTempFL "AiM channel CC95, 10 Hz, physical = raw*1-60";
+CM_ SG_ 506 TPMSTempFR "AiM channel CC94, 10 Hz, physical = raw*1-60";
+CM_ SG_ 506 TPMSTempRL "AiM channel CC93, 10 Hz, physical = raw*1-60";
+CM_ SG_ 506 TPMSTempRR "AiM channel CC92, 10 Hz, physical = raw*1-60";
+CM_ SG_ 507 LogABSPos "AiM channel CC108, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 LogAthPos "AiM channel CC105, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 LogDimPos "AiM channel CC107, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 LogTCPos "AiM channel CC106, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 PCUStateTyre "AiM channel CC104, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 PCUStateTCWet "AiM channel CC103, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 PCUStateLTmode "AiM channel CC102, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 LogACModel "AiM channel CC101, 10 Hz, physical = raw*1+0";
+CM_ SG_ 507 LogSetup "AiM channel CC100, 10 Hz, physical = raw*1+0";
+CM_ SG_ 509 LogAlarmStatus1 "AiM channel CC112, 10 Hz, physical = raw*1+0";
+CM_ SG_ 509 LogAlarmStatus2 "AiM channel CC111, 10 Hz, physical = raw*1+0";
+CM_ SG_ 510 FLC "AiM channel CC114, 10 Hz, physical = raw*0.005+0.4";
+CM_ SG_ 510 FLC2 "AiM channel CC113, 10 Hz, physical = raw*0.005+0.4";
+
+

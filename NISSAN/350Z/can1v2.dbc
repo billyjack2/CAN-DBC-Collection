@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NISSAN_350Z AIM_LOGGER
+
+BO_ 2 NISSAN_350Z_002: 8 NISSAN_350Z
+ SG_ SteeringAngle : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 561 NISSAN_350Z_231: 8 NISSAN_350Z
+ SG_ PPS : 16|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 573 NISSAN_350Z_23D: 8 NISSAN_350Z
+ SG_ RPM : 24|12@1+ (3.125,0) [0|12796.9] "rpm"  AIM_LOGGER
+
+BO_ 593 NISSAN_350Z_251: 8 NISSAN_350Z
+ SG_ OilTempAlarm : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 644 NISSAN_350Z_284: 8 NISSAN_350Z
+ SG_ WHFR : 8|16@1+ (0.005183,0) [0|339.668] "km/h"  AIM_LOGGER
+ SG_ WHFL : 24|16@1+ (0.005183,0) [0|339.668] "km/h"  AIM_LOGGER
+
+BO_ 645 NISSAN_350Z_285: 8 NISSAN_350Z
+ SG_ WHRR : 8|16@1+ (0.0051833,0) [0|339.688] "km/h"  AIM_LOGGER
+ SG_ WHRL : 24|16@1+ (0.005183,0) [0|339.668] "km/h"  AIM_LOGGER
+
+BO_ 672 NISSAN_350Z_2A0: 8 NISSAN_350Z
+ SG_ TransvAcc : 16|16@1+ (0.004,-1.8) [-1.8|260.34] "g"  AIM_LOGGER
+ SG_ YawRate : 32|16@1+ (0.2,-200) [-200|12907] "deg/s"  AIM_LOGGER
+
+BO_ 852 NISSAN_350Z_354: 8 NISSAN_350Z
+ SG_ Speed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ BrakeSwitch : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1361 NISSAN_350Z_551: 8 NISSAN_350Z
+ SG_ EngineCoolantT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1573 NISSAN_350Z_625: 8 NISSAN_350Z
+ SG_ OilPressSwitch : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol NISSAN / 350Z, driver 02.00.01, bus mode 6";
+CM_ SG_ 2 SteeringAngle "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 561 PPS "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 573 RPM "AiM channel CC03, 10 Hz, physical = raw*3.125+0";
+CM_ SG_ 593 OilTempAlarm "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 644 WHFR "AiM channel CC06, 10 Hz, physical = raw*0.005183+0";
+CM_ SG_ 644 WHFL "AiM channel CC05, 10 Hz, physical = raw*0.005183+0";
+CM_ SG_ 645 WHRR "AiM channel CC08, 10 Hz, physical = raw*0.0051833+0";
+CM_ SG_ 645 WHRL "AiM channel CC07, 10 Hz, physical = raw*0.005183+0";
+CM_ SG_ 672 TransvAcc "AiM channel CC09, 10 Hz, physical = raw*0.004-1.8";
+CM_ SG_ 672 YawRate "AiM channel CC10, 10 Hz, physical = raw*0.2-200";
+CM_ SG_ 852 Speed "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 852 BrakeSwitch "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 EngineCoolantT "AiM channel CC13, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1573 OilPressSwitch "AiM channel CC14, 10 Hz, physical = raw*1+0";
+
+

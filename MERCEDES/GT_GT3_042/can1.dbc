@@ -1,0 +1,121 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MERCEDES_GT_GT3_042 AIM_LOGGER
+
+BO_ 700 MERCEDES_GT_GT3_042_2BC: 8 MERCEDES_GT_GT3_042
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Speed : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ TPS : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ TPS_2 : 48|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 701 MERCEDES_GT_GT3_042_2BD: 8 MERCEDES_GT_GT3_042
+ SG_ MAP_press : 0|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ MAP_press_2 : 16|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ ACCY : 32|16@1+ (0.000127,-4.176) [-4.176|4.14694] ""  AIM_LOGGER
+ SG_ Baro_press : 48|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+
+BO_ 702 MERCEDES_GT_GT3_042_2BE: 8 MERCEDES_GT_GT3_042
+ SG_ Brake_press_F : 0|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Brake_press_R : 16|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ CAM : 32|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+ SG_ CAM_Out : 48|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+
+BO_ 703 MERCEDES_GT_GT3_042_2BF: 8 MERCEDES_GT_GT3_042
+ SG_ Fuel_press : 32|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ Inje_time : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Air_temp : 56|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+
+BO_ 704 MERCEDES_GT_GT3_042_2C0: 8 MERCEDES_GT_GT3_042
+ SG_ Gear : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Lambda : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Lambda_2 : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Mapping : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PPS : 48|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 705 MERCEDES_GT_GT3_042_2C1: 8 MERCEDES_GT_GT3_042
+ SG_ Speed_fl : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Speed_fr : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Speed_rl : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Speed_rr : 48|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 706 MERCEDES_GT_GT3_042_2C2: 8 MERCEDES_GT_GT3_042
+ SG_ Water_temp : 0|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ EGT : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ EGT_2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Fuel_temp : 40|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ Steer_angle : 48|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 707 MERCEDES_GT_GT3_042_2C3: 8 MERCEDES_GT_GT3_042
+ SG_ Fuel_tank : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Igni_angle : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ B_TC : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MERCEDES / GT_GT3_042, driver 00.01.02, bus mode ?";
+CM_ SG_ 700 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+CM_ SG_ 700 Speed "AiM channel ECU 2, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 700 TPS "AiM channel ECU 3, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 700 TPS_2 "AiM channel ECU 4, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 701 MAP_press "AiM channel ECU 5, 20 Hz, physical = raw*0.0001+0";
+CM_ SG_ 701 MAP_press_2 "AiM channel ECU 6, 20 Hz, physical = raw*0.0001+0";
+CM_ SG_ 701 ACCY "AiM channel ECU 7, 20 Hz, physical = raw*0.000127-4.176";
+CM_ SG_ 701 Baro_press "AiM channel ECU 8, 20 Hz, physical = raw*0.0001+0";
+CM_ SG_ 702 Brake_press_F "AiM channel ECU 9, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 702 Brake_press_R "AiM channel ECU 10, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 702 CAM "AiM channel ECU 11, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 702 CAM_Out "AiM channel ECU 12, 20 Hz, physical = raw*0.025+0";
+CM_ SG_ 703 Fuel_press "AiM channel ECU 13, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 703 Inje_time "AiM channel ECU 14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 703 Air_temp "AiM channel ECU 15, 20 Hz, physical = raw*1-40";
+CM_ SG_ 704 Gear "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 704 Lambda "AiM channel ECU 17, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 704 Lambda_2 "AiM channel ECU 18, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 704 Mapping "AiM channel ECU 19, 20 Hz, physical = raw*1+0";
+CM_ SG_ 704 PPS "AiM channel ECU 20, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 705 Speed_fl "AiM channel ECU 21, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 705 Speed_fr "AiM channel ECU 22, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 705 Speed_rl "AiM channel ECU 23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 705 Speed_rr "AiM channel ECU 24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 706 Water_temp "AiM channel ECU 25, 10 Hz, physical = raw*1-40";
+CM_ SG_ 706 EGT "AiM channel ECU 26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 706 EGT_2 "AiM channel ECU 27, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 706 Fuel_temp "AiM channel ECU 28, 20 Hz, physical = raw*1-40";
+CM_ SG_ 706 Steer_angle "AiM channel ECU 29, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 707 Fuel_tank "AiM channel ECU 32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 707 Igni_angle "AiM channel ECU 30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 707 B_TC "AiM channel ECU 31, 10 Hz, physical = raw*1+0";
+
+

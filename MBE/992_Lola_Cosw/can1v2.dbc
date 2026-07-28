@@ -1,0 +1,65 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MBE_992_Lola_Cosw AIM_LOGGER
+
+BO_ 0 MBE_992_Lola_Cosw_000: 8 MBE_992_Lola_Cosw
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ IgAdvBkA : 24|8@1+ (-0.23529,60) [0.00105|60] "deg"  AIM_LOGGER
+ SG_ InjTBkA : 40|8@1+ (0.008,0) [0|2.04] "ms"  AIM_LOGGER
+ SG_ OilPress : 56|8@1+ (0.257,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1 MBE_992_Lola_Cosw_001: 8 MBE_992_Lola_Cosw
+ SG_ EngCoolTemp : 8|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ AirTemp : 16|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ BaroPress : 24|8@1+ (0.0257,-1) [-1|5.5535] "bar"  AIM_LOGGER
+ SG_ TpsVolt : 32|8@1+ (19.608,0) [0|5000.04] "mV"  AIM_LOGGER
+
+BO_ 2 MBE_992_Lola_Cosw_002: 8 MBE_992_Lola_Cosw
+ SG_ OilTemp : 24|8@1+ (0.62745,-30) [-30|130] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MBE / 992_Lola_Cosw, driver 02.00.00, bus mode 6";
+CM_ SG_ 0 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 0 IgAdvBkA "AiM channel CC02, 10 Hz, physical = raw*-0.23529+60";
+CM_ SG_ 0 InjTBkA "AiM channel CC03, 10 Hz, physical = raw*0.008+0";
+CM_ SG_ 0 OilPress "AiM channel CC04, 10 Hz, physical = raw*0.257+0";
+CM_ SG_ 1 EngCoolTemp "AiM channel CC06, 10 Hz, physical = raw*0.62745-30";
+CM_ SG_ 1 AirTemp "AiM channel CC05, 10 Hz, physical = raw*0.62745-30";
+CM_ SG_ 1 BaroPress "AiM channel CC07, 10 Hz, physical = raw*0.0257-1";
+CM_ SG_ 1 TpsVolt "AiM channel CC08, 10 Hz, physical = raw*19.608+0";
+CM_ SG_ 2 OilTemp "AiM channel CC09, 10 Hz, physical = raw*0.62745-30";
+
+

@@ -1,0 +1,120 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICROTEC_M222 AIM_LOGGER
+
+BO_ 512 MICROTEC_M222_200: 9 MICROTEC_M222
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ EngAcc : 56|16@1+ (0.599999,0) [0|39320.9] "deg/s"  AIM_LOGGER
+
+BO_ 520 MICROTEC_M222_208: 9 MICROTEC_M222
+ SG_ InjTime : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ InjBase : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ IgnAdv : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IgnBase : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 524 MICROTEC_M222_20C: 9 MICROTEC_M222
+ SG_ CorInjH2O : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffIgnH2O : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CorrInjAir : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffIngAir : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 528 MICROTEC_M222_210: 9 MICROTEC_M222
+ SG_ CorInjMap : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffIngMap : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CorInjAux : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffIngAux : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 532 MICROTEC_M222_214: 9 MICROTEC_M222
+ SG_ CorInjEng : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OffIngEng : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 536 MICROTEC_M222_218: 9 MICROTEC_M222
+ SG_ Dwell : 56|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 548 MICROTEC_M222_224: 8 MICROTEC_M222
+ SG_ InjPhase : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+BO_ 552 MICROTEC_M222_228: 8 MICROTEC_M222
+ SG_ GEAR : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 556 MICROTEC_M222_22C: 8 MICROTEC_M222
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ DevTPS : 24|16@1+ (1,0) [0|65535] "deg/s"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (-0.01,2.56) [-652.79|2.56] "λ"  AIM_LOGGER
+
+BO_ 564 MICROTEC_M222_234: 9 MICROTEC_M222
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ TAir : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Baro : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 572 MICROTEC_M222_23C: 8 MICROTEC_M222
+ SG_ Batt : 8|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+ SG_ MapIndex : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MICROTEC / M222, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 EngAcc "AiM channel CC02, 10 Hz, physical = raw*0.599999+0";
+CM_ SG_ 520 InjTime "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 InjBase "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 IgnAdv "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 IgnBase "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 CorInjH2O "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 OffIgnH2O "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 CorrInjAir "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 OffIngAir "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 CorInjMap "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 OffIngMap "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 CorInjAux "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 OffIngAux "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 CorInjEng "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 532 OffIngEng "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 536 Dwell "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 548 InjPhase "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 552 GEAR "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 556 TPS "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 556 DevTPS "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 556 Lambda "AiM channel CC22, 10 Hz, physical = raw*-0.01+2.56";
+CM_ SG_ 564 ECT "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 TAir "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 Baro "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 564 MAP "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 572 Batt "AiM channel CC27, 10 Hz, physical = raw*100+0";
+CM_ SG_ 572 MapIndex "AiM channel CC28, 10 Hz, physical = raw*1+0";
+
+VAL_ 552 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

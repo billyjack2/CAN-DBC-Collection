@@ -1,0 +1,165 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LIGIER_JS2R AIM_LOGGER
+
+BO_ 1281 LIGIER_JS2R_501: 8 LIGIER_JS2R
+ SG_ Gap : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 1536 LIGIER_JS2R_600: 9 LIGIER_JS2R
+ SG_ MAP : 8|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Throttle : 40|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+ SG_ VehicleSpeed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1537 LIGIER_JS2R_601: 9 LIGIER_JS2R
+ SG_ Lambda1 : 8|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ OilP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ GearboxP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1538 LIGIER_JS2R_602: 8 LIGIER_JS2R
+ SG_ AirT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ WaterT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1539 LIGIER_JS2R_603: 9 LIGIER_JS2R
+ SG_ PPS : 8|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+ SG_ Lap : 24|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ LapTime : 40|16@1+ (1,0) [0|65535] "cs"  AIM_LOGGER
+ SG_ BestTime : 56|16@1+ (1,0) [0|65535] "cs"  AIM_LOGGER
+
+BO_ 1541 LIGIER_JS2R_605: 9 LIGIER_JS2R
+ SG_ Gear : 8|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+ SG_ VGear : 24|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ PitSwitch : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VBat : 56|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 1542 LIGIER_JS2R_606: 9 LIGIER_JS2R
+ SG_ FrontBrake : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ RearBrake : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ SWA : 40|16@1+ (0.068109,0) [0|4463.52] "deg"  AIM_LOGGER
+ SG_ Beacon : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1543 LIGIER_JS2R_607: 9 LIGIER_JS2R
+ SG_ FLDamper : 8|16@1+ (0.02,0) [0|1310.7] "mm"  AIM_LOGGER
+ SG_ FRDamper : 24|16@1+ (0.02,0) [0|1310.7] "mm"  AIM_LOGGER
+ SG_ RLDamper : 40|16@1+ (0.02,0) [0|1310.7] "mm"  AIM_LOGGER
+ SG_ RRDamper : 56|16@1+ (0.02,0) [0|1310.7] "mm"  AIM_LOGGER
+
+BO_ 1544 LIGIER_JS2R_608: 9 LIGIER_JS2R
+ SG_ FuelCons : 24|16@1+ (-0.1,100) [-6453.5|100] "l"  AIM_LOGGER
+ SG_ Distance : 40|16@1+ (1,0) [0|65535] "m"  AIM_LOGGER
+ SG_ PredictLife : 56|16@1+ (10,0) [0|655350] "s"  AIM_LOGGER
+
+BO_ 1558 LIGIER_JS2R_616: 9 LIGIER_JS2R
+ SG_ VVTIn1 : 8|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+ SG_ VVTIn2 : 24|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+ SG_ VVTInTarg : 40|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+ SG_ VVTEx1 : 56|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+
+BO_ 1559 LIGIER_JS2R_617: 9 LIGIER_JS2R
+ SG_ VVTEx2 : 8|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+ SG_ VVTExTarg : 24|16@1+ (0.031,0) [0|2031.59] "deg"  AIM_LOGGER
+ SG_ Lambda2 : 40|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ IgnFinal : 56|16@1+ (0.03125,0) [0|2047.97] ""  AIM_LOGGER
+
+BO_ 1560 LIGIER_JS2R_618: 9 LIGIER_JS2R
+ SG_ InjTimeLeft : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ InjTimeRight : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FLSpeed : 40|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ FRSpeed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1561 LIGIER_JS2R_619: 11 LIGIER_JS2R
+ SG_ RLSpeed : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ RRSpeed : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ TotalKm : 56|32@1+ (1,0) [0|4.29497e+09] "km"  AIM_LOGGER
+
+BO_ 1562 LIGIER_JS2R_61A: 11 LIGIER_JS2R
+ SG_ TotalTime : 24|32@1+ (10,0) [0|4.29497e+10] "s"  AIM_LOGGER
+ SG_ OnLoadTime : 56|32@1+ (10,0) [0|4.29497e+10] "s"  AIM_LOGGER
+
+
+CM_ "AiM protocol LIGIER / JS2R, driver 02.00.02, bus mode 6";
+CM_ SG_ 1281 Gap "AiM channel CC01, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1536 MAP "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 Throttle "AiM channel CC03, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1536 VehicleSpeed "AiM channel CC04, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1537 Lambda1 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 OilP "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 FuelP "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1537 GearboxP "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 AirT "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 WaterT "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 OilT "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1539 PPS "AiM channel CC13, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1539 Lap "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 LapTime "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 BestTime "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 Gear "AiM channel CC17, 10 Hz, physical = raw*1-2";
+CM_ SG_ 1541 VGear "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 PitSwitch "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 VBat "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 FrontBrake "AiM channel CC22, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1542 RearBrake "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1542 SWA "AiM channel CC21, 10 Hz, physical = raw*0.068109+0";
+CM_ SG_ 1542 Beacon "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1543 FLDamper "AiM channel CC26, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1543 FRDamper "AiM channel CC28, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1543 RLDamper "AiM channel CC27, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1543 RRDamper "AiM channel CC25, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1544 FuelCons "AiM channel CC31, 10 Hz, physical = raw*-0.1+100";
+CM_ SG_ 1544 Distance "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 PredictLife "AiM channel CC29, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1558 VVTIn1 "AiM channel CC35, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1558 VVTIn2 "AiM channel CC34, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1558 VVTInTarg "AiM channel CC33, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1558 VVTEx1 "AiM channel CC32, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1559 VVTEx2 "AiM channel CC37, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1559 VVTExTarg "AiM channel CC36, 10 Hz, physical = raw*0.031+0";
+CM_ SG_ 1559 Lambda2 "AiM channel CC38, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1559 IgnFinal "AiM channel CC39, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 1560 InjTimeLeft "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1560 InjTimeRight "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1560 FLSpeed "AiM channel CC41, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1560 FRSpeed "AiM channel CC40, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1561 RLSpeed "AiM channel CC44, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1561 RRSpeed "AiM channel CC45, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1561 TotalKm "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1562 TotalTime "AiM channel CC47, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1562 OnLoadTime "AiM channel CC48, 10 Hz, physical = raw*10+0";
+
+

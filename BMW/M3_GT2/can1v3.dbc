@@ -1,0 +1,67 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_M3_GT2 AIM_LOGGER
+
+BO_ 200 BMW_M3_GT2_0C8: 8 BMW_M3_GT2
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 210 BMW_M3_GT2_0D2: 8 BMW_M3_GT2
+ SG_ ThrotPos1 : 8|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ ThrotPos2 : 24|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ PedalPos : 40|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+
+BO_ 300 BMW_M3_GT2_12C: 8 BMW_M3_GT2
+ SG_ AirBoxPr : 40|8@1+ (0.015288,0.75) [0.75|4.64844] "bar"  AIM_LOGGER
+
+BO_ 320 BMW_M3_GT2_140: 9 BMW_M3_GT2
+ SG_ SpedFL : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / M3_GT2, driver 02.00.00, bus mode 6";
+CM_ SG_ 200 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 210 ThrotPos1 "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 210 ThrotPos2 "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 210 PedalPos "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 300 AirBoxPr "AiM channel CC05, 10 Hz, physical = raw*0.015288+0.75";
+CM_ SG_ 320 SpedFL "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 320 SpeedFR "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 320 SpeedRL "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 320 SpeedRR "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+
+

@@ -1,0 +1,171 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PORSCHE_CAYMAN_718_RS_CS AIM_LOGGER
+
+BO_ 768 PORSCHE_CAYMAN_718_RS_CS_300: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Intake_Air_T : 0|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ Battery_Volt : 8|8@1+ (50,5000) [5000|17750] "V"  AIM_LOGGER
+ SG_ Oil_P : 16|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ Oil_T : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ Throttle : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ Water_T : 56|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+BO_ 769 PORSCHE_CAYMAN_718_RS_CS_301: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Acc_lat : 0|9@1+ (0.01,-2.55) [-2.55|2.56] "g"  AIM_LOGGER
+ SG_ Acc_long : 9|10@1+ (0.0031855,-16) [-16|-12.7412] "g"  AIM_LOGGER
+ SG_ Yaw_rate : 19|11@1+ (0.1,0) [0|204.7] "deg/s"  AIM_LOGGER
+ SG_ Brake_Press : 30|10@1+ (0.3,-30) [-30|276.9] "bar"  AIM_LOGGER
+ SG_ MAP : 40|6@1+ (0.018,0) [0|1.134] "mbar"  AIM_LOGGER
+ SG_ Shift_Pad_Up : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Pad_Down : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 770 PORSCHE_CAYMAN_718_RS_CS_302: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Speed : 0|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Speed_FL : 16|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_FR : 28|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RL : 40|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RR : 52|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+
+BO_ 771 PORSCHE_CAYMAN_718_RS_CS_303: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Amb_T : 0|8@1+ (0.5,-50) [-50|77.5] "C"  AIM_LOGGER
+ SG_ Fuel_Lev : 8|7@1+ (1,0) [0|127] "l"  AIM_LOGGER
+ SG_ MIL_diag : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Distance : 16|20@1+ (1000,0) [0|1.04858e+09] "km"  AIM_LOGGER
+ SG_ Steer_Angle : 36|14@1+ (0.1,0) [0|1638.3] "deg"  AIM_LOGGER
+
+BO_ 772 PORSCHE_CAYMAN_718_RS_CS_304: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Gear : 0|4@1+ (1,-1) [-1|14] "gear"  AIM_LOGGER
+ SG_ Gear_Lever : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ PSM_ESC_Off : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PSM_TC_Off : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake_Bias : 16|8@1+ (0.25,0) [0|63.75] ""  AIM_LOGGER
+ SG_ ABS_Poti : 24|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ Brake_Sw : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gbx_Temp : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ Gbx_T_Clutch : 40|8@1+ (1,-58) [-58|197] "C"  AIM_LOGGER
+ SG_ Oil_Level : 48|8@1+ (1,0) [0|255] "mm"  AIM_LOGGER
+
+BO_ 773 PORSCHE_CAYMAN_718_RS_CS_305: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ CAM_IN_R : 0|8@1+ (0.375,60) [60|155.625] "deg"  AIM_LOGGER
+ SG_ CAM_IN_L : 8|8@1+ (0.375,60) [60|155.625] "deg"  AIM_LOGGER
+ SG_ Ignition_Adv : 16|8@1+ (0.375,35) [35|130.625] "deg"  AIM_LOGGER
+ SG_ Torque_Demand : 24|16@1+ (1,0) [0|65535] "Nm"  AIM_LOGGER
+ SG_ Amb_Press : 40|16@1+ (8.2e-05,0) [0|5.37387] "mbar"  AIM_LOGGER
+ SG_ Throttle_Pos : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 774 PORSCHE_CAYMAN_718_RS_CS_306: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Lambda_L : 0|15@1+ (0.000976562,0) [0|31.999] "lambda"  AIM_LOGGER
+ SG_ Lambda_R : 16|15@1+ (0.000976562,0) [0|31.999] "lambda"  AIM_LOGGER
+ SG_ Fuel_P : 32|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Eng_torque : 40|10@1+ (1,0) [0|1023] "Nm"  AIM_LOGGER
+
+BO_ 775 PORSCHE_CAYMAN_718_RS_CS_307: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ TPMS_Press_FL : 0|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+ SG_ TPMS_Press_FR : 8|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+ SG_ TPMS_Press_RL : 16|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+ SG_ TPMS_Press_RR : 24|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+ SG_ TPMS_Temp_FL : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMS_Temp_FR : 40|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMS_Temp_RL : 48|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ TPMS_Temp_RR : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 776 PORSCHE_CAYMAN_718_RS_CS_308: 8 PORSCHE_CAYMAN_718_RS_CS
+ SG_ Lap_Time : 0|16@1+ (100,0) [0|6.5535e+06] "cs"  AIM_LOGGER
+ SG_ Lap_Num : 16|8@1+ (1,0) [0|255] " "  AIM_LOGGER
+ SG_ Mark_Button : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Lap_trigger : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PORSCHE / CAYMAN 718 RS CS, driver 02.00.00, bus mode 15";
+CM_ SG_ 768 Intake_Air_T "AiM channel C104, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 768 Battery_Volt "AiM channel C107, 10 Hz, physical = raw*50+5000";
+CM_ SG_ 768 Oil_P "AiM channel C105, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 768 Oil_T "AiM channel C103, 10 Hz, physical = raw*1-60";
+CM_ SG_ 768 Throttle "AiM channel C106, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 768 RPM "AiM channel C101, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 768 Water_T "AiM channel C102, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 769 Acc_lat "AiM channel C109, 10 Hz, physical = raw*0.01-2.55";
+CM_ SG_ 769 Acc_long "AiM channel C108, 10 Hz, physical = raw*0.0031855-16";
+CM_ SG_ 769 Yaw_rate "AiM channel C110, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Brake_Press "AiM channel C111, 10 Hz, physical = raw*0.3-30";
+CM_ SG_ 769 MAP "AiM channel C112, 10 Hz, physical = raw*0.018+0";
+CM_ SG_ 769 Shift_Pad_Up "AiM channel C114, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Shift_Pad_Down "AiM channel C113, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 Speed "AiM channel C115, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 770 Speed_FL "AiM channel C116, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_FR "AiM channel C117, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_RL "AiM channel C118, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_RR "AiM channel C119, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Amb_T "AiM channel C120, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 771 Fuel_Lev "AiM channel C123, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 MIL_diag "AiM channel C124, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Distance "AiM channel C122, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 771 Steer_Angle "AiM channel C121, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 Gear "AiM channel C125, 10 Hz, physical = raw*1-1";
+CM_ SG_ 772 Gear_Lever "AiM channel C134, 10 Hz, identity";
+CM_ SG_ 772 PSM_ESC_Off "AiM channel C133, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 PSM_TC_Off "AiM channel C130, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Brake_Bias "AiM channel C131, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 772 ABS_Poti "AiM channel C129, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Brake_Sw "AiM channel C132, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Gbx_Temp "AiM channel C127, 10 Hz, physical = raw*1-60";
+CM_ SG_ 772 Gbx_T_Clutch "AiM channel C126, 10 Hz, physical = raw*1-58";
+CM_ SG_ 772 Oil_Level "AiM channel C128, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 CAM_IN_R "AiM channel C136, 10 Hz, physical = raw*0.375+60";
+CM_ SG_ 773 CAM_IN_L "AiM channel C138, 10 Hz, physical = raw*0.375+60";
+CM_ SG_ 773 Ignition_Adv "AiM channel C137, 10 Hz, physical = raw*0.375+35";
+CM_ SG_ 773 Torque_Demand "AiM channel C140, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Amb_Press "AiM channel C135, 10 Hz, physical = raw*8.2e-05+0";
+CM_ SG_ 773 Throttle_Pos "AiM channel C139, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 774 Lambda_L "AiM channel C143, 10 Hz, physical = raw*0.000976562+0";
+CM_ SG_ 774 Lambda_R "AiM channel C142, 10 Hz, physical = raw*0.000976562+0";
+CM_ SG_ 774 Fuel_P "AiM channel C141, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 Eng_torque "AiM channel C144, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 TPMS_Press_FL "AiM channel C149, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 TPMS_Press_FR "AiM channel C150, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 TPMS_Press_RL "AiM channel C151, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 TPMS_Press_RR "AiM channel C152, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 TPMS_Temp_FL "AiM channel C145, 10 Hz, physical = raw*1-60";
+CM_ SG_ 775 TPMS_Temp_FR "AiM channel C146, 10 Hz, physical = raw*1-60";
+CM_ SG_ 775 TPMS_Temp_RL "AiM channel C147, 10 Hz, physical = raw*1-60";
+CM_ SG_ 775 TPMS_Temp_RR "AiM channel C148, 10 Hz, physical = raw*1-60";
+CM_ SG_ 776 Lap_Time "AiM channel C153, 10 Hz, physical = raw*100+0";
+CM_ SG_ 776 Lap_Num "AiM channel C156, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 Mark_Button "AiM channel C154, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 Lap_trigger "AiM channel C155, 10 Hz, physical = raw*1+0";
+
+

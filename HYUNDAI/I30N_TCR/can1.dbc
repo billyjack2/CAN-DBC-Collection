@@ -1,0 +1,65 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HYUNDAI_I30N_TCR AIM_LOGGER
+
+BO_ 272 HYUNDAI_I30N_TCR_110: 8 HYUNDAI_I30N_TCR
+ SG_ Steering_Angle : 8|16@1+ (0.03125,0) [0|2047.97] "deg"  AIM_LOGGER
+ SG_ pClutch : 24|16@1+ (0.01,0) [0|655.35] "mm"  AIM_LOGGER
+
+BO_ 512 HYUNDAI_I30N_TCR_200: 9 HYUNDAI_I30N_TCR
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ pBrakeF : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ PBrakeR : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 515 HYUNDAI_I30N_TCR_203: 8 HYUNDAI_I30N_TCR
+ SG_ rPedal : 8|16@1+ (0.012207,0) [0|799.988] "mm"  AIM_LOGGER
+ SG_ CarSpeed : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 522 HYUNDAI_I30N_TCR_20A: 8 HYUNDAI_I30N_TCR
+ SG_ Gear_Position_ : 8|16@1+ (1,-2) [-2|65533] "gear"  AIM_LOGGER
+
+
+CM_ "AiM protocol HYUNDAI / I30N TCR, driver 02.00.01, bus mode 6";
+CM_ SG_ 272 Steering_Angle "AiM channel CC02, 10 Hz, physical = raw*0.03125+0";
+CM_ SG_ 272 pClutch "AiM channel CC01, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 RPM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 pBrakeF "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 PBrakeR "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 515 rPedal "AiM channel CC07, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 515 CarSpeed "AiM channel CC06, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 522 Gear_Position_ "AiM channel CC08, 10 Hz, physical = raw*1-2";
+
+

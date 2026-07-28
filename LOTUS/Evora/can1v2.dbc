@@ -1,0 +1,121 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LOTUS_Evora AIM_LOGGER
+
+BO_ 133 LOTUS_Evora_085: 8 LOTUS_Evora
+ SG_ SWAngle : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SWSpeed : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+
+BO_ 162 LOTUS_Evora_0A2: 8 LOTUS_Evora
+ SG_ SpeedF : 0|12@1+ (0.65,0) [0|2661.75] "km/h"  AIM_LOGGER
+ SG_ SpeedVeh : 32|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+
+BO_ 164 LOTUS_Evora_0A4: 8 LOTUS_Evora
+ SG_ SpeedR : 0|12@1+ (0.65,0) [0|2661.75] "km/h"  AIM_LOGGER
+
+BO_ 258 LOTUS_Evora_102: 8 LOTUS_Evora
+ SG_ TorqueInd : 0|12@1+ (0.25,0) [0|1023.75] "Nm"  AIM_LOGGER
+ SG_ TorqueEng : 14|10@1+ (1,-624) [-624|399] "Nm"  AIM_LOGGER
+
+BO_ 276 LOTUS_Evora_114: 8 LOTUS_Evora
+ SG_ RPM : 0|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ PedalPos : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ Clutch : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TractionControl : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ModeSw : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 771 LOTUS_Evora_303: 8 LOTUS_Evora
+ SG_ LatAcc : 44|12@1+ (0.002,-2.047) [-2.047|6.143] "g"  AIM_LOGGER
+ SG_ Gyro : 48|12@1+ (-0.1,-204.7) [-614.2|-204.7] "deg/s"  AIM_LOGGER
+
+BO_ 1024 LOTUS_Evora_400: 8 LOTUS_Evora
+ SG_ FuelCons : 8|16@1+ (0.000289931,0) [0|19.0006] "l/s"  AIM_LOGGER
+ SG_ FuelLevel : 32|8@1+ (0.28,0) [0|71.4] "l"  AIM_LOGGER
+ SG_ WaterTemp : 40|8@1+ (0.555556,-26.7) [-26.7|114.967] "C"  AIM_LOGGER
+
+BO_ 1025 LOTUS_Evora_401: 8 LOTUS_Evora
+ SG_ CuSelLTC : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1026 LOTUS_Evora_402: 8 LOTUS_Evora
+ SG_ PressFL : 0|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ PressRL : 8|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ PressFR : 16|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+ SG_ PressRR : 24|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+
+BO_ 1031 LOTUS_Evora_407: 8 LOTUS_Evora
+ SG_ AirTrmp : 0|8@1+ (0.2,-7) [-7|44] "C"  AIM_LOGGER
+ SG_ HANDBRK : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Light : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1616 LOTUS_Evora_650: 8 LOTUS_Evora
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ SyncState : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol LOTUS / Evora, driver 02.00.00, bus mode 6";
+CM_ SG_ 133 SWAngle "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 133 SWSpeed "AiM channel CC02, 10 Hz, physical = raw*4+0";
+CM_ SG_ 162 SpeedF "AiM channel CC04, 10 Hz, physical = raw*0.65+0";
+CM_ SG_ 162 SpeedVeh "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 164 SpeedR "AiM channel CC05, 10 Hz, physical = raw*0.65+0";
+CM_ SG_ 258 TorqueInd "AiM channel CC06, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 TorqueEng "AiM channel CC07, 10 Hz, physical = raw*1-624";
+CM_ SG_ 276 RPM "AiM channel CC08, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 276 PedalPos "AiM channel CC09, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 276 Clutch "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 TractionControl "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ModeSw "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 Brake "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 LatAcc "AiM channel CC14, 10 Hz, physical = raw*0.002-2.047";
+CM_ SG_ 771 Gyro "AiM channel CC15, 10 Hz, physical = raw*-0.1-204.7";
+CM_ SG_ 1024 FuelCons "AiM channel CC16, 10 Hz, physical = raw*0.000289931+0";
+CM_ SG_ 1024 FuelLevel "AiM channel CC17, 10 Hz, physical = raw*0.28+0";
+CM_ SG_ 1024 WaterTemp "AiM channel CC18, 10 Hz, physical = raw*0.555556-26.7";
+CM_ SG_ 1025 CuSelLTC "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1026 PressFL "AiM channel CC20, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1026 PressRL "AiM channel CC21, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1026 PressFR "AiM channel CC22, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1026 PressRR "AiM channel CC23, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1031 AirTrmp "AiM channel CC24, 10 Hz, physical = raw*0.2-7";
+CM_ SG_ 1031 HANDBRK "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1031 Light "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1616 Gear "AiM channel CC27, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1616 SyncState "AiM channel CC28, 10 Hz, physical = raw*1+0";
+
+VAL_ 1025 CuSelLTC 47 "0" 48 "0" 49 "1" 50 "0" 51 "2" 52 "0" 53 "0" 54 "3" 55 "0" 56 "0" 57 "4" 58 "0" 59 "0" 60 "5" 61 "0" ;
+VAL_ 1616 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" 255 "N" ;
+

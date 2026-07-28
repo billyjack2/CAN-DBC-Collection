@@ -1,0 +1,90 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: OLSBERGS_MSE AIM_LOGGER
+
+BO_ 256 OLSBERGS_MSE_100: 8 OLSBERGS_MSE
+ SG_ ECU_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_THROTTLE : 16|8@1+ (0.392308,0) [0|100.038] "%"  AIM_LOGGER
+ SG_ ECU_GEAR : 24|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ ECU_GBOX_TMP : 32|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ ECU_AIR_TEMP : 40|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ ECU_OIL_TEMP : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ ECU_ECT : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 257 OLSBERGS_MSE_101: 9 OLSBERGS_MSE
+ SG_ ECU_FUEL_PRE : 8|16@1+ (0.000152625,0) [0|10.0023] "bar"  AIM_LOGGER
+ SG_ ECU_WATER_PRE : 24|16@1+ (0.000152625,0) [0|10.0023] "bar"  AIM_LOGGER
+ SG_ ECU_CRANK_PRE : 40|16@1+ (7.69231e-05,0) [0|5.04115] "bar"  AIM_LOGGER
+ SG_ ECU_MAP : 56|16@1+ (7.69231e-05,0) [0|5.04115] "bar"  AIM_LOGGER
+
+BO_ 258 OLSBERGS_MSE_102: 9 OLSBERGS_MSE
+ SG_ ECU_LAMBDA1 : 0|8@1+ (0.00390625,0.5) [0.5|1.49609] "λ"  AIM_LOGGER
+ SG_ ECU_LAMBDA2 : 8|8@1+ (0.00390625,0.5) [0.5|1.49609] "λ"  AIM_LOGGER
+ SG_ ECU_VEH_SPD : 16|8@1+ (1.6,0) [0|408] "km/h"  AIM_LOGGER
+ SG_ ECU_V_BATT : 24|8@1+ (78.9474,0) [0|20131.6] "mV"  AIM_LOGGER
+ SG_ ECU_OIL_PRE : 40|16@1+ (0.000152625,0) [0|10.0023] "bar"  AIM_LOGGER
+ SG_ ECU_ERR_COD : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 259 OLSBERGS_MSE_103: 8 OLSBERGS_MSE
+ SG_ ECU_LIMITER : 0|8@1+ (0.392308,0) [0|100.038] "%"  AIM_LOGGER
+ SG_ ECU_LAU_SW : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_LAU_RPM : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol OLSBERGS / MSE, driver 02.00.01, bus mode 6";
+CM_ SG_ 256 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_THROTTLE "AiM channel CC02, 10 Hz, physical = raw*0.392308+0";
+CM_ SG_ 256 ECU_GEAR "AiM channel CC03, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 256 ECU_GBOX_TMP "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_AIR_TEMP "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_OIL_TEMP "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ECU_ECT "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 ECU_FUEL_PRE "AiM channel CC08, 10 Hz, physical = raw*0.000152625+0";
+CM_ SG_ 257 ECU_WATER_PRE "AiM channel CC09, 10 Hz, physical = raw*0.000152625+0";
+CM_ SG_ 257 ECU_CRANK_PRE "AiM channel CC10, 10 Hz, physical = raw*7.69231e-05+0";
+CM_ SG_ 257 ECU_MAP "AiM channel CC11, 10 Hz, physical = raw*7.69231e-05+0";
+CM_ SG_ 258 ECU_LAMBDA1 "AiM channel CC12, 10 Hz, physical = raw*0.00390625+0.5";
+CM_ SG_ 258 ECU_LAMBDA2 "AiM channel CC13, 10 Hz, physical = raw*0.00390625+0.5";
+CM_ SG_ 258 ECU_VEH_SPD "AiM channel CC14, 10 Hz, physical = raw*1.6+0";
+CM_ SG_ 258 ECU_V_BATT "AiM channel CC15, 10 Hz, physical = raw*78.9474+0";
+CM_ SG_ 258 ECU_OIL_PRE "AiM channel CC16, 10 Hz, physical = raw*0.000152625+0";
+CM_ SG_ 258 ECU_ERR_COD "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 ECU_LIMITER "AiM channel CC18, 10 Hz, physical = raw*0.392308+0";
+CM_ SG_ 259 ECU_LAU_SW "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 ECU_LAU_RPM "AiM channel CC20, 10 Hz, physical = raw*1+0";
+
+VAL_ 256 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

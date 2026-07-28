@@ -1,0 +1,155 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VORTEX_X10_ECU AIM_LOGGER
+
+BO_ 1552 VORTEX_X10_ECU_610: 9 VORTEX_X10_ECU
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ IgnAngle : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ InjTime : 56|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 1553 VORTEX_X10_ECU_611: 9 VORTEX_X10_ECU
+ SG_ MapSel : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LowFuelTrimSW : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MidFuelTrimSW : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ HighFuelTrimSW : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TPSRate : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MAP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1554 VORTEX_X10_ECU_612: 9 VORTEX_X10_ECU
+ SG_ AnalogIn1 : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnalogIn2 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnalogIn3 : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnalogIn4 : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1555 VORTEX_X10_ECU_613: 9 VORTEX_X10_ECU
+ SG_ AnalogIn5 : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AnalogIn6 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ VIgn : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ BaroP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1556 VORTEX_X10_ECU_614: 9 VORTEX_X10_ECU
+ SG_ IatFuelTrim : 8|16@1+ (0.1,1) [1|6554.5] "%"  AIM_LOGGER
+ SG_ EctFuelTrim : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ BaroFuelTrim : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AccFuelTrim : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1557 VORTEX_X10_ECU_615: 8 VORTEX_X10_ECU
+ SG_ IAT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Fault : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1558 VORTEX_X10_ECU_616: 8 VORTEX_X10_ECU
+ SG_ InjDuty : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ DigIn1 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigIn2 : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigIn3 : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigIn4 : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigOut1 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigOut2 : 57|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigOut2_01 : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DigOut4 : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1559 VORTEX_X10_ECU_617: 8 VORTEX_X10_ECU
+ SG_ InjEndAmgle : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ FirstInjTrim : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ EngineKill : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FloodClear : 62|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1561 VORTEX_X10_ECU_619: 9 VORTEX_X10_ECU
+ SG_ OutInj : 8|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ OutInjDt : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ OutInjEndAngle : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ InOutInjSplit : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1562 VORTEX_X10_ECU_61A: 8 VORTEX_X10_ECU
+ SG_ TotInjTime : 40|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ ActiveMap : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1563 VORTEX_X10_ECU_61B: 8 VORTEX_X10_ECU
+ SG_ FreeRevState : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol VORTEX / X10 ECU, driver 03.00.12, bus mode 6";
+CM_ SG_ 1552 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1552 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 IgnAngle "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 InjTime "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1553 MapSel "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1553 LowFuelTrimSW "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1553 MidFuelTrimSW "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1553 HighFuelTrimSW "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1553 TPSRate "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1553 MAP "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1554 AnalogIn1 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1554 AnalogIn2 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1554 AnalogIn3 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1554 AnalogIn4 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 AnalogIn5 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 AnalogIn6 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 VIgn "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 BaroP "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1556 IatFuelTrim "AiM channel CC19, 10 Hz, physical = raw*0.1+1";
+CM_ SG_ 1556 EctFuelTrim "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1556 BaroFuelTrim "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1556 AccFuelTrim "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1557 IAT "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1557 ECT "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1557 Fault "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 InjDuty "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1558 DigIn1 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigIn2 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigIn3 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigIn4 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigOut1 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigOut2 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigOut2_01 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1558 DigOut4 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1559 InjEndAmgle "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1559 FirstInjTrim "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1559 EngineKill "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1559 FloodClear "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1561 OutInj "AiM channel CC39, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1561 OutInjDt "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1561 OutInjEndAngle "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1561 InOutInjSplit "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1562 TotInjTime "AiM channel CC43, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1562 Gear "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1562 ActiveMap "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1563 FreeRevState "AiM channel CC46, 10 Hz, physical = raw*1+0";
+
+

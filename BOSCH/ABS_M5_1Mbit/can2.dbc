@@ -1,0 +1,131 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_ABS_M5_1Mbit AIM_LOGGER
+
+BO_ 112 BOSCH_ABS_M5_1Mbit_070: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_YAW_RATE : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ M5_ACC_Y : 32|16@1+ (0.00012742,-4.1768) [-4.1768|4.17367] "g"  AIM_LOGGER
+
+BO_ 128 BOSCH_ABS_M5_1Mbit_080: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_YAW_ACC_D_s2 : 0|16@1+ (0.125,-4096) [-4096|4095.88] ""  AIM_LOGGER
+ SG_ M5_ACC_X : 32|16@1+ (0.00012742,-4.1768) [-4.1768|4.17367] "g"  AIM_LOGGER
+
+BO_ 320 BOSCH_ABS_M5_1Mbit_140: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_WH1_FL : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 322 BOSCH_ABS_M5_1Mbit_142: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_WH1_FR : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 586 BOSCH_ABS_M5_1Mbit_24A: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_WH2_FL : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ M5_WH2_FR : 16|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ M5_WH2_RL : 32|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ M5_WH2_RR : 48|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 832 BOSCH_ABS_M5_1Mbit_340: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_WH1_RL : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 834 BOSCH_ABS_M5_1Mbit_342: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_WH1_RR : 0|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 1376 BOSCH_ABS_M5_1Mbit_560: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_BRK_BAL_AT50 : 16|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ M5_BRK_BAL_AT50A : 32|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ M5_BRK_BAL_PCT : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ M5_BRK_BAL_PCTA : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 1472 BOSCH_ABS_M5_1Mbit_5C0: 8 BOSCH_ABS_M5_1Mbit
+ SG_ M5_SWITCH_ST : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ M5_BRAKE_PRESS_F : 8|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+ SG_ M5_BLS : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_BREMSE_53_CNT : 26|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_ABS_MALFUNCTI : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_ABS_ACTIVE : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_EBD_LAMP : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_ABS_LAMP : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_DIAF_FL : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_DIAG_FR : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_DIAG_RL : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_DIAG_RR : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_DIAG_ABS_UNIT : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_DIA_FUSE_VALV : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_FUSE_PUMP : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_DIAG_P_FA : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_DIAG_P_RA : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_DIAG_YRS : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ M5_ABS_FAULT_INF : 46|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ M5_BRAKE_PRESS_R : 48|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / ABS M5 1Mbit, driver 02.01.05, bus mode 6";
+CM_ SG_ 112 M5_YAW_RATE "AiM channel ECU 12, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 112 M5_ACC_Y "AiM channel ECU 11, 10 Hz, physical = raw*0.00012742-4.1768";
+CM_ SG_ 128 M5_YAW_ACC_D_s2 "AiM channel ECU 13, 10 Hz, physical = raw*0.125-4096";
+CM_ SG_ 128 M5_ACC_X "AiM channel ECU 10, 10 Hz, physical = raw*0.00012742-4.1768";
+CM_ SG_ 320 M5_WH1_FL "AiM channel ECU 1, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 322 M5_WH1_FR "AiM channel ECU 2, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 M5_WH2_FL "AiM channel ECU 5, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 M5_WH2_FR "AiM channel ECU 6, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 M5_WH2_RL "AiM channel ECU 7, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 M5_WH2_RR "AiM channel ECU 8, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 832 M5_WH1_RL "AiM channel ECU 3, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 834 M5_WH1_RR "AiM channel ECU 4, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 1376 M5_BRK_BAL_AT50 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1376 M5_BRK_BAL_AT50A "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1376 M5_BRK_BAL_PCT "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1376 M5_BRK_BAL_PCTA "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_SWITCH_ST "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_BRAKE_PRESS_F "AiM channel ECU 9, 10 Hz, physical = raw*0.01526+0";
+CM_ SG_ 1472 M5_BLS "AiM channel ECU 15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_BREMSE_53_CNT "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_ABS_MALFUNCTI "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_ABS_ACTIVE "AiM channel ECU 16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_EBD_LAMP "AiM channel ECU 17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_ABS_LAMP "AiM channel ECU 18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAF_FL "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_FR "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_RL "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_RR "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_ABS_UNIT "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIA_FUSE_VALV "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_FUSE_PUMP "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_P_FA "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_P_RA "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_DIAG_YRS "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_ABS_FAULT_INF "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 M5_BRAKE_PRESS_R "AiM channel CC19, 10 Hz, physical = raw*0.01526+0";
+
+

@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TEVES_MK60_E5 AIM_LOGGER
+
+BO_ 416 TEVES_MK60_E5_1A0: 8 TEVES_MK60_E5
+ SG_ ABS_ACTIVE : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABS_ALARM : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BRAKE_SW : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VEH_SPEED : 17|15@1+ (0.05,0) [0|1638.35] ""  AIM_LOGGER
+
+BO_ 428 TEVES_MK60_E5_1AC: 8 TEVES_MK60_E5
+ SG_ LONG_ACC : 48|10@1+ (416.66,-213) [-213|426030] ""  AIM_LOGGER
+
+BO_ 1184 TEVES_MK60_E5_4A0: 8 TEVES_MK60_E5
+ SG_ WHE_SPD_FL : 0|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+ SG_ WHE_SPD_FR : 16|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+ SG_ WHE_SPD_RL : 32|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+ SG_ WHE_SPD_RR : 48|16@1+ (0.05,0) [0|3276.75] ""  AIM_LOGGER
+
+BO_ 1192 TEVES_MK60_E5_4A8: 8 TEVES_MK60_E5
+ SG_ YAW_RATE_RAW : 0|14@1+ (2.777,0) [0|45495.6] ""  AIM_LOGGER
+ SG_ YAW_ERR : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ YAW_SIGN : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MASTER_BRK_P : 16|12@1+ (10,-50) [-50|40900] ""  AIM_LOGGER
+
+BO_ 1440 TEVES_MK60_E5_5A0: 8 TEVES_MK60_E5
+ SG_ LAT_ACC : 1|7@1+ (2,-255) [-255|-1] ""  AIM_LOGGER
+
+BO_ 1467 TEVES_MK60_E5_5BB: 8 TEVES_MK60_E5
+ SG_ BRK_P_FL : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BRK_P_FR : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BRK_P_RL : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BRK_P_RR : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol TEVES / MK60_E5, driver 00.01.01, bus mode ?";
+CM_ SG_ 416 ABS_ACTIVE "AiM channel ECU 16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 ABS_ALARM "AiM channel ECU 17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 BRAKE_SW "AiM channel ECU 15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 VEH_SPEED "AiM channel ECU 18, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 428 LONG_ACC "AiM channel ECU 10, 10 Hz, physical = raw*416.66-213";
+CM_ SG_ 1184 WHE_SPD_FL "AiM channel ECU 1, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1184 WHE_SPD_FR "AiM channel ECU 2, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1184 WHE_SPD_RL "AiM channel ECU 3, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1184 WHE_SPD_RR "AiM channel ECU 4, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 1192 YAW_RATE_RAW "AiM channel ECU 12, 10 Hz, physical = raw*2.777+0";
+CM_ SG_ 1192 YAW_ERR "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1192 YAW_SIGN "AiM channel ECU 13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1192 MASTER_BRK_P "AiM channel ECU 5, 10 Hz, physical = raw*10-50";
+CM_ SG_ 1440 LAT_ACC "AiM channel ECU 11, 10 Hz, physical = raw*2-255";
+CM_ SG_ 1467 BRK_P_FL "AiM channel ECU 6, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1467 BRK_P_FR "AiM channel ECU 7, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1467 BRK_P_RL "AiM channel ECU 8, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1467 BRK_P_RR "AiM channel ECU 9, 10 Hz, physical = raw*1+0";
+
+

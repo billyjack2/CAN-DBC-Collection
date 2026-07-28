@@ -1,0 +1,260 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: APRILIA_RSV4_APRC_V4MP AIM_LOGGER
+
+BO_ 256 APRILIA_RSV4_APRC_V4MP_100: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_GEAR : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ RSV4_BK_SPEED : 8|11@1+ (0.2522,0) [0|516.253] "km/h"  AIM_LOGGER
+ SG_ S_100B2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RSV4_RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ RSV4_SIDESTAND : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_MIL : 42|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ RSV4_WARNING : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_Urg_serv : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_AQS_on : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_SEL_MAP : 60|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 372 APRILIA_RSV4_APRC_V4MP_174: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_YAW_RATE : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ RSV4_ACC_LAT : 32|16@1+ (0.0001274,-4.17464) [-4.17464|4.17452] "g"  AIM_LOGGER
+
+BO_ 376 APRILIA_RSV4_APRC_V4MP_178: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_ROLL_RATE : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ RSV4_ACC_LONG : 32|16@1+ (0.0001274,-4.17464) [-4.17464|4.17452] "g"  AIM_LOGGER
+
+BO_ 380 APRILIA_RSV4_APRC_V4MP_17C: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_17CW2 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 384 APRILIA_RSV4_APRC_V4MP_180: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_AWC : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ RSV4_ATC : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ RSV4_ALC_INT : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_ALC : 13|2@1+ (1,1) [1|4] ""  AIM_LOGGER
+ SG_ S_180b15 : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_Pit_on : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_Pit_active : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_180b18 : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cruise_selector : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_180b20 : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_TC_INT : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Set_confirm : 22|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ RSV4_Pit_speed : 24|8@1+ (1.05,0) [0|267.75] "km/h"  AIM_LOGGER
+
+BO_ 512 APRILIA_RSV4_APRC_V4MP_200: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_ENG_TEMP : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ RSV4_V_BATT : 8|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+BO_ 544 APRILIA_RSV4_APRC_V4MP_220: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_Odometer : 16|16@1+ (1000,0) [0|6.5535e+07] "m"  AIM_LOGGER
+ SG_ RSV4_FUEL_LOW : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TC_menu_set_butt : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 608 APRILIA_RSV4_APRC_V4MP_260: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_WH_SPD_F : 8|16@1+ (0.0104,0) [0|681.564] "km/h"  AIM_LOGGER
+ SG_ RSV4_WH_SPD_R : 24|16@1+ (0.0104,0) [0|681.564] "km/h"  AIM_LOGGER
+ SG_ RSV4_Brake_press : 44|9@1+ (0.1,0) [0|51.1] "bar"  AIM_LOGGER
+
+BO_ 609 APRILIA_RSV4_APRC_V4MP_261: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_261N1 : 2|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ S_261b4 : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RSV4_ABS : 5|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 610 APRILIA_RSV4_APRC_V4MP_262: 9 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_Pitch_angle : 52|12@1+ (0.1,0) [0|409.5] "deg"  AIM_LOGGER
+ SG_ RSV4_Roll_angle : 56|12@1+ (0.1,0) [0|409.5] "deg"  AIM_LOGGER
+
+BO_ 640 APRILIA_RSV4_APRC_V4MP_280: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_280B0 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_280N3 : 8|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 768 APRILIA_RSV4_APRC_V4MP_300: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ Dir_Conn_Buttons : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AWC_selector : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Joystick : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Joystick_Pushed : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1537 APRILIA_RSV4_APRC_V4MP_601: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ V4MP_Throttle : 0|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ V4MP_Lean_angle : 16|16@1+ (0.1,-90) [-90|6463.5] "deg"  AIM_LOGGER
+ SG_ V4MP_Torque_red : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ V4MP_Speed : 40|16@1+ (0.0075,0) [0|491.512] ""  AIM_LOGGER
+
+BO_ 1538 APRILIA_RSV4_APRC_V4MP_602: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ V4MP_Inj_time : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ V4MP_ATC_level : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ V4MP_ABS_int : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ V4MP_Slip : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2033 APRILIA_RSV4_APRC_V4MP_7F1: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_Advance : 0|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ S_7F1W01 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RSV4_MAP1 : 24|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+ SG_ RSV4_MAP2 : 32|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+ SG_ RSV4_THRT_HAND : 40|8@1+ (0.393701,0) [0|100.394] "%"  AIM_LOGGER
+ SG_ RSV4_MAP1_Target : 48|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+ SG_ RSV4_MAP2_Target : 56|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+
+BO_ 2034 APRILIA_RSV4_APRC_V4MP_7F2: 9 APRILIA_RSV4_APRC_V4MP
+ SG_ RSV4_TPS1 : 8|16@1+ (0.119,0) [0|7798.66] "%"  AIM_LOGGER
+ SG_ RSV4_TPS2 : 24|16@1+ (0.119,0) [0|7798.66] "%"  AIM_LOGGER
+ SG_ S_7F2W2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F2W3 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2035 APRILIA_RSV4_APRC_V4MP_7F3: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_7F3B0 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RSV4_Baro : 8|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+ SG_ RSV4_Tipover : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_7F3N5 : 17|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ RSV4_Sistfas : 19|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ S_7F3N4 : 21|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ S_7F3W23 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F3B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RSV4_Cntlostsync : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2036 APRILIA_RSV4_APRC_V4MP_7F4: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_7F4W0 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F4W1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F4B4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7F4B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7F4B6 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_7F4B7 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2037 APRILIA_RSV4_APRC_V4MP_7F5: 8 APRILIA_RSV4_APRC_V4MP
+ SG_ S_7F5W0 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F5W1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ S_7F5W2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2038 APRILIA_RSV4_APRC_V4MP_7F6: 9 APRILIA_RSV4_APRC_V4MP
+ SG_ TPS : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RSV4_PFANGCOR_1 : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ RSV4_PFANGCOR_2 : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol APRILIA / RSV4_APRC_V4MP, driver 02.00.00, bus mode 6";
+CM_ SG_ 256 RSV4_GEAR "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 256 RSV4_BK_SPEED "AiM channel CC03, 10 Hz, physical = raw*0.2522+0";
+CM_ SG_ 256 S_100B2 "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_SIDESTAND "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_MIL "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_WARNING "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_Urg_serv "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_AQS_on "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 RSV4_SEL_MAP "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 372 RSV4_YAW_RATE "AiM channel CC13, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 372 RSV4_ACC_LAT "AiM channel CC12, 10 Hz, physical = raw*0.0001274-4.17464";
+CM_ SG_ 376 RSV4_ROLL_RATE "AiM channel CC15, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 376 RSV4_ACC_LONG "AiM channel CC14, 10 Hz, physical = raw*0.0001274-4.17464";
+CM_ SG_ 380 S_17CW2 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_AWC "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_ATC "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_ALC_INT "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_ALC "AiM channel CC20, 10 Hz, physical = raw*1+1";
+CM_ SG_ 384 S_180b15 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_Pit_on "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_Pit_active "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 S_180b18 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 Cruise_selector "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 S_180b20 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_TC_INT "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 Set_confirm "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 RSV4_Pit_speed "AiM channel CC17, 10 Hz, physical = raw*1.05+0";
+CM_ SG_ 512 RSV4_ENG_TEMP "AiM channel CC30, 10 Hz, physical = raw*1-40";
+CM_ SG_ 512 RSV4_V_BATT "AiM channel CC31, 10 Hz, physical = raw*100+0";
+CM_ SG_ 544 RSV4_Odometer "AiM channel CC32, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 544 RSV4_FUEL_LOW "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 TC_menu_set_butt "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 RSV4_WH_SPD_F "AiM channel CC35, 10 Hz, physical = raw*0.0104+0";
+CM_ SG_ 608 RSV4_WH_SPD_R "AiM channel CC36, 10 Hz, physical = raw*0.0104+0";
+CM_ SG_ 608 RSV4_Brake_press "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 609 S_261N1 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 609 S_261b4 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 609 RSV4_ABS "AiM channel CC40, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 610 RSV4_Pitch_angle "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 610 RSV4_Roll_angle "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 640 S_280B0 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 S_280N3 "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Dir_Conn_Buttons "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 AWC_selector "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Joystick "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Joystick_Pushed "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 V4MP_Throttle "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1537 V4MP_Lean_angle "AiM channel CC50, 10 Hz, physical = raw*0.1-90";
+CM_ SG_ 1537 V4MP_Torque_red "AiM channel CC52, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1537 V4MP_Speed "AiM channel CC53, 10 Hz, physical = raw*0.0075+0";
+CM_ SG_ 1538 V4MP_Inj_time "AiM channel CC54, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 V4MP_ATC_level "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 V4MP_ABS_int "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 V4MP_Slip "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2033 RSV4_Advance "AiM channel CC62, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2033 S_7F1W01 "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2033 RSV4_MAP1 "AiM channel CC61, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2033 RSV4_MAP2 "AiM channel CC60, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2033 RSV4_THRT_HAND "AiM channel CC63, 10 Hz, physical = raw*0.393701+0";
+CM_ SG_ 2033 RSV4_MAP1_Target "AiM channel CC59, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2033 RSV4_MAP2_Target "AiM channel CC58, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2034 RSV4_TPS1 "AiM channel CC65, 10 Hz, physical = raw*0.119+0";
+CM_ SG_ 2034 RSV4_TPS2 "AiM channel CC66, 10 Hz, physical = raw*0.119+0";
+CM_ SG_ 2034 S_7F2W2 "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2034 S_7F2W3 "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 S_7F3B0 "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 RSV4_Baro "AiM channel CC69, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2035 RSV4_Tipover "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 S_7F3N5 "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 RSV4_Sistfas "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 S_7F3N4 "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 S_7F3W23 "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 S_7F3B5 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2035 RSV4_Cntlostsync "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4W0 "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4W1 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4B4 "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4B5 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4B6 "AiM channel CC83, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2036 S_7F4B7 "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2037 S_7F5W0 "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2037 S_7F5W1 "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2037 S_7F5W2 "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2038 TPS "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2038 TPS2 "AiM channel CC90, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2038 RSV4_PFANGCOR_1 "AiM channel CC87, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2038 RSV4_PFANGCOR_2 "AiM channel CC88, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 256 RSV4_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+VAL_ 256 RSV4_SEL_MAP 1 "-" 2 "T" 3 "-" 4 "S" 5 "-" 6 "R" ;
+VAL_ 609 RSV4_ABS 0 "OFF" 1 "1" 2 "2" 3 "3" 4 "-" ;
+

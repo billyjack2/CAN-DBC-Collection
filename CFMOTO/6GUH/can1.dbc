@@ -1,0 +1,119 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: CFMOTO_6GUH AIM_LOGGER
+
+BO_ 272 CFMOTO_6GUH_110: 8 CFMOTO_6GUH
+ SG_ RPM : 24|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ WaterTemp : 32|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ FuelConsumption : 48|16@1+ (1e-06,0) [0|0.065535] "ml/s"  AIM_LOGGER
+ SG_ Status : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 273 CFMOTO_6GUH_111: 8 CFMOTO_6GUH
+ SG_ GripPosition : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ GripPosValid : 19|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MIL_ON : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IntakeAirTemp : 40|8@1+ (0.75,-50) [-50|141.25] "C"  AIM_LOGGER
+ SG_ BatteryVoltage : 48|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ IATFail : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 288 CFMOTO_6GUH_120: 8 CFMOTO_6GUH
+ SG_ QuickShiftON : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GearPosFail : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GearPosition : 40|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 291 CFMOTO_6GUH_123: 8 CFMOTO_6GUH
+ SG_ DriverReqTrq : 8|16@1+ (0.2,-1000) [-1000|12107] "Nm"  AIM_LOGGER
+ SG_ ActualTorque : 24|16@1+ (0.2,-1000) [-1000|12107] "Nm"  AIM_LOGGER
+ SG_ Crank : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 299 CFMOTO_6GUH_12B: 8 CFMOTO_6GUH
+ SG_ FrontWheelSpd : 8|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ RearWheelSpd : 24|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ FrontSpdFail : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MTCControlMode : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RearSpdFail : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DTCControlMode : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCReqEngTorque : 48|16@1+ (0.2,-1000) [-1000|12107] "Nm"  AIM_LOGGER
+
+BO_ 336 CFMOTO_6GUH_150: 8 CFMOTO_6GUH
+ SG_ StarterRelay : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ GeneralFault : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RunSwitch : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FrontBrakeSwON : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RearBrakeSwON : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FanControl : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkPressed : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkNotPressed : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkLampActive : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EmergBrkActive : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol CFMOTO / 6GUH, driver 02.00.01, bus mode 6";
+CM_ SG_ 272 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 272 WaterTemp "AiM channel CC02, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 272 FuelConsumption "AiM channel CC03, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 272 Status "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 GripPosition "AiM channel CC05, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 273 GripPosValid "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 273 MIL_ON "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 IntakeAirTemp "AiM channel CC10, 10 Hz, physical = raw*0.75-50";
+CM_ SG_ 273 BatteryVoltage "AiM channel CC06, 10 Hz, physical = raw*100+0";
+CM_ SG_ 273 IATFail "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 QuickShiftON "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 GearPosFail "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 GearPosition "AiM channel CC11, 10 Hz, identity";
+CM_ SG_ 291 DriverReqTrq "AiM channel CC30, 10 Hz, physical = raw*0.2-1000";
+CM_ SG_ 291 ActualTorque "AiM channel CC31, 10 Hz, physical = raw*0.2-1000";
+CM_ SG_ 291 Crank "AiM channel CC32, 10 Hz, identity";
+CM_ SG_ 299 FrontWheelSpd "AiM channel CC14, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 299 RearWheelSpd "AiM channel CC15, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 299 FrontSpdFail "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 299 MTCControlMode "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 299 RearSpdFail "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 299 DTCControlMode "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 299 TCReqEngTorque "AiM channel CC18, 10 Hz, physical = raw*0.2-1000";
+CM_ SG_ 336 StarterRelay "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 GeneralFault "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 RunSwitch "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 FrontBrakeSwON "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 RearBrakeSwON "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 FanControl "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 BrkPressed "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 BrkNotPressed "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 BrkLampActive "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 EmergBrkActive "AiM channel CC29, 10 Hz, physical = raw*1+0";
+
+

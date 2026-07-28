@@ -1,0 +1,113 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EFI_EUROPE_EURO_12_F3 AIM_LOGGER
+
+BO_ 768 EFI_EUROPE_EURO_12_F3_300: 9 EFI_EUROPE_EURO_12_F3
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ LINEAR_4 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LINEAR_5 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LINEAR_6 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 769 EFI_EUROPE_EURO_12_F3_301: 9 EFI_EUROPE_EURO_12_F3
+ SG_ SPEED_FL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SPEED_FR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SPEED_RL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SPEED_RR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 770 EFI_EUROPE_EURO_12_F3_302: 9 EFI_EUROPE_EURO_12_F3
+ SG_ MAP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.390625,0) [0|25599.6] "%"  AIM_LOGGER
+ SG_ LINEAR_1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LINEAR_2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 771 EFI_EUROPE_EURO_12_F3_303: 9 EFI_EUROPE_EURO_12_F3
+ SG_ AIR_TEMP_1 : 0|8@1+ (0.585938,-10) [-10|139.414] "C"  AIM_LOGGER
+ SG_ WATER_TEMP : 8|8@1+ (0.585938,-10) [-10|139.414] "C"  AIM_LOGGER
+ SG_ AIR_TEMP_2 : 16|8@1+ (0.585938,-10) [-10|139.414] "C"  AIM_LOGGER
+ SG_ OIL_TEMP : 24|8@1+ (0.585938,-10) [-10|139.414] "C"  AIM_LOGGER
+ SG_ FUEL_PRESS : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OIL_PRESS : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 772 EFI_EUROPE_EURO_12_F3_304: 8 EFI_EUROPE_EURO_12_F3
+ SG_ LAMBDA_1 : 0|8@1+ (0.0078125,0) [0|1.99219] "λ"  AIM_LOGGER
+ SG_ LAMBDA_2 : 8|8@1+ (0.0078125,0) [0|1.99219] "λ"  AIM_LOGGER
+ SG_ FUEL_TEMP : 16|8@1+ (0.585938,-10) [-10|139.414] "C"  AIM_LOGGER
+ SG_ GEAR : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FUEL_USED : 40|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ MAP_SELECT : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ K_FUEL_CAL : 56|8@1+ (0.0078125,0) [0|1.99219] ""  AIM_LOGGER
+
+BO_ 773 EFI_EUROPE_EURO_12_F3_305: 9 EFI_EUROPE_EURO_12_F3
+ SG_ V_BATT_KEY : 8|16@1+ (17.5781,0) [0|1.15198e+06] "mV"  AIM_LOGGER
+ SG_ MAP_2 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BARO : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ LINEAR_3 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol EFI_EUROPE / EURO_12_F3, driver 02.00.02, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 LINEAR_4 "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 LINEAR_5 "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 LINEAR_6 "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 SPEED_FL "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 SPEED_FR "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 SPEED_RL "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 SPEED_RR "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 MAP "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 770 TPS "AiM channel CC10, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 770 LINEAR_1 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 LINEAR_2 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 AIR_TEMP_1 "AiM channel CC13, 10 Hz, physical = raw*0.585938-10";
+CM_ SG_ 771 WATER_TEMP "AiM channel CC14, 10 Hz, physical = raw*0.585938-10";
+CM_ SG_ 771 AIR_TEMP_2 "AiM channel CC15, 10 Hz, physical = raw*0.585938-10";
+CM_ SG_ 771 OIL_TEMP "AiM channel CC16, 10 Hz, physical = raw*0.585938-10";
+CM_ SG_ 771 FUEL_PRESS "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 OIL_PRESS "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 LAMBDA_1 "AiM channel CC19, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 772 LAMBDA_2 "AiM channel CC20, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 772 FUEL_TEMP "AiM channel CC21, 10 Hz, physical = raw*0.585938-10";
+CM_ SG_ 772 GEAR "AiM channel CC22, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 772 FUEL_USED "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 772 MAP_SELECT "AiM channel CC24, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 772 K_FUEL_CAL "AiM channel CC25, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 773 V_BATT_KEY "AiM channel CC26, 10 Hz, physical = raw*17.5781+0";
+CM_ SG_ 773 MAP_2 "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 BARO "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 LINEAR_3 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+
+VAL_ 772 GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "-" 8 "-" ;
+VAL_ 772 MAP_SELECT 0 "-" 1 "1" 2 "2" 3 "3" 4 "-" ;
+

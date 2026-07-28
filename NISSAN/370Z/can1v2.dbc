@@ -1,0 +1,95 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NISSAN_370Z AIM_LOGGER
+
+BO_ 2 NISSAN_370Z_002: 8 NISSAN_370Z
+ SG_ SteeringAng : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SteerSPD : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+
+BO_ 384 NISSAN_370Z_180: 8 NISSAN_370Z
+ SG_ RPM : 8|16@1+ (0.125,0) [0|8191.88] "rpm"  AIM_LOGGER
+ SG_ PPS : 40|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ BrakeSw : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 644 NISSAN_370Z_284: 8 NISSAN_370Z
+ SG_ SpeedFR : 8|16@1+ (0.00523,0) [0|342.748] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 24|16@1+ (0.00523809,0) [0|343.278] "km/h"  AIM_LOGGER
+
+BO_ 645 NISSAN_370Z_285: 8 NISSAN_370Z
+ SG_ SpeedRR : 8|16@1+ (0.00523809,0) [0|343.278] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 24|16@1+ (0.00523809,0) [0|343.278] "km/h"  AIM_LOGGER
+
+BO_ 658 NISSAN_370Z_292: 8 NISSAN_370Z
+ SG_ AccLong : 12|12@1+ (0.001,-2.048) [-2.048|2.047] "g"  AIM_LOGGER
+ SG_ AccLat : 16|12@1+ (0.001,-2.048) [-2.048|2.047] "g"  AIM_LOGGER
+ SG_ BrakePos : 48|8@1+ (1.25,0) [0|318.75] "%"  AIM_LOGGER
+
+BO_ 852 NISSAN_370Z_354: 8 NISSAN_370Z
+ SG_ VehSpeed : 8|16@1+ (0.0102,0) [0|668.457] "km/h"  AIM_LOGGER
+ SG_ TCOff : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeSW2 : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1057 NISSAN_370Z_421: 8 NISSAN_370Z
+ SG_ DiffCtrl : 6|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1361 NISSAN_370Z_551: 8 NISSAN_370Z
+ SG_ ECT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1573 NISSAN_370Z_625: 8 NISSAN_370Z
+ SG_ LowOilP : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol NISSAN / 370Z, driver 02.00.05, bus mode 6";
+CM_ SG_ 2 SteeringAng "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2 SteerSPD "AiM channel CC01, 10 Hz, physical = raw*4+0";
+CM_ SG_ 384 RPM "AiM channel CC03, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 384 PPS "AiM channel CC04, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 384 BrakeSw "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 644 SpeedFR "AiM channel CC06, 10 Hz, physical = raw*0.00523+0";
+CM_ SG_ 644 SpeedFL "AiM channel CC07, 10 Hz, physical = raw*0.00523809+0";
+CM_ SG_ 645 SpeedRR "AiM channel CC08, 10 Hz, physical = raw*0.00523809+0";
+CM_ SG_ 645 SpeedRL "AiM channel CC09, 10 Hz, physical = raw*0.00523809+0";
+CM_ SG_ 658 AccLong "AiM channel CC12, 10 Hz, physical = raw*0.001-2.048";
+CM_ SG_ 658 AccLat "AiM channel CC11, 10 Hz, physical = raw*0.001-2.048";
+CM_ SG_ 658 BrakePos "AiM channel CC10, 10 Hz, physical = raw*1.25+0";
+CM_ SG_ 852 VehSpeed "AiM channel CC13, 10 Hz, physical = raw*0.0102+0";
+CM_ SG_ 852 TCOff "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 852 BrakeSW2 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1057 DiffCtrl "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 ECT "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1573 LowOilP "AiM channel CC18, 10 Hz, physical = raw*1+0";
+
+

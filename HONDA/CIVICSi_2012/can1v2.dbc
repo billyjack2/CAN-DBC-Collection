@@ -1,0 +1,102 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HONDA_CIVICSi_2012 AIM_LOGGER
+
+BO_ 310 HONDA_CIVICSi_2012_136: 8 HONDA_CIVICSi_2012
+ SG_ Throttle : 24|8@1+ (0.4,0) [0|102] "deg"  AIM_LOGGER
+
+BO_ 316 HONDA_CIVICSi_2012_13C: 8 HONDA_CIVICSi_2012
+ SG_ PPS : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 380 HONDA_CIVICSi_2012_17C: 8 HONDA_CIVICSi_2012
+ SG_ ThrPedal : 0|8@1+ (0.4,0) [0|102] "deg"  AIM_LOGGER
+ SG_ BrkSOpen : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkSClose : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 392 HONDA_CIVICSi_2012_188: 8 HONDA_CIVICSi_2012
+ SG_ Gear : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 422 HONDA_CIVICSi_2012_1A6: 8 HONDA_CIVICSi_2012
+ SG_ FuelLev : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 426 HONDA_CIVICSi_2012_1AA: 8 HONDA_CIVICSi_2012
+ SG_ BrakeP : 48|12@1+ (0.239,-24.4) [-24.4|954.305] "bar"  AIM_LOGGER
+
+BO_ 432 HONDA_CIVICSi_2012_1B0: 8 HONDA_CIVICSi_2012
+ SG_ SteerAng : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+BO_ 464 HONDA_CIVICSi_2012_1D0: 10 HONDA_CIVICSi_2012
+ SG_ SpeedFL : 9|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 26|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 43|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 60|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 476 HONDA_CIVICSi_2012_1DC: 8 HONDA_CIVICSi_2012
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 800 HONDA_CIVICSi_2012_320: 8 HONDA_CIVICSi_2012
+ SG_ OilTemp : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 804 HONDA_CIVICSi_2012_324: 8 HONDA_CIVICSi_2012
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1029 HONDA_CIVICSi_2012_405: 8 HONDA_CIVICSi_2012
+ SG_ OilAlarm : 6|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol HONDA / CIVICSi_2012, driver 02.00.02, bus mode 6";
+CM_ SG_ 310 Throttle "AiM channel CC01, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 316 PPS "AiM channel CC02, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 380 ThrPedal "AiM channel CC03, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 380 BrkSOpen "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 380 BrkSClose "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Gear "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 422 FuelLev "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 426 BrakeP "AiM channel CC08, 10 Hz, physical = raw*0.239-24.4";
+CM_ SG_ 432 SteerAng "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 464 SpeedFL "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 SpeedFR "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 SpeedRL "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 SpeedRR "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 476 RPM "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 OilTemp "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 804 WaterTemp "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 804 IntakeAirTemp "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1029 OilAlarm "AiM channel CC18, 10 Hz, physical = raw*1+0";
+
+VAL_ 392 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "R" 7 "N" 8 "6" 9 "N" ;
+

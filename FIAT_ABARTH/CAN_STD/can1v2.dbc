@@ -1,0 +1,113 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FIAT_ABARTH_CAN_STD AIM_LOGGER
+
+BO_ 2148573190 FIAT_ABARTH_CAN_STD_10A006: 8 FIAT_ABARTH_CAN_STD
+ SG_ BrakePress : 16|10@1+ (0.2,0) [0|204.6] "bar"  AIM_LOGGER
+
+BO_ 2150670338 FIAT_ABARTH_CAN_STD_30A002: 9 FIAT_ABARTH_CAN_STD
+ SG_ SteerAngle : 32|10@1+ (1.6,-720) [-720|916.8] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 56|16@1+ (0.05,-800) [-800|2476.75] "deg/s"  AIM_LOGGER
+
+BO_ 2182127622 FIAT_ABARTH_CAN_STD_210A006: 8 FIAT_ABARTH_CAN_STD
+ SG_ VehSpeed : 40|16@1+ (0.0078,0) [0|511.173] "km/h"  AIM_LOGGER
+
+BO_ 2182651910 FIAT_ABARTH_CAN_STD_218A006: 9 FIAT_ABARTH_CAN_STD
+ SG_ SpeedRR : 8|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 24|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 40|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 56|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 2249760769 FIAT_ABARTH_CAN_STD_618A001: 8 FIAT_ABARTH_CAN_STD
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PPS : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 2250809345 FIAT_ABARTH_CAN_STD_628A001: 8 FIAT_ABARTH_CAN_STD
+ SG_ TPS : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ClutchSw : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2282790912 FIAT_ABARTH_CAN_STD_810A000: 8 FIAT_ABARTH_CAN_STD
+ SG_ BrakeSw : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeSw2 : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2316869632 FIAT_ABARTH_CAN_STD_A18A000: 8 FIAT_ABARTH_CAN_STD
+ SG_ AmbientTemp : 24|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+ SG_ DriveSTY : 35|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ FuelLev : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 2316869633 FIAT_ABARTH_CAN_STD_A18A001: 8 FIAT_ABARTH_CAN_STD
+ SG_ CurrFail : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DSignal : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressSw : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WaterTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2316869634 FIAT_ABARTH_CAN_STD_A18A002: 8 FIAT_ABARTH_CAN_STD
+ SG_ EPSFail : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2317131777 FIAT_ABARTH_CAN_STD_A1CA001: 8 FIAT_ABARTH_CAN_STD
+ SG_ BoostPress : 16|8@1+ (0.015,0) [0|3.825] "bar"  AIM_LOGGER
+
+BO_ 2317918209 FIAT_ABARTH_CAN_STD_A28A001: 8 FIAT_ABARTH_CAN_STD
+ SG_ VehSpeed2 : 8|16@1+ (0.0163,0) [0|1068.22] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol FIAT ABARTH / CAN STD, driver 02.00.04, bus mode 6";
+CM_ SG_ 2148573190 BrakePress "AiM channel CC01, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 2150670338 SteerAngle "AiM channel CC03, 10 Hz, physical = raw*1.6-720";
+CM_ SG_ 2150670338 SteerSpeed "AiM channel CC02, 10 Hz, physical = raw*0.05-800";
+CM_ SG_ 2182127622 VehSpeed "AiM channel CC04, 10 Hz, physical = raw*0.0078+0";
+CM_ SG_ 2182651910 SpeedRR "AiM channel CC05, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2182651910 SpeedRL "AiM channel CC06, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2182651910 SpeedFR "AiM channel CC07, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2182651910 SpeedFL "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 2249760769 RPM "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2249760769 PPS "AiM channel CC10, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2250809345 TPS "AiM channel CC11, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2250809345 ClutchSw "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2282790912 BrakeSw "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2282790912 BrakeSw2 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869632 AmbientTemp "AiM channel CC15, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 2316869632 DriveSTY "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869632 FuelLev "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869633 CurrFail "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869633 DSignal "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869633 OilPressSw "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2316869633 WaterTemp "AiM channel CC18, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2316869634 EPSFail "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2317131777 BoostPress "AiM channel CC23, 10 Hz, physical = raw*0.015+0";
+CM_ SG_ 2317918209 VehSpeed2 "AiM channel CC24, 10 Hz, physical = raw*0.0163+0";
+
+

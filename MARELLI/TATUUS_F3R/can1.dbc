@@ -1,0 +1,83 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_TATUUS_F3R AIM_LOGGER
+
+BO_ 512 MARELLI_TATUUS_F3R_200: 9 MARELLI_TATUUS_F3R
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BrakePress : 24|16@1+ (1,0) [0|65535] "bar"  AIM_LOGGER
+ SG_ PPS : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 516 MARELLI_TATUUS_F3R_204: 8 MARELLI_TATUUS_F3R
+ SG_ Speed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SteerAngle : 24|16@1+ (-1,0) [-65535|0] "deg"  AIM_LOGGER
+
+BO_ 524 MARELLI_TATUUS_F3R_20C: 8 MARELLI_TATUUS_F3R
+ SG_ LapTime : 8|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ LapNum : 48|8@1+ (1,0) [0|255] " "  AIM_LOGGER
+ SG_ Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 770 MARELLI_TATUUS_F3R_302: 11 MARELLI_TATUUS_F3R
+ SG_ GPSLatitude : 24|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+ SG_ GPSLongitude : 56|32@1+ (1,0) [0|4.29497e+09] "deg7"  AIM_LOGGER
+
+BO_ 771 MARELLI_TATUUS_F3R_303: 8 MARELLI_TATUUS_F3R
+ SG_ GPSUtcTime : 24|32@1+ (1,0) [0|4.29497e+09] "s"  AIM_LOGGER
+
+BO_ 772 MARELLI_TATUUS_F3R_304: 8 MARELLI_TATUUS_F3R
+ SG_ GPSAltitude : 8|16@1+ (0.1,0) [0|6553.5] "ft"  AIM_LOGGER
+ SG_ GPSSpeed : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 776 MARELLI_TATUUS_F3R_308: 8 MARELLI_TATUUS_F3R
+ SG_ Temperature : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / TATUUS F3R, driver 02.00.05, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 BrakePress "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 PPS "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 Speed "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SteerAngle "AiM channel CC05, 10 Hz, physical = raw*-1+0";
+CM_ SG_ 524 LapTime "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 LapNum "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 Gear "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 GPSLatitude "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 GPSLongitude "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 GPSUtcTime "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 GPSAltitude "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 GPSSpeed "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 776 Temperature "AiM channel CC14, 10 Hz, physical = raw*1+0";
+
+

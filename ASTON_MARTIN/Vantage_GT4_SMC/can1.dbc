@@ -1,0 +1,71 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ASTON_MARTIN_Vantage_GT4_SMC AIM_LOGGER
+
+BO_ 368 ASTON_MARTIN_Vantage_GT4_SMC_170: 8 ASTON_MARTIN_Vantage_GT4_SMC
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 369 ASTON_MARTIN_Vantage_GT4_SMC_171: 8 ASTON_MARTIN_Vantage_GT4_SMC
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.001,0) [0|65.535] "%"  AIM_LOGGER
+
+BO_ 371 ASTON_MARTIN_Vantage_GT4_SMC_173: 8 ASTON_MARTIN_Vantage_GT4_SMC
+ SG_ Brake_press_F : 0|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Brake_press_R : 8|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Gear : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Steering : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 372 ASTON_MARTIN_Vantage_GT4_SMC_174: 9 ASTON_MARTIN_Vantage_GT4_SMC
+ SG_ Speed_FL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed_FR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol ASTON_MARTIN / Vantage GT4 SMC, driver 02.00.00, bus mode 6";
+CM_ SG_ 368 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 369 PPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 369 TPS "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 371 Brake_press_F "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 Brake_press_R "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 Gear "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 Steering "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_FL "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_FR "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_RL "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Speed_RR "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+
+

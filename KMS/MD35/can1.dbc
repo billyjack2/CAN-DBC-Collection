@@ -1,0 +1,129 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KMS_MD35 AIM_LOGGER
+
+BO_ 40 KMS_MD35_028: 9 KMS_MD35
+ SG_ Rpm : 8|16@1+ (10,0) [0|655350] "rpm"  AIM_LOGGER
+ SG_ Ect : 16|8@1+ (1,-20) [-20|235] "C"  AIM_LOGGER
+ SG_ Iat : 24|8@1+ (1,-20) [-20|235] "C"  AIM_LOGGER
+ SG_ Map : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ OilP : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 41 KMS_MD35_029: 8 KMS_MD35
+ SG_ TPS : 0|8@1+ (0.625,0) [0|159.375] "%"  AIM_LOGGER
+ SG_ BooEngLoad : 8|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+ SG_ BattVolt : 16|8@1+ (250,8000) [8000|71750] "mV"  AIM_LOGGER
+ SG_ ExhTemp1 : 24|8@1+ (5,0) [0|1275] "C"  AIM_LOGGER
+ SG_ EnhTemp2 : 32|8@1+ (5,0) [0|1275] "C"  AIM_LOGGER
+ SG_ Crank : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ AccRpmCh : 56|8@1+ (0.1,0) [0|25.5] "%"  AIM_LOGGER
+
+BO_ 42 KMS_MD35_02A: 8 KMS_MD35
+ SG_ Inj1Pulse : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Inj1Corr : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Lambda1 : 32|8@1+ (0.005,0.65) [0.65|1.925] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|8@1+ (0.005,0.65) [0.65|1.925] "λ"  AIM_LOGGER
+ SG_ Lambda1Stat : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Lambda2Stat : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 43 KMS_MD35_02B: 9 KMS_MD35
+ SG_ Inj2Pulse : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Inj2Corr : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ IgnitCorr : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ IgnitBdtc : 56|16@1+ (-0.1,54) [-6499.5|54] "deg"  AIM_LOGGER
+
+BO_ 44 KMS_MD35_02C: 9 KMS_MD35
+ SG_ PowerSwAct : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LaunchSwAct : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Aux2Act : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Aux3Act : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelPumpAct : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Aux1Act : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LambdaAct : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LambErrAct : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BoostAct : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SuppErrAct : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelCutLim : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BoostLim : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RpmLimiter : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IdleValve : 33|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ BoostValve : 41|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ AtmPress : 56|16@1+ (0.001,0.75) [0.75|66.285] "bar"  AIM_LOGGER
+
+
+CM_ SG_ 40 Rpm "AiM channel CC01, 10 Hz, physical = raw*10+0";
+CM_ SG_ 40 Ect "AiM channel CC02, 10 Hz, physical = raw*1-20";
+CM_ SG_ 40 Iat "AiM channel CC03, 10 Hz, physical = raw*1-20";
+CM_ SG_ 40 Map "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 40 OilP "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 41 TPS "AiM channel CC09, 10 Hz, physical = raw*0.625+0";
+CM_ SG_ 41 BooEngLoad "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 41 BattVolt "AiM channel CC11, 10 Hz, physical = raw*250+8000";
+CM_ SG_ 41 ExhTemp1 "AiM channel CC07, 10 Hz, physical = raw*5+0";
+CM_ SG_ 41 EnhTemp2 "AiM channel CC08, 10 Hz, physical = raw*5+0";
+CM_ SG_ 41 Crank "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 41 Gear "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 41 AccRpmCh "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 42 Inj1Pulse "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 42 Inj1Corr "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 42 Lambda1 "AiM channel CC16, 10 Hz, physical = raw*0.005+0.65";
+CM_ SG_ 42 Lambda2 "AiM channel CC17, 10 Hz, physical = raw*0.005+0.65";
+CM_ SG_ 42 Lambda1Stat "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 42 Lambda2Stat "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 43 Inj2Pulse "AiM channel CC20, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 43 Inj2Corr "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 43 IgnitCorr "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 43 IgnitBdtc "AiM channel CC23, 10 Hz, physical = raw*-0.1+54";
+CM_ SG_ 44 PowerSwAct "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 LaunchSwAct "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 Aux2Act "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 Aux3Act "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 FuelPumpAct "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 Aux1Act "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 LambdaAct "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 LambErrAct "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 BoostAct "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 SuppErrAct "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 FuelCutLim "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 BoostLim "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 RpmLimiter "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 IdleValve "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 BoostValve "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 44 AtmPress "AiM channel CC39, 10 Hz, physical = raw*0.001+0.75";
+
+VAL_ 41 Gear 0 "N" 1 "R" 2 "N" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "N" ;
+

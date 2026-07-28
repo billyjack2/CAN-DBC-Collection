@@ -1,0 +1,139 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_BIKE_S1000RR_2015 AIM_LOGGER
+
+BO_ 268 BMW_BIKE_S1000RR_2015_10C: 8 BMW_BIKE_S1000RR_2015
+ SG_ RPM : 16|12@1+ (5,0) [0|20475] "rpm"  AIM_LOGGER
+ SG_ Banking : 28|12@1+ (0.0434783,-90) [-90|88.0435] "deg"  AIM_LOGGER
+ SG_ TPS : 40|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 272 BMW_BIKE_S1000RR_2015_110: 8 BMW_BIKE_S1000RR_2015
+ SG_ WheelMomAct : 16|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ WheelMomRedu : 32|8@1+ (0.39,0) [0|99.45] "Nm"  AIM_LOGGER
+ SG_ HandTPS : 40|8@1+ (0.5,-18) [-18|109.5] "%"  AIM_LOGGER
+ SG_ LaunchCtrl : 48|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TCSel : 52|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ MomTotRedu : 56|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 288 BMW_BIKE_S1000RR_2015_120: 8 BMW_BIKE_S1000RR_2015
+ SG_ ABSActive : 12|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ BrakePressF : 16|8@1+ (0.25,0) [0|63.75] "bar"  AIM_LOGGER
+ SG_ BrakePressR : 24|8@1+ (0.5,0) [0|127.5] "bar"  AIM_LOGGER
+
+BO_ 372 BMW_BIKE_S1000RR_2015_174: 8 BMW_BIKE_S1000RR_2015
+ SG_ YawRate : 0|16@1+ (0.005,-163.8) [-163.8|163.875] "deg/s"  AIM_LOGGER
+ SG_ LatAcc : 35|13@1+ (0.001,-4.176) [-4.176|4.015] "g"  AIM_LOGGER
+
+BO_ 376 BMW_BIKE_S1000RR_2015_178: 8 BMW_BIKE_S1000RR_2015
+ SG_ RollRate : 0|16@1+ (0.005,-163.8) [-163.8|163.875] "deg/s"  AIM_LOGGER
+ SG_ VertAcc : 35|13@1+ (0.001,-4.176) [-4.176|4.015] "g"  AIM_LOGGER
+
+BO_ 380 BMW_BIKE_S1000RR_2015_17C: 8 BMW_BIKE_S1000RR_2015
+ SG_ LongAcc : 35|13@1+ (0.001,-4.176) [-4.176|4.015] "g"  AIM_LOGGER
+
+BO_ 659 BMW_BIKE_S1000RR_2015_293: 8 BMW_BIKE_S1000RR_2015
+ SG_ SpeedR : 0|12@1+ (0.125,0) [0|511.875] "km/h"  AIM_LOGGER
+ SG_ SpeedF : 12|12@1+ (0.125,0) [0|511.875] "km/h"  AIM_LOGGER
+ SG_ LiftOff : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ASCTrqReduct : 40|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ AscTyreGrip : 48|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 668 BMW_BIKE_S1000RR_2015_29C: 8 BMW_BIKE_S1000RR_2015
+ SG_ DamperFmm : 40|12@1+ (0.1,-10) [-10|399.5] ""  AIM_LOGGER
+ SG_ DamperRmm : 52|12@1+ (0.1,-10) [-10|399.5] ""  AIM_LOGGER
+
+BO_ 700 BMW_BIKE_S1000RR_2015_2BC: 8 BMW_BIKE_S1000RR_2015
+ SG_ WaterTemp : 16|8@1+ (0.75,-25) [-25|166.25] "C"  AIM_LOGGER
+ SG_ InjFuelmL : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ OilLevelLow : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Gear : 44|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ ASCOn : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MIL : 56|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 740 BMW_BIKE_S1000RR_2015_2E4: 8 BMW_BIKE_S1000RR_2015
+ SG_ RReboundSet : 12|4@1+ (1,-7) [-7|8] ""  AIM_LOGGER
+ SG_ FReboundSet : 16|4@1+ (1,-7) [-7|8] ""  AIM_LOGGER
+ SG_ RBumpSet : 20|4@1+ (1,-7) [-7|8] ""  AIM_LOGGER
+ SG_ FBumpSet : 24|4@1+ (1,-7) [-7|8] ""  AIM_LOGGER
+
+BO_ 1018 BMW_BIKE_S1000RR_2015_3FA: 8 BMW_BIKE_S1000RR_2015
+ SG_ IntakeAirTemp : 0|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / BIKE S1000RR 2015, driver 02.00.04, bus mode 6";
+CM_ SG_ 268 RPM "AiM channel CC01, 10 Hz, physical = raw*5+0";
+CM_ SG_ 268 Banking "AiM channel CC02, 10 Hz, physical = raw*0.0434783-90";
+CM_ SG_ 268 TPS "AiM channel CC03, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 272 WheelMomAct "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 WheelMomRedu "AiM channel CC07, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 272 HandTPS "AiM channel CC04, 10 Hz, physical = raw*0.5-18";
+CM_ SG_ 272 LaunchCtrl "AiM channel CC08, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 272 TCSel "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 272 MomTotRedu "AiM channel CC05, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 288 ABSActive "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 BrakePressF "AiM channel CC10, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 288 BrakePressR "AiM channel CC11, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 372 YawRate "AiM channel CC14, 10 Hz, physical = raw*0.005-163.8";
+CM_ SG_ 372 LatAcc "AiM channel CC13, 10 Hz, physical = raw*0.001-4.176";
+CM_ SG_ 376 RollRate "AiM channel CC16, 10 Hz, physical = raw*0.005-163.8";
+CM_ SG_ 376 VertAcc "AiM channel CC15, 10 Hz, physical = raw*0.001-4.176";
+CM_ SG_ 380 LongAcc "AiM channel CC17, 10 Hz, physical = raw*0.001-4.176";
+CM_ SG_ 659 SpeedR "AiM channel CC19, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 659 SpeedF "AiM channel CC18, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 659 LiftOff "AiM channel CC22, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 659 ASCTrqReduct "AiM channel CC20, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 659 AscTyreGrip "AiM channel CC21, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 668 DamperFmm "AiM channel CC23, 10 Hz, physical = raw*0.1-10";
+CM_ SG_ 668 DamperRmm "AiM channel CC24, 10 Hz, physical = raw*0.1-10";
+CM_ SG_ 700 WaterTemp "AiM channel CC26, 10 Hz, physical = raw*0.75-25";
+CM_ SG_ 700 InjFuelmL "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 700 OilLevelLow "AiM channel CC28, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 700 Gear "AiM channel CC25, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 700 ASCOn "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 MIL "AiM channel CC30, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 740 RReboundSet "AiM channel CC31, 10 Hz, physical = raw*1-7";
+CM_ SG_ 740 FReboundSet "AiM channel CC32, 10 Hz, physical = raw*1-7";
+CM_ SG_ 740 RBumpSet "AiM channel CC33, 10 Hz, physical = raw*1-7";
+CM_ SG_ 740 FBumpSet "AiM channel CC34, 10 Hz, physical = raw*1-7";
+CM_ SG_ 1018 IntakeAirTemp "AiM channel CC35, 10 Hz, physical = raw*0.75-48";
+
+VAL_ 272 LaunchCtrl 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 11 "11" 12 "12" 13 "13" 14 "0" ;
+VAL_ 272 TCSel -1 "255" 0 "-7" 1 "-6" 2 "-5" 3 "-4" 4 "-3" 5 "-2" 6 "-1" 7 "0" 8 "1" 9 "2" 10 "3" 11 "4" 12 "5" 13 "6" 14 "7" 15 "255" ;
+VAL_ 659 LiftOff 1 "0" 2 "1" 3 "0" ;
+VAL_ 700 OilLevelLow 1 "0" 2 "1" 3 "0" ;
+VAL_ 700 Gear 0 "N" 1 "1" 2 "N" 3 "N" 4 "2" 5 "N" 6 "N" 7 "3" 8 "4" 9 "N" 10 "N" 11 "5" 12 "N" 13 "6" 14 "N" ;
+VAL_ 700 MIL 4 "0" 5 "1" 6 "0" ;
+

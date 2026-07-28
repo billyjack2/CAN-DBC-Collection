@@ -1,0 +1,72 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KAWASAKI_KX AIM_LOGGER
+
+BO_ 1672 KAWASAKI_KX_688: 8 KAWASAKI_KX
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM m1 : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS m2 : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ MAP m3 : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECT m4 : 32|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ IAT m5 : 32|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ BARO_PRESS m6 : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CH_7 m7 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CH_B m11 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CH_F m15 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CH_13 m19 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GEAR m23 : 32|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ BATTERY_VOLTAGE m24 : 32|16@1+ (100,0) [0|6.5535e+06] "V"  AIM_LOGGER
+ SG_ MODE m25 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CH_17 m23 : 36|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KAWASAKI / KX, driver 03.00.04, bus mode 6";
+CM_ SG_ 1672 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1672 MAP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1672 ECT "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1672 IAT "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1672 BARO_PRESS "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1672 CH_7 "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 CH_B "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 CH_F "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 CH_13 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 GEAR "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 1672 BATTERY_VOLTAGE "AiM channel CC11, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1672 MODE "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1672 CH_17 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,103 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MEGALINE_PADDLESHIFT AIM_LOGGER
+
+BO_ 256 MEGALINE_PADDLESHIFT_100: 8 MEGALINE_PADDLESHIFT
+ SG_ GEAR : 0|8@1+ (0.5,-1.5) [-1.5|126] ""  AIM_LOGGER
+ SG_ GEAR_POT : 8|10@1+ (4.888,0) [0|5000.42] ""  AIM_LOGGER
+ SG_ SHIFT_STATE : 24|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ BLIP_STATE : 28|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TARG_ENG_SPD : 32|14@1+ (1,0) [0|16383] ""  AIM_LOGGER
+ SG_ GCU_CUT_LEV : 48|8@1+ (0.5,0) [0|127.5] ""  AIM_LOGGER
+ SG_ ACT_BLIP : 60|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ACT_CUT : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 258 MEGALINE_PADDLESHIFT_102: 8 MEGALINE_PADDLESHIFT
+ SG_ AVG_COMP_CURR : 0|8@1+ (0.2,0) [0|51] ""  AIM_LOGGER
+ SG_ COMP_SUPP_VOLT : 24|8@1+ (100,0) [0|25500] ""  AIM_LOGGER
+ SG_ AGS_POW_SUPP : 32|8@1+ (100,0) [0|25500] ""  AIM_LOGGER
+ SG_ COMP_ERR : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ERR_STATE : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GEAR_LEVER : 56|8@1+ (1,-120) [-120|135] ""  AIM_LOGGER
+
+BO_ 288 MEGALINE_PADDLESHIFT_120: 8 MEGALINE_PADDLESHIFT
+ SG_ CLUTCH_P : 0|8@1+ (0.5,0) [0|127.5] ""  AIM_LOGGER
+ SG_ TEMP_VALVE : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PRES_RESER : 16|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ RATIO_COMP : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ COMP_TEMP : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ELECT_TMP : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ OUT_STATE : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BUTTON_STAE : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 290 MEGALINE_PADDLESHIFT_122: 8 MEGALINE_PADDLESHIFT
+ SG_ UP_SHFT_P : 0|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ DW_SHFT_P : 8|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ PRESS_BLIP : 16|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ UGEAR_ADAPTER : 32|16@1+ (4.888,0) [0|320335] ""  AIM_LOGGER
+ SG_ REV_LIMIT : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MEGALINE / PADDLESHIFT, driver 00.01.01, bus mode ?";
+CM_ SG_ 256 GEAR "AiM channel ECU 1, 20 Hz, physical = raw*0.5-1.5";
+CM_ SG_ 256 GEAR_POT "AiM channel ECU 2, 20 Hz, physical = raw*4.888+0";
+CM_ SG_ 256 SHIFT_STATE "AiM channel ECU 3, 20 Hz, physical = raw*1+0";
+CM_ SG_ 256 BLIP_STATE "AiM channel ECU 4, 20 Hz, physical = raw*1+0";
+CM_ SG_ 256 TARG_ENG_SPD "AiM channel ECU 5, 20 Hz, physical = raw*1+0";
+CM_ SG_ 256 GCU_CUT_LEV "AiM channel ECU 6, 20 Hz, physical = raw*0.5+0";
+CM_ SG_ 256 ACT_BLIP "AiM channel ECU 7, 20 Hz, physical = raw*1+0";
+CM_ SG_ 256 ACT_CUT "AiM channel ECU 8, 20 Hz, physical = raw*1+0";
+CM_ SG_ 258 AVG_COMP_CURR "AiM channel ECU 9, 20 Hz, physical = raw*0.2+0";
+CM_ SG_ 258 COMP_SUPP_VOLT "AiM channel ECU 10, 20 Hz, physical = raw*100+0";
+CM_ SG_ 258 AGS_POW_SUPP "AiM channel ECU 11, 20 Hz, physical = raw*100+0";
+CM_ SG_ 258 COMP_ERR "AiM channel ECU 12, 20 Hz, physical = raw*1+0";
+CM_ SG_ 258 ERR_STATE "AiM channel ECU 13, 20 Hz, physical = raw*1+0";
+CM_ SG_ 258 GEAR_LEVER "AiM channel ECU 14, 20 Hz, physical = raw*1-120";
+CM_ SG_ 288 CLUTCH_P "AiM channel ECU 15, 20 Hz, physical = raw*0.5+0";
+CM_ SG_ 288 TEMP_VALVE "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 288 PRES_RESER "AiM channel ECU 17, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 288 RATIO_COMP "AiM channel ECU 18, 20 Hz, physical = raw*1+0";
+CM_ SG_ 288 COMP_TEMP "AiM channel ECU 19, 20 Hz, physical = raw*1+0";
+CM_ SG_ 288 ELECT_TMP "AiM channel ECU 20, 20 Hz, physical = raw*1+0";
+CM_ SG_ 288 OUT_STATE "AiM channel ECU 21, 20 Hz, physical = raw*1+0";
+CM_ SG_ 288 BUTTON_STAE "AiM channel ECU 22, 20 Hz, physical = raw*1+0";
+CM_ SG_ 290 UP_SHFT_P "AiM channel ECU 23, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 290 DW_SHFT_P "AiM channel ECU 24, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 290 PRESS_BLIP "AiM channel ECU 25, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 290 UGEAR_ADAPTER "AiM channel ECU 26, 20 Hz, physical = raw*4.888+0";
+CM_ SG_ 290 REV_LIMIT "AiM channel ECU 27, 20 Hz, physical = raw*1+0";
+
+

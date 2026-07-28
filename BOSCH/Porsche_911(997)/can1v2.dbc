@@ -1,0 +1,75 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_Porsche_911_997_ AIM_LOGGER
+
+BO_ 529 BOSCH_Porsche_911_997__211: 8 BOSCH_Porsche_911_997_
+ SG_ RPM : 2|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ WaterTemp : 32|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+BO_ 530 BOSCH_Porsche_911_997__212: 8 BOSCH_Porsche_911_997_
+ SG_ SpeedFL : 0|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 16|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 48|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 880 BOSCH_Porsche_911_997__370: 8 BOSCH_Porsche_911_997_
+ SG_ PedalPos : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 881 BOSCH_Porsche_911_997__371: 8 BOSCH_Porsche_911_997_
+ SG_ Free1 : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Free2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Free3 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Free4 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 882 BOSCH_Porsche_911_997__372: 8 BOSCH_Porsche_911_997_
+ SG_ STAngle : 8|12@1+ (0.175,0) [0|716.625] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / Porsche 911(997), driver 02.00.04, bus mode 6";
+CM_ SG_ 529 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 WaterTemp "AiM channel CC02, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 530 SpeedFL "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 530 SpeedFR "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 530 SpeedRL "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 530 SpeedRR "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 880 PedalPos "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 881 Free1 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 881 Free2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 881 Free3 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 881 Free4 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 882 STAngle "AiM channel CC12, 10 Hz, physical = raw*0.175+0";
+
+

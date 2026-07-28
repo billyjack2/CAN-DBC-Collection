@@ -1,0 +1,66 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MOTEC_M130_TRIUMPH675R AIM_LOGGER
+
+BO_ 1520 MOTEC_M130_TRIUMPH675R_5F0: 9 MOTEC_M130_TRIUMPH675R
+ SG_ RPM : 24|16@1+ (6,0) [0|393210] "rpm"  AIM_LOGGER
+ SG_ Throttle : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ EngTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1521 MOTEC_M130_TRIUMPH675R_5F1: 9 MOTEC_M130_TRIUMPH675R
+ SG_ IntAirT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ManAirP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ GEAR : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 1522 MOTEC_M130_TRIUMPH675R_5F2: 8 MOTEC_M130_TRIUMPH675R
+ SG_ SpdRear : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1523 MOTEC_M130_TRIUMPH675R_5F3: 9 MOTEC_M130_TRIUMPH675R
+ SG_ StepperM : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol MOTEC / M130 TRIUMPH675R, driver 02.00.00, bus mode 6";
+CM_ SG_ 1520 RPM "AiM channel CC01, 10 Hz, physical = raw*6+0";
+CM_ SG_ 1520 Throttle "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1520 EngTemp "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 IntAirT "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 ManAirP "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1521 GEAR "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1522 SpdRear "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1523 StepperM "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 1521 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

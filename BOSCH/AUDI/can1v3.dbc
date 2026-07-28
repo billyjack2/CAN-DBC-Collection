@@ -1,0 +1,148 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_AUDI AIM_LOGGER
+
+BO_ 194 BOSCH_AUDI_0C2: 8 BOSCH_AUDI
+ SG_ SWAngle : 2|14@1+ (0.175,0) [0|2867.02] "deg"  AIM_LOGGER
+ SG_ SWSpeed : 16|16@1+ (0.04375,0) [0|2867.16] "deg/s"  AIM_LOGGER
+
+BO_ 416 BOSCH_AUDI_1A0: 8 BOSCH_AUDI
+ SG_ Speed2 : 17|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 640 BOSCH_AUDI_280: 8 BOSCH_AUDI
+ SG_ Clutch : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EngineMoment1 : 8|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Gas : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 648 BOSCH_AUDI_288: 8 BOSCH_AUDI
+ SG_ WaterTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ Brake : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Speed1 : 24|8@1+ (1.28,0) [0|326.4] "km/h"  AIM_LOGGER
+
+BO_ 800 BOSCH_AUDI_320: 8 BOSCH_AUDI
+ SG_ Fuel : 16|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ SpeedDash : 46|8@1+ (0.32,0) [0|81.6] "km/h"  AIM_LOGGER
+
+BO_ 896 BOSCH_AUDI_380: 8 BOSCH_AUDI
+ SG_ AirTemp : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ TPS : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 906 BOSCH_AUDI_38A: 8 BOSCH_AUDI
+ SG_ TipTronikTipDown : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TipTronikTipUp : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 978 BOSCH_AUDI_3D2: 8 BOSCH_AUDI
+ SG_ SWMoment : 0|10@1+ (0.0147,0) [0|15.0381] "Nm"  AIM_LOGGER
+
+BO_ 1056 BOSCH_AUDI_420: 8 BOSCH_AUDI
+ SG_ AtmTemp : 16|8@1+ (0.5,-50) [-50|77.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1088 BOSCH_AUDI_440: 8 BOSCH_AUDI
+ SG_ ShiftingActive : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gear : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ EngineMoment2 : 24|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 1184 BOSCH_AUDI_4A0: 8 BOSCH_AUDI
+ SG_ SpeedFL : 1|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 17|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 33|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 49|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 1192 BOSCH_AUDI_4A8: 8 BOSCH_AUDI
+ SG_ YawRate : 0|14@1+ (0.01,0) [0|163.83] "deg/s"  AIM_LOGGER
+ SG_ BrakePress : 16|12@1+ (0.1,0) [0|409.5] "bar"  AIM_LOGGER
+
+BO_ 1416 BOSCH_AUDI_588: 8 BOSCH_AUDI
+ SG_ BoostPress : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ EngineOilTemp : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1440 BOSCH_AUDI_5A0: 8 BOSCH_AUDI
+ SG_ AccY : 0|8@1+ (0.01,0) [0|2.55] "g"  AIM_LOGGER
+
+BO_ 1600 BOSCH_AUDI_640: 9 BOSCH_AUDI
+ SG_ SinNam : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SinNew1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SinNew2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SinNab : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1603 BOSCH_AUDI_643: 8 BOSCH_AUDI
+ SG_ SipPk1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SipPk2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / AUDI, driver 02.00.00, bus mode 6";
+CM_ SG_ 194 SWAngle "AiM channel CC01, 10 Hz, physical = raw*0.175+0";
+CM_ SG_ 194 SWSpeed "AiM channel CC02, 10 Hz, physical = raw*0.04375+0";
+CM_ SG_ 416 Speed2 "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 640 Clutch "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 EngineMoment1 "AiM channel CC06, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 Gas "AiM channel CC05, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 648 WaterTemp "AiM channel CC09, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 648 Brake "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 648 Speed1 "AiM channel CC08, 10 Hz, physical = raw*1.28+0";
+CM_ SG_ 800 Fuel "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 SpeedDash "AiM channel CC11, 10 Hz, physical = raw*0.32+0";
+CM_ SG_ 896 AirTemp "AiM channel CC14, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 TPS "AiM channel CC13, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 906 TipTronikTipDown "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 906 TipTronikTipUp "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 978 SWMoment "AiM channel CC17, 10 Hz, physical = raw*0.0147+0";
+CM_ SG_ 1056 AtmTemp "AiM channel CC18, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 1056 OilTemp "AiM channel CC19, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1088 ShiftingActive "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 Gear "AiM channel CC20, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1088 EngineMoment2 "AiM channel CC21, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 1184 SpeedFL "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 SpeedFR "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 SpeedRL "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 SpeedRR "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1192 YawRate "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1192 BrakePress "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1416 BoostPress "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1416 EngineOilTemp "AiM channel CC30, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1440 AccY "AiM channel CC31, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1600 SinNam "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 SinNew1 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 SinNew2 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 SinNab "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1603 SipPk1 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1603 SipPk2 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+
+VAL_ 1088 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "6" 9 "N" ;
+

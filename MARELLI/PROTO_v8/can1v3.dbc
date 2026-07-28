@@ -1,0 +1,117 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_PROTO_v8 AIM_LOGGER
+
+BO_ 512 MARELLI_PROTO_v8_200: 9 MARELLI_PROTO_v8
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TpsA : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AirPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Lambda1 : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 516 MARELLI_PROTO_v8_204: 9 MARELLI_PROTO_v8
+ SG_ AirTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ TpsB : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Pedal : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Lambda2 : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 520 MARELLI_PROTO_v8_208: 9 MARELLI_PROTO_v8
+ SG_ Speed : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ VctInlTar : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Vct1Inl : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Vct2Inl : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 524 MARELLI_PROTO_v8_20C: 9 MARELLI_PROTO_v8
+ SG_ VctExtTar : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Vct1Ext : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Vct2Ext : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ GearCut : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 528 MARELLI_PROTO_v8_210: 8 MARELLI_PROTO_v8
+ SG_ EngTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ DpCarterP : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ OilTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 532 MARELLI_PROTO_v8_214: 9 MARELLI_PROTO_v8
+ SG_ Gear : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ Pedal1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Pedal2 : 56|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 536 MARELLI_PROTO_v8_218: 9 MARELLI_PROTO_v8
+ SG_ BaroPres : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ GearPosR : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FuelPres : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ OilPress : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 540 MARELLI_PROTO_v8_21C: 9 MARELLI_PROTO_v8
+ SG_ VBatt : 8|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+ SG_ SwStart : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RotStart : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RotPedal : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TpsA "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 AirPress "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 512 Lambda1 "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 AirTemp "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 TpsB "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 Pedal "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 Lambda2 "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 Speed "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 VctInlTar "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Vct1Inl "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 Vct2Inl "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 VctExtTar "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 Vct1Ext "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 Vct2Ext "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 GearCut "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 EngTemp "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 DpCarterP "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 528 OilTemp "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 Gear "AiM channel CC20, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 532 Pedal1 "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 Pedal2 "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 BaroPres "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 536 GearPosR "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 FuelPres "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 536 OilPress "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 540 VBatt "AiM channel CC27, 10 Hz, physical = raw*100+0";
+CM_ SG_ 540 SwStart "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 RotStart "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 RotPedal "AiM channel CC30, 10 Hz, physical = raw*1+0";
+
+VAL_ 532 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

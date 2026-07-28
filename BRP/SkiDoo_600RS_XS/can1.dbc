@@ -1,0 +1,99 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BRP_SkiDoo_600RS_XS AIM_LOGGER
+
+BO_ 520 BRP_SkiDoo_600RS_XS_208: 8 BRP_SkiDoo_600RS_XS
+ SG_ VEH_SPEED : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 595 BRP_SkiDoo_600RS_XS_253: 8 BRP_SkiDoo_600RS_XS
+ SG_ THROTTLE : 40|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ TIME_ANG_FIN : 48|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ TIME_SEL_MAP : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 596 BRP_SkiDoo_600RS_XS_254: 8 BRP_SkiDoo_600RS_XS
+ SG_ TIME_BAS_ANG : 0|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ TIME_COR_CTS : 16|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ TIME_COR_EGT : 56|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+
+BO_ 597 BRP_SkiDoo_600RS_XS_255: 8 BRP_SkiDoo_600RS_XS
+ SG_ TIME_COR_TDC : 0|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ DUTY_CYCLE : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ BASE_DUTY_CY : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 598 BRP_SkiDoo_600RS_XS_256: 8 BRP_SkiDoo_600RS_XS
+ SG_ ATS_DUTY : 0|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ CTS_DUTY : 8|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ EGT_DUTY : 16|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 768 BRP_SkiDoo_600RS_XS_300: 8 BRP_SkiDoo_600RS_XS
+ SG_ AIR_TEMP : 16|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ EXH_TEMP : 24|8@1+ (5,-60) [-60|1215] "C"  AIM_LOGGER
+
+BO_ 776 BRP_SkiDoo_600RS_XS_308: 8 BRP_SkiDoo_600RS_XS
+ SG_ CHECK_ENG : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TPS_OPEN : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 784 BRP_SkiDoo_600RS_XS_310: 8 BRP_SkiDoo_600RS_XS
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ENG_HOURS : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 792 BRP_SkiDoo_600RS_XS_318: 8 BRP_SkiDoo_600RS_XS
+ SG_ ENG_TEMP : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BRP / SkiDoo 600RS XS, driver 02.00.03, bus mode 6";
+CM_ SG_ 520 VEH_SPEED "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 595 THROTTLE "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 595 TIME_ANG_FIN "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 595 TIME_SEL_MAP "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 596 TIME_BAS_ANG "AiM channel CC05, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 596 TIME_COR_CTS "AiM channel CC06, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 596 TIME_COR_EGT "AiM channel CC07, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 597 TIME_COR_TDC "AiM channel CC08, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 597 DUTY_CYCLE "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 597 BASE_DUTY_CY "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 598 ATS_DUTY "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 598 CTS_DUTY "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 598 EGT_DUTY "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 AIR_TEMP "AiM channel CC14, 10 Hz, physical = raw*1-60";
+CM_ SG_ 768 EXH_TEMP "AiM channel CC15, 10 Hz, physical = raw*5-60";
+CM_ SG_ 776 CHECK_ENG "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 TPS_OPEN "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 RPM "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 ENG_HOURS "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 792 ENG_TEMP "AiM channel CC20, 10 Hz, physical = raw*1-60";
+
+

@@ -1,0 +1,120 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_1190 AIM_LOGGER
+
+BO_ 288 KTM_1190_120: 8 KTM_1190
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ HandTps : 16|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 289 KTM_1190_121: 8 KTM_1190
+ SG_ TPS1 : 8|16@1+ (0.15,0) [0|9830.25] "deg"  AIM_LOGGER
+ SG_ TPS2 : 24|16@1+ (0.15,0) [0|9830.25] "deg"  AIM_LOGGER
+
+BO_ 297 KTM_1190_129: 8 KTM_1190
+ SG_ Clutch : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gear : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 298 KTM_1190_12A: 8 KTM_1190
+ SG_ MtcI : 1|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ AbsIR : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AbsIF : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AbsLed : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AbsState : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MtcLed : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MtcState : 12|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ AbsMode : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 299 KTM_1190_12B: 9 KTM_1190
+ SG_ SpeedF : 8|16@1+ (0.056,0) [0|3669.96] "km/h"  AIM_LOGGER
+ SG_ SpeedR : 24|16@1+ (0.056,0) [0|3669.96] "km/h"  AIM_LOGGER
+ SG_ LatAcc : 56|12@1+ (0.0015625,0) [0|6.39844] "g"  AIM_LOGGER
+
+BO_ 656 KTM_1190_290: 9 KTM_1190
+ SG_ BrkF1 : 12|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ BrkF2 : 28|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ BrkBal : 44|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ BrkR : 60|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+
+BO_ 1104 KTM_1190_450: 8 KTM_1190
+ SG_ DrvMode : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1360 KTM_1190_550: 8 KTM_1190
+ SG_ HiBeam : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EngTemp : 8|8@1+ (1,-51) [-51|204] "C"  AIM_LOGGER
+ SG_ Left : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Right : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkSw : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VBatt : 48|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+BO_ 1489 KTM_1190_5D1: 8 KTM_1190
+ SG_ Susp : 16|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Load : 18|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / 1190, driver 02.00.00, bus mode 6";
+CM_ SG_ 288 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 288 HandTps "AiM channel CC02, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 289 TPS1 "AiM channel CC03, 10 Hz, physical = raw*0.15+0";
+CM_ SG_ 289 TPS2 "AiM channel CC04, 10 Hz, physical = raw*0.15+0";
+CM_ SG_ 297 Clutch "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 297 Gear "AiM channel CC05, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 298 MtcI "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 AbsIR "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 AbsIF "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 AbsLed "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 AbsState "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 MtcLed "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 MtcState "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 298 AbsMode "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 299 SpeedF "AiM channel CC15, 10 Hz, physical = raw*0.056+0";
+CM_ SG_ 299 SpeedR "AiM channel CC16, 10 Hz, physical = raw*0.056+0";
+CM_ SG_ 299 LatAcc "AiM channel CC17, 10 Hz, physical = raw*0.0015625+0";
+CM_ SG_ 656 BrkF1 "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 656 BrkF2 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 656 BrkBal "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 656 BrkR "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1104 DrvMode "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 HiBeam "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 EngTemp "AiM channel CC23, 10 Hz, physical = raw*1-51";
+CM_ SG_ 1360 Left "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Right "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 BrkSw "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 VBatt "AiM channel CC27, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1489 Susp "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1489 Load "AiM channel CC30, 10 Hz, physical = raw*1+0";
+
+VAL_ 297 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

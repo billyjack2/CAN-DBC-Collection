@@ -1,0 +1,129 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: GET_KM3_EVO AIM_LOGGER
+
+BO_ 256 GET_KM3_EVO_100: 8 GET_KM3_EVO
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ MAP : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 257 GET_KM3_EVO_101: 8 GET_KM3_EVO
+ SG_ TH2O : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ TAir : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ TOil : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ VBB1 : 24|8@1+ (70.5,0) [0|17977.5] "mV"  AIM_LOGGER
+ SG_ VBB2 : 32|8@1+ (70.5,0) [0|17977.5] "mV"  AIM_LOGGER
+ SG_ VBB3 : 40|8@1+ (70.5,0) [0|17977.5] "mV"  AIM_LOGGER
+ SG_ Baro : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 258 GET_KM3_EVO_102: 8 GET_KM3_EVO
+ SG_ Lambda1Avg : 0|8@1+ (0.001,0) [0|0.255] "λ"  AIM_LOGGER
+ SG_ Lambda1Raw : 8|8@1+ (0.001,0) [0|0.255] "λ"  AIM_LOGGER
+ SG_ KLambda1 : 16|16@1+ (0.00152439,0) [0|99.9009] ""  AIM_LOGGER
+ SG_ Speed1 : 32|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Speed2 : 48|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 259 GET_KM3_EVO_103: 8 GET_KM3_EVO
+ SG_ InjTime : 0|16@1+ (0.0005,0) [0|32.7675] "ms"  AIM_LOGGER
+ SG_ Spark : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Phase : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ OffInjVBat : 48|16@1+ (0.0005,0) [0|32.7675] "ms"  AIM_LOGGER
+
+BO_ 261 GET_KM3_EVO_105: 8 GET_KM3_EVO
+ SG_ DtpsPlus : 0|16@1+ (0.5,0) [0|32767.5] "%"  AIM_LOGGER
+ SG_ DecayInj1 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ e : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CInjDFarf1 : 48|8@1+ (0.00390625,0) [0|0.996094] ""  AIM_LOGGER
+ SG_ CSpkDFarf1 : 56|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+
+BO_ 262 GET_KM3_EVO_106: 8 GET_KM3_EVO
+ SG_ DTPSMinus : 0|16@1+ (0.5,0) [0|32767.5] "%"  AIM_LOGGER
+ SG_ DecayInj2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DecayIgn2 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CInjDFarf : 48|8@1+ (0.00390625,0) [0|0.996094] ""  AIM_LOGGER
+ SG_ CSpkDFarf2 : 56|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+
+BO_ 263 GET_KM3_EVO_107: 8 GET_KM3_EVO
+ SG_ GpaIndex : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MapAct : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ KInjTH2O : 16|8@1+ (0.015625,0) [0|3.98438] ""  AIM_LOGGER
+ SG_ KInjTAir : 24|8@1+ (0.0078125,0) [0|1.99219] ""  AIM_LOGGER
+ SG_ KInjTBaro : 32|8@1+ (0.025,-3.2) [-3.2|3.175] ""  AIM_LOGGER
+ SG_ KSparKTH2O : 40|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+ SG_ KSparKTAir : 48|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+ SG_ KSparKBaro : 56|8@1+ (0.25,-32) [-32|31.75] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol GET / KM3_EVO, driver 02.00.02, bus mode 6";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 256 MAP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 257 TH2O "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 TAir "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 TOil "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 VBB1 "AiM channel CC07, 10 Hz, physical = raw*70.5+0";
+CM_ SG_ 257 VBB2 "AiM channel CC08, 10 Hz, physical = raw*70.5+0";
+CM_ SG_ 257 VBB3 "AiM channel CC09, 10 Hz, physical = raw*70.5+0";
+CM_ SG_ 257 Baro "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 Lambda1Avg "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 Lambda1Raw "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 KLambda1 "AiM channel CC15, 10 Hz, physical = raw*0.00152439+0";
+CM_ SG_ 258 Speed1 "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 258 Speed2 "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 259 InjTime "AiM channel CC16, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 259 Spark "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Phase "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 OffInjVBat "AiM channel CC19, 10 Hz, physical = raw*0.0005+0";
+CM_ SG_ 261 DtpsPlus "AiM channel CC20, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 261 DecayInj1 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 e "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 CInjDFarf1 "AiM channel CC23, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 261 CSpkDFarf1 "AiM channel CC24, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 262 DTPSMinus "AiM channel CC25, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 262 DecayInj2 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 DecayIgn2 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 CInjDFarf "AiM channel CC28, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 262 CSpkDFarf2 "AiM channel CC29, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 263 GpaIndex "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 MapAct "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 KInjTH2O "AiM channel CC32, 10 Hz, physical = raw*0.015625+0";
+CM_ SG_ 263 KInjTAir "AiM channel CC33, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 263 KInjTBaro "AiM channel CC34, 10 Hz, physical = raw*0.025-3.2";
+CM_ SG_ 263 KSparKTH2O "AiM channel CC35, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 263 KSparKTAir "AiM channel CC36, 10 Hz, physical = raw*0.25-32";
+CM_ SG_ 263 KSparKBaro "AiM channel CC37, 10 Hz, physical = raw*0.25-32";
+
+

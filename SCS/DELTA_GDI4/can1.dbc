@@ -1,0 +1,233 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SCS_DELTA_GDI4 AIM_LOGGER
+
+BO_ 768 SCS_DELTA_GDI4_300: 9 SCS_DELTA_GDI4
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 16|8@1+ (0.3921,0) [0|99.9855] "%"  AIM_LOGGER
+ SG_ KFuelMAP : 24|8@1+ (1.5686,0) [0|399.993] ""  AIM_LOGGER
+ SG_ MAP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ IdleLearn : 56|16@1+ (0.00038696,0) [0|25.3594] "%"  AIM_LOGGER
+
+BO_ 769 SCS_DELTA_GDI4_301: 9 SCS_DELTA_GDI4
+ SG_ dThrot : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Lambda2 : 16|8@1+ (0.007843,0) [0|1.99996] "λ"  AIM_LOGGER
+ SG_ InjHPerc : 24|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+ SG_ AE : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Iidle : 56|16@1+ (0.001,0) [0|65.535] "%"  AIM_LOGGER
+
+BO_ 770 SCS_DELTA_GDI4_302: 8 SCS_DELTA_GDI4
+ SG_ KMH : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ DCBaseIdle : 24|16@1+ (0.392156,0) [0|25699.9] "%"  AIM_LOGGER
+ SG_ IdleOut : 40|16@1+ (0.392156,0) [0|25699.9] "%"  AIM_LOGGER
+ SG_ PercSlip : 48|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+ SG_ TargetSlip : 56|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+
+BO_ 771 SCS_DELTA_GDI4_303: 9 SCS_DELTA_GDI4
+ SG_ IVCTAngle : 8|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ EVCTAngle : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IVCTAngleTarget : 32|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ EVCTAngleTarget : 40|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ DBW_TPS1 : 56|10@1+ (0.0977,0) [0|99.9471] "%"  AIM_LOGGER
+
+BO_ 772 SCS_DELTA_GDI4_304: 9 SCS_DELTA_GDI4
+ SG_ BaseInjPW : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ RunPW1 : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ SABase : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ SAOut : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 773 SCS_DELTA_GDI4_305: 9 SCS_DELTA_GDI4
+ SG_ Lambda1 : 0|8@1+ (0.007843,0) [0|1.99996] "λ"  AIM_LOGGER
+ SG_ TargetLambda : 8|8@1+ (0.01,0) [0|2.55] "λ"  AIM_LOGGER
+ SG_ RunPW2 : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ CLC1 : 40|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ CLC2 : 56|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+
+BO_ 774 SCS_DELTA_GDI4_306: 9 SCS_DELTA_GDI4
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ BaseBoostDC : 8|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ BoostOut : 24|16@1+ (0.39215,0) [0|25699.6] "%"  AIM_LOGGER
+ SG_ OilP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelP : 56|16@1+ (0.0001,0) [0|6.5535] "kPa"  AIM_LOGGER
+
+BO_ 775 SCS_DELTA_GDI4_307: 9 SCS_DELTA_GDI4
+ SG_ SAKnockRetard1 : 0|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetard2 : 8|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetard3 : 16|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ SAKnockRetard4 : 24|8@1+ (0.25,0) [0|63.75] "deg"  AIM_LOGGER
+ SG_ IBoost : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TargetBoost : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 776 SCS_DELTA_GDI4_308: 9 SCS_DELTA_GDI4
+ SG_ VBatt : 8|16@1+ (17.59,0) [0|1.15276e+06] "mV"  AIM_LOGGER
+ SG_ DJVbatt : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Phase : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ DWell : 56|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 777 SCS_DELTA_GDI4_309: 9 SCS_DELTA_GDI4
+ SG_ TPS1I : 8|16@1+ (4.8875,0) [0|320302] "mV"  AIM_LOGGER
+ SG_ PPS1l : 24|16@1+ (4.8875,0) [0|320302] "mV"  AIM_LOGGER
+ SG_ PPS2l : 40|16@1+ (4.8875,0) [0|320302] "mV"  AIM_LOGGER
+ SG_ TPSDrvReq : 56|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 778 SCS_DELTA_GDI4_30A: 8 SCS_DELTA_GDI4
+ SG_ TPS2l : 8|10@1+ (4.8875,0) [0|4999.91] "mV"  AIM_LOGGER
+ SG_ TPSPPSFault : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PPS : 24|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ PPS1 : 32|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+ SG_ PPS2 : 40|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ TPS1 : 48|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ TPS2 : 56|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+
+BO_ 779 SCS_DELTA_GDI4_30B: 9 SCS_DELTA_GDI4
+ SG_ TH2O : 0|8@1+ (0.6275,-10) [-10|150.012] "C"  AIM_LOGGER
+ SG_ TOil : 8|8@1+ (0.6275,-10) [-10|150.012] "C"  AIM_LOGGER
+ SG_ kFuelCrk : 16|8@1+ (3.1372,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Tair : 24|8@1+ (0.6275,-10) [-10|150.012] "C"  AIM_LOGGER
+ SG_ TH2Ol : 40|10@1+ (4.8875,0) [0|4999.91] "mV"  AIM_LOGGER
+ SG_ TOill : 56|10@1+ (4.8875,0) [0|4999.91] "mV"  AIM_LOGGER
+
+BO_ 780 SCS_DELTA_GDI4_30C: 8 SCS_DELTA_GDI4
+ SG_ ERunTimer : 8|16@1+ (50,0) [0|3.27675e+06] "ms"  AIM_LOGGER
+ SG_ Tairl : 24|10@1+ (4.8875,0) [0|4999.91] "mV"  AIM_LOGGER
+ SG_ Lambdal : 40|10@1+ (4.8875,0) [0|4999.91] "mV"  AIM_LOGGER
+ SG_ kFuelTH2O : 48|8@1+ (1.56862,0) [0|399.998] "%"  AIM_LOGGER
+ SG_ kFuelTair : 56|8@1+ (0.784313,0) [0|200] "%"  AIM_LOGGER
+
+BO_ 781 SCS_DELTA_GDI4_30D: 9 SCS_DELTA_GDI4
+ SG_ CrkCnt : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ kFuelBaro : 16|8@1+ (1.56862,0) [0|399.998] "%"  AIM_LOGGER
+ SG_ kFuelP : 24|8@1+ (1.5686,0) [0|399.993] "%"  AIM_LOGGER
+ SG_ OSATAir : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ RPMTarget : 56|16@1+ (5.99999,0) [0|393209] "deg/s"  AIM_LOGGER
+
+BO_ 782 SCS_DELTA_GDI4_30E: 9 SCS_DELTA_GDI4
+ SG_ KMH16LR : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ KMH16RR : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ KMH16LF : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ KMH16RF : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 783 SCS_DELTA_GDI4_30F: 8 SCS_DELTA_GDI4
+ SG_ FuelPTarget : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ FuelLevel : 24|10@1+ (4.88759,0) [0|5000] "mV"  AIM_LOGGER
+ SG_ FuelPCntrlDC : 40|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+ SG_ AuxStat1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AuxStat2 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SCS / DELTA_GDI4, driver 02.00.03, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 TPS "AiM channel CC02, 10 Hz, physical = raw*0.3921+0";
+CM_ SG_ 768 KFuelMAP "AiM channel CC03, 10 Hz, physical = raw*1.5686+0";
+CM_ SG_ 768 MAP "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 IdleLearn "AiM channel CC05, 10 Hz, physical = raw*0.00038696+0";
+CM_ SG_ 769 dThrot "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Lambda2 "AiM channel CC07, 10 Hz, physical = raw*0.007843+0";
+CM_ SG_ 769 InjHPerc "AiM channel CC08, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 769 AE "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 Iidle "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 770 KMH "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 DCBaseIdle "AiM channel CC12, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 770 IdleOut "AiM channel CC13, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 770 PercSlip "AiM channel CC14, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 770 TargetSlip "AiM channel CC15, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 771 IVCTAngle "AiM channel CC16, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 EVCTAngle "AiM channel CC17, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 IVCTAngleTarget "AiM channel CC18, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 EVCTAngleTarget "AiM channel CC19, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 DBW_TPS1 "AiM channel CC20, 10 Hz, physical = raw*0.0977+0";
+CM_ SG_ 772 BaseInjPW "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 RunPW1 "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 SABase "AiM channel CC23, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 772 SAOut "AiM channel CC24, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 773 Lambda1 "AiM channel CC25, 10 Hz, physical = raw*0.007843+0";
+CM_ SG_ 773 TargetLambda "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 773 RunPW2 "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 773 CLC1 "AiM channel CC28, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 773 CLC2 "AiM channel CC29, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 774 Gear "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 BaseBoostDC "AiM channel CC31, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 774 BoostOut "AiM channel CC32, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 774 OilP "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 FuelP "AiM channel CC34, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 775 SAKnockRetard1 "AiM channel CC37, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 775 SAKnockRetard2 "AiM channel CC38, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 775 SAKnockRetard3 "AiM channel CC39, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 775 SAKnockRetard4 "AiM channel CC40, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 775 IBoost "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 TargetBoost "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 776 VBatt "AiM channel CC41, 10 Hz, physical = raw*17.59+0";
+CM_ SG_ 776 DJVbatt "AiM channel CC42, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 776 Phase "AiM channel CC43, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 776 DWell "AiM channel CC44, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 777 TPS1I "AiM channel CC45, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 777 PPS1l "AiM channel CC46, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 777 PPS2l "AiM channel CC47, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 777 TPSDrvReq "AiM channel CC48, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 778 TPS2l "AiM channel CC49, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 778 TPSPPSFault "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 PPS "AiM channel CC51, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 778 PPS1 "AiM channel CC52, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 778 PPS2 "AiM channel CC53, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 778 TPS1 "AiM channel CC54, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 778 TPS2 "AiM channel CC55, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 779 TH2O "AiM channel CC56, 10 Hz, physical = raw*0.6275-10";
+CM_ SG_ 779 TOil "AiM channel CC57, 10 Hz, physical = raw*0.6275-10";
+CM_ SG_ 779 kFuelCrk "AiM channel CC58, 10 Hz, physical = raw*3.1372+0";
+CM_ SG_ 779 Tair "AiM channel CC59, 10 Hz, physical = raw*0.6275-10";
+CM_ SG_ 779 TH2Ol "AiM channel CC60, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 779 TOill "AiM channel CC61, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 780 ERunTimer "AiM channel CC62, 10 Hz, physical = raw*50+0";
+CM_ SG_ 780 Tairl "AiM channel CC63, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 780 Lambdal "AiM channel CC64, 10 Hz, physical = raw*4.8875+0";
+CM_ SG_ 780 kFuelTH2O "AiM channel CC65, 10 Hz, physical = raw*1.56862+0";
+CM_ SG_ 780 kFuelTair "AiM channel CC66, 10 Hz, physical = raw*0.784313+0";
+CM_ SG_ 781 CrkCnt "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 781 kFuelBaro "AiM channel CC68, 10 Hz, physical = raw*1.56862+0";
+CM_ SG_ 781 kFuelP "AiM channel CC69, 10 Hz, physical = raw*1.5686+0";
+CM_ SG_ 781 OSATAir "AiM channel CC70, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 781 RPMTarget "AiM channel CC71, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 782 KMH16LR "AiM channel CC72, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 782 KMH16RR "AiM channel CC73, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 782 KMH16LF "AiM channel CC74, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 782 KMH16RF "AiM channel CC75, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 783 FuelPTarget "AiM channel CC76, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 783 FuelLevel "AiM channel CC77, 10 Hz, physical = raw*4.88759+0";
+CM_ SG_ 783 FuelPCntrlDC "AiM channel CC78, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 783 AuxStat1 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 783 AuxStat2 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+
+

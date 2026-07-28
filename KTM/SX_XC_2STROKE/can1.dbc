@@ -1,0 +1,95 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_SX_XC_2STROKE AIM_LOGGER
+
+BO_ 1216 KTM_SX_XC_2STROKE_4C0: 8 KTM_SX_XC_2STROKE
+ SG_ MAP_1_LED : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MAP_2_LED : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TC_LED : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Quickshifter : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1217 KTM_SX_XC_2STROKE_4C1: 8 KTM_SX_XC_2STROKE
+ SG_ TC_SW : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MAP_2_SW : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MAP_1_SW : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Quickshifter_SW : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1754 KTM_SX_XC_2STROKE_6DA: 9 KTM_SX_XC_2STROKE
+ SG_ RPM : 10|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Throttle_Pos : 18|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ ThrottlePos_Volt : 25|9@1+ (10,0) [0|5110] "V"  AIM_LOGGER
+ SG_ V_BOL_1 : 32|9@1+ (10,0) [0|5110] "mV"  AIM_LOGGER
+ SG_ V_BOL_2 : 55|9@1+ (10,0) [0|5110] "V"  AIM_LOGGER
+ SG_ ECU_LOG_GEARP : 57|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ BaroPress : 60|11@1+ (0.001,0) [0|2.047] "psi"  AIM_LOGGER
+
+BO_ 1755 KTM_SX_XC_2STROKE_6DB: 9 KTM_SX_XC_2STROKE
+ SG_ Coolant_Temp : 0|8@1+ (1,-20) [-20|235] "F"  AIM_LOGGER
+ SG_ ExhaustGas_Valve : 9|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ ActFuelCoeff : 18|7@1+ (0.5,-20) [-20|43.5] "%"  AIM_LOGGER
+ SG_ ActIGNCoeff : 27|7@1+ (0.5,-20) [-20|43.5] "deg"  AIM_LOGGER
+ SG_ Ignition_Angle : 36|7@1+ (0.5,-10) [-10|53.5] "deg"  AIM_LOGGER
+ SG_ ActExhValveCoeff : 44|8@1+ (0.5,-50) [-50|77.5] ""  AIM_LOGGER
+ SG_ Hourmeter : 49|11@1+ (3.6e+06,0) [0|7.36919e+09] "h"  AIM_LOGGER
+ SG_ IntakeAirTemp : 57|8@1+ (1,-20) [-20|235] "F"  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / SX XC 2STROKE, driver 02.00.01, bus mode 6";
+CM_ SG_ 1216 MAP_1_LED "AiM channel CC02, 10 Hz, identity";
+CM_ SG_ 1216 MAP_2_LED "AiM channel CC03, 10 Hz, identity";
+CM_ SG_ 1216 TC_LED "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 1216 Quickshifter "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 1217 TC_SW "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 1217 MAP_2_SW "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 1217 MAP_1_SW "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 1217 Quickshifter_SW "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 1754 RPM "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1754 Throttle_Pos "AiM channel CC10, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1754 ThrottlePos_Volt "AiM channel CC13, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1754 V_BOL_1 "AiM channel CC14, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1754 V_BOL_2 "AiM channel CC15, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1754 ECU_LOG_GEARP "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1754 BaroPress "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1755 Coolant_Temp "AiM channel CC16, 10 Hz, physical = raw*1-20";
+CM_ SG_ 1755 ExhaustGas_Valve "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1755 ActFuelCoeff "AiM channel CC21, 10 Hz, physical = raw*0.5-20";
+CM_ SG_ 1755 ActIGNCoeff "AiM channel CC20, 10 Hz, physical = raw*0.5-20";
+CM_ SG_ 1755 Ignition_Angle "AiM channel CC22, 10 Hz, physical = raw*0.5-10";
+CM_ SG_ 1755 ActExhValveCoeff "AiM channel CC19, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 1755 Hourmeter "AiM channel CC18, 10 Hz, physical = raw*3.6e+06+0";
+CM_ SG_ 1755 IntakeAirTemp "AiM channel CC17, 10 Hz, physical = raw*1-20";
+
+

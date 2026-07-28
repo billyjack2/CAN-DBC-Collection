@@ -1,0 +1,151 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AIM_ECU_TAIPAN_K_USER AIM_LOGGER
+
+BO_ 1026 AIM_ECU_TAIPAN_K_USER_402: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1027 AIM_ECU_TAIPAN_K_USER_403: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ BATTERY : 8|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 1028 AIM_ECU_TAIPAN_K_USER_404: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ IAT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_T : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1029 AIM_ECU_TAIPAN_K_USER_405: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 1033 AIM_ECU_TAIPAN_K_USER_409: 11 AIM_ECU_TAIPAN_K_USER
+ SG_ ECU_SN : 56|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1035 AIM_ECU_TAIPAN_K_USER_40B: 9 AIM_ECU_TAIPAN_K_USER
+ SG_ USAGE_TIME_SEC : 40|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+ SG_ USAGE_TIME_MIN : 56|16@1+ (59999.9,0) [0|3.93209e+09] "min"  AIM_LOGGER
+
+BO_ 1036 AIM_ECU_TAIPAN_K_USER_40C: 9 AIM_ECU_TAIPAN_K_USER
+ SG_ DTPS : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ INJ_TRANS_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ IGN_TRANS_CORR : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ENG_FLAG : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1037 AIM_ECU_TAIPAN_K_USER_40D: 9 AIM_ECU_TAIPAN_K_USER
+ SG_ ENG_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1038 AIM_ECU_TAIPAN_K_USER_40E: 9 AIM_ECU_TAIPAN_K_USER
+ SG_ MAP_SEL : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LAUNCH_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1039 AIM_ECU_TAIPAN_K_USER_40F: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ ENG_DIAG_HH : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_HL : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_LH : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ENG_DIAG_LL : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_HH : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_HL : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_LH : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_LL : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1040 AIM_ECU_TAIPAN_K_USER_410: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ ENG_REV : 24|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 1041 AIM_ECU_TAIPAN_K_USER_411: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ DROP_V : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ SPARE_CH_1 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ SPARE_CH_2 : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1042 AIM_ECU_TAIPAN_K_USER_412: 9 AIM_ECU_TAIPAN_K_USER
+ SG_ INJ_USER_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ IGN_USER_CORR : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ TC_MAP_LEVEL : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1043 AIM_ECU_TAIPAN_K_USER_413: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ ROLL : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ PITCH : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1809 AIM_ECU_TAIPAN_K_USER_711: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ ACCX : 8|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ ACCY : 24|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+ SG_ ACCZ : 40|16@1+ (0.01,0) [0|655.35] "g"  AIM_LOGGER
+
+BO_ 1810 AIM_ECU_TAIPAN_K_USER_712: 8 AIM_ECU_TAIPAN_K_USER
+ SG_ GYROX : 8|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ GYROY : 24|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ GYROZ : 40|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+
+
+CM_ "AiM protocol AIM / ECU TAIPAN K USER, driver 02.00.03, bus mode 6";
+CM_ SG_ 1026 TPS "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1027 BATTERY "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1028 ECT "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1028 IAT "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1028 ECU_T "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1029 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1033 ECU_SN "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1035 USAGE_TIME_SEC "AiM channel CC10, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1035 USAGE_TIME_MIN "AiM channel CC09, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 1036 DTPS "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1036 INJ_TRANS_CORR "AiM channel CC14, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1036 IGN_TRANS_CORR "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1036 ENG_FLAG "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1037 ENG_STATE "AiM channel CC15, 10 Hz, identity";
+CM_ SG_ 1038 MAP_SEL "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1038 LAUNCH_STATE "AiM channel CC17, 10 Hz, identity";
+CM_ SG_ 1039 ENG_DIAG_HH "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_HL "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_LH "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ENG_DIAG_LL "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_HH "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_HL "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_LH "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1039 ANALOG_DIAG_LL "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1040 ENG_REV "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 DROP_V "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 SPARE_CH_1 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1041 SPARE_CH_2 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1042 INJ_USER_CORR "AiM channel CC30, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1042 IGN_USER_CORR "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1042 TC_MAP_LEVEL "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1043 ROLL "AiM channel CC33, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1043 PITCH "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1809 ACCX "AiM channel CC35, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1809 ACCY "AiM channel CC36, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1809 ACCZ "AiM channel CC37, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROX "AiM channel CC38, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROY "AiM channel CC39, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1810 GYROZ "AiM channel CC40, 10 Hz, physical = raw*0.01+0";
+
+

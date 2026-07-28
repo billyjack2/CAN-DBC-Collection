@@ -1,0 +1,226 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS43GA_MotecPDM AIM_LOGGER
+
+BO_ 1904 BOSCH_MS43GA_MotecPDM_770: 8 BOSCH_MS43GA_MotecPDM
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM : 10|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ VehSpeed : 24|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ ThrotPos : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ IgnAng : 48|8@1+ (0.075,0) [0|19.125] "deg"  AIM_LOGGER
+ SG_ Gear m9 : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ EngCoolTemp m3 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp m4 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp m5 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AirTemp m6 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MapPos m8 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1905 BOSCH_MS43GA_MotecPDM_771: 8 BOSCH_MS43GA_MotecPDM
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MapAfT1 m0 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MapAfT2 m1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelP1 m3 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ WaterPress m4 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ FuelP2 m3 : 48|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ BattVolt m1 : 56|8@1+ (110.6,0) [0|28203] "mV"  AIM_LOGGER
+ SG_ AirPress m2 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+ SG_ OilPress m3 : 56|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ CrankPress m4 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+
+BO_ 1906 BOSCH_MS43GA_MotecPDM_772: 8 BOSCH_MS43GA_MotecPDM
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Lambda1 m0 : 16|16@1+ (0.000244141,0) [0|15.9998] "λ"  AIM_LOGGER
+ SG_ AccY m1 : 16|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ FuelUsed m2 : 16|16@1+ (0.046,0) [0|3014.61] "l"  AIM_LOGGER
+ SG_ InjTime1 m3 : 16|8@1+ (819.2,0) [0|208896] "ms"  AIM_LOGGER
+ SG_ LambCtr1 m4 : 16|8@1+ (0.0078125,0) [0|1.99219] "λ"  AIM_LOGGER
+ SG_ InjTime2 m3 : 24|8@1+ (819.2,0) [0|208896] "ms"  AIM_LOGGER
+ SG_ LambdaCtr2 m4 : 24|8@1+ (0.0078125,0) [0|1.99219] "λ"  AIM_LOGGER
+ SG_ Lambda2 m0 : 32|16@1+ (0.000244141,0) [0|15.9998] "λ"  AIM_LOGGER
+ SG_ AccX m1 : 32|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ TcActive m0 : 56|8@1+ (0.0078125,0) [0|1.99219] ""  AIM_LOGGER
+
+BO_ 1907 BOSCH_MS43GA_MotecPDM_773: 8 BOSCH_MS43GA_MotecPDM
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LambdaT1 m3 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ ExhT1 m2 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ MapBeT1 m0 : 8|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ VertAcc m4 : 8|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ LambdaT2 m3 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ ExtT2 m2 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ CMapBeT2 m0 : 24|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ SteerANg m4 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ GearT1 m3 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ BrakePrRear m1 : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ YawRate m4 : 40|16@1+ (0.01,0) [0|655.35] "deg/s"  AIM_LOGGER
+ SG_ BrakePrFront m1 : 48|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 1909 BOSCH_MS43GA_MotecPDM_775: 8 BOSCH_MS43GA_MotecPDM
+ SG_ SpeedFR : 0|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 16|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 32|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 48|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+
+BO_ 2147504131 BOSCH_MS43GA_MotecPDM_5003: 8 BOSCH_MS43GA_MotecPDM
+ SG_ PDMBattV : 16|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+ SG_ PDMGlobErr : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PDMTotalCurr : 32|8@1+ (1,0) [0|255] "A"  AIM_LOGGER
+
+BO_ 2147504192 BOSCH_MS43GA_MotecPDM_5040: 8 BOSCH_MS43GA_MotecPDM
+ SG_ PDM_OUTPUT_S1 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S2 : 8|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S3 : 16|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S4 : 24|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S5 : 32|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S6 : 40|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S7 : 48|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S8 : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 2147504193 BOSCH_MS43GA_MotecPDM_5041: 8 BOSCH_MS43GA_MotecPDM
+ SG_ PDM_OUTPUT_S9 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S10 : 8|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S11 : 16|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S12 : 24|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S13 : 32|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S14 : 40|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S15 : 48|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S16 : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 2147504194 BOSCH_MS43GA_MotecPDM_5042: 8 BOSCH_MS43GA_MotecPDM
+ SG_ PDM_OUTPUT_S17 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S18 : 8|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S19 : 16|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S0 : 24|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S21 : 32|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S22 : 40|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S23 : 48|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S24 : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 2147504195 BOSCH_MS43GA_MotecPDM_5043: 8 BOSCH_MS43GA_MotecPDM
+ SG_ PDM_OUTPUT_S25 : 0|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S26 : 8|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S27 : 16|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S28 : 24|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S29 : 32|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S30 : 40|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S31 : 48|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ PDM_OUTPUT_S32 : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS43GA_MotecPDM, driver 02.00.01, bus mode 6";
+CM_ SG_ 1904 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1904 VehSpeed "AiM channel CC02, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1904 ThrotPos "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1904 IgnAng "AiM channel CC04, 10 Hz, physical = raw*0.075+0";
+CM_ SG_ 1904 Gear "AiM channel CC05, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1904 EngCoolTemp "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 OilTemp "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 FuelTemp "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 AirTemp "AiM channel CC09, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 MapPos "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1905 MapAfT1 "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1905 MapAfT2 "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1905 FuelP1 "AiM channel CC15, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 WaterPress "AiM channel CC18, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 FuelP2 "AiM channel CC16, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 BattVolt "AiM channel CC13, 10 Hz, physical = raw*110.6+0";
+CM_ SG_ 1905 AirPress "AiM channel CC14, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1905 OilPress "AiM channel CC17, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 CrankPress "AiM channel CC19, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1906 Lambda1 "AiM channel CC21, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1906 AccY "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1906 FuelUsed "AiM channel CC25, 10 Hz, physical = raw*0.046+0";
+CM_ SG_ 1906 InjTime1 "AiM channel CC26, 10 Hz, physical = raw*819.2+0";
+CM_ SG_ 1906 LambCtr1 "AiM channel CC28, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1906 InjTime2 "AiM channel CC27, 10 Hz, physical = raw*819.2+0";
+CM_ SG_ 1906 LambdaCtr2 "AiM channel CC29, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1906 Lambda2 "AiM channel CC22, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1906 AccX "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1906 TcActive "AiM channel CC20, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1907 LambdaT1 "AiM channel CC30, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 ExhT1 "AiM channel CC33, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 MapBeT1 "AiM channel CC35, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1907 VertAcc "AiM channel CC39, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1907 LambdaT2 "AiM channel CC31, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 ExtT2 "AiM channel CC34, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1907 CMapBeT2 "AiM channel CC36, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1907 SteerANg "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1907 GearT1 "AiM channel CC32, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1907 BrakePrRear "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 YawRate "AiM channel CC41, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1907 BrakePrFront "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1909 SpeedFR "AiM channel CC45, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SpeedRR "AiM channel CC44, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SpeedFL "AiM channel CC43, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1909 SpeedRL "AiM channel CC42, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 2147504131 PDMBattV "AiM channel CC46, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2147504131 PDMGlobErr "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504131 PDMTotalCurr "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S1 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S2 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S3 "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S4 "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S5 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S6 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S7 "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504192 PDM_OUTPUT_S8 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S9 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S10 "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S11 "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S12 "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S13 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S14 "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S15 "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504193 PDM_OUTPUT_S16 "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S17 "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S18 "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S19 "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S0 "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S21 "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S22 "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S23 "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504194 PDM_OUTPUT_S24 "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S25 "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S26 "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S27 "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S28 "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S29 "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S30 "AiM channel CC78, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S31 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147504195 PDM_OUTPUT_S32 "AiM channel CC80, 10 Hz, physical = raw*1+0";
+
+VAL_ 1904 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

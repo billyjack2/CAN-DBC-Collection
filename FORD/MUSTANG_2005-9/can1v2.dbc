@@ -1,0 +1,108 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_MUSTANG_2005_9 AIM_LOGGER
+
+BO_ 340 FORD_MUSTANG_2005_9_154: 8 FORD_MUSTANG_2005_9
+ SG_ TurboBoost : 8|10@1+ (0.00689474,-2.06842) [-2.06842|4.9849] "bar"  AIM_LOGGER
+
+BO_ 513 FORD_MUSTANG_2005_9_201: 8 FORD_MUSTANG_2005_9
+ SG_ RPM : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ SpeedVeh : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ PedalPosition : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 529 FORD_MUSTANG_2005_9_211: 8 FORD_MUSTANG_2005_9
+ SG_ TCSBrake : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCSEng : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 533 FORD_MUSTANG_2005_9_215: 9 FORD_MUSTANG_2005_9
+ SG_ SpeedFL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+BO_ 560 FORD_MUSTANG_2005_9_230: 8 FORD_MUSTANG_2005_9
+ SG_ Gear : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1045 FORD_MUSTANG_2005_9_415: 8 FORD_MUSTANG_2005_9
+ SG_ ABSTelTal : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ TyreSize : 56|8@1+ (0.00285714,0) [0|0.728571] ""  AIM_LOGGER
+
+BO_ 1056 FORD_MUSTANG_2005_9_420: 8 FORD_MUSTANG_2005_9
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelFlow : 16|8@1+ (7.88501e-06,0) [0|0.00201068] "l"  AIM_LOGGER
+ SG_ FailSafeCool : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MILTelTal : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ETCTelTal : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchPedalSw : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1072 FORD_MUSTANG_2005_9_430: 8 FORD_MUSTANG_2005_9
+ SG_ FuelLevel : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ FuelInst1 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ FuelInst2 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Brake : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1248 FORD_MUSTANG_2005_9_4E0: 8 FORD_MUSTANG_2005_9
+ SG_ AxleRatio : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / MUSTANG 2005-9, driver 02.00.00, bus mode 6";
+CM_ SG_ 340 TurboBoost "AiM channel CC01, 10 Hz, physical = raw*0.00689474-2.06842";
+CM_ SG_ 513 RPM "AiM channel CC02, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 513 SpeedVeh "AiM channel CC03, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 513 PedalPosition "AiM channel CC04, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 529 TCSBrake "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 TCSEng "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 SpeedFL "AiM channel CC07, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedFR "AiM channel CC09, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedRL "AiM channel CC08, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 SpeedRR "AiM channel CC10, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 560 Gear "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1045 ABSTelTal "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1045 TyreSize "AiM channel CC12, 10 Hz, physical = raw*0.00285714+0";
+CM_ SG_ 1056 WaterTemp "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 FuelFlow "AiM channel CC15, 10 Hz, physical = raw*7.88501e-06+0";
+CM_ SG_ 1056 FailSafeCool "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 MILTelTal "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ETCTelTal "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ClutchPedalSw "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1072 FuelLevel "AiM channel CC20, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1072 FuelInst1 "AiM channel CC21, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1072 FuelInst2 "AiM channel CC22, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1072 Brake "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1248 AxleRatio "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+
+VAL_ 560 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" ;
+

@@ -1,0 +1,87 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TRIUMPH_CAN_2013_ AIM_LOGGER
+
+BO_ 520 TRIUMPH_CAN_2013__208: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_SPEED_FRONT : 0|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ ECU_SPEED_REAR : 16|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+
+BO_ 1304 TRIUMPH_CAN_2013__518: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_RPM : 2|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ ECU_VEH_SPD : 16|16@1+ (0.11,0) [0|7208.85] "km/h"  AIM_LOGGER
+
+BO_ 1328 TRIUMPH_CAN_2013__530: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_RPM2 : 2|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ ECU_GRIP_POS : 53|11@1+ (0.1475,0) [0|301.932] "%"  AIM_LOGGER
+
+BO_ 1344 TRIUMPH_CAN_2013__540: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_NEUTRAL : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_MIL : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_GEAR : 4|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+
+BO_ 1360 TRIUMPH_CAN_2013__550: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_TC_ENGAGED : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TC_ACTIVE : 54|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_TC_MODE : 56|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_THROTTLE_MOD : 60|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 1392 TRIUMPH_CAN_2013__570: 8 TRIUMPH_CAN_2013_
+ SG_ ECU_THROTTLE : 0|11@1+ (0.1,0) [0|204.7] "deg"  AIM_LOGGER
+ SG_ ECU_ENG_TMP : 16|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_IAT : 32|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_IGN_ADV : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol TRIUMPH / CAN_2013+, driver 02.00.03, bus mode 6";
+CM_ SG_ 520 ECU_SPEED_FRONT "AiM channel CC12, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 520 ECU_SPEED_REAR "AiM channel CC13, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1304 ECU_RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1304 ECU_VEH_SPD "AiM channel CC03, 10 Hz, physical = raw*0.11+0";
+CM_ SG_ 1328 ECU_RPM2 "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1328 ECU_GRIP_POS "AiM channel CC14, 10 Hz, physical = raw*0.1475+0";
+CM_ SG_ 1344 ECU_NEUTRAL "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 ECU_MIL "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1344 ECU_GEAR "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 1360 ECU_TC_ENGAGED "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 ECU_TC_ACTIVE "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 ECU_TC_MODE "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 ECU_THROTTLE_MOD "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1392 ECU_THROTTLE "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1392 ECU_ENG_TMP "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1392 ECU_IAT "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1392 ECU_IGN_ADV "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+
+

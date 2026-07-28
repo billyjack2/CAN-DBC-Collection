@@ -1,0 +1,62 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DUCATI_Marelli_IAW59M_C AIM_LOGGER
+
+BO_ 32 DUCATI_Marelli_IAW59M_C_020: 8 DUCATI_Marelli_IAW59M_C
+ SG_ IntakeAirTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 256 DUCATI_Marelli_IAW59M_C_100: 8 DUCATI_Marelli_IAW59M_C
+ SG_ Neutral : 5|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ Speed : 8|11@1+ (0.25,0) [0|511.75] "km/h"  AIM_LOGGER
+ SG_ RPM : 32|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ OilLight : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 512 DUCATI_Marelli_IAW59M_C_200: 8 DUCATI_Marelli_IAW59M_C
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ VBatt : 8|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol DUCATI / Marelli IAW59M C, driver 02.00.00, bus mode 6";
+CM_ SG_ 32 IntakeAirTemp "AiM channel CC01, 10 Hz, physical = raw*1-40";
+CM_ SG_ 256 Neutral "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 256 Speed "AiM channel CC03, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 256 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 OilLight "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 WaterTemp "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 512 VBatt "AiM channel CC07, 10 Hz, physical = raw*100+0";
+
+VAL_ 256 Neutral 0 "1" 1 "0" 255 "0" ;
+

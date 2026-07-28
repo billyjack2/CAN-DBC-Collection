@@ -1,0 +1,195 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EMTRON_PAVLOTECH AIM_LOGGER
+
+BO_ 650 EMTRON_PAVLOTECH_28A: 8 EMTRON_PAVLOTECH
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ NarB1V : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ NarB2V : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ InjPwr : 48|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+
+BO_ 651 EMTRON_PAVLOTECH_28B: 8 EMTRON_PAVLOTECH
+ SG_ SpdFront : 0|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpdRear : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ IgnAng : 32|16@1+ (0.1,-100) [-100|6453.5] "deg"  AIM_LOGGER
+ SG_ IntLCam : 48|16@1+ (0.1,-200) [-200|6353.5] "deg"  AIM_LOGGER
+
+BO_ 652 EMTRON_PAVLOTECH_28C: 8 EMTRON_PAVLOTECH
+ SG_ ExhLCam : 0|16@1+ (0.1,-200) [-200|6353.5] "deg"  AIM_LOGGER
+ SG_ IntRCam : 16|16@1+ (0.1,-200) [-200|6353.5] "deg"  AIM_LOGGER
+ SG_ ExhRCam : 32|16@1+ (0.1,-200) [-200|6353.5] "deg"  AIM_LOGGER
+ SG_ ManifAirPress : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 653 EMTRON_PAVLOTECH_28D: 8 EMTRON_PAVLOTECH
+ SG_ FuelPress : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ExhaustPress : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CrankPress : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ WaterPress : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 654 EMTRON_PAVLOTECH_28E: 8 EMTRON_PAVLOTECH
+ SG_ PercCutFuel : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ PercCutIgn : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Pp12Err : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Tp12Err : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 655 EMTRON_PAVLOTECH_28F: 8 EMTRON_PAVLOTECH
+ SG_ Tp34Err : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Tp1TErr : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Tp3TErr : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ InjDuty : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 656 EMTRON_PAVLOTECH_290: 8 EMTRON_PAVLOTECH
+ SG_ EngEff : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ LambdaTrg : 16|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda1LAM1 : 32|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 48|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 657 EMTRON_PAVLOTECH_291: 8 EMTRON_PAVLOTECH
+ SG_ Lam1Shrt : 0|16@1+ (0.01,-100) [-100|555.35] "%"  AIM_LOGGER
+ SG_ Lam2Shrt : 16|16@1+ (0.01,-100) [-100|555.35] "%"  AIM_LOGGER
+ SG_ Lam1Long : 32|16@1+ (0.01,-100) [-100|555.35] "%"  AIM_LOGGER
+ SG_ Lam2Long : 48|16@1+ (0.01,-100) [-100|555.35] "%"  AIM_LOGGER
+
+BO_ 658 EMTRON_PAVLOTECH_292: 8 EMTRON_PAVLOTECH
+ SG_ Dbw1 : 0|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ Dbw2 : 16|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ ThrotPos1 : 32|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ ThrotPos3 : 48|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+BO_ 659 EMTRON_PAVLOTECH_293: 8 EMTRON_PAVLOTECH
+ SG_ PedalPos1 : 0|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ GpPos : 16|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ Knock1KNK : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Knock2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 700 EMTRON_PAVLOTECH_2BC: 8 EMTRON_PAVLOTECH
+ SG_ IntkAirTemp : 0|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ FuelTemp : 16|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 32|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ EngCoolTemp : 48|16@1+ (-0.1,-50) [-6603.5|-50] "C"  AIM_LOGGER
+
+BO_ 701 EMTRON_PAVLOTECH_2BD: 8 EMTRON_PAVLOTECH
+ SG_ EcuTemp : 0|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ UserTemp : 16|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ OilPress : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Ethanol : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 702 EMTRON_PAVLOTECH_2BE: 8 EMTRON_PAVLOTECH
+ SG_ VBatt : 0|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ FuelUsed : 16|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ EngRTime : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CalSw : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 703 EMTRON_PAVLOTECH_2BF: 8 EMTRON_PAVLOTECH
+ SG_ SpdLimiter : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DualDbwEn : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ BrakeSw : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LaunchEn : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 704 EMTRON_PAVLOTECH_2C0: 8 EMTRON_PAVLOTECH
+ SG_ IgnSw : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DtcErr : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CrankSync : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ KnockCnt : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 705 EMTRON_PAVLOTECH_2C1: 8 EMTRON_PAVLOTECH
+ SG_ MaxRpm : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol EMTRON / PAVLOTECH, driver 02.00.01, bus mode 6";
+CM_ SG_ 650 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 650 NarB1V "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 650 NarB2V "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 650 InjPwr "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 651 SpdFront "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 651 SpdRear "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 651 IgnAng "AiM channel CC07, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 651 IntLCam "AiM channel CC08, 10 Hz, physical = raw*0.1-200";
+CM_ SG_ 652 ExhLCam "AiM channel CC09, 10 Hz, physical = raw*0.1-200";
+CM_ SG_ 652 IntRCam "AiM channel CC10, 10 Hz, physical = raw*0.1-200";
+CM_ SG_ 652 ExhRCam "AiM channel CC11, 10 Hz, physical = raw*0.1-200";
+CM_ SG_ 652 ManifAirPress "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 653 FuelPress "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 653 ExhaustPress "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 653 CrankPress "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 653 WaterPress "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 654 PercCutFuel "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 654 PercCutIgn "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 654 Pp12Err "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 654 Tp12Err "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 655 Tp34Err "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 655 Tp1TErr "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 655 Tp3TErr "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 655 InjDuty "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 656 EngEff "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 656 LambdaTrg "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 656 Lambda1LAM1 "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 656 Lambda2 "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 657 Lam1Shrt "AiM channel CC29, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 657 Lam2Shrt "AiM channel CC30, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 657 Lam1Long "AiM channel CC31, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 657 Lam2Long "AiM channel CC32, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 658 Dbw1 "AiM channel CC33, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 658 Dbw2 "AiM channel CC34, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 658 ThrotPos1 "AiM channel CC35, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 658 ThrotPos3 "AiM channel CC36, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 659 PedalPos1 "AiM channel CC37, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 659 GpPos "AiM channel CC38, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 659 Knock1KNK "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 659 Knock2 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 700 IntkAirTemp "AiM channel CC44, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 700 FuelTemp "AiM channel CC41, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 700 OilTemp "AiM channel CC42, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 700 EngCoolTemp "AiM channel CC43, 10 Hz, physical = raw*-0.1-50";
+CM_ SG_ 701 EcuTemp "AiM channel CC45, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 701 UserTemp "AiM channel CC46, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 701 OilPress "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 701 Ethanol "AiM channel CC48, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 702 VBatt "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 702 FuelUsed "AiM channel CC50, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 702 EngRTime "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 702 CalSw "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 703 SpdLimiter "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 703 DualDbwEn "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 703 BrakeSw "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 703 LaunchEn "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 704 IgnSw "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 704 DtcErr "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 704 CrankSync "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 704 KnockCnt "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 705 MaxRpm "AiM channel CC61, 10 Hz, physical = raw*1+0";
+
+

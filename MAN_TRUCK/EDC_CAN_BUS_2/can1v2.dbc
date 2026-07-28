@@ -1,0 +1,142 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAN_TRUCK_EDC_CAN_BUS_2 AIM_LOGGER
+
+BO_ 2566860800 MAN_TRUCK_EDC_CAN_BUS_2_18FF3000: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ RPM : 0|12@1+ (1,0) [0|4095] "rpm"  AIM_LOGGER
+ SG_ FueQtyMod : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ DriveAbQty : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566861056 MAN_TRUCK_EDC_CAN_BUS_2_18FF3100: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ InjQty : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ AvgInjQty : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566861312 MAN_TRUCK_EDC_CAN_BUS_2_18FF3200: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ VehSpdQty : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ DemdRailP : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566861568 MAN_TRUCK_EDC_CAN_BUS_2_18FF3300: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ Lambda : 0|8@1+ (0.002,0) [0|0.51] "λ"  AIM_LOGGER
+ SG_ VBatt : 16|8@1+ (200,0) [0|51000] "mV"  AIM_LOGGER
+ SG_ RailPress : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ ThrotPos1 : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ ThrotPos2 : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ ThrottleTot : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566861824 MAN_TRUCK_EDC_CAN_BUS_2_18FF3400: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ ManifAirPress : 8|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ WaterPress : 40|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ OilPress : 48|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ FuelPress : 56|8@1+ (0.08,0) [0|20.4] "bar"  AIM_LOGGER
+
+BO_ 2566862080 MAN_TRUCK_EDC_CAN_BUS_2_18FF3500: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ BaroPress : 0|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ IntkAirTemp : 17|7@1+ (1,-40) [-40|87] "C"  AIM_LOGGER
+ SG_ AmbientTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ EngCoolTemp : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2566862336 MAN_TRUCK_EDC_CAN_BUS_2_18FF3600: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ GpsH : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GpsMin : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GpsSec : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PressValve : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ WasteGate : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2566862592 MAN_TRUCK_EDC_CAN_BUS_2_18FF3700: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ Gear : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Cluch : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpdMode : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ StackSpd : 20|12@1+ (1,0) [0|4095] "km/h"  AIM_LOGGER
+ SG_ VehSpdLimit : 52|12@1+ (1,0) [0|4095] "km/h"  AIM_LOGGER
+
+BO_ 2566862848 MAN_TRUCK_EDC_CAN_BUS_2_18FF3800: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ GearRev : 16|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ GaugeSpd : 36|12@1+ (1,0) [0|4095] "km/h"  AIM_LOGGER
+
+BO_ 2566863616 MAN_TRUCK_EDC_CAN_BUS_2_18FF3B00: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ LambdaDev : 8|8@1+ (0.004,-0.5) [-0.5|0.52] ""  AIM_LOGGER
+ SG_ EngineLoad : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SmokeUpQty : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 2566863872 MAN_TRUCK_EDC_CAN_BUS_2_18FF3C00: 8 MAN_TRUCK_EDC_CAN_BUS_2
+ SG_ PumpHPress : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol MAN TRUCK / EDC CAN BUS 2, driver 02.00.01, bus mode 6";
+CM_ SG_ 2566860800 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566860800 FueQtyMod "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566860800 DriveAbQty "AiM channel CC03, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861056 InjQty "AiM channel CC04, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861056 AvgInjQty "AiM channel CC05, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861312 VehSpdQty "AiM channel CC06, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861312 DemdRailP "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861568 Lambda "AiM channel CC09, 10 Hz, physical = raw*0.002+0";
+CM_ SG_ 2566861568 VBatt "AiM channel CC08, 10 Hz, physical = raw*200+0";
+CM_ SG_ 2566861568 RailPress "AiM channel CC13, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861568 ThrotPos1 "AiM channel CC11, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861568 ThrotPos2 "AiM channel CC10, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861568 ThrottleTot "AiM channel CC12, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861824 ManifAirPress "AiM channel CC16, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566861824 WaterPress "AiM channel CC17, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2566861824 OilPress "AiM channel CC15, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 2566861824 FuelPress "AiM channel CC14, 10 Hz, physical = raw*0.08+0";
+CM_ SG_ 2566862080 BaroPress "AiM channel CC23, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2566862080 IntkAirTemp "AiM channel CC22, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566862080 AmbientTemp "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566862080 EngCoolTemp "AiM channel CC18, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566862080 OilTemp "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566862080 FuelTemp "AiM channel CC20, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2566862336 GpsH "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862336 GpsMin "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862336 GpsSec "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862336 PressValve "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862336 WasteGate "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862592 Gear "AiM channel CC29, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2566862592 Cluch "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862592 SpdMode "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862592 StackSpd "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862592 VehSpdLimit "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862848 GearRev "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566862848 GaugeSpd "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2566863616 LambdaDev "AiM channel CC36, 10 Hz, physical = raw*0.004-0.5";
+CM_ SG_ 2566863616 EngineLoad "AiM channel CC37, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566863616 SmokeUpQty "AiM channel CC38, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 2566863872 PumpHPress "AiM channel CC39, 10 Hz, physical = raw*0.4+0";
+
+VAL_ 2566862592 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

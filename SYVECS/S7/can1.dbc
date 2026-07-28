@@ -1,0 +1,353 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SYVECS_S7 AIM_LOGGER
+
+BO_ 1536 SYVECS_S7_600: 8 SYVECS_S7
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PPS : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ TPS : 40|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+
+BO_ 1537 SYVECS_S7_601: 9 SYVECS_S7
+ SG_ Trq_Est_Output_T : 8|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+ SG_ Trq_Output_Pos : 24|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+ SG_ Trq_Dmd_Pps : 40|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+ SG_ Trq_Est_Friction : 56|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+
+BO_ 1538 SYVECS_S7_602: 9 SYVECS_S7
+ SG_ BP1_Duty : 8|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ BP2_Duty : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ CL_PWM1_Duty : 40|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ DPC_Duty : 56|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+
+BO_ 1539 SYVECS_S7_603: 9 SYVECS_S7
+ SG_ Brake_Light : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Launch_Switch : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Change_Light : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ VIN_Tx : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1540 SYVECS_S7_604: 9 SYVECS_S7
+ SG_ Fan3_Duty : 8|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Fan6_Duty : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Fan7_Duty : 40|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Fan8_Duty : 56|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+
+BO_ 1541 SYVECS_S7_605: 9 SYVECS_S7
+ SG_ Custom_Sensor1 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Custom_Sensor2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Custom_Sensor3 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Custom_Sensor4 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1542 SYVECS_S7_606: 8 SYVECS_S7
+ SG_ RPM_DTR : 8|16@1+ (1,0) [0|65535] "rpm/s"  AIM_LOGGER
+ SG_ MAP1_DT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS1_DT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1544 SYVECS_S7_608: 8 SYVECS_S7
+ SG_ Vehicle_Speed : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1545 SYVECS_S7_609: 9 SYVECS_S7
+ SG_ FL_Speed : 8|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ FR_Speed : 24|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ RL_Speed : 40|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+ SG_ RR_Speed : 56|16@1+ (0.036,0) [0|2359.26] "km/h"  AIM_LOGGER
+
+BO_ 1546 SYVECS_S7_60A: 8 SYVECS_S7
+ SG_ MAP_Max : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP_Target1 : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP_Limit : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Clutch_Switch : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1547 SYVECS_S7_60B: 9 SYVECS_S7
+ SG_ Lambda1 : 8|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ Lambda2 : 24|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ AFR1 : 40|16@1+ (0.000244141,0) [0|15.9998] "A/F"  AIM_LOGGER
+ SG_ AFR2 : 56|16@1+ (0.000244141,0) [0|15.9998] "A/F"  AIM_LOGGER
+
+BO_ 1548 SYVECS_S7_60C: 9 SYVECS_S7
+ SG_ Fuel_Final_Pri : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Fuel_Final_Sec : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ Fuel_Duty_Pri : 40|16@1+ (0.0244141,0) [0|1599.98] "%"  AIM_LOGGER
+ SG_ Fuel_Duty_Sec : 56|16@1+ (0.0244141,0) [0|1599.98] "%"  AIM_LOGGER
+
+BO_ 1549 SYVECS_S7_60D: 9 SYVECS_S7
+ SG_ Fuel_Cons_Vol : 8|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ Fuel_Cons_Rate : 24|16@1+ (1.66667e-05,0) [0|1.09225] "ml/s"  AIM_LOGGER
+ SG_ N2O_Final : 40|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Fuel_End__Angle : 56|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+
+BO_ 1550 SYVECS_S7_60E: 9 SYVECS_S7
+ SG_ Long_Acc_G : 8|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ Lat__Acc_G : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ Yaw_Rate : 40|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+ SG_ Pitch_Rate : 56|16@1+ (0.1,0) [0|6553.5] "deg/s"  AIM_LOGGER
+
+BO_ 1551 SYVECS_S7_60F: 9 SYVECS_S7
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ACT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EOT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ FT : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1552 SYVECS_S7_610: 9 SYVECS_S7
+ SG_ EOP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Rel_FP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CCP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1553 SYVECS_S7_611: 9 SYVECS_S7
+ SG_ Trq_Fuel_Sev : 8|16@1+ (0.5,0) [0|32767.5] "%"  AIM_LOGGER
+ SG_ Trq_Ign_Sev : 24|16@1+ (0.5,0) [0|32767.5] "%"  AIM_LOGGER
+ SG_ Trq_Ign_Rtd : 40|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+ SG_ Ign_Final_Pri1 : 56|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+
+BO_ 1554 SYVECS_S7_612: 9 SYVECS_S7
+ SG_ Launch_RPM : 8|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+ SG_ Rev_Limit_RPM : 24|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+ SG_ Rev_Cut_RPM : 40|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+ SG_ FLVLA : 56|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+
+BO_ 1555 SYVECS_S7_613: 9 SYVECS_S7
+ SG_ Gear : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ Fuel_Comp : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Idle_Target : 40|16@1+ (5.99999,0) [0|393209] "rpm"  AIM_LOGGER
+ SG_ Trq_Fuel_Sev_Src : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1556 SYVECS_S7_614: 8 SYVECS_S7
+ SG_ Knock_Warning : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TPS_CLOSED : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Idle_Control_Act : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ N2O_Switch : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1559 SYVECS_S7_617: 9 SYVECS_S7
+ SG_ Custom_Sensor_5 : 8|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Custom_Sensor_6 : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Custom_Sensor_7 : 40|16@1+ (0.001,0) [0|65.535] "kPa"  AIM_LOGGER
+ SG_ Custom_Sensor_8 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1560 SYVECS_S7_618: 8 SYVECS_S7
+ SG_ Fuel_Pump_Duty : 8|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Fuel_Pump_1 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fuel_Pump_2 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fuel_Pump_3 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1561 SYVECS_S7_619: 9 SYVECS_S7
+ SG_ Dbw_Duty : 8|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ Dbw_Target : 24|16@1+ (0.012207,0) [0|799.986] "%"  AIM_LOGGER
+ SG_ EGT1 : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EGT2 : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1562 SYVECS_S7_61A: 9 SYVECS_S7
+ SG_ VVT_In : 8|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+ SG_ VVT_Ex : 24|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+ SG_ VVT_In_Target : 40|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+ SG_ VVT_Ex_Target : 56|16@1+ (0.0322581,0) [0|2114.03] "deg"  AIM_LOGGER
+
+BO_ 1563 SYVECS_S7_61B: 8 SYVECS_S7
+ SG_ Fan_1 : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fan_2 : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fan_4 : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fan_5 : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1564 SYVECS_S7_61C: 9 SYVECS_S7
+ SG_ Limp_Mode : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Sensor_Warn_Lev : 24|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Error_Flags_H : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Error_Flags_L : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1565 SYVECS_S7_61D: 8 SYVECS_S7
+ SG_ Cruise_Active : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Air_Con_Control : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Air_Con_Switch : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1567 SYVECS_S7_61F: 9 SYVECS_S7
+ SG_ CAL_Select : 8|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ TC_Select : 24|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ Launch_Select : 40|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ ALS_Select : 56|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+
+BO_ 1569 SYVECS_S7_621: 9 SYVECS_S7
+ SG_ WG_Final_Duty : 8|16@1+ (0.012,0) [0|786.42] ""  AIM_LOGGER
+ SG_ Launch_In_Stage : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Turbo_Speed : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ N20P : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 1570 SYVECS_S7_622: 8 SYVECS_S7
+ SG_ Cruise_Set_Speed : 8|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+ SG_ VBATT : 24|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ Pit_Switch : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Pit_Limit_Active : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SYVECS / S7, driver 02.00.00, bus mode 6";
+CM_ SG_ 1536 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 PPS "AiM channel CC02, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1536 TPS "AiM channel CC03, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1537 Trq_Est_Output_T "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Trq_Output_Pos "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Trq_Dmd_Pps "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Trq_Est_Friction "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1538 BP1_Duty "AiM channel CC08, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1538 BP2_Duty "AiM channel CC09, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1538 CL_PWM1_Duty "AiM channel CC10, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1538 DPC_Duty "AiM channel CC11, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1539 Brake_Light "AiM channel CC12, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1539 Launch_Switch "AiM channel CC13, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1539 Change_Light "AiM channel CC14, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1539 VIN_Tx "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1540 Fan3_Duty "AiM channel CC16, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1540 Fan6_Duty "AiM channel CC17, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1540 Fan7_Duty "AiM channel CC18, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1540 Fan8_Duty "AiM channel CC19, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1541 Custom_Sensor1 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 Custom_Sensor2 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 Custom_Sensor3 "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 Custom_Sensor4 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 RPM_DTR "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 MAP1_DT "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 TPS1_DT "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1544 Vehicle_Speed "AiM channel CC27, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1545 FL_Speed "AiM channel CC28, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1545 FR_Speed "AiM channel CC29, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1545 RL_Speed "AiM channel CC30, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1545 RR_Speed "AiM channel CC31, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1546 MAP_Max "AiM channel CC32, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1546 MAP_Target1 "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1546 MAP_Limit "AiM channel CC34, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1546 Clutch_Switch "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1547 Lambda1 "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1547 Lambda2 "AiM channel CC37, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1547 AFR1 "AiM channel CC38, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1547 AFR2 "AiM channel CC39, 10 Hz, physical = raw*0.000244141+0";
+CM_ SG_ 1548 Fuel_Final_Pri "AiM channel CC40, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1548 Fuel_Final_Sec "AiM channel CC41, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1548 Fuel_Duty_Pri "AiM channel CC42, 10 Hz, physical = raw*0.0244141+0";
+CM_ SG_ 1548 Fuel_Duty_Sec "AiM channel CC43, 10 Hz, physical = raw*0.0244141+0";
+CM_ SG_ 1549 Fuel_Cons_Vol "AiM channel CC44, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1549 Fuel_Cons_Rate "AiM channel CC45, 10 Hz, physical = raw*1.66667e-05+0";
+CM_ SG_ 1549 N2O_Final "AiM channel CC46, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1549 Fuel_End__Angle "AiM channel CC47, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1550 Long_Acc_G "AiM channel CC48, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1550 Lat__Acc_G "AiM channel CC49, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1550 Yaw_Rate "AiM channel CC50, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1550 Pitch_Rate "AiM channel CC51, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1551 ECT "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1551 ACT "AiM channel CC53, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1551 EOT "AiM channel CC54, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1551 FT "AiM channel CC55, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 EOP "AiM channel CC56, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1552 Rel_FP "AiM channel CC57, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1552 ECP "AiM channel CC58, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1552 CCP "AiM channel CC59, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1553 Trq_Fuel_Sev "AiM channel CC60, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1553 Trq_Ign_Sev "AiM channel CC61, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1553 Trq_Ign_Rtd "AiM channel CC62, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1553 Ign_Final_Pri1 "AiM channel CC63, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1554 Launch_RPM "AiM channel CC64, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 1554 Rev_Limit_RPM "AiM channel CC65, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 1554 Rev_Cut_RPM "AiM channel CC66, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 1554 FLVLA "AiM channel CC67, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1555 Gear "AiM channel CC64, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1555 Fuel_Comp "AiM channel CC65, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1555 Idle_Target "AiM channel CC66, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 1555 Trq_Fuel_Sev_Src "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1556 Knock_Warning "AiM channel CC68, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1556 TPS_CLOSED "AiM channel CC69, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1556 Idle_Control_Act "AiM channel CC70, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1556 N2O_Switch "AiM channel CC71, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1559 Custom_Sensor_5 "AiM channel CC76, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1559 Custom_Sensor_6 "AiM channel CC77, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1559 Custom_Sensor_7 "AiM channel CC78, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1559 Custom_Sensor_8 "AiM channel CC79, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1560 Fuel_Pump_Duty "AiM channel CC72, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1560 Fuel_Pump_1 "AiM channel CC73, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1560 Fuel_Pump_2 "AiM channel CC74, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1560 Fuel_Pump_3 "AiM channel CC75, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1561 Dbw_Duty "AiM channel CC76, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1561 Dbw_Target "AiM channel CC77, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1561 EGT1 "AiM channel CC78, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1561 EGT2 "AiM channel CC79, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1562 VVT_In "AiM channel CC88, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1562 VVT_Ex "AiM channel CC89, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1562 VVT_In_Target "AiM channel CC90, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1562 VVT_Ex_Target "AiM channel CC91, 10 Hz, physical = raw*0.0322581+0";
+CM_ SG_ 1563 Fan_1 "AiM channel CC92, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1563 Fan_2 "AiM channel CC93, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1563 Fan_4 "AiM channel CC94, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1563 Fan_5 "AiM channel CC95, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1564 Limp_Mode "AiM channel CC80, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1564 Sensor_Warn_Lev "AiM channel CC81, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1564 Error_Flags_H "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1564 Error_Flags_L "AiM channel CC83, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1565 Cruise_Active "AiM channel CC84, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1565 BAP "AiM channel CC85, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1565 Air_Con_Control "AiM channel CC86, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1565 Air_Con_Switch "AiM channel CC87, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1567 CAL_Select "AiM channel CC88, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1567 TC_Select "AiM channel CC89, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1567 Launch_Select "AiM channel CC90, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1567 ALS_Select "AiM channel CC91, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1569 WG_Final_Duty "AiM channel CC92, 10 Hz, physical = raw*0.012+0";
+CM_ SG_ 1569 Launch_In_Stage "AiM channel CC93, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1569 Turbo_Speed "AiM channel CC94, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1569 N20P "AiM channel CC95, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1570 Cruise_Set_Speed "AiM channel CC112, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 1570 VBATT "AiM channel CC113, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1570 Pit_Switch "AiM channel CC114, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1570 Pit_Limit_Active "AiM channel CC115, 10 Hz, enumeration, see VAL_";
+
+VAL_ 1539 Brake_Light 0 "OFF" 1 "ON" ;
+VAL_ 1539 Launch_Switch 0 "OFF" 1 "ON" ;
+VAL_ 1539 Change_Light 0 "OFF" 1 "ON" 2 "TMO" ;
+VAL_ 1555 Gear 0 "-" 1 "R" 2 "N" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "7" 10 "8" ;
+VAL_ 1556 Knock_Warning 0 "OFF" 1 "ON" ;
+VAL_ 1556 TPS_CLOSED 0 "OFF" 1 "ON" ;
+VAL_ 1556 Idle_Control_Act 0 "OFF" 1 "ON" ;
+VAL_ 1556 N2O_Switch 0 "OFF" 1 "ON" ;
+VAL_ 1560 Fuel_Pump_1 0 "OFF" 1 "ON" ;
+VAL_ 1560 Fuel_Pump_2 0 "OFF" 1 "ON" ;
+VAL_ 1560 Fuel_Pump_3 0 "OFF" 1 "ON" ;
+VAL_ 1563 Fan_1 0 "OFF" 1 "ON" ;
+VAL_ 1563 Fan_2 0 "OFF" 1 "ON" ;
+VAL_ 1563 Fan_4 0 "OFF" 1 "ON" ;
+VAL_ 1563 Fan_5 0 "OFF" 1 "ON" ;
+VAL_ 1564 Sensor_Warn_Lev 0 "OK" 1 "LOW" 2 "MDRT" 3 "CRIT" ;
+VAL_ 1565 Cruise_Active 0 "OFF" 1 "ON" ;
+VAL_ 1565 Air_Con_Control 0 "OFF" 1 "ON" ;
+VAL_ 1565 Air_Con_Switch 0 "OFF" 1 "ON" ;
+VAL_ 1569 Launch_In_Stage 0 "OFF" 1 "ON" ;
+VAL_ 1570 Pit_Switch 0 "OFF" 1 "ON" ;
+VAL_ 1570 Pit_Limit_Active 0 "OFF" 1 "ON" ;
+

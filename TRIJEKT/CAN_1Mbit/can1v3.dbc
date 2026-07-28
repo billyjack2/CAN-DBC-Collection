@@ -1,0 +1,168 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TRIJEKT_CAN_1Mbit AIM_LOGGER
+
+BO_ 1792 TRIJEKT_CAN_1Mbit_700: 9 TRIJEKT_CAN_1Mbit
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Torque : 24|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+ SG_ EngState : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Consumption : 56|16@1+ (2.77778e-05,0) [0|1.82042] "l/s"  AIM_LOGGER
+
+BO_ 1793 TRIJEKT_CAN_1Mbit_701: 8 TRIJEKT_CAN_1Mbit
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPSTarget : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TpsDbw : 40|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 1794 TRIJEKT_CAN_1Mbit_702: 9 TRIJEKT_CAN_1Mbit
+ SG_ ECT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AirTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ InternalT : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1795 TRIJEKT_CAN_1Mbit_703: 8 TRIJEKT_CAN_1Mbit
+ SG_ OilTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ FuelTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1796 TRIJEKT_CAN_1Mbit_704: 9 TRIJEKT_CAN_1Mbit
+ SG_ MainAirP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BaromP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPres : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ OilPres : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 1797 TRIJEKT_CAN_1Mbit_705: 9 TRIJEKT_CAN_1Mbit
+ SG_ Lambda1 : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ LambdaT1 : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ LabdaT2 : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1798 TRIJEKT_CAN_1Mbit_706: 8 TRIJEKT_CAN_1Mbit
+ SG_ LambdaTarg1 : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ LambdaTarg2 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1799 TRIJEKT_CAN_1Mbit_707: 9 TRIJEKT_CAN_1Mbit
+ SG_ ExhaT1 : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhaT2 : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhaT3 : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ExhaT4 : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1800 TRIJEKT_CAN_1Mbit_708: 9 TRIJEKT_CAN_1Mbit
+ SG_ WheSpd1 : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpd2 : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpd3 : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheSpd4 : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 1801 TRIJEKT_CAN_1Mbit_709: 8 TRIJEKT_CAN_1Mbit
+ SG_ FrontSpd : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ RearSpd : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Slip : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Gear : 49|7@1+ (1,0) [0|127] "gear"  AIM_LOGGER
+
+BO_ 1808 TRIJEKT_CAN_1Mbit_710: 8 TRIJEKT_CAN_1Mbit
+ SG_ ClutchSw : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeSw : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1809 TRIJEKT_CAN_1Mbit_711: 8 TRIJEKT_CAN_1Mbit
+ SG_ Battery : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1810 TRIJEKT_CAN_1Mbit_712: 8 TRIJEKT_CAN_1Mbit
+ SG_ MapVolt : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1812 TRIJEKT_CAN_1Mbit_714: 9 TRIJEKT_CAN_1Mbit
+ SG_ IatVolt : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1814 TRIJEKT_CAN_1Mbit_716: 8 TRIJEKT_CAN_1Mbit
+ SG_ KnokSens : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 1856 TRIJEKT_CAN_1Mbit_740: 8 TRIJEKT_CAN_1Mbit
+ SG_ InjTiB1 : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 1862 TRIJEKT_CAN_1Mbit_746: 8 TRIJEKT_CAN_1Mbit
+ SG_ IgnAnB1 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1872 TRIJEKT_CAN_1Mbit_750: 8 TRIJEKT_CAN_1Mbit
+ SG_ InjTiB2 : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 1878 TRIJEKT_CAN_1Mbit_756: 8 TRIJEKT_CAN_1Mbit
+ SG_ IgnAnB2 : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol TRIJEKT / CAN 1Mbit, driver 02.00.00, bus mode 6";
+CM_ SG_ 1792 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 Torque "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1792 EngState "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 Consumption "AiM channel CC04, 10 Hz, physical = raw*2.77778e-05+0";
+CM_ SG_ 1793 TPS "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1793 TPSTarget "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1793 TpsDbw "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1794 ECT "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 AirTemp "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 InternalT "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1795 OilTemp "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1795 FuelTemp "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1796 MainAirP "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1796 BaromP "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1796 FuelPres "AiM channel CC15, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1796 OilPres "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1797 Lambda1 "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1797 Lambda2 "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1797 LambdaT1 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1797 LabdaT2 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1798 LambdaTarg1 "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1798 LambdaTarg2 "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1799 ExhaT1 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 ExhaT2 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 ExhaT3 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 ExhaT4 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1800 WheSpd1 "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1800 WheSpd2 "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1800 WheSpd3 "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1800 WheSpd4 "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1801 FrontSpd "AiM channel CC32, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1801 RearSpd "AiM channel CC33, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1801 Slip "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1801 Gear "AiM channel CC31, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1808 ClutchSw "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1808 BrakeSw "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1809 Battery "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1810 MapVolt "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1812 IatVolt "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1814 KnokSens "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1856 InjTiB1 "AiM channel CC41, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1862 IgnAnB1 "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1872 InjTiB2 "AiM channel CC43, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1878 IgnAnB2 "AiM channel CC44, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 1801 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 " " ;
+

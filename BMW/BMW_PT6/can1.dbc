@@ -1,0 +1,187 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_BMW_PT6 AIM_LOGGER
+
+BO_ 168 BMW_BMW_PT6_0A8: 8 BMW_BMW_PT6
+ SG_ Trq_Avail : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Trq_Avail_Status : 24|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Trq_Avail_DME : 28|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+
+BO_ 170 BMW_BMW_PT6_0AA: 8 BMW_BMW_PT6
+ SG_ Trq_Driver_Req : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Pedal_Position : 24|8@1+ (0.3906,0) [0|99.603] "%"  AIM_LOGGER
+ SG_ RPM : 34|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Fuel_Consumption : 56|8@1+ (0.000277778,0) [0|0.0708333] "l/h"  AIM_LOGGER
+
+BO_ 182 BMW_BMW_PT6_0B6: 8 BMW_BMW_PT6
+ SG_ Trq_TAR_DSC : 12|12@1+ (0.5,-1024) [-1024|1023.5] "Nm"  AIM_LOGGER
+ SG_ Trq_TAR_DSC_Adj : 24|12@1+ (0.5,-1024) [-1024|1023.5] "Nm"  AIM_LOGGER
+
+BO_ 184 BMW_BMW_PT6_0B8: 8 BMW_BMW_PT6
+ SG_ Trq_Req_TCU : 12|12@1+ (0.5,-1024) [-1024|1023.5] "Nm"  AIM_LOGGER
+
+BO_ 186 BMW_BMW_PT6_0BA: 8 BMW_BMW_PT6
+ SG_ GEAR : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ DCT_Shaft_RPM : 24|16@1+ (0.125,0) [0|8191.88] "rpm"  AIM_LOGGER
+
+BO_ 189 BMW_BMW_PT6_0BD: 8 BMW_BMW_PT6
+ SG_ CLUTCH_SWITCH : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 196 BMW_BMW_PT6_0C4: 8 BMW_BMW_PT6
+ SG_ STEER_ANGLE : 4|12@1+ (0.70305,0) [0|2878.99] "deg"  AIM_LOGGER
+
+BO_ 206 BMW_BMW_PT6_0CE: 8 BMW_BMW_PT6
+ SG_ WHEEL_FL : 0|15@1+ (0.0625,0) [0|2047.94] "km/h"  AIM_LOGGER
+ SG_ WHEEL_FR : 16|15@1+ (0.0625,0) [0|2047.94] "km/h"  AIM_LOGGER
+ SG_ WHEEL_RL : 32|15@1+ (0.0625,0) [0|2047.94] "km/h"  AIM_LOGGER
+ SG_ WHEEL_RR : 48|15@1+ (0.0625,0) [0|2047.94] "km/h"  AIM_LOGGER
+
+BO_ 414 BMW_BMW_PT6_19E: 8 BMW_BMW_PT6
+ SG_ Regulat_Status : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ABS_STATUS : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ DSC_STATUS : 10|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ BRAKE_SWITCH : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ BRAKE_PRESS : 48|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 416 BMW_BMW_PT6_1A0: 8 BMW_BMW_PT6
+ SG_ SPEED_BMW : 0|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ ACC_LONG : 16|12@1+ (0.00254842,0) [0|10.4358] "g"  AIM_LOGGER
+ SG_ ACC_LAT : 28|12@1+ (0.00254842,0) [0|10.4358] "g"  AIM_LOGGER
+ SG_ GYRO : 41|11@1+ (0.1,0) [0|204.7] "deg/s"  AIM_LOGGER
+
+BO_ 436 BMW_BMW_PT6_1B4: 8 BMW_BMW_PT6
+ SG_ DASH_SPD : 0|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ MIL : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ DSC_Lamp : 34|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 464 BMW_BMW_PT6_1D0: 8 BMW_BMW_PT6
+ SG_ WATER_TEMP : 0|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ OIL_TEMP : 8|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ MAP : 24|8@1+ (0.002,0.598) [0.598|1.108] "mbar"  AIM_LOGGER
+ SG_ FUEL_INJ_ul : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 678 BMW_BMW_PT6_2A6: 8 BMW_BMW_PT6
+ SG_ WiperStk_Mode : 0|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ WiperStk_DnWipe : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WiperStk_PullWsh : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WiperStk_IntSpd : 8|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 690 BMW_BMW_PT6_2B2: 8 BMW_BMW_PT6
+ SG_ BRK_FL_PRESS : 0|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BRK_FR_PRESS : 8|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BRK_RL_PRESS : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BRK_RR_PRESS : 24|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 784 BMW_BMW_PT6_310: 8 BMW_BMW_PT6
+ SG_ TEMP_OUTSIDE : 0|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+BO_ 789 BMW_BMW_PT6_315: 8 BMW_BMW_PT6
+ SG_ DRIVE_MODE : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 816 BMW_BMW_PT6_330: 8 BMW_BMW_PT6
+ SG_ DISTANCE_KM : 0|16@1+ (1000,0) [0|6.5535e+07] "km"  AIM_LOGGER
+ SG_ FUEL : 24|8@1+ (1.5625,0) [0|398.438] "%"  AIM_LOGGER
+
+BO_ 893 BMW_BMW_PT6_37D: 8 BMW_BMW_PT6
+ SG_ DCT_Temp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 921 BMW_BMW_PT6_399: 8 BMW_BMW_PT6
+ SG_ MMode_En : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MMode_DSC : 11|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MMode_Power : 20|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MMode_Light : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ MMode_Servo : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 948 BMW_BMW_PT6_3B4: 8 BMW_BMW_PT6
+ SG_ BATTERY : 0|12@1+ (15,0) [0|61425] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / BMW_PT6, driver 02.00.07, bus mode 6";
+CM_ SG_ 168 Trq_Avail "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 168 Trq_Avail_Status "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 Trq_Avail_DME "AiM channel CC01, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 170 Trq_Driver_Req "AiM channel CC07, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 170 Pedal_Position "AiM channel CC05, 10 Hz, physical = raw*0.3906+0";
+CM_ SG_ 170 RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 170 Fuel_Consumption "AiM channel CC06, 10 Hz, physical = raw*0.000277778+0";
+CM_ SG_ 182 Trq_TAR_DSC "AiM channel CC11, 10 Hz, physical = raw*0.5-1024";
+CM_ SG_ 182 Trq_TAR_DSC_Adj "AiM channel CC10, 10 Hz, physical = raw*0.5-1024";
+CM_ SG_ 184 Trq_Req_TCU "AiM channel CC13, 10 Hz, physical = raw*0.5-1024";
+CM_ SG_ 186 GEAR "AiM channel CC14, 10 Hz, identity";
+CM_ SG_ 186 DCT_Shaft_RPM "AiM channel CC15, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 189 CLUTCH_SWITCH "AiM channel CC16, 10 Hz, identity";
+CM_ SG_ 196 STEER_ANGLE "AiM channel CC17, 10 Hz, physical = raw*0.70305+0";
+CM_ SG_ 206 WHEEL_FL "AiM channel CC19, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 WHEEL_FR "AiM channel CC20, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 WHEEL_RL "AiM channel CC21, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 206 WHEEL_RR "AiM channel CC18, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 414 Regulat_Status "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 414 ABS_STATUS "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 414 DSC_STATUS "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 414 BRAKE_SWITCH "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 414 BRAKE_PRESS "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 SPEED_BMW "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 416 ACC_LONG "AiM channel CC28, 10 Hz, physical = raw*0.00254842+0";
+CM_ SG_ 416 ACC_LAT "AiM channel CC29, 10 Hz, physical = raw*0.00254842+0";
+CM_ SG_ 416 GYRO "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 436 DASH_SPD "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 436 MIL "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 436 DSC_Lamp "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 464 WATER_TEMP "AiM channel CC34, 10 Hz, physical = raw*1-48";
+CM_ SG_ 464 OIL_TEMP "AiM channel CC35, 10 Hz, physical = raw*1-48";
+CM_ SG_ 464 MAP "AiM channel CC36, 10 Hz, physical = raw*0.002+0.598";
+CM_ SG_ 464 FUEL_INJ_ul "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 678 WiperStk_Mode "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 678 WiperStk_DnWipe "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 678 WiperStk_PullWsh "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 678 WiperStk_IntSpd "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BRK_FL_PRESS "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BRK_FR_PRESS "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BRK_RL_PRESS "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 690 BRK_RR_PRESS "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 TEMP_OUTSIDE "AiM channel CC46, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 789 DRIVE_MODE "AiM channel CC47, 10 Hz, identity";
+CM_ SG_ 816 DISTANCE_KM "AiM channel CC49, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 816 FUEL "AiM channel CC48, 10 Hz, physical = raw*1.5625+0";
+CM_ SG_ 893 DCT_Temp "AiM channel CC50, 10 Hz, physical = raw*1-40";
+CM_ SG_ 921 MMode_En "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 921 MMode_DSC "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 921 MMode_Power "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 921 MMode_Light "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 921 MMode_Servo "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 948 BATTERY "AiM channel CC56, 10 Hz, physical = raw*15+0";
+
+

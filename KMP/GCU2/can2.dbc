@@ -1,0 +1,111 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KMP_GCU2 AIM_LOGGER
+
+BO_ 2000 KMP_GCU2_7D0: 8 KMP_GCU2
+ SG_ GEAR_POT : 0|16@1+ (4.88281,0) [0|319995] ""  AIM_LOGGER
+ SG_ SYS_PRESSURE : 16|16@1+ (0.012207,-0.83) [-0.83|799.156] ""  AIM_LOGGER
+ SG_ COMP_TEMP : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ERROR_CODE_CNT : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ERR_CODES : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2001 KMP_GCU2_7D1: 8 KMP_GCU2
+ SG_ UP : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DOWN : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BLIP : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IGN_CUT : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ COMPRESSOR : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VP_SWITCH : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EMERG_SW : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VC_GEAR : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2002 KMP_GCU2_7D2: 8 KMP_GCU2
+ SG_ VC_RPM : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ RPM_Vx : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ NEUTRAL : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SHIFT_STATUS : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2003 KMP_GCU2_7D3: 8 KMP_GCU2
+ SG_ AUTOCALIB_ST : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CLUTCH_FLAG : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CLUTCH_PRESS : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AUTOSHIFT_FLAG : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SHIFT_LIGHT : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VEH_SPEED : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 2004 KMP_GCU2_7D4: 8 KMP_GCU2
+ SG_ CALC_GEAR_RATIO : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SHF_CHK_FLAG : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ REVERSE : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BLIP_LEV : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CAN_OK : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DEBUG_MODE : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KMP / GCU2, driver 00.01.01, bus mode ?";
+CM_ SG_ 2000 GEAR_POT "AiM channel ECU 1, 20 Hz, physical = raw*4.88281+0";
+CM_ SG_ 2000 SYS_PRESSURE "AiM channel ECU 2, 20 Hz, physical = raw*0.012207-0.83";
+CM_ SG_ 2000 COMP_TEMP "AiM channel ECU 3, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2000 ERROR_CODE_CNT "AiM channel ECU 4, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2000 ERR_CODES "AiM channel ECU 5, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 UP "AiM channel ECU 6, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 DOWN "AiM channel ECU 7, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 BLIP "AiM channel ECU 8, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 IGN_CUT "AiM channel ECU 9, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 COMPRESSOR "AiM channel ECU 10, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 VP_SWITCH "AiM channel ECU 11, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 EMERG_SW "AiM channel ECU 12, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2001 VC_GEAR "AiM channel ECU 13, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2002 VC_RPM "AiM channel ECU 14, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2002 RPM_Vx "AiM channel ECU 15, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2002 TPS "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2002 NEUTRAL "AiM channel ECU 17, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2002 SHIFT_STATUS "AiM channel ECU 18, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 AUTOCALIB_ST "AiM channel ECU 19, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 CLUTCH_FLAG "AiM channel ECU 20, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 CLUTCH_PRESS "AiM channel ECU 21, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 AUTOSHIFT_FLAG "AiM channel ECU 22, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 SHIFT_LIGHT "AiM channel ECU 23, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2003 VEH_SPEED "AiM channel ECU 24, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 CALC_GEAR_RATIO "AiM channel ECU 25, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 SHF_CHK_FLAG "AiM channel ECU 26, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 REVERSE "AiM channel ECU 27, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 BLIP_LEV "AiM channel ECU 28, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 CAN_OK "AiM channel ECU 29, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2004 DEBUG_MODE "AiM channel ECU 30, 20 Hz, physical = raw*1+0";
+
+

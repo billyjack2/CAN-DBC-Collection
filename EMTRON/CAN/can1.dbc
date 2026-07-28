@@ -1,0 +1,141 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EMTRON_CAN AIM_LOGGER
+
+BO_ 1250 EMTRON_CAN_4E2: 8 EMTRON_CAN
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ManAirPr : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EngTmp : 32|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ EngInT : 48|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+
+BO_ 1251 EMTRON_CAN_4E3: 8 EMTRON_CAN
+ SG_ Throttle1 : 0|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ ChargeT : 16|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ Gear : 32|16@1+ (1,-10) [-10|65525] "gear"  AIM_LOGGER
+ SG_ VBatt : 48|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 1252 EMTRON_CAN_4E4: 8 EMTRON_CAN
+ SG_ OilPr : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OilTmp : 16|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+ SG_ FuelPr : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelTemp : 48|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+
+BO_ 1253 EMTRON_CAN_4E5: 8 EMTRON_CAN
+ SG_ ExhPre : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelDif : 16|16@1+ (0.001,-1) [-1|64.535] "bar"  AIM_LOGGER
+ SG_ CrankP1 : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CoolantP : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1254 EMTRON_CAN_4E6: 8 EMTRON_CAN
+ SG_ Lambda1 : 0|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 16|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ LambTarg : 32|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ VehSpd : 48|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1255 EMTRON_CAN_4E7: 8 EMTRON_CAN
+ SG_ LambSh1 : 0|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+ SG_ LambSh2 : 16|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+ SG_ LambLo1 : 32|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+ SG_ LambLo2 : 48|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+
+BO_ 1256 EMTRON_CAN_4E8: 8 EMTRON_CAN
+ SG_ InjDuty : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ IgnAng : 16|16@1+ (0.1,-100) [-100|6453.5] "deg"  AIM_LOGGER
+ SG_ Baro : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Temp : 48|16@1+ (0.1,-50) [-50|6503.5] "C"  AIM_LOGGER
+
+BO_ 1257 EMTRON_CAN_4E9: 8 EMTRON_CAN
+ SG_ DTPS : 0|16@1+ (1,-100) [-100|65435] ""  AIM_LOGGER
+ SG_ DRPM : 16|16@1+ (1,-20000) [-20000|45535] ""  AIM_LOGGER
+ SG_ FuelCut : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ IgnCut : 48|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1258 EMTRON_CAN_4EA: 8 EMTRON_CAN
+ SG_ Ethanol : 0|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ GLat : 16|16@1+ (0.01,-10) [-10|645.35] "g"  AIM_LOGGER
+ SG_ GLon : 32|16@1+ (0.01,-10) [-10|645.35] "g"  AIM_LOGGER
+ SG_ GVert : 48|16@1+ (0.01,-10) [-10|645.35] "g"  AIM_LOGGER
+
+BO_ 1259 EMTRON_CAN_4EB: 8 EMTRON_CAN
+ SG_ CamErr : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ MaxRPM : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TBA1 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TBA2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol EMTRON / CAN, driver 02.00.02, bus mode 6";
+CM_ SG_ 1250 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1250 ManAirPr "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1250 EngTmp "AiM channel CC02, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1250 EngInT "AiM channel CC03, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1251 Throttle1 "AiM channel CC07, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1251 ChargeT "AiM channel CC06, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1251 Gear "AiM channel CC05, 10 Hz, physical = raw*1-10";
+CM_ SG_ 1251 VBatt "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1252 OilPr "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1252 OilTmp "AiM channel CC09, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1252 FuelPr "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1252 FuelTemp "AiM channel CC10, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1253 ExhPre "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1253 FuelDif "AiM channel CC14, 10 Hz, physical = raw*0.001-1";
+CM_ SG_ 1253 CrankP1 "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1253 CoolantP "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1254 Lambda1 "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1254 Lambda2 "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1254 LambTarg "AiM channel CC20, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1254 VehSpd "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1255 LambSh1 "AiM channel CC21, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1255 LambSh2 "AiM channel CC22, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1255 LambLo1 "AiM channel CC23, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1255 LambLo2 "AiM channel CC24, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1256 InjDuty "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1256 IgnAng "AiM channel CC27, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 1256 Baro "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1256 Temp "AiM channel CC25, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 1257 DTPS "AiM channel CC29, 10 Hz, physical = raw*1-100";
+CM_ SG_ 1257 DRPM "AiM channel CC30, 10 Hz, physical = raw*1-20000";
+CM_ SG_ 1257 FuelCut "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1257 IgnCut "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1258 Ethanol "AiM channel CC33, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1258 GLat "AiM channel CC34, 10 Hz, physical = raw*0.01-10";
+CM_ SG_ 1258 GLon "AiM channel CC35, 10 Hz, physical = raw*0.01-10";
+CM_ SG_ 1258 GVert "AiM channel CC36, 10 Hz, physical = raw*0.01-10";
+CM_ SG_ 1259 CamErr "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1259 MaxRPM "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1259 TBA1 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1259 TBA2 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+
+

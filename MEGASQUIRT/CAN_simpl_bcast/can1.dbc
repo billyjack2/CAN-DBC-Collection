@@ -1,0 +1,91 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MEGASQUIRT_CAN_simpl_bcast AIM_LOGGER
+
+BO_ 1512 MEGASQUIRT_CAN_simpl_bcast_5E8: 9 MEGASQUIRT_CAN_simpl_bcast
+ SG_ ManAirP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ WaterTemp : 40|16@1+ (0.0555556,-17.7778) [-17.7778|3623.06] "C"  AIM_LOGGER
+ SG_ Throttlepos : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1513 MEGASQUIRT_CAN_simpl_bcast_5E9: 9 MEGASQUIRT_CAN_simpl_bcast
+ SG_ MainPulseWidth1 : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ MainPulseWidth2 : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ ManAirTemp : 40|16@1+ (0.0555556,-17.7778) [-17.7778|3623.06] "C"  AIM_LOGGER
+ SG_ FinIgnSparkAdv : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1514 MEGASQUIRT_CAN_simpl_bcast_5EA: 9 MEGASQUIRT_CAN_simpl_bcast
+ SG_ Bank1AFRtrg : 0|8@1+ (0.1,0) [0|25.5] "A/F"  AIM_LOGGER
+ SG_ AFRcyl1 : 8|8@1+ (0.1,0) [0|25.5] "A/F"  AIM_LOGGER
+ SG_ EGOCorrCyl1 : 24|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ EGT1 : 40|16@1+ (0.555556,-17.7778) [-17.7778|36390.6] "C"  AIM_LOGGER
+ SG_ SeqPulseCyl1 : 56|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 1515 MEGASQUIRT_CAN_simpl_bcast_5EB: 9 MEGASQUIRT_CAN_simpl_bcast
+ SG_ BatteryVolt : 8|16@1+ (100,0) [0|6.5535e+06] "V"  AIM_LOGGER
+ SG_ GenSensIn1 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ GenSensIn2 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ KnockRetard : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1516 MEGASQUIRT_CAN_simpl_bcast_5EC: 8 MEGASQUIRT_CAN_simpl_bcast
+ SG_ VehSpd1 : 8|16@1+ (0.36,0) [0|23592.6] "km/h"  AIM_LOGGER
+ SG_ tcRet : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ LaunchCtrlTim : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol MEGASQUIRT / CAN simpl bcast, driver 02.00.02, bus mode 6";
+CM_ SG_ 1512 ManAirP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1512 WaterTemp "AiM channel CC02, 10 Hz, physical = raw*0.0555556-17.7778";
+CM_ SG_ 1512 Throttlepos "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1513 MainPulseWidth1 "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1513 MainPulseWidth2 "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1513 ManAirTemp "AiM channel CC05, 10 Hz, physical = raw*0.0555556-17.7778";
+CM_ SG_ 1513 FinIgnSparkAdv "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1514 Bank1AFRtrg "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1514 AFRcyl1 "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1514 EGOCorrCyl1 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1514 EGT1 "AiM channel CC09, 10 Hz, physical = raw*0.555556-17.7778";
+CM_ SG_ 1514 SeqPulseCyl1 "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1515 BatteryVolt "AiM channel CC15, 10 Hz, physical = raw*100+0";
+CM_ SG_ 1515 GenSensIn1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1515 GenSensIn2 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1515 KnockRetard "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1516 VehSpd1 "AiM channel CC20, 10 Hz, physical = raw*0.36+0";
+CM_ SG_ 1516 tcRet "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1516 LaunchCtrlTim "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+
+

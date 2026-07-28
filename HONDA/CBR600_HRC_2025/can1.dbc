@@ -1,0 +1,263 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HONDA_CBR600_HRC_2025 AIM_LOGGER
+
+BO_ 1696 HONDA_CBR600_HRC_2025_6A0: 8 HONDA_CBR600_HRC_2025
+ SG_ Engine_RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ NE_Conversion_RW : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ NE_Conversion_FW : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Throttle_Opening : 48|16@1+ (0.12207,0) [0|7999.86] "deg"  AIM_LOGGER
+
+BO_ 1697 HONDA_CBR600_HRC_2025_6A1: 8 HONDA_CBR600_HRC_2025
+ SG_ Throttle_Pos : 0|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ Grip_Opening : 16|16@1+ (0.0976562,0) [0|6399.9] "deg"  AIM_LOGGER
+ SG_ Grip_Opening_Prc : 32|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ Grip_Opening_Adj : 48|16@1+ (0.0976562,0) [0|6399.9] "deg"  AIM_LOGGER
+
+BO_ 1698 HONDA_CBR600_HRC_2025_6A2: 8 HONDA_CBR600_HRC_2025
+ SG_ Rear_Wheel_Spd : 0|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ Front_Wheel_Spd : 16|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ Est_Vehicle_Spd : 32|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+
+BO_ 1699 HONDA_CBR600_HRC_2025_6A3: 8 HONDA_CBR600_HRC_2025
+ SG_ Front_Wheel_RSpd : 0|16@1+ (0.06,0) [0|3932.1] "rpm"  AIM_LOGGER
+ SG_ Rear_Wheel_RSpd : 16|16@1+ (0.06,0) [0|3932.1] "rpm"  AIM_LOGGER
+ SG_ Slip_Rate : 32|16@1+ (0.005,0) [0|327.675] "%"  AIM_LOGGER
+ SG_ Delta_Slip : 48|16@1+ (0.02,0) [0|1310.7] "%/s"  AIM_LOGGER
+
+BO_ 1700 HONDA_CBR600_HRC_2025_6A4: 8 HONDA_CBR600_HRC_2025
+ SG_ Target_Slip_Rate : 0|16@1+ (0.005,0) [0|327.675] "%"  AIM_LOGGER
+ SG_ Slip_Tar_MAP_Val : 16|16@1+ (0.005,0) [0|327.675] "%"  AIM_LOGGER
+ SG_ SlipTar_Offset : 32|16@1+ (0.005,0) [0|327.675] "%"  AIM_LOGGER
+ SG_ Bank_Angle : 48|16@1+ (0.005,0) [0|327.675] "deg"  AIM_LOGGER
+
+BO_ 1701 HONDA_CBR600_HRC_2025_6A5: 8 HONDA_CBR600_HRC_2025
+ SG_ Pitch_Angle : 0|16@1+ (0.005,0) [0|327.675] "deg"  AIM_LOGGER
+ SG_ Rel_PitchWheelie : 16|16@1+ (0.005,0) [0|327.675] "deg"  AIM_LOGGER
+ SG_ Direction_Accel : 32|16@1+ (0.0001275,0) [0|8.35571] "g"  AIM_LOGGER
+ SG_ Pitch_Angular_V : 48|16@1+ (0.005,0) [0|327.675] "deg/s"  AIM_LOGGER
+
+BO_ 1702 HONDA_CBR600_HRC_2025_6A6: 8 HONDA_CBR600_HRC_2025
+ SG_ Drum_Angle_AD : 0|16@1+ (1.221,0) [0|80018.2] "V"  AIM_LOGGER
+ SG_ Shift_Sensor_In : 16|16@1+ (4.883,0) [0|320007] "V"  AIM_LOGGER
+ SG_ Shift_Learn_Ref : 32|16@1+ (4.883,0) [0|320007] "V"  AIM_LOGGER
+ SG_ Gear_Position : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Intervention_CS : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1703 HONDA_CBR600_HRC_2025_6A7: 8 HONDA_CBR600_HRC_2025
+ SG_ SRC_Basic_Factor : 0|16@1+ (3.05178e-05,0) [0|1.99998] ""  AIM_LOGGER
+ SG_ SRC_Trigger_Set : 16|16@1+ (0.02,0) [0|1310.7] "%/s"  AIM_LOGGER
+ SG_ Ext_AD_Input_1 : 32|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ Ext_AD_Input_2 : 40|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ Ext_AD_Input_3 : 48|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ Ext_AD_Input_4 : 56|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+
+BO_ 1704 HONDA_CBR600_HRC_2025_6A8: 8 HONDA_CBR600_HRC_2025
+ SG_ LAF_AD1 : 0|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ LAF_AD2 : 8|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ LAF_AD3 : 16|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ LAF_AD4 : 24|8@1+ (19.531,0) [0|4980.4] "V"  AIM_LOGGER
+ SG_ LAF1_Value : 32|8@1+ (0.0351562,9) [9|17.9648] "A/F"  AIM_LOGGER
+ SG_ LAF2_Value : 40|8@1+ (0.0351562,9) [9|17.9648] "A/F"  AIM_LOGGER
+ SG_ LAF3_Value : 48|8@1+ (0.0351562,9) [9|17.9648] "A/F"  AIM_LOGGER
+ SG_ LAF4_Value : 56|8@1+ (0.0351562,9) [9|17.9648] "A/F"  AIM_LOGGER
+
+BO_ 1705 HONDA_CBR600_HRC_2025_6A9: 8 HONDA_CBR600_HRC_2025
+ SG_ Control_Torque_I : 0|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Amount_Control_R : 8|16@1+ (0.00195313,0) [0|127.998] "deg"  AIM_LOGGER
+ SG_ Fuel_Consumption : 24|16@1+ (0.00065536,0) [0|42.949] "l"  AIM_LOGGER
+ SG_ FC_Rate_Cycle : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 1706 HONDA_CBR600_HRC_2025_6AA: 8 HONDA_CBR600_HRC_2025
+ SG_ Fuel_Correction1 : 0|16@1+ (0.00012207,0) [0|7.99986] ""  AIM_LOGGER
+ SG_ Fuel_Correction2 : 16|16@1+ (0.00012207,0) [0|7.99986] ""  AIM_LOGGER
+ SG_ Fuel_Correction3 : 32|16@1+ (0.00012207,0) [0|7.99986] ""  AIM_LOGGER
+ SG_ Fuel_Correction4 : 48|16@1+ (0.00012207,0) [0|7.99986] ""  AIM_LOGGER
+
+BO_ 1707 HONDA_CBR600_HRC_2025_6AB: 8 HONDA_CBR600_HRC_2025
+ SG_ Ignition_Corr : 0|16@1+ (0.0390625,0) [0|2559.96] ""  AIM_LOGGER
+ SG_ STG_Identified : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Clutch_Switch_On : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Up_Force_CutTime : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Up_Force_Return : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Dn_Blip_Adj : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Dn_PostShift_EB : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1709 HONDA_CBR600_HRC_2025_6AD: 8 HONDA_CBR600_HRC_2025
+ SG_ Coolant_Temp : 0|16@1+ (0.016,0) [0|1048.56] "C"  AIM_LOGGER
+ SG_ Intake_Air_Temp : 16|16@1+ (0.016,0) [0|1048.56] "C"  AIM_LOGGER
+ SG_ Battery_Voltage : 32|16@1+ (23.9258,0) [0|1.56798e+06] "V"  AIM_LOGGER
+ SG_ MAP_Sensor_Value : 48|16@1+ (0.00179004,0) [0|117.31] "kPa"  AIM_LOGGER
+
+BO_ 1710 HONDA_CBR600_HRC_2025_6AE: 8 HONDA_CBR600_HRC_2025
+ SG_ FI_Mode : 0|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+ SG_ IG_Mode : 8|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+ SG_ Power_Mode : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ GRPPCT_Mode : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_Mode : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TC_Efficacy_LVL : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Slip_Tar_Offset : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Wheelie_Mode : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1711 HONDA_CBR600_HRC_2025_6AF: 8 HONDA_CBR600_HRC_2025
+ SG_ SRC_Mode : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EB_Mode : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EBSLIP_Mode : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Drum_Control_LVL : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ P_Mode : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EB_Mode_MeterSel : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Mode_TYRE : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MILCODE : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2016 HONDA_CBR600_HRC_2025_7E0: 8 HONDA_CBR600_HRC_2025
+ SG_ Shift_Sens_Learn : 32|16@1+ (4.883,0) [0|320007] "V"  AIM_LOGGER
+ SG_ FI_IND : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gear_Id_Err_Stat : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2017 HONDA_CBR600_HRC_2025_7E1: 8 HONDA_CBR600_HRC_2025
+ SG_ Rear_Tire_Diam : 0|16@1+ (0.001,0) [0|65.535] "m"  AIM_LOGGER
+ SG_ Front_Tire_Diam : 16|16@1+ (0.001,0) [0|65.535] "m"  AIM_LOGGER
+ SG_ Driven_Sprocket : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Drive_Sprocket : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2018 HONDA_CBR600_HRC_2025_7E2: 8 HONDA_CBR600_HRC_2025
+ SG_ Slip_Rate_Wil : 0|16@1+ (0.005,0) [0|327.675] "%"  AIM_LOGGER
+ SG_ EB_Basic_Set : 16|16@1+ (0.00610352,0) [0|399.994] ""  AIM_LOGGER
+ SG_ EB_Skid : 32|16@1+ (0.00610352,0) [0|399.994] ""  AIM_LOGGER
+
+BO_ 2019 HONDA_CBR600_HRC_2025_7E3: 8 HONDA_CBR600_HRC_2025
+ SG_ IGCFF_Level : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IGCFF_Roll_Adj_L : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IGCFF_Cut_Freq_S : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IGCFF_CutFreqCor : 32|16@1+ (0.00390625,0) [0|255.996] ""  AIM_LOGGER
+ SG_ IGCFF_CutFreqFin : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol HONDA / CBR600 HRC 2025, driver 02.00.03, bus mode 6";
+CM_ SG_ 1696 Engine_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1696 NE_Conversion_RW "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1696 NE_Conversion_FW "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1696 Throttle_Opening "AiM channel CC03, 10 Hz, physical = raw*0.12207+0";
+CM_ SG_ 1697 Throttle_Pos "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1697 Grip_Opening "AiM channel CC74, 10 Hz, physical = raw*0.0976562+0";
+CM_ SG_ 1697 Grip_Opening_Prc "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1697 Grip_Opening_Adj "AiM channel CC07, 10 Hz, physical = raw*0.0976562+0";
+CM_ SG_ 1698 Rear_Wheel_Spd "AiM channel CC10, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1698 Front_Wheel_Spd "AiM channel CC09, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1698 Est_Vehicle_Spd "AiM channel CC08, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1699 Front_Wheel_RSpd "AiM channel CC12, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 1699 Rear_Wheel_RSpd "AiM channel CC13, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 1699 Slip_Rate "AiM channel CC14, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1699 Delta_Slip "AiM channel CC15, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1700 Target_Slip_Rate "AiM channel CC16, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1700 Slip_Tar_MAP_Val "AiM channel CC17, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1700 SlipTar_Offset "AiM channel CC18, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1700 Bank_Angle "AiM channel CC19, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1701 Pitch_Angle "AiM channel CC22, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1701 Rel_PitchWheelie "AiM channel CC23, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1701 Direction_Accel "AiM channel CC20, 10 Hz, physical = raw*0.0001275+0";
+CM_ SG_ 1701 Pitch_Angular_V "AiM channel CC75, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1702 Drum_Angle_AD "AiM channel CC32, 10 Hz, physical = raw*1.221+0";
+CM_ SG_ 1702 Shift_Sensor_In "AiM channel CC34, 10 Hz, physical = raw*4.883+0";
+CM_ SG_ 1702 Shift_Learn_Ref "AiM channel CC33, 10 Hz, physical = raw*4.883+0";
+CM_ SG_ 1702 Gear_Position "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1702 Intervention_CS "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1703 SRC_Basic_Factor "AiM channel CC76, 10 Hz, physical = raw*3.05178e-05+0";
+CM_ SG_ 1703 SRC_Trigger_Set "AiM channel CC77, 10 Hz, physical = raw*0.02+0";
+CM_ SG_ 1703 Ext_AD_Input_1 "AiM channel CC26, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1703 Ext_AD_Input_2 "AiM channel CC27, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1703 Ext_AD_Input_3 "AiM channel CC28, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1703 Ext_AD_Input_4 "AiM channel CC25, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1704 LAF_AD1 "AiM channel CC78, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1704 LAF_AD2 "AiM channel CC79, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1704 LAF_AD3 "AiM channel CC80, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1704 LAF_AD4 "AiM channel CC81, 10 Hz, physical = raw*19.531+0";
+CM_ SG_ 1704 LAF1_Value "AiM channel CC82, 10 Hz, physical = raw*0.0351562+9";
+CM_ SG_ 1704 LAF2_Value "AiM channel CC83, 10 Hz, physical = raw*0.0351562+9";
+CM_ SG_ 1704 LAF3_Value "AiM channel CC84, 10 Hz, physical = raw*0.0351562+9";
+CM_ SG_ 1704 LAF4_Value "AiM channel CC85, 10 Hz, physical = raw*0.0351562+9";
+CM_ SG_ 1705 Control_Torque_I "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1705 Amount_Control_R "AiM channel CC40, 10 Hz, physical = raw*0.00195313+0";
+CM_ SG_ 1705 Fuel_Consumption "AiM channel CC43, 10 Hz, physical = raw*0.00065536+0";
+CM_ SG_ 1705 FC_Rate_Cycle "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1706 Fuel_Correction1 "AiM channel CC46, 10 Hz, physical = raw*0.00012207+0";
+CM_ SG_ 1706 Fuel_Correction2 "AiM channel CC47, 10 Hz, physical = raw*0.00012207+0";
+CM_ SG_ 1706 Fuel_Correction3 "AiM channel CC48, 10 Hz, physical = raw*0.00012207+0";
+CM_ SG_ 1706 Fuel_Correction4 "AiM channel CC49, 10 Hz, physical = raw*0.00012207+0";
+CM_ SG_ 1707 Ignition_Corr "AiM channel CC50, 10 Hz, physical = raw*0.0390625+0";
+CM_ SG_ 1707 STG_Identified "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1707 Clutch_Switch_On "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1707 Up_Force_CutTime "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1707 Up_Force_Return "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1707 Dn_Blip_Adj "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1707 Dn_PostShift_EB "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1709 Coolant_Temp "AiM channel CC36, 10 Hz, physical = raw*0.016+0";
+CM_ SG_ 1709 Intake_Air_Temp "AiM channel CC37, 10 Hz, physical = raw*0.016+0";
+CM_ SG_ 1709 Battery_Voltage "AiM channel CC39, 10 Hz, physical = raw*23.9258+0";
+CM_ SG_ 1709 MAP_Sensor_Value "AiM channel CC38, 10 Hz, physical = raw*0.00179004+0";
+CM_ SG_ 1710 FI_Mode "AiM channel CC53, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1710 IG_Mode "AiM channel CC54, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1710 Power_Mode "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1710 GRPPCT_Mode "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1710 TCS_Mode "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1710 TC_Efficacy_LVL "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1710 Slip_Tar_Offset "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1710 Wheelie_Mode "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 SRC_Mode "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 EB_Mode "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 EBSLIP_Mode "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 Drum_Control_LVL "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 P_Mode "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 EB_Mode_MeterSel "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 Mode_TYRE "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1711 MILCODE "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2016 Shift_Sens_Learn "AiM channel CC92, 10 Hz, physical = raw*4.883+0";
+CM_ SG_ 2016 FI_IND "AiM channel CC93, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2016 Gear_Id_Err_Stat "AiM channel CC94, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2017 Rear_Tire_Diam "AiM channel CC95, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2017 Front_Tire_Diam "AiM channel CC96, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2017 Driven_Sprocket "AiM channel CC97, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2017 Drive_Sprocket "AiM channel CC98, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2018 Slip_Rate_Wil "AiM channel CC99, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2018 EB_Basic_Set "AiM channel CC100, 10 Hz, physical = raw*0.00610352+0";
+CM_ SG_ 2018 EB_Skid "AiM channel CC101, 10 Hz, physical = raw*0.00610352+0";
+CM_ SG_ 2019 IGCFF_Level "AiM channel CC102, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2019 IGCFF_Roll_Adj_L "AiM channel CC103, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2019 IGCFF_Cut_Freq_S "AiM channel CC104, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2019 IGCFF_CutFreqCor "AiM channel CC105, 10 Hz, physical = raw*0.00390625+0";
+CM_ SG_ 2019 IGCFF_CutFreqFin "AiM channel CC106, 10 Hz, physical = raw*1+0";
+
+

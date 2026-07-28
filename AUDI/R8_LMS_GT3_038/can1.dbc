@@ -1,0 +1,133 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AUDI_R8_LMS_GT3_038 AIM_LOGGER
+
+BO_ 586 AUDI_R8_LMS_GT3_038_24A: 8 AUDI_R8_LMS_GT3_038
+ SG_ Speed_fl : 0|16@1+ (0.64,0) [0|41942.4] ""  AIM_LOGGER
+ SG_ Speed_fr : 16|16@1+ (0.64,0) [0|41942.4] ""  AIM_LOGGER
+ SG_ Speed_rl : 32|16@1+ (0.64,0) [0|41942.4] ""  AIM_LOGGER
+ SG_ Speed_rr : 48|16@1+ (0.64,0) [0|41942.4] ""  AIM_LOGGER
+
+BO_ 1472 AUDI_R8_LMS_GT3_038_5C0: 8 AUDI_R8_LMS_GT3_038
+ SG_ Rail_press_2 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Brake_press_F : 8|16@1+ (0.0153,0) [0|1002.69] ""  AIM_LOGGER
+ SG_ Speed : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ MAP_press_2 : 40|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+
+BO_ 2032 AUDI_R8_LMS_GT3_038_7F0: 8 AUDI_R8_LMS_GT3_038
+ SG_ Baro_press : 0|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ Fuel_press : 16|8@1+ (0.05,0) [0|12.75] ""  AIM_LOGGER
+ SG_ Acc_X : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ Acc_Y : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 2042 AUDI_R8_LMS_GT3_038_7FA: 8 AUDI_R8_LMS_GT3_038
+ SG_ Load : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Cut_off : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAM_2 : 32|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+ SG_ CAM_2_Out : 48|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+
+BO_ 2043 AUDI_R8_LMS_GT3_038_7FB: 8 AUDI_R8_LMS_GT3_038
+ SG_ Rail_rel_press : 0|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ CAM : 24|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+ SG_ CAM_Out : 40|16@1+ (0.025,0) [0|1638.38] ""  AIM_LOGGER
+ SG_ Mapping : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2044 AUDI_R8_LMS_GT3_038_7FC: 8 AUDI_R8_LMS_GT3_038
+ SG_ MAP_press : 0|16@1+ (0.0001,0) [0|6.5535] ""  AIM_LOGGER
+ SG_ Rail_press : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 2045 AUDI_R8_LMS_GT3_038_7FD: 8 AUDI_R8_LMS_GT3_038
+ SG_ Inje_time : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Fuel_cons : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Steer_angle : 24|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Igni_angle : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ Air_temp : 48|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ Torque : 56|8@1+ (0.5,0) [0|127.5] ""  AIM_LOGGER
+
+BO_ 2046 AUDI_R8_LMS_GT3_038_7FE: 8 AUDI_R8_LMS_GT3_038
+ SG_ Lambda : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Lambda_2 : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ Brake_press_R : 32|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Water_temp : 48|8@1+ (1,-40) [-40|215] ""  AIM_LOGGER
+ SG_ Gear : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2047 AUDI_R8_LMS_GT3_038_7FF: 8 AUDI_R8_LMS_GT3_038
+ SG_ PPS : 0|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ TPS : 16|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ TPS_2 : 32|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ RPM : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol AUDI / R8_LMS_GT3_038, driver 00.01.02, bus mode ?";
+CM_ SG_ 586 Speed_fl "AiM channel ECU 31, 10 Hz, physical = raw*0.64+0";
+CM_ SG_ 586 Speed_fr "AiM channel ECU 32, 10 Hz, physical = raw*0.64+0";
+CM_ SG_ 586 Speed_rl "AiM channel ECU 33, 10 Hz, physical = raw*0.64+0";
+CM_ SG_ 586 Speed_rr "AiM channel ECU 34, 10 Hz, physical = raw*0.64+0";
+CM_ SG_ 1472 Rail_press_2 "AiM channel ECU 35, 20 Hz, physical = raw*1+0";
+CM_ SG_ 1472 Brake_press_F "AiM channel ECU 30, 10 Hz, physical = raw*0.0153+0";
+CM_ SG_ 1472 Speed "AiM channel ECU 36, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1472 MAP_press_2 "AiM channel ECU 37, 20 Hz, physical = raw*0.0001+0";
+CM_ SG_ 2032 Baro_press "AiM channel ECU 26, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 2032 Fuel_press "AiM channel ECU 27, 20 Hz, physical = raw*0.05+0";
+CM_ SG_ 2032 Acc_X "AiM channel ECU 28, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 2032 Acc_Y "AiM channel ECU 29, 20 Hz, physical = raw*0.001+0";
+CM_ SG_ 2042 Load "AiM channel ECU 22, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 2042 Cut_off "AiM channel ECU 23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2042 CAM_2 "AiM channel ECU 24, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 2042 CAM_2_Out "AiM channel ECU 25, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 2043 Rail_rel_press "AiM channel ECU 18, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 2043 CAM "AiM channel ECU 19, 20 Hz, physical = raw*0.025+0";
+CM_ SG_ 2043 CAM_Out "AiM channel ECU 20, 20 Hz, physical = raw*0.025+0";
+CM_ SG_ 2043 Mapping "AiM channel ECU 21, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2044 MAP_press "AiM channel ECU 15, 20 Hz, physical = raw*0.0001+0";
+CM_ SG_ 2044 Rail_press "AiM channel ECU 17, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 2045 Inje_time "AiM channel ECU 10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2045 Fuel_cons "AiM channel ECU 16, 20 Hz, physical = raw*1+0";
+CM_ SG_ 2045 Steer_angle "AiM channel ECU 11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2045 Igni_angle "AiM channel ECU 12, 20 Hz, physical = raw*0.1+0";
+CM_ SG_ 2045 Air_temp "AiM channel ECU 13, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2045 Torque "AiM channel ECU 14, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2046 Lambda "AiM channel ECU 5, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 2046 Lambda_2 "AiM channel ECU 6, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 2046 Brake_press_R "AiM channel ECU 7, 20 Hz, physical = raw*0.005+0";
+CM_ SG_ 2046 Water_temp "AiM channel ECU 8, 20 Hz, physical = raw*1-40";
+CM_ SG_ 2046 Gear "AiM channel ECU 9, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2047 PPS "AiM channel ECU 2, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 2047 TPS "AiM channel ECU 3, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 2047 TPS_2 "AiM channel ECU 4, 20 Hz, physical = raw*0.01+0";
+CM_ SG_ 2047 RPM "AiM channel ECU 1, 20 Hz, physical = raw*1+0";
+
+

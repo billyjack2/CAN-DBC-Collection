@@ -1,0 +1,96 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DELPHI_MEFI_5B AIM_LOGGER
+
+BO_ 2499795968 DELPHI_MEFI_5B_14FFDC00: 8 DELPHI_MEFI_5B
+ SG_ MUX M : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Speed m1 : 8|16@1+ (0.00628516,0) [0|411.898] "km/h"  AIM_LOGGER
+ SG_ FTemp m2 : 8|8@1+ (1.95312,0) [0|498.047] "C"  AIM_LOGGER
+ SG_ MAT m2 : 16|8@1+ (1.95312,0) [0|498.047] "C"  AIM_LOGGER
+ SG_ RPM m0 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ RuntimeH m2 : 24|16@1+ (3.6e+06,0) [0|2.35926e+11] "h"  AIM_LOGGER
+ SG_ FuelCons m1 : 24|16@1+ (0.000493283,0) [0|32.3273] "UKgal/h"  AIM_LOGGER
+ SG_ ECT m0 : 40|8@1+ (0.75,-40) [-40|151.25] "C"  AIM_LOGGER
+ SG_ RuntimeM m2 : 40|16@1+ (59999.9,0) [0|3.93209e+09] "min"  AIM_LOGGER
+ SG_ ENGLAMP m1 : 40|3@1+ (0.25,0) [0|1.75] ""  AIM_LOGGER
+ SG_ FuelPress m1 : 48|8@1+ (0.0144595,0) [0|3.68716] "kPa"  AIM_LOGGER
+ SG_ EIV m0 : 48|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+ SG_ OILP m0 : 56|8@1+ (0.0148485,0) [0|3.78636] "kPa"  AIM_LOGGER
+ SG_ EGRFB m1 : 56|8@1+ (1953.12,0) [0|498047] "V"  AIM_LOGGER
+
+BO_ 2566902272 DELPHI_MEFI_5B_18FFD200: 8 DELPHI_MEFI_5B
+ SG_ INJ_BANKA : 0|16@1+ (0.00763359,0) [0|500.267] "ms"  AIM_LOGGER
+ SG_ INJ_BANKB : 16|16@1+ (0.00763359,0) [0|500.267] "ms"  AIM_LOGGER
+
+BO_ 2566902528 DELPHI_MEFI_5B_18FFD300: 8 DELPHI_MEFI_5B
+ SG_ SPARK_ADV : 8|8@1+ (0.351562,-200) [-200|-110.352] "deg"  AIM_LOGGER
+ SG_ KNOCK_RET : 16|8@1+ (0.351562,0) [0|89.6484] "deg"  AIM_LOGGER
+ SG_ CAM_RET : 32|8@1+ (0.351562,0) [0|89.6484] "deg"  AIM_LOGGER
+
+BO_ 2566906112 DELPHI_MEFI_5B_18FFE100: 8 DELPHI_MEFI_5B
+ SG_ MAP_VOLT : 0|8@1+ (19.5312,0) [0|4980.47] "V"  AIM_LOGGER
+ SG_ MAP : 8|16@1+ (7.8125e-05,0) [0|5.11992] "kPa"  AIM_LOGGER
+
+BO_ 2566906368 DELPHI_MEFI_5B_18FFE200: 8 DELPHI_MEFI_5B
+ SG_ TPS : 8|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+ SG_ PPS : 24|8@1+ (0.390625,0) [0|99.6094] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol DELPHI / MEFI 5B, driver 03.00.00, bus mode 6";
+CM_ SG_ 2499795968 Speed "AiM channel CC08, 10 Hz, physical = raw*0.00628516+0";
+CM_ SG_ 2499795968 FTemp "AiM channel CC14, 10 Hz, physical = raw*1.95312+0";
+CM_ SG_ 2499795968 MAT "AiM channel CC13, 10 Hz, physical = raw*1.95312+0";
+CM_ SG_ 2499795968 RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2499795968 RuntimeH "AiM channel CC15, 10 Hz, physical = raw*3.6e+06+0";
+CM_ SG_ 2499795968 FuelCons "AiM channel CC09, 10 Hz, physical = raw*0.000493283+0";
+CM_ SG_ 2499795968 ECT "AiM channel CC05, 10 Hz, physical = raw*0.75-40";
+CM_ SG_ 2499795968 RuntimeM "AiM channel CC13, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 2499795968 ENGLAMP "AiM channel CC10, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2499795968 FuelPress "AiM channel CC11, 10 Hz, physical = raw*0.0144595+0";
+CM_ SG_ 2499795968 EIV "AiM channel CC06, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2499795968 OILP "AiM channel CC07, 10 Hz, physical = raw*0.0148485+0";
+CM_ SG_ 2499795968 EGRFB "AiM channel CC12, 10 Hz, physical = raw*1953.12+0";
+CM_ SG_ 2566902272 INJ_BANKA "AiM channel CC14, 10 Hz, physical = raw*0.00763359+0";
+CM_ SG_ 2566902272 INJ_BANKB "AiM channel CC15, 10 Hz, physical = raw*0.00763359+0";
+CM_ SG_ 2566902528 SPARK_ADV "AiM channel CC02, 10 Hz, physical = raw*0.351562-200";
+CM_ SG_ 2566902528 KNOCK_RET "AiM channel CC03, 10 Hz, physical = raw*0.351562+0";
+CM_ SG_ 2566902528 CAM_RET "AiM channel CC18, 10 Hz, physical = raw*0.351562+0";
+CM_ SG_ 2566906112 MAP_VOLT "AiM channel CC19, 10 Hz, physical = raw*19.5312+0";
+CM_ SG_ 2566906112 MAP "AiM channel CC20, 10 Hz, physical = raw*7.8125e-05+0";
+CM_ SG_ 2566906368 TPS "AiM channel CC21, 10 Hz, physical = raw*0.390625+0";
+CM_ SG_ 2566906368 PPS "AiM channel CC22, 10 Hz, physical = raw*0.390625+0";
+
+

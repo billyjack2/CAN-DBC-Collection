@@ -1,0 +1,247 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_CAN_LMP3_2020 AIM_LOGGER
+
+BO_ 152 MARELLI_CAN_LMP3_2020_098: 11 MARELLI_CAN_LMP3_2020
+ SG_ ELBStageTime : 24|32@1+ (1000,0) [0|4.29497e+12] "h"  AIM_LOGGER
+ SG_ ELBTotalKm : 56|32@1+ (1000,0) [0|4.29497e+12] "ft"  AIM_LOGGER
+
+BO_ 256 MARELLI_CAN_LMP3_2020_100: 8 MARELLI_CAN_LMP3_2020
+ SG_ CH_19 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 260 MARELLI_CAN_LMP3_2020_104: 8 MARELLI_CAN_LMP3_2020
+ SG_ SwPitLimState : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwFCYState : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCState : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwRainLightState : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwHeadRestState : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Ignition : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwFuelLowState : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwForceFPState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 264 MARELLI_CAN_LMP3_2020_108: 9 MARELLI_CAN_LMP3_2020
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Pedal : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Speed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 272 MARELLI_CAN_LMP3_2020_110: 9 MARELLI_CAN_LMP3_2020
+ SG_ AirTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ GearboxTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 276 MARELLI_CAN_LMP3_2020_114: 9 MARELLI_CAN_LMP3_2020
+ SG_ RotMapPos : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ELBStageKm : 40|32@1+ (1000,0) [0|4.29497e+12] "ft"  AIM_LOGGER
+ SG_ RotTCPos : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 277 MARELLI_CAN_LMP3_2020_115: 11 MARELLI_CAN_LMP3_2020
+ SG_ Lambda1 : 24|32@1+ (0.001,0) [0|4.29497e+06] "lambda"  AIM_LOGGER
+ SG_ Lambda2 : 56|32@1+ (0.001,0) [0|4.29497e+06] "lambda"  AIM_LOGGER
+
+BO_ 292 MARELLI_CAN_LMP3_2020_124: 9 MARELLI_CAN_LMP3_2020
+ SG_ PbuCh1Cur : 8|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh2Cur : 24|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh8Cur : 40|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh9Cur : 56|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+
+BO_ 293 MARELLI_CAN_LMP3_2020_125: 8 MARELLI_CAN_LMP3_2020
+ SG_ ActLapTime : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ PedThrLearnState : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PedThrLearnTime : 48|16@1+ (10000,0) [0|6.5535e+08] "h"  AIM_LOGGER
+
+BO_ 296 MARELLI_CAN_LMP3_2020_128: 8 MARELLI_CAN_LMP3_2020
+ SG_ Steer : 24|32@1+ (0.1,0) [0|4.29497e+08] "deg"  AIM_LOGGER
+ SG_ VBatt : 40|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+
+BO_ 308 MARELLI_CAN_LMP3_2020_134: 11 MARELLI_CAN_LMP3_2020
+ SG_ PITiSpeed : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FCYiSpeed : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ELBEngineSN : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PITTgtSpeed : 56|32@1+ (0.0036,0) [0|1.54619e+07] "cm/s"  AIM_LOGGER
+
+BO_ 312 MARELLI_CAN_LMP3_2020_138: 9 MARELLI_CAN_LMP3_2020
+ SG_ BrakeFrontPress : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BarrelVolt : 24|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ pInlet : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BrakeRearPress : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 360 MARELLI_CAN_LMP3_2020_168: 9 MARELLI_CAN_LMP3_2020
+ SG_ WSpeed_FL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_FR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_RL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_RR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 368 MARELLI_CAN_LMP3_2020_170: 8 MARELLI_CAN_LMP3_2020
+ SG_ OilPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ AirCompPress : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 384 MARELLI_CAN_LMP3_2020_180: 11 MARELLI_CAN_LMP3_2020
+ SG_ TPMSRLPress : 24|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+ SG_ TPMSRRPress : 56|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+
+BO_ 392 MARELLI_CAN_LMP3_2020_188: 8 MARELLI_CAN_LMP3_2020
+ SG_ FuelUsed : 8|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ Gear : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ SwFuelP2_State : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VTankLevelEstd : 40|16@1+ (0.001,0) [0|65.535] "l"  AIM_LOGGER
+ SG_ SwResAlarmState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 400 MARELLI_CAN_LMP3_2020_190: 11 MARELLI_CAN_LMP3_2020
+ SG_ TPMSFLTemp : 24|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TPMSFRTemp : 56|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 408 MARELLI_CAN_LMP3_2020_198: 9 MARELLI_CAN_LMP3_2020
+ SG_ xDamper_FL : 8|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_FR : 24|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RL : 40|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RR : 56|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+
+BO_ 424 MARELLI_CAN_LMP3_2020_1A8: 8 MARELLI_CAN_LMP3_2020
+ SG_ DashAlarm : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VFuelConsLap : 24|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ AirCompTemp : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ AirCompState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 432 MARELLI_CAN_LMP3_2020_1B0: 11 MARELLI_CAN_LMP3_2020
+ SG_ TPMSFLPress : 24|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+ SG_ TPMSFRPress : 56|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+
+BO_ 512 MARELLI_CAN_LMP3_2020_200: 11 MARELLI_CAN_LMP3_2020
+ SG_ TPMSRLTemp : 24|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TPMSRRTemp : 56|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 517 MARELLI_CAN_LMP3_2020_205: 8 MARELLI_CAN_LMP3_2020
+ SG_ WaterPress : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ ClutchPress : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 520 MARELLI_CAN_LMP3_2020_208: 11 MARELLI_CAN_LMP3_2020
+ SG_ AnaSpare3 : 24|32@1+ (1,0) [0|4.29497e+09] "V"  AIM_LOGGER
+ SG_ AnaSpare1 : 56|32@1+ (1,0) [0|4.29497e+09] "V"  AIM_LOGGER
+
+BO_ 532 MARELLI_CAN_LMP3_2020_214: 11 MARELLI_CAN_LMP3_2020
+ SG_ AuxLapDiffBestTi : 24|32@1+ (1000,0) [0|4.29497e+12] "h"  AIM_LOGGER
+ SG_ AnaSpare2 : 56|32@1+ (1,0) [0|4.29497e+09] "V"  AIM_LOGGER
+
+BO_ 1839 MARELLI_CAN_LMP3_2020_72F: 9 MARELLI_CAN_LMP3_2020
+ SG_ BestLapTime : 24|32@1+ (1000,0) [0|4.29497e+12] "h"  AIM_LOGGER
+ SG_ CurrentLap : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Baro : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / CAN LMP3 2020, driver 02.00.02, bus mode 6";
+CM_ SG_ 152 ELBStageTime "AiM channel CC01, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 152 ELBTotalKm "AiM channel CC02, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 256 CH_19 "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwPitLimState "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwFCYState "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TCState "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwRainLightState "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwHeadRestState "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 Ignition "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwFuelLowState "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwForceFPState "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 TPS "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 Pedal "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 RPM "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 Speed "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 AirTemp "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 ECT "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 OilTemp "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 272 GearboxTemp "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 276 RotMapPos "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ELBStageKm "AiM channel CC22, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 276 RotTCPos "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 277 Lambda1 "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 277 Lambda2 "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 292 PbuCh1Cur "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh2Cur "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh8Cur "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh9Cur "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 293 ActLapTime "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 PedThrLearnState "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 PedThrLearnTime "AiM channel CC31, 10 Hz, physical = raw*10000+0";
+CM_ SG_ 296 Steer "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 296 VBatt "AiM channel CC18, 10 Hz, physical = raw*10+0";
+CM_ SG_ 308 PITiSpeed "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 308 FCYiSpeed "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 308 ELBEngineSN "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 308 PITTgtSpeed "AiM channel CC37, 10 Hz, physical = raw*0.0036+0";
+CM_ SG_ 312 BrakeFrontPress "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 BarrelVolt "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 312 pInlet "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 BrakeRearPress "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 WSpeed_FL "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 WSpeed_FR "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 WSpeed_RL "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 WSpeed_RR "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 OilPress "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 368 FuelPress "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 368 AirCompPress "AiM channel CC48, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 384 TPMSRLPress "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 384 TPMSRRPress "AiM channel CC50, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 392 FuelUsed "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 Gear "AiM channel CC31, 10 Hz, identity";
+CM_ SG_ 392 SwFuelP2_State "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 VTankLevelEstd "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 392 SwResAlarmState "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 TPMSFLTemp "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 TPMSFRTemp "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 xDamper_FL "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_FR "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_RL "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_RR "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 424 DashAlarm "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 VFuelConsLap "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 AirCompTemp "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 AirCompState "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 TPMSFLPress "AiM channel CC44, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 432 TPMSFRPress "AiM channel CC67, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 TPMSRLTemp "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TPMSRRTemp "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 WaterPress "AiM channel CC46, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 517 ClutchPress "AiM channel CC71, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 AnaSpare3 "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 AnaSpare1 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 AuxLapDiffBestTi "AiM channel CC49, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 532 AnaSpare2 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1839 BestLapTime "AiM channel CC51, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 1839 CurrentLap "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1839 Baro "AiM channel CC78, 10 Hz, physical = raw*0.001+0";
+
+

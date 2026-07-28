@@ -1,0 +1,167 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOYOTA_GR_SUPRA_GT4_23 AIM_LOGGER
+
+BO_ 256 TOYOTA_GR_SUPRA_GT4_23_100: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ rPedal : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ aSteering : 24|16@1+ (0.01,0) [0|655.35] "deg"  AIM_LOGGER
+ SG_ TC_Active : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ABS_Active : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PIT_State : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FCY_State : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 257 TOYOTA_GR_SUPRA_GT4_23_101: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ LapTrigger : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ vCar : 32|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ LapDistance : 48|16@1+ (1,0) [0|65535] "m"  AIM_LOGGER
+ SG_ pOil : 56|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+
+BO_ 258 TOYOTA_GR_SUPRA_GT4_23_102: 9 TOYOTA_GR_SUPRA_GT4_23
+ SG_ ABS_gLateral : 8|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ ABS_gLongitudina : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ ABS_pBrake_FA : 40|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+ SG_ ABS_pBrake_RA : 56|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+
+BO_ 259 TOYOTA_GR_SUPRA_GT4_23_103: 9 TOYOTA_GR_SUPRA_GT4_23
+ SG_ xDamper_FL : 8|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_FR : 24|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RL : 40|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RR : 56|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+
+BO_ 260 TOYOTA_GR_SUPRA_GT4_23_104: 9 TOYOTA_GR_SUPRA_GT4_23
+ SG_ tBrakeFL : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tBrakeFR : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tBrakeRL : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tBrakeRR : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 261 TOYOTA_GR_SUPRA_GT4_23_105: 9 TOYOTA_GR_SUPRA_GT4_23
+ SG_ TPMS_pTyre_FL : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ TPMS_pTyre_FR : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ TPMS_pTyre_RL : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ TPMS_pTyre_RR : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 262 TOYOTA_GR_SUPRA_GT4_23_106: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ TPMS_TTyre_FL : 0|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ TPMS_TTyre_FR : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ TPMS_TTyre_RL : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ TPMS_TTyre_RR : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 263 TOYOTA_GR_SUPRA_GT4_23_107: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ tAirbox : 0|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ tDiff : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ tWater1 : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ tWater2 : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Display_Lapcount : 32|8@1+ (1,0) [0|255] " "  AIM_LOGGER
+ SG_ tOil_gbx : 40|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ tOil : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Powerstick_ID : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 272 TOYOTA_GR_SUPRA_GT4_23_110: 11 TOYOTA_GR_SUPRA_GT4_23
+ SG_ GPS_Lat : 24|32@1+ (1e-07,0) [0|429.497] "deg7"  AIM_LOGGER
+ SG_ GPS_Long : 56|32@1+ (1e-07,0) [0|429.497] "deg7"  AIM_LOGGER
+
+BO_ 273 TOYOTA_GR_SUPRA_GT4_23_111: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ ABS_Pos : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TC_Pos : 8|8@1+ (1,-1) [-1|254] ""  AIM_LOGGER
+ SG_ Pedal_map : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EPS_Pos : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ nGear : 32|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ vBatt : 40|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ Log_Trig : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 528 TOYOTA_GR_SUPRA_GT4_23_210: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ Oillevel : 40|8@1+ (0.1,0) [0|25.5] "mm"  AIM_LOGGER
+ SG_ Fuel_qFuelConsum : 48|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+
+BO_ 1104 TOYOTA_GR_SUPRA_GT4_23_450: 8 TOYOTA_GR_SUPRA_GT4_23
+ SG_ Display_RunningP : 0|32@1+ (1000,0) [0|4.29497e+12] "s"  AIM_LOGGER
+
+
+CM_ "AiM protocol TOYOTA / GR SUPRA GT4 23, driver 02.00.03, bus mode 6";
+CM_ SG_ 256 rPedal "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 256 aSteering "AiM channel CC01, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 256 TC_Active "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 ABS_Active "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 PIT_State "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 FCY_State "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 LapTrigger "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 vCar "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 257 LapDistance "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 pOil "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 258 ABS_gLateral "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 ABS_gLongitudina "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 258 ABS_pBrake_FA "AiM channel CC12, 10 Hz, physical = raw*0.01526+0";
+CM_ SG_ 258 ABS_pBrake_RA "AiM channel CC13, 10 Hz, physical = raw*0.01526+0";
+CM_ SG_ 259 xDamper_FL "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 xDamper_FR "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 xDamper_RL "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 xDamper_RR "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 tBrakeFL "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 tBrakeFR "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 tBrakeRL "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 tBrakeRR "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 261 TPMS_pTyre_FL "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 261 TPMS_pTyre_FR "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 261 TPMS_pTyre_RL "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 261 TPMS_pTyre_RR "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 262 TPMS_TTyre_FL "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TPMS_TTyre_FR "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TPMS_TTyre_RL "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 TPMS_TTyre_RR "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tAirbox "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tDiff "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tWater1 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tWater2 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 Display_Lapcount "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tOil_gbx "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 tOil "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 263 Powerstick_ID "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 272 GPS_Lat "AiM channel CC40, 10 Hz, physical = raw*1e-07+0";
+CM_ SG_ 272 GPS_Long "AiM channel CC41, 10 Hz, physical = raw*1e-07+0";
+CM_ SG_ 273 ABS_Pos "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 TC_Pos "AiM channel CC43, 10 Hz, physical = raw*1-1";
+CM_ SG_ 273 Pedal_map "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 EPS_Pos "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 273 nGear "AiM channel CC42, 10 Hz, identity";
+CM_ SG_ 273 vBatt "AiM channel CC46, 10 Hz, physical = raw*100+0";
+CM_ SG_ 273 Log_Trig "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 Oillevel "AiM channel CC49, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 Fuel_qFuelConsum "AiM channel CC50, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1104 Display_RunningP "AiM channel CC51, 10 Hz, physical = raw*1000+0";
+
+

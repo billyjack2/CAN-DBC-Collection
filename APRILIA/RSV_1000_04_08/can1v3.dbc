@@ -1,0 +1,74 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: APRILIA_RSV_1000_04_08 AIM_LOGGER
+
+BO_ 512 APRILIA_RSV_1000_04_08_200: 8 APRILIA_RSV_1000_04_08
+ SG_ Speed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BattVolt : 32|8@1+ (7.843,0) [0|1999.96] "mV"  AIM_LOGGER
+ SG_ Gear : 40|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Neutral : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IdleSpeed : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SideStand : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilLamp : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 784 APRILIA_RSV_1000_04_08_310: 8 APRILIA_RSV_1000_04_08
+ SG_ FuelCons : 24|8@1+ (0.1,0) [0|25.5] "l/hkm"  AIM_LOGGER
+ SG_ FuelKmL : 32|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+
+BO_ 786 APRILIA_RSV_1000_04_08_312: 9 APRILIA_RSV_1000_04_08
+ SG_ EngineT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECUError : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS : 56|16@1+ (0.00262459,0) [0|172.003] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol APRILIA / RSV 1000 04 08, driver 02.00.02, bus mode 6";
+CM_ SG_ 512 Speed "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 BattVolt "AiM channel CC04, 10 Hz, physical = raw*7.843+0";
+CM_ SG_ 512 Gear "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 512 Neutral "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 IdleSpeed "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 SideStand "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 OilLamp "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 784 FuelCons "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 784 FuelKmL "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 786 EngineT "AiM channel CC11, 10 Hz, physical = raw*1-40";
+CM_ SG_ 786 ECUError "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 786 TPS "AiM channel CC13, 10 Hz, physical = raw*0.00262459+0";
+
+VAL_ 512 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "N" ;
+

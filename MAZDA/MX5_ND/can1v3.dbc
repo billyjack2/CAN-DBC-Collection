@@ -1,0 +1,99 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAZDA_MX5_ND AIM_LOGGER
+
+BO_ 120 MAZDA_MX5_ND_078: 8 MAZDA_MX5_ND
+ SG_ ECU_LONG_ACC : 8|14@1+ (0.000509684,-4.07747) [-4.07747|4.27268] "g"  AIM_LOGGER
+ SG_ ECU_BRK_P : 32|13@1+ (0.327273,-50) [-50|2630.69] "bar"  AIM_LOGGER
+
+BO_ 121 MAZDA_MX5_ND_079: 8 MAZDA_MX5_ND
+ SG_ ECU_LAT_ACC : 8|14@1+ (0.000509684,-4.07747) [-4.07747|4.27268] "g"  AIM_LOGGER
+
+BO_ 134 MAZDA_MX5_ND_086: 8 MAZDA_MX5_ND
+ SG_ ECU_STEER_ANG : 8|15@1+ (0.1,-1600) [-1600|1676.7] "deg"  AIM_LOGGER
+
+BO_ 357 MAZDA_MX5_ND_165: 8 MAZDA_MX5_ND
+ SG_ ECU_GEAR : 37|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 359 MAZDA_MX5_ND_167: 8 MAZDA_MX5_ND
+ SG_ ECU_TPS : 14|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+
+BO_ 514 MAZDA_MX5_ND_202: 8 MAZDA_MX5_ND
+ SG_ ECU_RPM : 10|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ ECU_VEH_SPD : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ ECU_PPS : 46|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+
+BO_ 533 MAZDA_MX5_ND_215: 9 MAZDA_MX5_ND
+ SG_ ECU_WS_FL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+BO_ 1056 MAZDA_MX5_ND_420: 8 MAZDA_MX5_ND
+ SG_ ECU_ENG_T : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_FUEL_FLOW : 16|16@1+ (0.0208,0) [0|1363.13] ""  AIM_LOGGER
+ SG_ ECU_OIL_P_SW : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2024 MAZDA_MX5_ND_7E8: 8 MAZDA_MX5_ND
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MAP m11 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ FuelLevel m47 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ AFR m52 : 32|16@1+ (3.05028e-05,0) [0|1.999] "λ"  AIM_LOGGER
+
+
+CM_ "AiM protocol MAZDA / MX5_ND, driver 03.00.03, bus mode 6";
+CM_ SG_ 120 ECU_LONG_ACC "AiM channel CC01, 10 Hz, physical = raw*0.000509684-4.07747";
+CM_ SG_ 120 ECU_BRK_P "AiM channel CC02, 10 Hz, physical = raw*0.327273-50";
+CM_ SG_ 121 ECU_LAT_ACC "AiM channel CC03, 10 Hz, physical = raw*0.000509684-4.07747";
+CM_ SG_ 134 ECU_STEER_ANG "AiM channel CC04, 10 Hz, physical = raw*0.1-1600";
+CM_ SG_ 357 ECU_GEAR "AiM channel CC05, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 359 ECU_TPS "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 514 ECU_RPM "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 514 ECU_VEH_SPD "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 514 ECU_PPS "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 533 ECU_WS_FL "AiM channel CC10, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 ECU_WS_FR "AiM channel CC11, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 ECU_WS_RL "AiM channel CC12, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 533 ECU_WS_RR "AiM channel CC13, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1056 ECU_ENG_T "AiM channel CC14, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 ECU_FUEL_FLOW "AiM channel CC15, 10 Hz, physical = raw*0.0208+0";
+CM_ SG_ 1056 ECU_OIL_P_SW "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 MAP "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 FuelLevel "AiM channel CC18, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 AFR "AiM channel CC19, 10 Hz, physical = raw*3.05028e-05+0";
+
+VAL_ 357 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

@@ -1,0 +1,116 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MCLAREN_MP4_FIA AIM_LOGGER
+
+BO_ 360 MCLAREN_MP4_FIA_168: 9 MCLAREN_MP4_FIA
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Lambda : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 361 MCLAREN_MP4_FIA_169: 8 MCLAREN_MP4_FIA
+ SG_ BoostPr2 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Beacon : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 368 MCLAREN_MP4_FIA_170: 9 MCLAREN_MP4_FIA
+ SG_ BrkpFR : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrkpFL : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrkpRL : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrkprRR : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 370 MCLAREN_MP4_FIA_172: 8 MCLAREN_MP4_FIA
+ SG_ WaterTemp : 0|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ FuelTemp : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ FuelCons : 24|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ AirboxTemp : 32|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ GEAR : 40|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 372 MCLAREN_MP4_FIA_174: 9 MCLAREN_MP4_FIA
+ SG_ WhSpFR : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WhSpFL : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WhSpRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WhSpRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 374 MCLAREN_MP4_FIA_176: 9 MCLAREN_MP4_FIA
+ SG_ QtyInj : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ SteerAng : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ BoostPr1 : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ IgnAdv : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 528 MCLAREN_MP4_FIA_210: 9 MCLAREN_MP4_FIA
+ SG_ CAM1 : 8|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ CAM2 : 24|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ CAM3 : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ CAM4 : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 544 MCLAREN_MP4_FIA_220: 8 MCLAREN_MP4_FIA
+ SG_ MapPos : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MCLAREN / MP4 FIA, driver 02.00.00, bus mode 6";
+CM_ SG_ 360 PPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 TPS "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 360 Lambda "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 BoostPr2 "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 MAP "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 Beacon "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 BrkpFR "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrkpFL "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrkpRL "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrkprRR "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 WaterTemp "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 FuelTemp "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 FuelCons "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 AirboxTemp "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 GEAR "AiM channel CC12, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 372 WhSpFR "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 WhSpFL "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 WhSpRL "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 WhSpRR "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 QtyInj "AiM channel CC21, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 374 SteerAng "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 BoostPr1 "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 374 IgnAdv "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 CAM1 "AiM channel CC25, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 528 CAM2 "AiM channel CC26, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 528 CAM3 "AiM channel CC27, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 528 CAM4 "AiM channel CC28, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 544 MapPos "AiM channel CC29, 10 Hz, physical = raw*1+0";
+
+VAL_ 370 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 " " ;
+

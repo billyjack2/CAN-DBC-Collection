@@ -1,0 +1,132 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOMS_DOME_FIA_F4 AIM_LOGGER
+
+BO_ 512 TOMS_DOME_FIA_F4_200: 9 TOMS_DOME_FIA_F4
+ SG_ TECU00 : 8|16@1+ (0.00760869,0) [0|498.635] "deg"  AIM_LOGGER
+ SG_ ThPedal : 24|16@1+ (0.00760869,0) [0|498.635] "deg"  AIM_LOGGER
+ SG_ EngineRPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ SpeedECU : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 528 TOMS_DOME_FIA_F4_210: 8 TOMS_DOME_FIA_F4
+ SG_ WaterTmp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AirTemp : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilPressure : 24|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ FuelPressure : 32|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ PSAirPress : 40|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ AirPressure : 48|8@1+ (1,850) [850|1105] "bar"  AIM_LOGGER
+ SG_ Battery : 56|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+
+BO_ 544 TOMS_DOME_FIA_F4_220: 8 TOMS_DOME_FIA_F4
+ SG_ VgpN : 0|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP1st : 8|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP2nd : 16|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP3rd : 24|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP4th : 32|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP5th : 40|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGP6th : 48|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+ SG_ VGPR : 56|8@1+ (0.0195312,0) [0|4.98047] ""  AIM_LOGGER
+
+BO_ 560 TOMS_DOME_FIA_F4_230: 9 TOMS_DOME_FIA_F4
+ SG_ GearPosV : 8|16@1+ (7.6335e-05,0) [0|5.00261] ""  AIM_LOGGER
+ SG_ GearPosition : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ PSSwitch : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PSControl : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PSState : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Mileage : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 592 TOMS_DOME_FIA_F4_250: 9 TOMS_DOME_FIA_F4
+ SG_ ECU01 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU02 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU03 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU04 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 608 TOMS_DOME_FIA_F4_260: 9 TOMS_DOME_FIA_F4
+ SG_ ECU05 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU06 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU07 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU08 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 624 TOMS_DOME_FIA_F4_270: 9 TOMS_DOME_FIA_F4
+ SG_ ECU09 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU10 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU11 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU12 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol TOMS / DOME FIA F4, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 TECU00 "AiM channel CC04, 10 Hz, physical = raw*0.00760869+0";
+CM_ SG_ 512 ThPedal "AiM channel CC03, 10 Hz, physical = raw*0.00760869+0";
+CM_ SG_ 512 EngineRPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 SpeedECU "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 WaterTmp "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 528 OilTemp "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 528 AirTemp "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 528 OilPressure "AiM channel CC08, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 528 FuelPressure "AiM channel CC09, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 528 PSAirPress "AiM channel CC10, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 528 AirPressure "AiM channel CC11, 10 Hz, physical = raw*1+850";
+CM_ SG_ 528 Battery "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 VgpN "AiM channel CC13, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP1st "AiM channel CC14, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP2nd "AiM channel CC15, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP3rd "AiM channel CC16, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP4th "AiM channel CC17, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP5th "AiM channel CC18, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGP6th "AiM channel CC19, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 544 VGPR "AiM channel CC20, 10 Hz, physical = raw*0.0195312+0";
+CM_ SG_ 560 GearPosV "AiM channel CC22, 10 Hz, physical = raw*7.6335e-05+0";
+CM_ SG_ 560 GearPosition "AiM channel CC21, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 560 PSSwitch "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 PSControl "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 PSState "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Mileage "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 592 ECU01 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 592 ECU02 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 592 ECU03 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 592 ECU04 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 ECU05 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 ECU06 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 ECU07 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 ECU08 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 624 ECU09 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 624 ECU10 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 624 ECU11 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 624 ECU12 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+
+VAL_ 560 GearPosition -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 " " ;
+

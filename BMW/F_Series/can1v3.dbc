@@ -1,0 +1,185 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_F_Series AIM_LOGGER
+
+BO_ 165 BMW_F_Series_0A5: 8 BMW_F_Series
+ SG_ Eng_Torque : 16|12@1+ (0.5,-1023.5) [-1023.5|1024] "Nm"  AIM_LOGGER
+ SG_ Gbx_Torque : 28|12@1+ (0.5,-1023.5) [-1023.5|1024] "Nm"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 217 BMW_F_Series_0D9: 8 BMW_F_Series
+ SG_ Pedal_Pos : 16|12@1+ (0.025,0) [0|102.375] "%"  AIM_LOGGER
+
+BO_ 239 BMW_F_Series_0EF: 8 BMW_F_Series
+ SG_ Brake_P_F : 16|16@1+ (-0.015,480) [-503.025|480] "bar"  AIM_LOGGER
+ SG_ Brake_P_R : 40|16@1+ (-0.015,480) [-503.025|480] "bar"  AIM_LOGGER
+
+BO_ 243 BMW_F_Series_0F3: 8 BMW_F_Series
+ SG_ GearNotVisible : 24|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 371 BMW_F_Series_173: 8 BMW_F_Series
+ SG_ ABS : 28|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ ASC : 40|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ Brake : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 409 BMW_F_Series_199: 8 BMW_F_Series
+ SG_ Long_Acc : 16|16@1+ (0.0002,-6.6259) [-6.6259|6.4811] "g"  AIM_LOGGER
+
+BO_ 410 BMW_F_Series_19A: 8 BMW_F_Series
+ SG_ Lat_Acc : 16|16@1+ (0.0002,-6.6259) [-6.6259|6.4811] "g"  AIM_LOGGER
+
+BO_ 415 BMW_F_Series_19F: 8 BMW_F_Series
+ SG_ Yaw_Rate : 16|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+
+BO_ 417 BMW_F_Series_1A1: 8 BMW_F_Series
+ SG_ Speed : 16|16@1+ (0.01562,0) [0|1023.66] "km/h"  AIM_LOGGER
+
+BO_ 442 BMW_F_Series_1BA: 8 BMW_F_Series
+ SG_ Current_IBS : 24|16@1+ (0.02,-200) [-200|1110.7] "A"  AIM_LOGGER
+
+BO_ 494 BMW_F_Series_1EE: 8 BMW_F_Series
+ SG_ Hi_Beam : 4|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 502 BMW_F_Series_1F6: 8 BMW_F_Series
+ SG_ Indicator_lights : 4|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 596 BMW_F_Series_254: 8 BMW_F_Series
+ SG_ Wheel_Speed_RL : 0|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 16|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FL : 32|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FR : 48|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+
+BO_ 641 BMW_F_Series_281: 8 BMW_F_Series
+ SG_ Battery_Volt : 0|12@1+ (15,0) [0|61425] "mV"  AIM_LOGGER
+
+BO_ 708 BMW_F_Series_2C4: 8 BMW_F_Series
+ SG_ Fuel_Raw_ul : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 714 BMW_F_Series_2CA: 8 BMW_F_Series
+ SG_ Amb_T : 0|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+BO_ 769 BMW_F_Series_301: 8 BMW_F_Series
+ SG_ Steering_Angle : 16|16@1+ (0.04395,-1440.1) [-1440.1|1440.16] "deg"  AIM_LOGGER
+
+BO_ 816 BMW_F_Series_330: 8 BMW_F_Series
+ SG_ Odometer : 0|32@1+ (1000,0) [0|4.29497e+12] "m"  AIM_LOGGER
+ SG_ Fuel_used : 32|8@1+ (1,0) [0|255] "l"  AIM_LOGGER
+ SG_ Fuel_Lamp : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Fuel_km : 48|12@1+ (1000,0) [0|4.095e+06] "m"  AIM_LOGGER
+
+BO_ 919 BMW_F_Series_397: 8 BMW_F_Series
+ SG_ Throttle : 8|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+ SG_ Eng_Load : 16|8@1+ (0.39215,0) [0|99.9982] "%"  AIM_LOGGER
+
+BO_ 922 BMW_F_Series_39A: 8 BMW_F_Series
+ SG_ Gear_T : 8|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+
+BO_ 935 BMW_F_Series_3A7: 8 BMW_F_Series
+ SG_ DSC : 28|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Eng_Mode : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 1017 BMW_F_Series_3F9: 8 BMW_F_Series
+ SG_ Clutch_Sw : 26|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Eng_T : 32|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ Oil_T : 40|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Rpm_MAX : 56|8@1+ (50,0) [0|12750] ""  AIM_LOGGER
+
+BO_ 1019 BMW_F_Series_3FB: 8 BMW_F_Series
+ SG_ Ambient_P : 0|8@1+ (0.002,0.598) [0.598|1.108] "bar"  AIM_LOGGER
+ SG_ Eng_Heat_St : 16|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 2024 BMW_F_Series_7E8: 8 BMW_F_Series
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ EGT m16700 : 32|16@1+ (2,598) [598|131668] "C"  AIM_LOGGER
+ SG_ RailP m16674 : 32|16@1+ (0.002,0.598) [0.598|131.668] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / F_Series, driver 02.00.08, bus mode 6";
+CM_ SG_ 165 Eng_Torque "AiM channel CC03, 10 Hz, physical = raw*0.5-1023.5";
+CM_ SG_ 165 Gbx_Torque "AiM channel CC02, 10 Hz, physical = raw*0.5-1023.5";
+CM_ SG_ 165 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 217 Pedal_Pos "AiM channel CC04, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 239 Brake_P_F "AiM channel CC05, 10 Hz, physical = raw*-0.015+480";
+CM_ SG_ 239 Brake_P_R "AiM channel CC06, 10 Hz, physical = raw*-0.015+480";
+CM_ SG_ 243 GearNotVisible "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 371 ABS "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 ASC "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 Brake "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Long_Acc "AiM channel CC11, 10 Hz, physical = raw*0.0002-6.6259";
+CM_ SG_ 410 Lat_Acc "AiM channel CC12, 10 Hz, physical = raw*0.0002-6.6259";
+CM_ SG_ 415 Yaw_Rate "AiM channel CC13, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 417 Speed "AiM channel CC14, 10 Hz, physical = raw*0.01562+0";
+CM_ SG_ 442 Current_IBS "AiM channel CC15, 10 Hz, physical = raw*0.02-200";
+CM_ SG_ 494 Hi_Beam "AiM channel CC16, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 502 Indicator_lights "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 596 Wheel_Speed_RL "AiM channel CC18, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_RR "AiM channel CC19, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_FL "AiM channel CC20, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_FR "AiM channel CC21, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 641 Battery_Volt "AiM channel CC22, 10 Hz, physical = raw*15+0";
+CM_ SG_ 708 Fuel_Raw_ul "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 714 Amb_T "AiM channel CC24, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 769 Steering_Angle "AiM channel CC25, 10 Hz, physical = raw*0.04395-1440.1";
+CM_ SG_ 816 Odometer "AiM channel CC26, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 816 Fuel_used "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 Fuel_Lamp "AiM channel CC29, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 816 Fuel_km "AiM channel CC27, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 919 Throttle "AiM channel CC30, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 919 Eng_Load "AiM channel CC31, 10 Hz, physical = raw*0.39215+0";
+CM_ SG_ 922 Gear_T "AiM channel CC32, 10 Hz, physical = raw*1-48";
+CM_ SG_ 935 DSC "AiM channel CC34, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 935 Eng_Mode "AiM channel CC33, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1017 Clutch_Sw "AiM channel CC38, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1017 Eng_T "AiM channel CC36, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 Oil_T "AiM channel CC37, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 Gear "AiM channel CC35, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1017 Rpm_MAX "AiM channel CC39, 10 Hz, physical = raw*50+0";
+CM_ SG_ 1019 Ambient_P "AiM channel CC40, 10 Hz, physical = raw*0.002+0.598";
+CM_ SG_ 1019 Eng_Heat_St "AiM channel CC41, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2024 EGT "AiM channel CC42, 10 Hz, physical = raw*2+598";
+CM_ SG_ 2024 RailP "AiM channel CC43, 10 Hz, physical = raw*0.002+0.598";
+
+VAL_ 243 GearNotVisible 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 14 "N" 15 "K" ;
+VAL_ 494 Hi_Beam 0 "off" 2 "on" ;
+VAL_ 502 Indicator_lights 0 "off" 1 "left" 2 "righ" ;
+VAL_ 816 Fuel_Lamp 0 "norm" 1 "empt" ;
+VAL_ 935 DSC 0 "on" 1 "off" 4 "deac" ;
+VAL_ 935 Eng_Mode 1 "mid" 2 "spor" 4 "gree" ;
+VAL_ 1017 Clutch_Sw 0 "off" 1 "on" ;
+VAL_ 1017 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+VAL_ 1019 Eng_Heat_St 0 "heat" 1 "read" 2 "over" ;
+

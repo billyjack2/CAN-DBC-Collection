@@ -1,0 +1,3400 @@
+<?xml version="1.0"?>
+<canali_ecu>
+  <e c="ElencoGConf" i="ElencoGConf.1">
+    <p n="SELECTED_CONF">GConfParam.1.1</p>
+    <p n="VerECUxml"></p>
+    <p n="verapi">00.00.00</p>
+    <e c="GConfParam" i="GConfParam.1.1">
+      <p n="CANDevType">1</p>
+      <p n="CANIDMask">0x1fffffff</p>
+      <p n="CANOrigFile">20230509_122704_008333.xml</p>
+      <p n="CONF_NAME"></p>
+      <p n="CustCANTrashed">0</p>
+      <p n="CustCANUnID">20230509_122704_008333</p>
+      <p n="CustECUNote"></p>
+      <p n="DATE_TIME">2023/05/10 14:45:14</p>
+      <p n="DBCValidato">0</p>
+      <p n="FileNameExtDBCOrig">F171GT3_CANF_4_AIM_channels_20230116_Rev01.dbc</p>
+      <p n="ImportedFromDBC">1</p>
+      <p n="LicName"></p>
+      <p n="MaxMetaCanali">22</p>
+      <p n="R120abil">1</p>
+      <p n="StartChanIdf">0</p>
+      <p n="VerCustCANProt">0</p>
+      <p n="disclaimer"></p>
+      <p n="drvtype">CAN</p>
+      <p n="lkn">0</p>
+      <p n="lku">0</p>
+      <p n="mancode">1000</p>
+      <p n="manlabel">FERRARI</p>
+      <p n="manname">FERRARI</p>
+      <p n="modcode">1000</p>
+      <p n="modlabel">296 GT3</p>
+      <p n="modname">296 GT3</p>
+      <p n="nlc">0</p>
+      <p n="tipocan">6</p>
+      <p n="ulv">0</p>
+      <p n="verdate">20230510</p>
+      <p n="verdrv">02.00.01</p>
+      <e c="CANAdminInfo" i="CANAdminInfo.1.1.1">
+        <p n="CANAdminCognome"></p>
+        <p n="CANAdminLabK">AIM</p>
+        <p n="CANAdminMail"></p>
+        <p n="CANAdminNome"></p>
+        <p n="CANAdminPrivate">193,180,182,176,172,177,180,161,182,175,180,176,179,181,175,146,174,179,178,174,174,178,176,178,179,174,174,176,146,176,179,182,151,174,176,179,174,145,182,178,181,174,176,174,179,154,177,145,174,181,176,182,182,176,176,177,176,153,180</p>
+        <p n="CANAdminUnID">20210915_105818_003498</p>
+      </e>
+      <e c="ElencoMetaCanali" i="ElencoMetaCanali.1.1.2">
+        <e c="MetaCanale" i="MetaCanale.1.1.2.1">
+          <p n="IDFisicoStart">5</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.1.1">
+            <e c="Canale" i="Canale.1.1.2.1.1.1">
+              <p n="CHID">CC06</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">100</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	nmot&#xD;
+
+First Bit:		42
+Length:		14
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	0
+Max Value:	10000
+Unit:		rpm
+</p>
+              <p n="DBCMeasName">nmot</p>
+              <p n="DBCMeasUdm">rpm</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">15</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">5</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Engine RPM</p>
+              <p n="LabelShortName">RPM</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Engine_RPM</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">RPM</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">rpm</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">rpm</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_RPM</p>
+                <p n="Type">undef</p>
+                <p n="UIB">rpm</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.1.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.1.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000110</p>
+                <p n="CIDMasked">0x00000110</p>
+                <p n="bLen">14</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">42</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.1.1.1.3">
+                <p n="dvOutUnit">rpm</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.1.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.1.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.1.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.1.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.2">
+          <p n="IDFisicoStart">13</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.2.1">
+            <e c="Canale" i="Canale.1.1.2.2.1.1">
+              <p n="CHID">CC14</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">101</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	speed_fer&#xD;
+
+First Bit:		0
+Length:		16
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		0.01
+Offset:		0
+Min Value:	0
+Max Value:	0
+Unit:		km/h
+</p>
+              <p n="DBCMeasName">speed_fer</p>
+              <p n="DBCMeasUdm">km/h</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">426000</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">13</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">VSpeed</p>
+              <p n="LabelShortName">VSPD</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">VSpeed</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">VSPD</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">km/h</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">km/h</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_SPEED</p>
+                <p n="Type">undef</p>
+                <p n="UIB">km/h</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.01</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.2.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.2.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000181</p>
+                <p n="CIDMasked">0x00000181</p>
+                <p n="bLen">16</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">0</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.2.1.1.3">
+                <p n="dvOutUnit">km/h</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.2.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.2.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.2.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.01</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.2.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.3">
+          <p n="IDFisicoStart">19</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.3.1">
+            <e c="Canale" i="Canale.1.1.2.3.1.1">
+              <p n="CHID">CC20</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">102</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">1567</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">19</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Gear</p>
+              <p n="LabelShortName">GEAR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Gear</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">GEAR</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">gear</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">gear</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_GEAR</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_GEAR</p>
+                <p n="Type">undef</p>
+                <p n="UIB">gear</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="code">
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.1">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">-1</p>
+                    <p n="CodConvValIn">-1</p>
+                    <p n="CodConvValOut">R</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.2">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">0</p>
+                    <p n="CodConvValIn">0</p>
+                    <p n="CodConvValOut">N</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.3">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">1</p>
+                    <p n="CodConvValIn">1</p>
+                    <p n="CodConvValOut">1</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.4">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">2</p>
+                    <p n="CodConvValIn">2</p>
+                    <p n="CodConvValOut">2</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.5">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">3</p>
+                    <p n="CodConvValIn">3</p>
+                    <p n="CodConvValOut">3</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.6">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">4</p>
+                    <p n="CodConvValIn">4</p>
+                    <p n="CodConvValOut">4</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.7">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">5</p>
+                    <p n="CodConvValIn">5</p>
+                    <p n="CodConvValOut">5</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.8">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">6</p>
+                    <p n="CodConvValIn">6</p>
+                    <p n="CodConvValOut">6</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.9">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">7</p>
+                    <p n="CodConvValIn">7</p>
+                    <p n="CodConvValOut">7</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                  <e c="CodiceConv" i="CodiceConv.1.1.2.3.1.1.1.1.10">
+                    <p n="CodConvAbil">1</p>
+                    <p n="CodConvKey">8</p>
+                    <p n="CodConvValIn">8</p>
+                    <p n="CodConvValOut">8</p>
+                    <p n="CodConvValOutLong"></p>
+                  </e>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.3.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.3.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000188</p>
+                <p n="CIDMasked">0x00000188</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">0</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.3.1.1.3">
+                <p n="dvOutUnit">gear</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.3.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.3.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.3.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.3.1.1.3.2">
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.1">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">R</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">-1</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.2">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">N</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">0</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.3">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">1</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">1</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.4">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">2</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">2</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.5">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">3</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">3</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.6">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">4</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">4</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.7">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">5</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">5</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.8">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">6</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">6</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.9">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">7</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">7</p>
+                  </e>
+                  <e c="Codice" i="Codice.1.1.2.3.1.1.3.2.10">
+                    <p n="codeAbil">1</p>
+                    <p n="codeLabel">8</p>
+                    <p n="codeLabelLong"></p>
+                    <p n="codeVal">8</p>
+                  </e>
+                </e>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.4">
+          <p n="IDFisicoStart">6</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.4.1">
+            <e c="Canale" i="Canale.1.1.2.4.1.1">
+              <p n="CHID">CC07</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">103</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">3713</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">6</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Throttle Pos</p>
+              <p n="LabelShortName">TPS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Throttle_Pos</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">TPS</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">%</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">%</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_THROTTLE_LOAD</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PERCENT</p>
+                <p n="Type">undef</p>
+                <p n="UIB">%</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.01</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.4.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.4.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000110</p>
+                <p n="CIDMasked">0x00000110</p>
+                <p n="bLen">14</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">14</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.4.1.1.3">
+                <p n="dvOutUnit">%</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.4.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.4.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.4.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.01</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.4.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.5">
+          <p n="IDFisicoStart">20</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.5.1">
+            <e c="Canale" i="Canale.1.1.2.5.1.1">
+              <p n="CHID">CC21</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">104</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	Team_Throttle_Pedal&#xD;
+
+First Bit:		8
+Length:		11
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		0.1
+Offset:		0
+Min Value:	0
+Max Value:	204.7
+Unit:		%
+</p>
+              <p n="DBCMeasName">Team_Throttle_Pedal</p>
+              <p n="DBCMeasUdm">%</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">3713</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">20</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Pedal Pos</p>
+              <p n="LabelShortName">PPS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Pedal_Pos</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">PPS</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">%</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">%</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_THROTTLE_LOAD</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PERCENT</p>
+                <p n="Type">undef</p>
+                <p n="UIB">%</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.5.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.5.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000188</p>
+                <p n="CIDMasked">0x00000188</p>
+                <p n="bLen">11</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">8</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.5.1.1.3">
+                <p n="dvOutUnit">%</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.5.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.5.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.5.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.5.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.6">
+          <p n="IDFisicoStart">11</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.6.1">
+            <e c="Canale" i="Canale.1.1.2.6.1.1">
+              <p n="CHID">CC12</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">105</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	pbrake_f&#xD;
+
+First Bit:		13
+Length:		14
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		0.01
+Offset:		0
+Min Value:	0
+Max Value:	0
+Unit:		bar
+</p>
+              <p n="DBCMeasName">pbrake_f</p>
+              <p n="DBCMeasUdm">bar</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">98830</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">11</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Brake Press F</p>
+              <p n="LabelShortName">BRKF</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Brake_Press_F</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">BRKF</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">bar</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_BRAKE_FLUID</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.01</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.6.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.6.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000180</p>
+                <p n="CIDMasked">0x00000180</p>
+                <p n="bLen">14</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">13</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.6.1.1.3">
+                <p n="dvOutUnit">bar</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.6.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.6.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.6.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.01</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.6.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.7">
+          <p n="IDFisicoStart">12</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.7.1">
+            <e c="Canale" i="Canale.1.1.2.7.1.1">
+              <p n="CHID">CC13</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">106</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">98830</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">12</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Brake Press R</p>
+              <p n="LabelShortName">RBKP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Brake_Press_R</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">RBKP</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">bar</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_BRAKE_FLUID</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.01</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.7.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.7.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000180</p>
+                <p n="CIDMasked">0x00000180</p>
+                <p n="bLen">14</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">27</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.7.1.1.3">
+                <p n="dvOutUnit">bar</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.7.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.7.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.7.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.01</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.7.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.8">
+          <p n="IDFisicoStart">14</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.8.1">
+            <e c="Canale" i="Canale.1.1.2.8.1.1">
+              <p n="CHID">CC15</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">107</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	steer&#xD;
+
+First Bit:		36
+Length:		8
+Endianness:	Little Endian
+Is Signed:	True
+Factor:		0.1
+Offset:		0
+Min Value:	0
+Max Value:	0
+Unit:		&#xFFFD;
+</p>
+              <p n="DBCMeasName">steer</p>
+              <p n="DBCMeasUdm">&#xFFFD;</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">3460</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">14</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Steer Angle</p>
+              <p n="LabelShortName">STAN</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Steer_Angle</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">STAN</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">deg</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">deg</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_STEERING</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_ANGLE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">deg</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">-0.1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.8.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.8.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000181</p>
+                <p n="CIDMasked">0x00000181</p>
+                <p n="bLen">16</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">40</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.8.1.1.3">
+                <p n="dvOutUnit">deg</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.8.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.8.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.8.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">-0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.8.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.9">
+          <p n="IDFisicoStart">1</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.9.1">
+            <e c="Canale" i="Canale.1.1.2.9.1.1">
+              <p n="CHID">CC02</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">108</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">4241</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">1</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Engine Coolant T</p>
+              <p n="LabelShortName">ECT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Engine_Coolant_T</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">ECT</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">C</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_WATER</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.9.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.9.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000102</p>
+                <p n="CIDMasked">0x00000102</p>
+                <p n="bLen">7</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">47</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.9.1.1.3">
+                <p n="dvOutUnit">C</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.9.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.9.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.9.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.9.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.10">
+          <p n="IDFisicoStart">0</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.10.1">
+            <e c="Canale" i="Canale.1.1.2.10.1.1">
+              <p n="CHID">CC01</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">109</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2961</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">0</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Engine Oil T</p>
+              <p n="LabelShortName">EOT</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Engine_Oil_T</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">EOT</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">C</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">C</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_OIL</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_TEMPERATURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">C</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.10.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.10.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000101</p>
+                <p n="CIDMasked">0x00000101</p>
+                <p n="bLen">8</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">56</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.10.1.1.3">
+                <p n="dvOutUnit">C</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.10.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.10.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.10.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.10.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.11">
+          <p n="IDFisicoStart">2</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.11.1">
+            <e c="Canale" i="Canale.1.1.2.11.1.1">
+              <p n="CHID">CC03</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">110</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">2958</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">2</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Oil Press</p>
+              <p n="LabelShortName">EOP</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Oil_Press</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">EOP</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">bar</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_OIL</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.11.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.11.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000103</p>
+                <p n="CIDMasked">0x00000103</p>
+                <p n="bLen">7</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">48</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.11.1.1.3">
+                <p n="dvOutUnit">bar</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.11.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.11.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.11.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.11.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.12">
+          <p n="IDFisicoStart">3</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.12.1">
+            <e c="Canale" i="Canale.1.1.2.12.1.1">
+              <p n="CHID">CC04</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">111</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">14</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">3</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Ambient Press</p>
+              <p n="LabelShortName">AMPR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Ambient_Press</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">AMPR</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">bar</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.0001</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.12.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.12.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000103</p>
+                <p n="CIDMasked">0x00000103</p>
+                <p n="bLen">14</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">0</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.12.1.1.3">
+                <p n="dvOutUnit">mbar</p>
+                <p n="multUsr2Base">1000</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.12.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.12.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.12.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.12.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.13">
+          <p n="IDFisicoStart">4</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.13.1">
+            <e c="Canale" i="Canale.1.1.2.13.1.1">
+              <p n="CHID">CC05</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">112</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">14</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">4</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Water Press</p>
+              <p n="LabelShortName">ECPR</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Water_Press</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">ECPR</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">bar</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">bar</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_PRESSURE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">bar</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.13.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.13.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000104</p>
+                <p n="CIDMasked">0x00000104</p>
+                <p n="bLen">7</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">42</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.13.1.1.3">
+                <p n="dvOutUnit">bar</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.13.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.13.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.13.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.13.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.14">
+          <p n="IDFisicoStart">7</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.14.1">
+            <e c="Canale" i="Canale.1.1.2.14.1.1">
+              <p n="CHID">CC08</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">113</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	TCStage3&#xD;
+
+First Bit:		46
+Length:		4
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	0
+Max Value:	12
+Unit:		
+</p>
+              <p n="DBCMeasName">TCStage3</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">7</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">TCStage3</p>
+              <p n="LabelShortName">TCS3</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">TCStage3</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">TCS3</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">#</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">1</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.14.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.14.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000170</p>
+                <p n="CIDMasked">0x00000170</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">46</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.14.1.1.3">
+                <p n="dvOutUnit">#</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.14.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.14.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.14.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.14.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.15">
+          <p n="IDFisicoStart">8</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.15.1">
+            <e c="Canale" i="Canale.1.1.2.15.1.1">
+              <p n="CHID">CC09</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">114</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	TCStage2&#xD;
+
+First Bit:		42
+Length:		4
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	0
+Max Value:	12
+Unit:		
+</p>
+              <p n="DBCMeasName">TCStage2</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">8</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">TCStage2</p>
+              <p n="LabelShortName">TCS2</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">TCStage2</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">TCS2</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">#</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">1</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.15.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.15.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000170</p>
+                <p n="CIDMasked">0x00000170</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">42</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.15.1.1.3">
+                <p n="dvOutUnit">#</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.15.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.15.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.15.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.15.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.16">
+          <p n="IDFisicoStart">9</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.16.1">
+            <e c="Canale" i="Canale.1.1.2.16.1.1">
+              <p n="CHID">CC10</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">115</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	TCStage1&#xD;
+
+First Bit:		38
+Length:		4
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	0
+Max Value:	12
+Unit:		
+</p>
+              <p n="DBCMeasName">TCStage1</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">9</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">TCStage1</p>
+              <p n="LabelShortName">TCS1</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">TCStage1</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">TCS1</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">#</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">1</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.16.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.16.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000170</p>
+                <p n="CIDMasked">0x00000170</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">38</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.16.1.1.3">
+                <p n="dvOutUnit">#</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.16.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.16.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.16.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.16.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.17">
+          <p n="IDFisicoStart">10</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.17.1">
+            <e c="Canale" i="Canale.1.1.2.17.1.1">
+              <p n="CHID">CC11</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">116</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	ABS_Switchposition&#xD;
+
+First Bit:		4
+Length:		4
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	1
+Max Value:	12
+Unit:		
+</p>
+              <p n="DBCMeasName">ABS_Switchposition</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">10</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">ABS SwPos</p>
+              <p n="LabelShortName">ABS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">ABS_SwPos</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">ABS</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">#</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.17.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.17.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000171</p>
+                <p n="CIDMasked">0x00000171</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">4</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.17.1.1.3">
+                <p n="dvOutUnit">#</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.17.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.17.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.17.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.17.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.18">
+          <p n="IDFisicoStart">21</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.18.1">
+            <e c="Canale" i="Canale.1.1.2.18.1.1">
+              <p n="CHID">CC22</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">1</p>
+              <p n="ChSortPos">117</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	rot_aps_pos_sw&#xD;
+
+First Bit:		4
+Length:		4
+Endianness:	Little Endian
+Is Signed:	False
+Factor:		1
+Offset:		0
+Min Value:	0
+Max Value:	15
+Unit:		
+</p>
+              <p n="DBCMeasName">rot_aps_pos_sw</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">11</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">21</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">APS SwPos</p>
+              <p n="LabelShortName">RAPS</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">APS_SwPos</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">0</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">RAPS</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">#</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">#</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_UNDEFINED</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_NUMBER</p>
+                <p n="Type">undef</p>
+                <p n="UIB">#</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">1</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.18.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.18.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000188</p>
+                <p n="CIDMasked">0x00000188</p>
+                <p n="bLen">4</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">4</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.18.1.1.3">
+                <p n="dvOutUnit">#</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.18.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.18.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.18.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.18.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.19">
+          <p n="IDFisicoStart">15</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.19.1">
+            <e c="Canale" i="Canale.1.1.2.19.1.1">
+              <p n="CHID">CC16</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">118</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">1430</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">15</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Fuel Level</p>
+              <p n="LabelShortName">FLEV</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Fuel_Level</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">FLEV</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">l</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">l</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_FUEL</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_VOLUME</p>
+                <p n="Type">undef</p>
+                <p n="UIB">l</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.1</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.19.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.19.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000181</p>
+                <p n="CIDMasked">0x00000181</p>
+                <p n="bLen">7</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">17</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.19.1.1.3">
+                <p n="dvOutUnit">l</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.19.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.19.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.19.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.19.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.20">
+          <p n="IDFisicoStart">16</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.20.1">
+            <e c="Canale" i="Canale.1.1.2.20.1.1">
+              <p n="CHID">CC17</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">119</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">405</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">16</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Battery Voltage</p>
+              <p n="LabelShortName">BATV</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Battery_Voltage</p>
+              <p n="MaxFreqIus">100000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">1</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">4</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">BATV</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">V</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">V</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_BATTERY</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_VOLTAGE</p>
+                <p n="Type">undef</p>
+                <p n="UIB">V</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">100</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.20.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.20.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000181</p>
+                <p n="CIDMasked">0x00000181</p>
+                <p n="bLen">8</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">56</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.20.1.1.3">
+                <p n="dvOutUnit">V</p>
+                <p n="multUsr2Base">0.001</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.20.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.20.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.20.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.1</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.20.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.21">
+          <p n="IDFisicoStart">17</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.21.1">
+            <e c="Canale" i="Canale.1.1.2.21.1.1">
+              <p n="CHID">CC18</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">120</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	accy&#xD;
+
+First Bit:		13
+Length:		13
+Endianness:	Little Endian
+Is Signed:	True
+Factor:		0.001
+Offset:		0
+Min Value:	0
+Max Value:	0
+Unit:		
+</p>
+              <p n="DBCMeasName">accy</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">4483</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">17</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Acc Y</p>
+              <p n="LabelShortName">ACCY</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Acc_Y</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">ACCY</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">g</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">g</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_Y</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_ACCELERATION</p>
+                <p n="Type">undef</p>
+                <p n="UIB">g</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.001</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.21.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.21.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000183</p>
+                <p n="CIDMasked">0x00000183</p>
+                <p n="bLen">13</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">13</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.21.1.1.3">
+                <p n="dvOutUnit">g</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.21.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.21.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.21.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.001</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.21.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+        <e c="MetaCanale" i="MetaCanale.1.1.2.22">
+          <p n="IDFisicoStart">18</p>
+          <p n="IDVirtualeStart">-1</p>
+          <p n="MetaChVer"></p>
+          <p n="SceltaDUsoMetaCanale">MCCANCust001Default</p>
+          <p n="TipoMetaCanale">204</p>
+          <e c="ElencoCanaliMetaCanale" i="ElencoCanaliMetaCanale.1.1.2.22.1">
+            <e c="Canale" i="Canale.1.1.2.22.1.1">
+              <p n="CHID">CC19</p>
+              <p n="CfgChId">0</p>
+              <p n="ChAbil">1</p>
+              <p n="ChAutoCalib">0</p>
+              <p n="ChC">0</p>
+              <p n="ChCA">0</p>
+              <p n="ChCC"></p>
+              <p n="ChCalib">0</p>
+              <p n="ChDgtBiStatusUsrLbl_High"></p>
+              <p n="ChDgtBiStatusUsrLbl_Low"></p>
+              <p n="ChDgtBiStatusUsrLbl_Rest">OFF</p>
+              <p n="ChDgtBiStatusUsrVal_High">1</p>
+              <p n="ChDgtBiStatusUsrVal_Low">0</p>
+              <p n="ChDgtBiStatusUsrVal_Rest">0</p>
+              <p n="ChDgtCircuitPulseResponse">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato">0</p>
+              <p n="ChDgtPressureTimeMonostableMultistato_Value">0</p>
+              <p n="ChDgtPressureTimeXMultistati">1</p>
+              <p n="ChDigitBiStatusCloseTo">0</p>
+              <p n="ChFmt">6</p>
+              <p n="ChIntero">0</p>
+              <p n="ChIsEvento">0</p>
+              <p n="ChMax">1e+06</p>
+              <p n="ChMemo">1</p>
+              <p n="ChMin">-1e+06</p>
+              <p n="ChModif">1</p>
+              <p n="ChOnlyChanSens">0</p>
+              <p n="ChOnlyNDecDef">0</p>
+              <p n="ChScalinato">0</p>
+              <p n="ChSortPos">121</p>
+              <p n="ChTipoDevCont">-1</p>
+              <p n="ChTipoExpCont">-1</p>
+              <p n="ChTipoFeatCont">-1</p>
+              <p n="ChUseCircuitPull">0</p>
+              <p n="ChUseCircuitVRefxPullUp">0</p>
+              <p n="ChVisib">1</p>
+              <p n="DBCInfo">Name:	accx&#xD;
+
+First Bit:		0
+Length:		13
+Endianness:	Little Endian
+Is Signed:	True
+Factor:		0.001
+Offset:		0
+Min Value:	0
+Max Value:	0
+Unit:		
+</p>
+              <p n="DBCMeasName">accx</p>
+              <p n="DBCMeasUdm"></p>
+              <p n="EnableChDigitBiStatusCloseTo">0</p>
+              <p n="FID">4355</p>
+              <p n="FidGOPrecise">0</p>
+              <p n="FidPackage">0</p>
+              <p n="Filtro">0</p>
+              <p n="FwChTyp">11</p>
+              <p n="IDFis">18</p>
+              <p n="IDVirtuale">-1</p>
+              <p n="IsByDBC">1</p>
+              <p n="IsDBCValidated">1</p>
+              <p n="IuS">100000</p>
+              <p n="LabelLongName">Acc X</p>
+              <p n="LabelShortName">ACCX</p>
+              <p n="LogHWSerialID">0</p>
+              <p n="LongName">Acc_X</p>
+              <p n="MaxFreqIus">10000</p>
+              <p n="MinFreqIus">1000000</p>
+              <p n="NumDec">2</p>
+              <p n="NumSeqExpType">4294967295</p>
+              <p n="PIDD">0</p>
+              <p n="RawFmt">1</p>
+              <p n="SWUIDExp">0</p>
+              <p n="SetToBeSelectedByFeats"></p>
+              <p n="ShortName">ACCX</p>
+              <p n="SwTipoCanale">42</p>
+              <p n="ToSendToFw">1</p>
+              <p n="ToShowToUser">18446744073709551615</p>
+              <p n="UIV">g</p>
+              <e c="SENS" i="SN_CUSTOM_CAN">
+                <p n="Gain">1</p>
+                <p n="Hi">100000</p>
+                <p n="In">g</p>
+                <p n="InitValue">0</p>
+                <p n="Lo">0</p>
+                <p n="MaxHz">50</p>
+                <p n="MeasuredObject">FID_OBJ_X</p>
+                <p n="MinHz">1</p>
+                <p n="PartNumber"></p>
+                <p n="PathImg"></p>
+                <p n="PhysicalQuantity">FID_PHI_ACCELERATION</p>
+                <p n="Type">undef</p>
+                <p n="UIB">g</p>
+                <p n="UsaPullUpResistor">0</p>
+                <p n="UseFidGoPrecise">0</p>
+                <p n="available_points"></p>
+                <p n="calib">none</p>
+                <p n="cmax">100000</p>
+                <p n="custSens">0</p>
+                <p n="div">1</p>
+                <p n="divBlade">1</p>
+                <p n="gettext_NAME">Custom CAN sensor</p>
+                <p n="mul">1</p>
+                <p n="rUp">0</p>
+                <p n="scalinato">0</p>
+                <p n="tdig"></p>
+                <p n="tpar">none</p>
+                <e c="ConvFunc" i="polyn">
+                  <p n="0">0</p>
+                  <p n="1">0.001</p>
+                </e>
+                <e c="ParAssociatiMisura" i="ParAssociatiMisura.1.1.2.22.1.1.1.2">
+                  <p n="ParAssMis_Toff">0</p>
+                </e>
+              </e>
+              <e c="CANP" i="CANP.1.1.2.22.1.1.2">
+                <p n="CFlg">5</p>
+                <p n="CID">0x00000183</p>
+                <p n="CIDMasked">0x00000183</p>
+                <p n="bLen">13</p>
+                <p n="cpyNum">0</p>
+                <p n="mpBLen">0</p>
+                <p n="mpSBit">0</p>
+                <p n="mpVal">4294967295</p>
+                <p n="sBit">0</p>
+                <p n="tcAbil">1</p>
+              </e>
+              <e c="CANUserConv" i="CANUserConv.1.1.2.22.1.1.3">
+                <p n="dvOutUnit">g</p>
+                <p n="multUsr2Base">1</p>
+                <p n="offsetUsr2Base">0</p>
+                <e c="MapPunti" i="MapPunti.1.1.2.22.1.1.3.1">
+                  <e c="Punto" i="Punto.1.1.2.22.1.1.3.1.1">
+                    <p n="CoordX">0</p>
+                    <p n="CoordY">0</p>
+                  </e>
+                  <e c="Punto" i="Punto.1.1.2.22.1.1.3.1.2">
+                    <p n="CoordX">1</p>
+                    <p n="CoordY">0.001</p>
+                  </e>
+                </e>
+                <e c="MapCodici" i="MapCodici.1.1.2.22.1.1.3.2"/>
+              </e>
+            </e>
+          </e>
+        </e>
+      </e>
+      <e c="CambioPaginaSeatMK3" i="CambioPaginaSeatMK3.1.1.3">
+        <p n="ChCC"></p>
+        <p n="FID">0</p>
+        <p n="mask">0</p>
+        <p n="mode"></p>
+      </e>
+      <e c="BusConfiguration" i="BusConfiguration.1.1.4">
+        <p n="bitrate">1000000</p>
+        <p n="drvSubFolder"></p>
+        <p n="drvname"></p>
+        <p n="mode">2</p>
+        <p n="rtyp">0</p>
+        <p n="silent">0</p>
+      </e>
+    </e>
+  </e>
+</canali_ecu>

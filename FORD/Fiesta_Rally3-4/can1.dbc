@@ -1,0 +1,67 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_Fiesta_Rally3_4 AIM_LOGGER
+
+BO_ 1536 FORD_Fiesta_Rally3_4_600: 8 FORD_Fiesta_Rally3_4
+ SG_ EngineSpeed : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ PedalPosition : 24|16@1+ (0.012207,0) [0|799.988] "%"  AIM_LOGGER
+
+BO_ 1546 FORD_Fiesta_Rally3_4_60A: 8 FORD_Fiesta_Rally3_4
+ SG_ StageMode : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1550 FORD_Fiesta_Rally3_4_60E: 8 FORD_Fiesta_Rally3_4
+ SG_ GearVoltage : 8|16@1+ (0.0764,0) [0|5006.87] "V"  AIM_LOGGER
+ SG_ Gear : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 1552 FORD_Fiesta_Rally3_4_610: 8 FORD_Fiesta_Rally3_4
+ SG_ VehicleSpeed : 40|16@1+ (0.036001,0) [0|2359.33] "km/h"  AIM_LOGGER
+
+BO_ 1555 FORD_Fiesta_Rally3_4_613: 8 FORD_Fiesta_Rally3_4
+ SG_ BrkPressF : 0|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ BrkPressR : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / Fiesta Rally3-4, driver 02.00.02, bus mode 6";
+CM_ SG_ 1536 EngineSpeed "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1536 PedalPosition "AiM channel CC02, 10 Hz, physical = raw*0.012207+0";
+CM_ SG_ 1546 StageMode "AiM channel CC03, 10 Hz, identity";
+CM_ SG_ 1550 GearVoltage "AiM channel CC05, 10 Hz, physical = raw*0.0764+0";
+CM_ SG_ 1550 Gear "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 1552 VehicleSpeed "AiM channel CC06, 10 Hz, physical = raw*0.036001+0";
+CM_ SG_ 1555 BrkPressF "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 BrkPressR "AiM channel CC08, 10 Hz, physical = raw*1+0";
+
+

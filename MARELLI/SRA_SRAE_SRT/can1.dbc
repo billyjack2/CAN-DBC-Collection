@@ -1,0 +1,133 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_SRA_SRAE_SRT AIM_LOGGER
+
+BO_ 512 MARELLI_SRA_SRAE_SRT_200: 9 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ SRA_TPS1 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_PDL1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_WTEMP : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 516 MARELLI_SRA_SRAE_SRT_204: 9 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_OILP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ SRA_OILT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ SRA_FUELP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ SRA_ATMP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 520 MARELLI_SRA_SRAE_SRT_208: 9 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_MAP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ SRA_AIRT : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ SRA_LAMBDA : 40|16@1+ (0.000488281,0) [0|31.9995] "λ"  AIM_LOGGER
+ SG_ SRA_ADV : 56|16@1+ (0.5,0) [0|32767.5] "deg"  AIM_LOGGER
+
+BO_ 524 MARELLI_SRA_SRAE_SRT_20C: 9 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_TPS2 : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_PDL2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_TPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_TCK1 : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 528 MARELLI_SRA_SRAE_SRT_210: 9 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_GEAR : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ SRA_LAMBDA_V : 24|16@1+ (4.88281,0) [0|319995] "mV"  AIM_LOGGER
+ SG_ SRA_SPEED : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ SRA_TFUEL : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 532 MARELLI_SRA_SRAE_SRT_214: 8 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_KINGFIL : 0|8@1+ (0.78125,0) [0|199.219] ""  AIM_LOGGER
+ SG_ SRA_KTEATFIL : 8|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ SRA_PWM1 : 16|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ SRA_PWM2 : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ SRA_DPV : 32|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ SRA_DWG : 40|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ SRA_PRLD : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SRA_ITSP : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 536 MARELLI_SRA_SRAE_SRT_218: 8 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_ASTP : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SRA_KAWT : 8|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ SRA_KABARO : 16|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ SRA_IKTA : 24|8@1+ (0.78125,0) [0|199.219] ""  AIM_LOGGER
+ SG_ SRA_IKTF : 32|8@1+ (0.78125,0) [0|199.219] ""  AIM_LOGGER
+ SG_ SRA_IKBARO : 40|8@1+ (0.78125,0) [0|199.219] ""  AIM_LOGGER
+ SG_ SRA_IKADM : 48|8@1+ (0.78125,0) [0|199.219] ""  AIM_LOGGER
+ SG_ SRA_CLAV : 56|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+
+BO_ 540 MARELLI_SRA_SRAE_SRT_21C: 8 MARELLI_SRA_SRAE_SRT
+ SG_ SRA_PDL : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ SRA_TPSE : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ SG_ 512 SRA_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 SRA_TPS1 "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 SRA_PDL1 "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 SRA_WTEMP "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SRA_OILP "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 SRA_OILT "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SRA_FUELP "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 SRA_ATMP "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 SRA_MAP "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 SRA_AIRT "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 SRA_LAMBDA "AiM channel CC11, 10 Hz, physical = raw*0.000488281+0";
+CM_ SG_ 520 SRA_ADV "AiM channel CC12, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 524 SRA_TPS2 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 SRA_PDL2 "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 SRA_TPS "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 524 SRA_TCK1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 528 SRA_GEAR "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 528 SRA_LAMBDA_V "AiM channel CC18, 10 Hz, physical = raw*4.88281+0";
+CM_ SG_ 528 SRA_SPEED "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 SRA_TFUEL "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 SRA_KINGFIL "AiM channel CC21, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 532 SRA_KTEATFIL "AiM channel CC22, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 532 SRA_PWM1 "AiM channel CC23, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 532 SRA_PWM2 "AiM channel CC24, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 532 SRA_DPV "AiM channel CC25, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 532 SRA_DWG "AiM channel CC26, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 532 SRA_PRLD "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 SRA_ITSP "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 SRA_ASTP "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 SRA_KAWT "AiM channel CC30, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 536 SRA_KABARO "AiM channel CC31, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 536 SRA_IKTA "AiM channel CC32, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 536 SRA_IKTF "AiM channel CC33, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 536 SRA_IKBARO "AiM channel CC34, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 536 SRA_IKADM "AiM channel CC35, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 536 SRA_CLAV "AiM channel CC36, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 540 SRA_PDL "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 540 SRA_TPSE "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 528 SRA_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

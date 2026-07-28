@@ -1,0 +1,86 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MERCEDES_W212_E250_CGI AIM_LOGGER
+
+BO_ 261 MERCEDES_W212_E250_CGI_105: 8 MERCEDES_W212_E250_CGI
+ SG_ RPM : 8|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ PedalPosition : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ PedalPosRaw : 32|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 331 MERCEDES_W212_E250_CGI_14B: 8 MERCEDES_W212_E250_CGI
+ SG_ EngActTorque : 8|13@1+ (0.25,-500) [-500|1547.75] "Nm"  AIM_LOGGER
+ SG_ EngTorqueMaxEtc : 24|13@1+ (0.25,-500) [-500|1547.75] "Nm"  AIM_LOGGER
+ SG_ EngTorqueMinTTC : 40|13@1+ (0.25,-500) [-500|1547.75] "Nm"  AIM_LOGGER
+
+BO_ 741 MERCEDES_W212_E250_CGI_2E5: 8 MERCEDES_W212_E250_CGI
+ SG_ FuelPress : 0|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+ SG_ FuelPumpDY : 8|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ FuelPumpInDY : 32|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 781 MERCEDES_W212_E250_CGI_30D: 8 MERCEDES_W212_E250_CGI
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilLevmm : 24|8@1+ (0.315,0) [0|80.325] ""  AIM_LOGGER
+ SG_ FuelCons : 48|16@1+ (2.1668e-07,0) [0|0.0142001] "l"  AIM_LOGGER
+ SG_ OutsideAirPress : 56|8@1+ (0.0078,0) [0|1.989] "bar"  AIM_LOGGER
+
+BO_ 841 MERCEDES_W212_E250_CGI_349: 8 MERCEDES_W212_E250_CGI
+ SG_ IdleRPM : 32|14@1+ (1,0) [0|16383] ""  AIM_LOGGER
+ SG_ EngEfficiency : 40|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ FUELPRESSRQ : 56|8@1+ (0.05,0) [0|12.75] "bar"  AIM_LOGGER
+
+
+CM_ SG_ 261 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 PedalPosition "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 261 PedalPosRaw "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 331 EngActTorque "AiM channel CC04, 10 Hz, physical = raw*0.25-500";
+CM_ SG_ 331 EngTorqueMaxEtc "AiM channel CC05, 10 Hz, physical = raw*0.25-500";
+CM_ SG_ 331 EngTorqueMinTTC "AiM channel CC06, 10 Hz, physical = raw*0.25-500";
+CM_ SG_ 741 FuelPress "AiM channel CC07, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 741 FuelPumpDY "AiM channel CC08, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 741 FuelPumpInDY "AiM channel CC09, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 781 WaterTemp "AiM channel CC10, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 IntakeAirTemp "AiM channel CC11, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 OilTemp "AiM channel CC12, 10 Hz, physical = raw*1-40";
+CM_ SG_ 781 OilLevmm "AiM channel CC13, 10 Hz, physical = raw*0.315+0";
+CM_ SG_ 781 FuelCons "AiM channel CC14, 10 Hz, physical = raw*2.1668e-07+0";
+CM_ SG_ 781 OutsideAirPress "AiM channel CC15, 10 Hz, physical = raw*0.0078+0";
+CM_ SG_ 841 IdleRPM "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 841 EngEfficiency "AiM channel CC17, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 841 FUELPRESSRQ "AiM channel CC18, 10 Hz, physical = raw*0.05+0";
+
+

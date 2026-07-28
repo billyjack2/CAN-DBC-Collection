@@ -1,0 +1,101 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EMERALD_Generic_CAN AIM_LOGGER
+
+BO_ 2147487744 EMERALD_Generic_CAN_1000: 8 EMERALD_Generic_CAN
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ MAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BARO : 40|16@1+ (0.001,1) [1|66.535] "bar"  AIM_LOGGER
+ SG_ TPS : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ CoilOnTime : 56|8@1+ (0.0488,0) [0|12.444] "ms"  AIM_LOGGER
+
+BO_ 2147487745 EMERALD_Generic_CAN_1001: 9 EMERALD_Generic_CAN
+ SG_ EGT : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ RoadSpeed : 24|16@1+ (0.0141446,0) [0|926.968] "km/h"  AIM_LOGGER
+ SG_ AFR1 : 40|16@1+ (0.1,0) [0|6553.5] "A/F"  AIM_LOGGER
+ SG_ AFR2 : 56|16@1+ (0.1,0) [0|6553.5] "A/F"  AIM_LOGGER
+
+BO_ 2147487746 EMERALD_Generic_CAN_1002: 9 EMERALD_Generic_CAN
+ SG_ StatusFlags : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorFlags : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Pri_Inj_BankOnTm : 40|16@1+ (0.001526,0) [0|100.006] "ms"  AIM_LOGGER
+ SG_ Sec_Inj_BankOnTm : 56|16@1+ (0.001526,0) [0|100.006] "ms"  AIM_LOGGER
+
+BO_ 2147487747 EMERALD_Generic_CAN_1003: 8 EMERALD_Generic_CAN
+ SG_ AIR_TEMP : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ COOLANT_TEMP : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AUX_TEMP : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IGNITION_ADV : 24|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ INJECTOR_DUR : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ GEAR : 40|8@1+ (1,1) [1|256] "gear"  AIM_LOGGER
+ SG_ SELECTED_MAP : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Battery : 56|8@1+ (90.9091,0) [0|23181.8] "V"  AIM_LOGGER
+
+BO_ 2147487748 EMERALD_Generic_CAN_1004: 9 EMERALD_Generic_CAN
+ SG_ FUEL_PRESSURE : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OIL_PRESSURE : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ TARGET_LAMBDA : 40|16@1+ (0.1,0) [0|6553.5] "A/F"  AIM_LOGGER
+ SG_ TARGET_BOOST : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol EMERALD / Generic CAN, driver 02.00.03, bus mode 6";
+CM_ SG_ 2147487744 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487744 MAP "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2147487744 BARO "AiM channel CC03, 10 Hz, physical = raw*0.001+1";
+CM_ SG_ 2147487744 TPS "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487744 CoilOnTime "AiM channel CC05, 10 Hz, physical = raw*0.0488+0";
+CM_ SG_ 2147487745 EGT "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487745 RoadSpeed "AiM channel CC06, 10 Hz, physical = raw*0.0141446+0";
+CM_ SG_ 2147487745 AFR1 "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2147487745 AFR2 "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2147487746 StatusFlags "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487746 ErrorFlags "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487746 Pri_Inj_BankOnTm "AiM channel CC10, 10 Hz, physical = raw*0.001526+0";
+CM_ SG_ 2147487746 Sec_Inj_BankOnTm "AiM channel CC11, 10 Hz, physical = raw*0.001526+0";
+CM_ SG_ 2147487747 AIR_TEMP "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147487747 COOLANT_TEMP "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147487747 AUX_TEMP "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2147487747 IGNITION_ADV "AiM channel CC18, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2147487747 INJECTOR_DUR "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2147487747 GEAR "AiM channel CC14, 10 Hz, physical = raw*1+1";
+CM_ SG_ 2147487747 SELECTED_MAP "AiM channel CC21, 10 Hz, identity";
+CM_ SG_ 2147487747 Battery "AiM channel CC20, 10 Hz, physical = raw*90.9091+0";
+CM_ SG_ 2147487748 FUEL_PRESSURE "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2147487748 OIL_PRESSURE "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2147487748 TARGET_LAMBDA "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2147487748 TARGET_BOOST "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+
+

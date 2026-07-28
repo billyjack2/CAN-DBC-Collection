@@ -1,0 +1,88 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KAWASAKI_ZX6R_2013 AIM_LOGGER
+
+BO_ 16 KAWASAKI_ZX6R_2013_010: 8 KAWASAKI_ZX6R_2013
+ SG_ Speed_Front : 8|16@1+ (0.0540816,0) [0|3544.24] "km/h"  AIM_LOGGER
+
+BO_ 256 KAWASAKI_ZX6R_2013_100: 8 KAWASAKI_ZX6R_2013
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPS : 16|8@1+ (0.793651,-0.793651) [-0.793651|201.587] "%"  AIM_LOGGER
+
+BO_ 273 KAWASAKI_ZX6R_2013_111: 8 KAWASAKI_ZX6R_2013
+ SG_ Odometer : 8|16@1+ (1000,0) [0|6.5535e+07] "km"  AIM_LOGGER
+
+BO_ 274 KAWASAKI_ZX6R_2013_112: 8 KAWASAKI_ZX6R_2013
+ SG_ Speed_Rear : 8|16@1+ (0.0117328,0) [0|768.909] "km/h"  AIM_LOGGER
+
+BO_ 288 KAWASAKI_ZX6R_2013_120: 8 KAWASAKI_ZX6R_2013
+ SG_ ECT : 8|16@1+ (0.5,-60) [-60|32707.5] "C"  AIM_LOGGER
+ SG_ IAT : 24|16@1+ (0.5,-60) [-60|32707.5] "C"  AIM_LOGGER
+
+BO_ 289 KAWASAKI_ZX6R_2013_121: 8 KAWASAKI_ZX6R_2013
+ SG_ Gear : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Clutch : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 293 KAWASAKI_ZX6R_2013_125: 8 KAWASAKI_ZX6R_2013
+ SG_ Engine_Load : 8|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+
+BO_ 546 KAWASAKI_ZX6R_2013_222: 8 KAWASAKI_ZX6R_2013
+ SG_ Power_Mode : 0|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ KTRC_Mode : 2|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ KTRC_Level : 5|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ id222Byte2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KAWASAKI / ZX6R 2013, driver 02.00.00, bus mode 6";
+CM_ SG_ 16 Speed_Front "AiM channel CC01, 10 Hz, physical = raw*0.0540816+0";
+CM_ SG_ 256 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS "AiM channel CC03, 10 Hz, physical = raw*0.793651-0.793651";
+CM_ SG_ 273 Odometer "AiM channel CC04, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 274 Speed_Rear "AiM channel CC05, 10 Hz, physical = raw*0.0117328+0";
+CM_ SG_ 288 ECT "AiM channel CC06, 10 Hz, physical = raw*0.5-60";
+CM_ SG_ 288 IAT "AiM channel CC07, 10 Hz, physical = raw*0.5-60";
+CM_ SG_ 289 Gear "AiM channel CC08, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 289 Clutch "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 Engine_Load "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 546 Power_Mode "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 546 KTRC_Mode "AiM channel CC11, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 546 KTRC_Level "AiM channel CC12, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 546 id222Byte2 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+
+VAL_ 289 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" ;
+VAL_ 546 KTRC_Mode 1 "1" 2 "2" 3 "3" 4 "0" ;
+VAL_ 546 KTRC_Level 0 "00" 1 "L1" 2 "L2" 3 "L3" 4 "L4" 5 "L5" 6 "L6" 7 "L7" ;
+

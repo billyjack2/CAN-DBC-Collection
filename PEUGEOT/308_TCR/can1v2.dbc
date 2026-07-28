@@ -1,0 +1,73 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PEUGEOT_308_TCR AIM_LOGGER
+
+BO_ 1280 PEUGEOT_308_TCR_500: 9 PEUGEOT_308_TCR
+ SG_ SpeedFL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1284 PEUGEOT_308_TCR_504: 9 PEUGEOT_308_TCR
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ IgniAngle : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ PPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS : 56|16@1+ (2.54,0) [0|166459] "mm"  AIM_LOGGER
+
+BO_ 1288 PEUGEOT_308_TCR_508: 8 PEUGEOT_308_TCR
+ SG_ BrakePressF : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Lambda : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ GEAR : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 1536 PEUGEOT_308_TCR_600: 8 PEUGEOT_308_TCR
+ SG_ WaterTemp : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol PEUGEOT / 308 TCR, driver 02.00.02, bus mode 6";
+CM_ SG_ 1280 SpeedFL "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1280 SpeedFR "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1280 SpeedRL "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1280 SpeedRR "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1284 RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1284 IgniAngle "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1284 PPS "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1284 TPS "AiM channel CC08, 10 Hz, physical = raw*2.54+0";
+CM_ SG_ 1288 BrakePressF "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1288 Lambda "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1288 GEAR "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 1536 WaterTemp "AiM channel CC12, 10 Hz, physical = raw*1+0";
+
+

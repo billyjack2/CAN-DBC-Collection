@@ -1,0 +1,69 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOYOTA_AURIS AIM_LOGGER
+
+BO_ 176 TOYOTA_AURIS_0B0: 8 TOYOTA_AURIS
+ SG_ WheelSpeedFR : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheelSpeedFL : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 178 TOYOTA_AURIS_0B2: 8 TOYOTA_AURIS
+ SG_ WheelSpeedRR : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ WheelSpeedRL : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 548 TOYOTA_AURIS_224: 8 TOYOTA_AURIS
+ SG_ BrakePress : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 705 TOYOTA_AURIS_2C1: 8 TOYOTA_AURIS
+ SG_ PPS : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 708 TOYOTA_AURIS_2C4: 8 TOYOTA_AURIS
+ SG_ RPM : 8|16@1+ (0.78125,0) [0|51199.2] "rpm"  AIM_LOGGER
+
+BO_ 1568 TOYOTA_AURIS_620: 8 TOYOTA_AURIS
+ SG_ ParkBrake : 56|5@1+ (0.0625,0) [0|1.9375] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol TOYOTA / AURIS, driver 02.00.01, bus mode 6";
+CM_ SG_ 176 WheelSpeedFR "AiM channel CC01, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 176 WheelSpeedFL "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 178 WheelSpeedRR "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 178 WheelSpeedRL "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 548 BrakePress "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 705 PPS "AiM channel CC06, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 708 RPM "AiM channel CC07, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 1568 ParkBrake "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+
+

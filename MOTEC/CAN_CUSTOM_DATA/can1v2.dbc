@@ -1,0 +1,199 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MOTEC_CAN_CUSTOM_DATA AIM_LOGGER
+
+BO_ 1520 MOTEC_CAN_CUSTOM_DATA_5F0: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ GndSpeedR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ GndSpeedF : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ DrvSpeedR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1521 MOTEC_CAN_CUSTOM_DATA_5F1: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ DrvSpeedL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ ThrottlePos : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ThrottlePos2 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ThrottlePosDrv : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1522 MOTEC_CAN_CUSTOM_DATA_5F2: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ ThrottlePosDrv2 : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ WaterTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EngoilTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ FuelTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1523 MOTEC_CAN_CUSTOM_DATA_5F3: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ IntakeAirTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ MAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Baro : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EngOilPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 1524 MOTEC_CAN_CUSTOM_DATA_5F4: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ FuelPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECUBattery : 24|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+ SG_ FuelUsed : 40|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ Gear : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 1525 MOTEC_CAN_CUSTOM_DATA_5F5: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ GearShiftForce : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ GearChargeCutLv : 24|16@1+ (0.392157,0) [0|25700] "%"  AIM_LOGGER
+ SG_ Lambda1 : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 1526 MOTEC_CAN_CUSTOM_DATA_5F6: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ La1ShTrm : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ L2ShTrm : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ WheelSleep : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TCPowerReduct : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1527 MOTEC_CAN_CUSTOM_DATA_5F7: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ CamAIMRIn : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamAIMREx : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamPosRIn : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamPosREx : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1528 MOTEC_CAN_CUSTOM_DATA_5F8: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ CamPosLIn : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamPosLEx : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamAIMIn : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CamAIMEx : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1529 MOTEC_CAN_CUSTOM_DATA_5F9: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ CamPosIn : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ CamPosEx : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ EfficiencyPoint : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ LoadPoint : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1530 MOTEC_CAN_CUSTOM_DATA_5FA: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ User1 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User3 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User4 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1531 MOTEC_CAN_CUSTOM_DATA_5FB: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ User5 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User6 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User7 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User8 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1532 MOTEC_CAN_CUSTOM_DATA_5FC: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ User9 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User10 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User11 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User12 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1533 MOTEC_CAN_CUSTOM_DATA_5FD: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ User13 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User14 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User15 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User16 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1534 MOTEC_CAN_CUSTOM_DATA_5FE: 9 MOTEC_CAN_CUSTOM_DATA
+ SG_ User17 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User18 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User19 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User20 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1535 MOTEC_CAN_CUSTOM_DATA_5FF: 8 MOTEC_CAN_CUSTOM_DATA
+ SG_ User21 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User22 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ User23 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ SG_ 1520 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1520 GndSpeedR "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1520 GndSpeedF "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1520 DrvSpeedR "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 DrvSpeedL "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 ThrottlePos "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 ThrottlePos2 "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1521 ThrottlePosDrv "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1522 ThrottlePosDrv2 "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1522 WaterTemp "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1522 EngoilTemp "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1522 FuelTemp "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1523 IntakeAirTemp "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1523 MAP "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1523 Baro "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1523 EngOilPress "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1524 FuelPress "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1524 ECUBattery "AiM channel CC19, 10 Hz, physical = raw*10+0";
+CM_ SG_ 1524 FuelUsed "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1524 Gear "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1525 GearShiftForce "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1525 GearChargeCutLv "AiM channel CC22, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1525 Lambda1 "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1525 Lambda2 "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1526 La1ShTrm "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1526 L2ShTrm "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1526 WheelSleep "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1526 TCPowerReduct "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1527 CamAIMRIn "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1527 CamAIMREx "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1527 CamPosRIn "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1527 CamPosREx "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1528 CamPosLIn "AiM channel CC33, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1528 CamPosLEx "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1528 CamAIMIn "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1528 CamAIMEx "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1529 CamPosIn "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1529 CamPosEx "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1529 EfficiencyPoint "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1529 LoadPoint "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1530 User1 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 User2 "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 User3 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1530 User4 "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 User5 "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 User6 "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 User7 "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1531 User8 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 User9 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 User10 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 User11 "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1532 User12 "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 User13 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 User14 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 User15 "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1533 User16 "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 User17 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 User18 "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 User19 "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1534 User20 "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 User21 "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 User22 "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1535 User23 "AiM channel CC63, 10 Hz, physical = raw*1+0";
+
+VAL_ 1524 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

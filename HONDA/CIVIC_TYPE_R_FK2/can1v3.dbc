@@ -1,0 +1,105 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HONDA_CIVIC_TYPE_R_FK2 AIM_LOGGER
+
+BO_ 316 HONDA_CIVIC_TYPE_R_FK2_13C: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ EngTorque : 8|16@1+ (0.2,0) [0|13107] "Nm"  AIM_LOGGER
+ SG_ EngDrvTorque : 24|16@1+ (0.2,0) [0|13107] "Nm"  AIM_LOGGER
+ SG_ PedalPos : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 342 HONDA_CIVIC_TYPE_R_FK2_156: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ SWAngle : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SWSpeed : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 380 HONDA_CIVIC_TYPE_R_FK2_17C: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ TPS : 0|8@1+ (0.4,0) [0|102] "deg"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BrakeSwOpen : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 422 HONDA_CIVIC_TYPE_R_FK2_1A6: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ FuelLevel : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 426 HONDA_CIVIC_TYPE_R_FK2_1AA: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ BrakePress : 48|12@1+ (0.239,-24.4) [-24.4|954.305] "bar"  AIM_LOGGER
+
+BO_ 538 HONDA_CIVIC_TYPE_R_FK2_21A: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ AccX : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ AccY : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 777 HONDA_CIVIC_TYPE_R_FK2_309: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ Speed1 : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Speed2 : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 800 HONDA_CIVIC_TYPE_R_FK2_320: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ OilTemp : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 804 HONDA_CIVIC_TYPE_R_FK2_324: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 846 HONDA_CIVIC_TYPE_R_FK2_34E: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ OilPress : 0|8@1+ (0.0379,0) [0|9.6645] "bar"  AIM_LOGGER
+ SG_ Boost : 8|8@1+ (0.033,-1.5) [-1.5|6.915] "bar"  AIM_LOGGER
+ SG_ Gear : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 1029 HONDA_CIVIC_TYPE_R_FK2_405: 8 HONDA_CIVIC_TYPE_R_FK2
+ SG_ OilPressWr : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ SG_ 316 EngTorque "AiM channel CC02, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 316 EngDrvTorque "AiM channel CC03, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 316 PedalPos "AiM channel CC01, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 342 SWAngle "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 342 SWSpeed "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 380 TPS "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 380 RPM "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 380 BrakeSwOpen "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 422 FuelLevel "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 426 BrakePress "AiM channel CC10, 10 Hz, physical = raw*0.239-24.4";
+CM_ SG_ 538 AccX "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 538 AccY "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 777 Speed1 "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 777 Speed2 "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 800 OilTemp "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 804 WaterTemp "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 804 IntakeAirTemp "AiM channel CC17, 10 Hz, physical = raw*1-40";
+CM_ SG_ 846 OilPress "AiM channel CC19, 10 Hz, physical = raw*0.0379+0";
+CM_ SG_ 846 Boost "AiM channel CC20, 10 Hz, physical = raw*0.033-1.5";
+CM_ SG_ 846 Gear "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1029 OilPressWr "AiM channel CC21, 10 Hz, physical = raw*1+0";
+
+VAL_ 846 Gear 15 "-" 16 "1" 26 "N" 32 "2" 48 "3" 64 "4" 80 "5" 96 "6" 97 "-" ;
+

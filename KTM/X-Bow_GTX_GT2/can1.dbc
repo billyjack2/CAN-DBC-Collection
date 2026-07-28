@@ -1,0 +1,119 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_X_Bow_GTX_GT2 AIM_LOGGER
+
+BO_ 1536 KTM_X_Bow_GTX_GT2_600: 9 KTM_X_Bow_GTX_GT2
+ SG_ Throttle_Pedal : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Throttle_Pos : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ Fuel_Used : 56|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+
+BO_ 1537 KTM_X_Bow_GTX_GT2_601: 8 KTM_X_Bow_GTX_GT2
+ SG_ Front_Brake_Pr : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Rear_Brake_Pr : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Turbo_Speed : 40|16@1+ (0.001,0) [0|65.535] "krpm"  AIM_LOGGER
+
+BO_ 1538 KTM_X_Bow_GTX_GT2_602: 9 KTM_X_Bow_GTX_GT2
+ SG_ Wheel_Speed_FR : 8|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FL : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RL : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 56|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 1539 KTM_X_Bow_GTX_GT2_603: 9 KTM_X_Bow_GTX_GT2
+ SG_ Ignition_Timing : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ Inlet_Air_Temp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Steering_Angle : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 1541 KTM_X_Bow_GTX_GT2_605: 9 KTM_X_Bow_GTX_GT2
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Inlet_Man_Press : 24|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ BlowOff_Press : 40|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ BlowOff_Temp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1542 KTM_X_Bow_GTX_GT2_606: 9 KTM_X_Bow_GTX_GT2
+ SG_ Coolant_Temp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Fuel_Temp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Gear : 40|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ Inlet_Manif_Flap : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 1552 KTM_X_Bow_GTX_GT2_610: 9 KTM_X_Bow_GTX_GT2
+ SG_ Fuel_Used_01 : 8|16@1+ (0.1,0) [0|6553.5] "l"  AIM_LOGGER
+ SG_ Fuel_Closed_Loop : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Gearbox_Temp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ Engine_Oil_Temp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 1553 KTM_X_Bow_GTX_GT2_611: 9 KTM_X_Bow_GTX_GT2
+ SG_ Engine_Oil_Press : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Fuel_Press : 24|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ EShift_Encod : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1556 KTM_X_Bow_GTX_GT2_614: 9 KTM_X_Bow_GTX_GT2
+ SG_ Boost_Press : 56|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / X-Bow GTX GT2, driver 02.00.00, bus mode 6";
+CM_ SG_ 1536 Throttle_Pedal "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1536 Throttle_Pos "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1536 Lambda "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1536 Fuel_Used "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Front_Brake_Pr "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Rear_Brake_Pr "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1537 Turbo_Speed "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1538 Wheel_Speed_FR "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 Wheel_Speed_FL "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 Wheel_Speed_RL "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1538 Wheel_Speed_RR "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 Ignition_Timing "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1539 Inlet_Air_Temp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1539 Steering_Angle "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1541 RPM "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1541 Inlet_Man_Press "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1541 BlowOff_Press "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1541 BlowOff_Temp "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 Coolant_Temp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 Fuel_Temp "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1542 Gear "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1542 Inlet_Manif_Flap "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 Fuel_Used_01 "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 Fuel_Closed_Loop "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 Gearbox_Temp "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1552 Engine_Oil_Temp "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1553 Engine_Oil_Press "AiM channel CC27, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1553 Fuel_Press "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1553 EShift_Encod "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1556 Boost_Press "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+
+

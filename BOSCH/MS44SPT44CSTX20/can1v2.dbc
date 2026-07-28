@@ -1,0 +1,175 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS44SPT44CSTX20 AIM_LOGGER
+
+BO_ 586 BOSCH_MS44SPT44CSTX20_24A: 9 BOSCH_MS44SPT44CSTX20
+ SG_ WhAbsFL : 8|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WhAbsFR : 24|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WhAbsRL : 40|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+ SG_ WhAbsRR : 56|16@1+ (0.05625,0) [0|3686.34] "km/h"  AIM_LOGGER
+
+BO_ 1472 BOSCH_MS44SPT44CSTX20_5C0: 8 BOSCH_MS44SPT44CSTX20
+ SG_ AbsSwSt : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BrkPr : 16|16@1+ (0.01525,0) [0|999.409] "bar"  AIM_LOGGER
+ SG_ BrakeSw : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1905 BOSCH_MS44SPT44CSTX20_771: 8 BOSCH_MS44SPT44CSTX20
+ SG_ TIBase : 0|8@1+ (0.01,0) [0|2.55] "ms"  AIM_LOGGER
+ SG_ TIMap : 16|8@1+ (0.01,0) [0|2.55] "ms"  AIM_LOGGER
+ SG_ IgnAng : 24|8@1+ (2.8125,0) [0|717.188] "deg"  AIM_LOGGER
+
+BO_ 1907 BOSCH_MS44SPT44CSTX20_773: 8 BOSCH_MS44SPT44CSTX20
+ SG_ IgnBase : 0|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+ SG_ IgnMap : 8|8@1+ (0.75,0) [0|191.25] "deg"  AIM_LOGGER
+ SG_ TDwell : 16|8@1+ (0.01,0) [0|2.55] "ms"  AIM_LOGGER
+ SG_ RPM : 33|15@1+ (1,0) [0|32767] "rpm"  AIM_LOGGER
+ SG_ ATH : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ DAth : 48|8@1+ (12,0) [0|3060] ""  AIM_LOGGER
+
+BO_ 1908 BOSCH_MS44SPT44CSTX20_774: 8 BOSCH_MS44SPT44CSTX20
+ SG_ Lambda1 : 32|8@1+ (0.00784313,0) [0|2] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 40|8@1+ (0.00784313,0) [0|2] "λ"  AIM_LOGGER
+
+BO_ 1909 BOSCH_MS44SPT44CSTX20_775: 8 BOSCH_MS44SPT44CSTX20
+ SG_ Speed : 15|9@1+ (1,0) [0|511] "km/h"  AIM_LOGGER
+
+BO_ 1911 BOSCH_MS44SPT44CSTX20_777: 8 BOSCH_MS44SPT44CSTX20
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ GearRatio : 16|8@1+ (0.0625,0) [0|15.9375] ""  AIM_LOGGER
+ SG_ GearCut : 24|8@1+ (51000,0) [0|1.3005e+07] "mV"  AIM_LOGGER
+ SG_ AccX : 40|8@1+ (0.0313725,0) [0|8] "g"  AIM_LOGGER
+ SG_ AccY : 48|8@1+ (0.0313725,0) [0|8] "g"  AIM_LOGGER
+ SG_ AccZ : 56|8@1+ (0.0313725,0) [0|8] "g"  AIM_LOGGER
+
+BO_ 1912 BOSCH_MS44SPT44CSTX20_778: 8 BOSCH_MS44SPT44CSTX20
+ SG_ TcSwPos : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1913 BOSCH_MS44SPT44CSTX20_779: 8 BOSCH_MS44SPT44CSTX20
+ SG_ ETB : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ APS : 16|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ P1 : 32|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ CamshaftPos : 40|8@1+ (0.5,0) [0|127.5] "deg"  AIM_LOGGER
+ SG_ BattVolt : 48|8@1+ (110.156,0) [0|28089.8] "mV"  AIM_LOGGER
+
+BO_ 1914 BOSCH_MS44SPT44CSTX20_77A: 8 BOSCH_MS44SPT44CSTX20
+ SG_ TcAct : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilLamp : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MIL : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LapTrigger : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1915 BOSCH_MS44SPT44CSTX20_77B: 8 BOSCH_MS44SPT44CSTX20
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TLa1 m3 : 8|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ PCrank m1 : 8|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ TLa2 m3 : 16|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ POil m1 : 16|8@1+ (0.0515464,0) [0|13.1443] "bar"  AIM_LOGGER
+ SG_ TMot m3 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ PWat m1 : 24|8@1+ (0.0515464,0) [0|13.1443] "bar"  AIM_LOGGER
+ SG_ TEx1 m3 : 32|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ FuelLit m2 : 32|16@1+ (0.00574712,0) [0|376.638] ""  AIM_LOGGER
+ SG_ TEx2 m3 : 40|8@1+ (5,-40) [-40|1235] "C"  AIM_LOGGER
+ SG_ TAir m2 : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ PAmb m1 : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ TFuel m2 : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ PFuel m1 : 48|8@1+ (0.0515464,0) [0|13.1443] "bar"  AIM_LOGGER
+ SG_ TOil m2 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MapPos m1 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1916 BOSCH_MS44SPT44CSTX20_77C: 8 BOSCH_MS44SPT44CSTX20
+ SG_ P22M : 8|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ P222MPwg : 24|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ P22Sp : 40|16@1+ (0.0001,0) [0|6.5535] "bar"  AIM_LOGGER
+ SG_ WGDCEvent : 48|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ WGD2Hold : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+
+CM_ SG_ 586 WhAbsFL "AiM channel CC01, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WhAbsFR "AiM channel CC02, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WhAbsRL "AiM channel CC03, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 586 WhAbsRR "AiM channel CC04, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 1472 AbsSwSt "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 BrkPr "AiM channel CC06, 10 Hz, physical = raw*0.01525+0";
+CM_ SG_ 1472 BrakeSw "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1905 TIBase "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1905 TIMap "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1905 IgnAng "AiM channel CC10, 10 Hz, physical = raw*2.8125+0";
+CM_ SG_ 1907 IgnBase "AiM channel CC14, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 1907 IgnMap "AiM channel CC15, 10 Hz, physical = raw*0.75+0";
+CM_ SG_ 1907 TDwell "AiM channel CC16, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1907 RPM "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1907 ATH "AiM channel CC12, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1907 DAth "AiM channel CC13, 10 Hz, physical = raw*12+0";
+CM_ SG_ 1908 Lambda1 "AiM channel CC17, 10 Hz, physical = raw*0.00784313+0";
+CM_ SG_ 1908 Lambda2 "AiM channel CC18, 10 Hz, physical = raw*0.00784313+0";
+CM_ SG_ 1909 Speed "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1911 Gear "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1911 GearRatio "AiM channel CC21, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1911 GearCut "AiM channel CC22, 10 Hz, physical = raw*51000+0";
+CM_ SG_ 1911 AccX "AiM channel CC23, 10 Hz, physical = raw*0.0313725+0";
+CM_ SG_ 1911 AccY "AiM channel CC24, 10 Hz, physical = raw*0.0313725+0";
+CM_ SG_ 1911 AccZ "AiM channel CC25, 10 Hz, physical = raw*0.0313725+0";
+CM_ SG_ 1912 TcSwPos "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1913 ETB "AiM channel CC27, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 APS "AiM channel CC28, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 P1 "AiM channel CC29, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1913 CamshaftPos "AiM channel CC30, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1913 BattVolt "AiM channel CC31, 10 Hz, physical = raw*110.156+0";
+CM_ SG_ 1914 TcAct "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 OilLamp "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 MIL "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1914 LapTrigger "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1915 TLa1 "AiM channel CC44, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 PCrank "AiM channel CC45, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1915 TLa2 "AiM channel CC43, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 POil "AiM channel CC46, 10 Hz, physical = raw*0.0515464+0";
+CM_ SG_ 1915 TMot "AiM channel CC40, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 PWat "AiM channel CC47, 10 Hz, physical = raw*0.0515464+0";
+CM_ SG_ 1915 TEx1 "AiM channel CC41, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 FuelLit "AiM channel CC39, 10 Hz, physical = raw*0.00574712+0";
+CM_ SG_ 1915 TEx2 "AiM channel CC42, 10 Hz, physical = raw*5-40";
+CM_ SG_ 1915 TAir "AiM channel CC38, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 PAmb "AiM channel CC48, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1915 TFuel "AiM channel CC36, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 PFuel "AiM channel CC49, 10 Hz, physical = raw*0.0515464+0";
+CM_ SG_ 1915 TOil "AiM channel CC37, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1915 MapPos "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1916 P22M "AiM channel CC51, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1916 P222MPwg "AiM channel CC52, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1916 P22Sp "AiM channel CC53, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 1916 WGDCEvent "AiM channel CC54, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 1916 WGD2Hold "AiM channel CC55, 10 Hz, physical = raw*0.392157+0";
+
+

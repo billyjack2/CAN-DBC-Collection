@@ -1,0 +1,83 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NISSAN_GT_R_GT3_048_SMC AIM_LOGGER
+
+BO_ 8 NISSAN_GT_R_GT3_048_SMC_008: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_AnaPedal : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 13 NISSAN_GT_R_GT3_048_SMC_00D: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_Twater : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 64 NISSAN_GT_R_GT3_048_SMC_040: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_Lambda_L : 24|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+
+BO_ 112 NISSAN_GT_R_GT3_048_SMC_070: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 128 NISSAN_GT_R_GT3_048_SMC_080: 9 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_FuelCons : 56|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+BO_ 136 NISSAN_GT_R_GT3_048_SMC_088: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_Gear : 24|16@1+ (1,-1) [-1|65534] "gear"  AIM_LOGGER
+
+BO_ 368 NISSAN_GT_R_GT3_048_SMC_170: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_Pbrake_F : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 371 NISSAN_GT_R_GT3_048_SMC_173: 8 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_Steering : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+BO_ 372 NISSAN_GT_R_GT3_048_SMC_174: 9 NISSAN_GT_R_GT3_048_SMC
+ SG_ Team_WspFR : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspFL : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol NISSAN / GT-R_GT3_048_SMC, driver 02.00.01, bus mode 6";
+CM_ SG_ 8 Team_AnaPedal "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 13 Team_Twater "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 64 Team_Lambda_L "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 112 Team_RPM "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 Team_FuelCons "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 136 Team_Gear "AiM channel CC21, 10 Hz, physical = raw*1-1";
+CM_ SG_ 368 Team_Pbrake_F "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 371 Team_Steering "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 372 Team_WspFR "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Team_WspFL "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Team_WspRL "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 Team_WspRR "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+
+

@@ -1,0 +1,86 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_FIESTA_ST150 AIM_LOGGER
+
+BO_ 513 FORD_FIESTA_ST150_201: 8 FORD_FIESTA_ST150
+ SG_ ECU_RPM : 10|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ ECU_SPEED : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_PPS : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 560 FORD_FIESTA_ST150_230: 8 FORD_FIESTA_ST150
+ SG_ ECU_GEAR : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1045 FORD_FIESTA_ST150_415: 8 FORD_FIESTA_ST150
+ SG_ ECU_ABS_LAMP : 44|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+
+BO_ 1047 FORD_FIESTA_ST150_417: 8 FORD_FIESTA_ST150
+ SG_ ECU_TC_EVENT : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1056 FORD_FIESTA_ST150_420: 8 FORD_FIESTA_ST150
+ SG_ ECU_ENG_TMP : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_MIL : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_FAIL_SAFE : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_ETC_LAMP : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1072 FORD_FIESTA_ST150_430: 8 FORD_FIESTA_ST150
+ SG_ ECU_FUEL_LEV : 0|8@1+ (0.434783,-5.2) [-5.2|105.67] "%"  AIM_LOGGER
+
+BO_ 1200 FORD_FIESTA_ST150_4B0: 9 FORD_FIESTA_ST150
+ SG_ ECU_WS_FL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / FIESTA ST150, driver 02.00.01, bus mode 6";
+CM_ SG_ 513 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 ECU_SPEED "AiM channel CC02, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 513 ECU_PPS "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 560 ECU_GEAR "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1045 ECU_ABS_LAMP "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1047 ECU_TC_EVENT "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ECU_ENG_TMP "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 ECU_MIL "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ECU_FAIL_SAFE "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 ECU_ETC_LAMP "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1072 ECU_FUEL_LEV "AiM channel CC11, 10 Hz, physical = raw*0.434783-5.2";
+CM_ SG_ 1200 ECU_WS_FL "AiM channel CC12, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 ECU_WS_FR "AiM channel CC13, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 ECU_WS_RL "AiM channel CC14, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 ECU_WS_RR "AiM channel CC15, 10 Hz, physical = raw*0.01-100";
+
+VAL_ 560 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

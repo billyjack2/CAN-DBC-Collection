@@ -1,0 +1,113 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HONDA_FK8 AIM_LOGGER
+
+BO_ 304 HONDA_FK8_130: 8 HONDA_FK8
+ SG_ MAP1 : 8|16@1+ (0.001,0) [0|65.535] "psi"  AIM_LOGGER
+ SG_ MAP2 : 24|16@1+ (0.0001,0) [0|6.5535] "psi"  AIM_LOGGER
+ SG_ PedalPosition2 : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Nuetral_SW : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Reverse_SW : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Clutch_SW : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 330 HONDA_FK8_14A: 8 HONDA_FK8
+ SG_ Steering_angle : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Steering_speed : 24|16@1+ (1,0) [0|65535] "deg/s"  AIM_LOGGER
+ SG_ SteeringWheelAng : 48|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 380 HONDA_FK8_17C: 8 HONDA_FK8
+ SG_ PedalPosition1 : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 420 HONDA_FK8_1A4: 8 HONDA_FK8
+ SG_ Brake_Pressure : 8|16@1+ (0.239,-24.4) [-24.4|15638.5] "bar"  AIM_LOGGER
+
+BO_ 464 HONDA_FK8_1D0: 10 HONDA_FK8
+ SG_ Speed_FL : 9|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ Speed_FR : 26|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ Speed_RL : 43|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ Speed_RR : 60|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 476 HONDA_FK8_1DC: 8 HONDA_FK8
+ SG_ Engine : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Mode_select : 52|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 506 HONDA_FK8_1FA: 8 HONDA_FK8
+ SG_ Collision_Mitiga : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 777 HONDA_FK8_309: 8 HONDA_FK8
+ SG_ Vehicle_Speed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 804 HONDA_FK8_324: 8 HONDA_FK8
+ SG_ Water_Temp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IntakeAirTemp : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ Traction_Control : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 806 HONDA_FK8_326: 8 HONDA_FK8
+ SG_ Left_Blinker : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Right_Blinker : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 891 HONDA_FK8_37B: 8 HONDA_FK8
+ SG_ Lights : 34|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol HONDA / FK8, driver 02.00.00, bus mode 6";
+CM_ SG_ 304 MAP1 "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 304 MAP2 "AiM channel CC03, 10 Hz, physical = raw*0.0001+0";
+CM_ SG_ 304 PedalPosition2 "AiM channel CC01, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 304 Nuetral_SW "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 304 Reverse_SW "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 304 Clutch_SW "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 330 Steering_angle "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 330 Steering_speed "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 330 SteeringWheelAng "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 380 PedalPosition1 "AiM channel CC10, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 420 Brake_Pressure "AiM channel CC11, 10 Hz, physical = raw*0.239-24.4";
+CM_ SG_ 464 Speed_FL "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 Speed_FR "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 Speed_RL "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 464 Speed_RR "AiM channel CC15, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 476 Engine "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 476 Mode_select "AiM channel CC17, 10 Hz, identity";
+CM_ SG_ 506 Collision_Mitiga "AiM channel CC18, 10 Hz, identity";
+CM_ SG_ 777 Vehicle_Speed "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 804 Water_Temp "AiM channel CC20, 10 Hz, physical = raw*1-40";
+CM_ SG_ 804 IntakeAirTemp "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 804 Traction_Control "AiM channel CC22, 10 Hz, identity";
+CM_ SG_ 806 Left_Blinker "AiM channel CC24, 10 Hz, identity";
+CM_ SG_ 806 Right_Blinker "AiM channel CC23, 10 Hz, identity";
+CM_ SG_ 891 Lights "AiM channel CC25, 10 Hz, physical = raw*1+0";
+
+

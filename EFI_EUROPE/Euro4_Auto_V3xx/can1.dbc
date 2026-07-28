@@ -1,0 +1,178 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EFI_EUROPE_Euro4_Auto_V3xx AIM_LOGGER
+
+BO_ 768 EFI_EUROPE_Euro4_Auto_V3xx_300: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotPos1 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Trim_Slip : 24|8@1+ (1,-100) [-100|155] "%"  AIM_LOGGER
+ SG_ ManifAirPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ LNR1 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 769 EFI_EUROPE_Euro4_Auto_V3xx_301: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ DFarf : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ DMAP : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ AccelEnrich : 40|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ LNR2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 770 EFI_EUROPE_Euro4_Auto_V3xx_302: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ VehSpd : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ DrAxSpd : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ Slip_Calc : 40|16@1+ (0.196078,0) [0|12850] "%"  AIM_LOGGER
+ SG_ OSaSlip : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 771 EFI_EUROPE_Euro4_Auto_V3xx_303: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ TPS1_ETBCAN : 8|16@1+ (0.0977517,0) [0|6406.16] "%"  AIM_LOGGER
+ SG_ TPS2_ETBCAN : 24|16@1+ (0.0977517,0) [0|6406.16] "%"  AIM_LOGGER
+ SG_ EngineRunTime : 40|16@1+ (59999.9,0) [0|3.93209e+09] "min"  AIM_LOGGER
+ SG_ TotalEngineRunT : 56|16@1+ (59999.9,0) [0|3.93209e+09] "min"  AIM_LOGGER
+
+BO_ 772 EFI_EUROPE_Euro4_Auto_V3xx_304: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ TErogBase : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ TErog : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ SparkAdvBase : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ SparkAdvance : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 773 EFI_EUROPE_Euro4_Auto_V3xx_305: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ Lambda1 : 0|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ Lambda2 : 8|8@1+ (0.00784314,0) [0|2] "λ"  AIM_LOGGER
+ SG_ KFuelLearn : 24|16@1+ (0.003,0) [0|196.605] "%"  AIM_LOGGER
+ SG_ CLC1 : 40|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ CLC2 : 56|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+
+BO_ 774 EFI_EUROPE_Euro4_Auto_V3xx_306: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ GearShiftTime : 24|16@1+ (0.2,0) [0|13107] "ms"  AIM_LOGGER
+ SG_ OilPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 775 EFI_EUROPE_Euro4_Auto_V3xx_307: 8 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ BaroPress : 8|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ LNR3 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LNR4 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 776 EFI_EUROPE_Euro4_Auto_V3xx_308: 8 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ BattVoltDir : 8|16@1+ (17.5953,0) [0|1.15311e+06] "V"  AIM_LOGGER
+ SG_ BattVoltKey : 24|16@1+ (7.84314,0) [0|514000] "V"  AIM_LOGGER
+
+BO_ 777 EFI_EUROPE_Euro4_Auto_V3xx_309: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ LNR5 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ LNR6 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 778 EFI_EUROPE_Euro4_Auto_V3xx_30A: 8 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ PitLineActive : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ LaunchActive : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CutOffActive : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TC_Active : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Out1Active : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Out2Active : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Out3Active : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 779 EFI_EUROPE_Euro4_Auto_V3xx_30B: 8 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ WaterTemp : 0|8@1+ (0.627451,-10) [-10|150] "C"  AIM_LOGGER
+ SG_ OilTemp : 8|8@1+ (0.627451,-10) [-10|150] "C"  AIM_LOGGER
+ SG_ TempInput : 16|8@1+ (0.627451,-10) [-10|150] "C"  AIM_LOGGER
+ SG_ AirTemp : 24|8@1+ (0.627451,-10) [-10|150] "C"  AIM_LOGGER
+ SG_ KFuelCal : 48|8@1+ (0.00784314,0) [0|2] ""  AIM_LOGGER
+
+BO_ 780 EFI_EUROPE_Euro4_Auto_V3xx_30C: 8 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ ConsumoFuel : 8|16@1+ (0.01,1) [1|656.35] "l"  AIM_LOGGER
+
+BO_ 781 EFI_EUROPE_Euro4_Auto_V3xx_30D: 9 EFI_EUROPE_Euro4_Auto_V3xx
+ SG_ SpeedFR : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol EFI_EUROPE / Euro4_Auto_V3xx, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 ThrotPos1 "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 768 Trim_Slip "AiM channel CC04, 10 Hz, physical = raw*1-100";
+CM_ SG_ 768 ManifAirPress "AiM channel CC02, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 LNR1 "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 DFarf "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 DMAP "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 AccelEnrich "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 LNR2 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 VehSpd "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 DrAxSpd "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Slip_Calc "AiM channel CC13, 10 Hz, physical = raw*0.196078+0";
+CM_ SG_ 770 OSaSlip "AiM channel CC11, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 771 TPS1_ETBCAN "AiM channel CC14, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 771 TPS2_ETBCAN "AiM channel CC15, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 771 EngineRunTime "AiM channel CC16, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 771 TotalEngineRunT "AiM channel CC17, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 772 TErogBase "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 TErog "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 SparkAdvBase "AiM channel CC20, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 772 SparkAdvance "AiM channel CC21, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 773 Lambda1 "AiM channel CC22, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 773 Lambda2 "AiM channel CC23, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 773 KFuelLearn "AiM channel CC24, 10 Hz, physical = raw*0.003+0";
+CM_ SG_ 773 CLC1 "AiM channel CC25, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 773 CLC2 "AiM channel CC26, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 774 Gear "AiM channel CC27, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 774 GearShiftTime "AiM channel CC30, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 774 OilPress "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 774 FuelPress "AiM channel CC29, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 BaroPress "AiM channel CC31, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 LNR3 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 LNR4 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 BattVoltDir "AiM channel CC34, 10 Hz, physical = raw*17.5953+0";
+CM_ SG_ 776 BattVoltKey "AiM channel CC35, 10 Hz, physical = raw*7.84314+0";
+CM_ SG_ 777 LNR5 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 777 LNR6 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 PitLineActive "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 LaunchActive "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 CutOffActive "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 TC_Active "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 Out1Active "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 Out2Active "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 778 Out3Active "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 779 WaterTemp "AiM channel CC46, 10 Hz, physical = raw*0.627451-10";
+CM_ SG_ 779 OilTemp "AiM channel CC45, 10 Hz, physical = raw*0.627451-10";
+CM_ SG_ 779 TempInput "AiM channel CC49, 10 Hz, physical = raw*0.627451-10";
+CM_ SG_ 779 AirTemp "AiM channel CC47, 10 Hz, physical = raw*0.627451-10";
+CM_ SG_ 779 KFuelCal "AiM channel CC48, 10 Hz, physical = raw*0.00784314+0";
+CM_ SG_ 780 ConsumoFuel "AiM channel CC50, 10 Hz, physical = raw*0.01+1";
+CM_ SG_ 781 SpeedFR "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 781 SpeedRR "AiM channel CC54, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 781 SpeedFL "AiM channel CC51, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 781 SpeedRL "AiM channel CC53, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 774 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

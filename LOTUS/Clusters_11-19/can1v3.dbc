@@ -1,0 +1,179 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LOTUS_Clusters_11_19 AIM_LOGGER
+
+BO_ 133 LOTUS_Clusters_11_19_085: 8 LOTUS_Clusters_11_19
+ SG_ ECU_STEER_ANG : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ ECU_STEER_SPD : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+ SG_ SAS_flags : 24|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 162 LOTUS_Clusters_11_19_0A2: 8 LOTUS_Clusters_11_19
+ SG_ ECU_WS_FL : 0|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FR : 14|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ ECU_VEH_SPD : 28|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 164 LOTUS_Clusters_11_19_0A4: 8 LOTUS_Clusters_11_19
+ SG_ ECU_WS_RL : 0|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 14|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+ SG_ ECU_BRK_LIGHT : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 168 LOTUS_Clusters_11_19_0A8: 8 LOTUS_Clusters_11_19
+ SG_ ESP_ABS_ASR : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_SYS_STATE : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_SPORT_RACE_L : 10|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ ECU_MODE : 11|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 183 LOTUS_Clusters_11_19_0B7: 8 LOTUS_Clusters_11_19
+ SG_ ECU_TRQ_RED : 0|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ ECU_TRQ_INCR : 12|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+ SG_ ECU_ASR_STAT : 24|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 199 LOTUS_Clusters_11_19_0C7: 8 LOTUS_Clusters_11_19
+ SG_ ECU_GEAR : 40|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 258 LOTUS_Clusters_11_19_102: 8 LOTUS_Clusters_11_19
+ SG_ ECU_TRQ : 0|12@1+ (0.25,0) [0|1023.75] "Nm"  AIM_LOGGER
+ SG_ ECU_APPLY_TRQ : 12|12@1+ (0.25,400) [400|1423.75] "Nm"  AIM_LOGGER
+
+BO_ 276 LOTUS_Clusters_11_19_114: 8 LOTUS_Clusters_11_19
+ SG_ ECU_RPM : 0|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ ECU_PPS : 24|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ SW1 : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_CRUISE_CTRL_ : 34|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_CLUTCH_SW : 36|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_ESP_ASR_SPOR : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_BRAKE_SW : 40|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ ECU_RACE_SW_01 : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_RACE_SW : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 592 LOTUS_Clusters_11_19_250: 8 LOTUS_Clusters_11_19
+ SG_ GearboxTemp : 40|8@1+ (1,-0) [-0|255] "C"  AIM_LOGGER
+
+BO_ 771 LOTUS_Clusters_11_19_303: 8 LOTUS_Clusters_11_19
+ SG_ ECU_ACC_Y : 44|12@1+ (0.0020385,-4.1768) [-4.1768|4.17086] "g"  AIM_LOGGER
+ SG_ ECU_YAW : 48|12@1+ (0.08,-163.84) [-163.84|163.76] "deg/s"  AIM_LOGGER
+
+BO_ 1024 LOTUS_Clusters_11_19_400: 8 LOTUS_Clusters_11_19
+ SG_ ECU_FUELCONS : 12|12@1+ (1e-05,0) [0|0.04095] "l/s"  AIM_LOGGER
+ SG_ ECU_FUEL_LAMP : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_FUEL_LEV : 32|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+ SG_ ECU_ENG_TMP : 40|8@1+ (0.625,-40) [-40|119.375] "C"  AIM_LOGGER
+ SG_ ECU_DASH_LAMP : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1025 LOTUS_Clusters_11_19_401: 8 LOTUS_Clusters_11_19
+ SG_ TXT_ON : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LTC : 1|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ Char_1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_3 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_4 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_6 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Char_7 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2024 LOTUS_Clusters_11_19_7E8: 8 LOTUS_Clusters_11_19
+ SG_ MUX M : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_INT_AIR_T m16655 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ECU_MAP m16651 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ ECU_TIME_ADV m16654 : 24|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ ECU_TPS m16657 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ECU_CALC_LOAD m16644 : 24|8@1+ (0.391304,0) [0|99.7826] "%"  AIM_LOGGER
+ SG_ ECU_ACT_ENG_TRQ m16738 : 24|8@1+ (1,-125) [-125|130] "%"  AIM_LOGGER
+ SG_ ECU_LAMBDA m16660 : 24|8@1+ (5,0) [0|1275] "V"  AIM_LOGGER
+ SG_ ECU_ABS_LOAD_VAL m16678 : 32|16@1+ (0.391304,0) [0|25644.1] "%"  AIM_LOGGER
+ SG_ ECU_MAF m16656 : 32|16@1+ (1e-05,0) [0|0.65535] "g/s"  AIM_LOGGER
+
+
+CM_ "AiM protocol LOTUS / Clusters_11-19, driver 03.00.06, bus mode 6";
+CM_ SG_ 133 ECU_STEER_ANG "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 133 ECU_STEER_SPD "AiM channel CC01, 10 Hz, physical = raw*4+0";
+CM_ SG_ 133 SAS_flags "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 162 ECU_WS_FL "AiM channel CC05, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 162 ECU_WS_FR "AiM channel CC06, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 162 ECU_VEH_SPD "AiM channel CC04, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 ECU_WS_RL "AiM channel CC07, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 ECU_WS_RR "AiM channel CC08, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 ECU_BRK_LIGHT "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ESP_ABS_ASR "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ECU_SYS_STATE "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ECU_SPORT_RACE_L "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 168 ECU_MODE "AiM channel CC13, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 183 ECU_TRQ_RED "AiM channel CC14, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 183 ECU_TRQ_INCR "AiM channel CC15, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 183 ECU_ASR_STAT "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 199 ECU_GEAR "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 258 ECU_TRQ "AiM channel CC18, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 ECU_APPLY_TRQ "AiM channel CC19, 10 Hz, physical = raw*0.25+400";
+CM_ SG_ 276 ECU_RPM "AiM channel CC20, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 276 ECU_PPS "AiM channel CC21, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 276 SW1 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_CRUISE_CTRL_ "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_CLUTCH_SW "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_ESP_ASR_SPOR "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_BRAKE_SW "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_RACE_SW_01 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 276 ECU_RACE_SW "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 592 GearboxTemp "AiM channel CC29, 10 Hz, physical = raw*1-0";
+CM_ SG_ 771 ECU_ACC_Y "AiM channel CC30, 10 Hz, physical = raw*0.0020385-4.1768";
+CM_ SG_ 771 ECU_YAW "AiM channel CC31, 10 Hz, physical = raw*0.08-163.84";
+CM_ SG_ 1024 ECU_FUELCONS "AiM channel CC34, 10 Hz, physical = raw*1e-05+0";
+CM_ SG_ 1024 ECU_FUEL_LAMP "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1024 ECU_FUEL_LEV "AiM channel CC33, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 1024 ECU_ENG_TMP "AiM channel CC32, 10 Hz, physical = raw*0.625-40";
+CM_ SG_ 1024 ECU_DASH_LAMP "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 TXT_ON "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 LTC "AiM channel CC45, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1025 Char_1 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_2 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_3 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_4 "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_5 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_6 "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1025 Char_7 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 ECU_INT_AIR_T "AiM channel CC47, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 ECU_MAP "AiM channel CC47, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 ECU_TIME_ADV "AiM channel CC48, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 2024 ECU_TPS "AiM channel CC51, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 ECU_CALC_LOAD "AiM channel CC46, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 2024 ECU_ACT_ENG_TRQ "AiM channel CC50, 10 Hz, physical = raw*1-125";
+CM_ SG_ 2024 ECU_LAMBDA "AiM channel CC48, 10 Hz, physical = raw*5+0";
+CM_ SG_ 2024 ECU_ABS_LOAD_VAL "AiM channel CC49, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 2024 ECU_MAF "AiM channel CC50, 10 Hz, physical = raw*1e-05+0";
+
+VAL_ 168 ECU_MODE 0 "Norm" 1 "Sprt" 2 "Hold" 3 "Sprt" 4 "Race" ;
+VAL_ 199 ECU_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "-" 8 "-" 9 "P" 10 "R" 11 "-" ;
+VAL_ 1025 LTC 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "12" 126 "OFF" ;
+

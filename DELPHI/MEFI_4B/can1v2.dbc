@@ -1,0 +1,78 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DELPHI_MEFI_4B AIM_LOGGER
+
+BO_ 2364539904 DELPHI_MEFI_4B_CF00400: 8 DELPHI_MEFI_4B
+ SG_ RPM2 : 24|16@1+ (0.125,0) [0|8191.88] ""  AIM_LOGGER
+
+BO_ 2432688384 DELPHI_MEFI_4B_10FFE100: 8 DELPHI_MEFI_4B
+ SG_ MapVolts : 8|8@1+ (19.5312,0) [0|4980.47] "mV"  AIM_LOGGER
+ SG_ MAP : 16|8@1+ (0.00369004,0.1) [0.1|1.04096] "bar"  AIM_LOGGER
+
+BO_ 2499795968 DELPHI_MEFI_4B_14FFDC00: 8 DELPHI_MEFI_4B
+ SG_ MUX M : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Speed m1 : 8|16@1+ (0.00628516,0) [0|411.898] "km/h"  AIM_LOGGER
+ SG_ FTemp m2 : 8|8@1+ (-2.24021,163.4) [-407.853|163.4] "C"  AIM_LOGGER
+ SG_ MAT m2 : 16|8@1+ (-2.24021,163.4) [-407.853|163.4] "C"  AIM_LOGGER
+ SG_ RPM m0 : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ FuelCons m1 : 24|16@1+ (4.10743e-06,0) [0|0.269181] "UKgal/h"  AIM_LOGGER
+ SG_ RuntimeMin m2 : 24|32@1+ (1000,0) [0|4.29497e+12] "h"  AIM_LOGGER
+ SG_ ECT m0 : 40|8@1+ (0.750188,-40) [-40|151.298] "C"  AIM_LOGGER
+ SG_ Status m1 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ EIV m0 : 48|8@1+ (100,0) [0|25500] "mV"  AIM_LOGGER
+ SG_ FuelPress m1 : 48|8@1+ (0.0418802,-0.911141) [-0.911141|9.76831] "bar"  AIM_LOGGER
+ SG_ EOP m0 : 56|8@1+ (0.0418802,-0.911141) [-0.911141|9.76831] "bar"  AIM_LOGGER
+ SG_ EGRFB m1 : 56|8@1+ (19.5312,0) [0|4980.47] "V"  AIM_LOGGER
+
+
+CM_ "AiM protocol DELPHI / MEFI 4B, driver 02.00.12, bus mode 6";
+CM_ SG_ 2364539904 RPM2 "AiM channel CC01, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 2432688384 MapVolts "AiM channel CC02, 10 Hz, physical = raw*19.5312+0";
+CM_ SG_ 2432688384 MAP "AiM channel CC03, 10 Hz, physical = raw*0.00369004+0.1";
+CM_ SG_ 2499795968 Speed "AiM channel CC08, 10 Hz, physical = raw*0.00628516+0";
+CM_ SG_ 2499795968 FTemp "AiM channel CC14, 10 Hz, physical = raw*-2.24021+163.4";
+CM_ SG_ 2499795968 MAT "AiM channel CC13, 10 Hz, physical = raw*-2.24021+163.4";
+CM_ SG_ 2499795968 RPM "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2499795968 FuelCons "AiM channel CC09, 10 Hz, physical = raw*4.10743e-06+0";
+CM_ SG_ 2499795968 RuntimeMin "AiM channel CC15, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 2499795968 ECT "AiM channel CC05, 10 Hz, physical = raw*0.750188-40";
+CM_ SG_ 2499795968 Status "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2499795968 EIV "AiM channel CC06, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2499795968 FuelPress "AiM channel CC11, 10 Hz, physical = raw*0.0418802-0.911141";
+CM_ SG_ 2499795968 EOP "AiM channel CC07, 10 Hz, physical = raw*0.0418802-0.911141";
+CM_ SG_ 2499795968 EGRFB "AiM channel CC12, 10 Hz, physical = raw*19.5312+0";
+
+

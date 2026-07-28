@@ -1,0 +1,81 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TEXYS_IRN4C AIM_LOGGER
+
+BO_ 1008 TEXYS_IRN4C_3F0: 9 TEXYS_IRN4C
+ SG_ IR_1 : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_2 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_3 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_4 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1012 TEXYS_IRN4C_3F4: 9 TEXYS_IRN4C
+ SG_ IR_5 : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_6 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_7 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_8 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1016 TEXYS_IRN4C_3F8: 9 TEXYS_IRN4C
+ SG_ IR_9 : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_10 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_11 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_12 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1020 TEXYS_IRN4C_3FC: 9 TEXYS_IRN4C
+ SG_ IR_13 : 8|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_14 : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_15 : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ IR_16 : 56|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol TEXYS / IRN4C, driver 00.01.01, bus mode ?";
+CM_ SG_ 1008 IR_1 "AiM channel ECU 1, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1008 IR_2 "AiM channel ECU 2, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1008 IR_3 "AiM channel ECU 3, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1008 IR_4 "AiM channel ECU 4, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1012 IR_5 "AiM channel ECU 5, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1012 IR_6 "AiM channel ECU 6, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1012 IR_7 "AiM channel ECU 7, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1012 IR_8 "AiM channel ECU 8, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1016 IR_9 "AiM channel ECU 9, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1016 IR_10 "AiM channel ECU 10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1016 IR_11 "AiM channel ECU 11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1016 IR_12 "AiM channel ECU 12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1020 IR_13 "AiM channel ECU 13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1020 IR_14 "AiM channel ECU 14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1020 IR_15 "AiM channel ECU 15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1020 IR_16 "AiM channel ECU 16, 10 Hz, physical = raw*0.1+0";
+
+

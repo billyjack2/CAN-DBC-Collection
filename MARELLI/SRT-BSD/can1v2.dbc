@@ -1,0 +1,77 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_SRT_BSD AIM_LOGGER
+
+BO_ 512 MARELLI_SRT_BSD_200: 8 MARELLI_SRT_BSD
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ SpeedFront : 24|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ TPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ TCSwPos : 56|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+
+BO_ 516 MARELLI_SRT_BSD_204: 9 MARELLI_SRT_BSD
+ SG_ BrakePress : 8|16@1+ (0.000662252,-4) [-4|39.4007] "bar"  AIM_LOGGER
+ SG_ WaterTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 520 MARELLI_SRT_BSD_208: 9 MARELLI_SRT_BSD
+ SG_ TCRetard : 8|16@1+ (0.5,0) [0|32767.5] "deg"  AIM_LOGGER
+ SG_ TCCut : 24|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ AirT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ WheelCorr : 56|16@1+ (0.5,0) [0|32767.5] "deg"  AIM_LOGGER
+
+BO_ 774 MARELLI_SRT_BSD_306: 8 MARELLI_SRT_BSD
+ SG_ LeanAngle : 24|16@1+ (0.01,0) [0|655.35] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / SRT-BSD, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 SpeedFront "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TPS "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 Gear "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TCSwPos "AiM channel CC05, 10 Hz, physical = raw*1+1";
+CM_ SG_ 516 BrakePress "AiM channel CC07, 10 Hz, physical = raw*0.000662252-4";
+CM_ SG_ 516 WaterTemp "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 OilPress "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 FuelPress "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 520 TCRetard "AiM channel CC10, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 520 TCCut "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 AirT "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 520 WheelCorr "AiM channel CC13, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 774 LeanAngle "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+
+

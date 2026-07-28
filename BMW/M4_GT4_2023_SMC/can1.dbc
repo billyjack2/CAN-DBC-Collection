@@ -1,0 +1,63 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_M4_GT4_2023_SMC AIM_LOGGER
+
+BO_ 1021 BMW_M4_GT4_2023_SMC_3FD: 8 BMW_M4_GT4_2023_SMC
+ SG_ Team_Gear : 12|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1792 BMW_M4_GT4_2023_SMC_700: 8 BMW_M4_GT4_2023_SMC
+ SG_ Team_RPM : 0|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ Team_Speed : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 1794 BMW_M4_GT4_2023_SMC_702: 8 BMW_M4_GT4_2023_SMC
+ SG_ Team_Pbrake_F : 8|12@1+ (0.04,0) [0|163.8] "bar"  AIM_LOGGER
+ SG_ Team_Pbrake_R : 20|12@1+ (0.04,0) [0|163.8] "bar"  AIM_LOGGER
+ SG_ Team_Steering : 40|16@1+ (-0.1,-2000) [-8553.5|-2000] "deg"  AIM_LOGGER
+
+BO_ 1809 BMW_M4_GT4_2023_SMC_711: 8 BMW_M4_GT4_2023_SMC
+ SG_ Team_AnaPedal : 0|12@1+ (0.025,0) [0|102.375] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / M4 GT4 2023 SMC, driver 02.00.05, bus mode 6";
+CM_ SG_ 1021 Team_Gear "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 1792 Team_RPM "AiM channel CC02, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 1792 Team_Speed "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 Team_Pbrake_F "AiM channel CC04, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 1794 Team_Pbrake_R "AiM channel CC05, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 1794 Team_Steering "AiM channel CC06, 10 Hz, physical = raw*-0.1-2000";
+CM_ SG_ 1809 Team_AnaPedal "AiM channel CC07, 10 Hz, physical = raw*0.025+0";
+
+

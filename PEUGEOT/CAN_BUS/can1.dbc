@@ -1,0 +1,84 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PEUGEOT_CAN_BUS AIM_LOGGER
+
+BO_ 520 PEUGEOT_CAN_BUS_208: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_RPM : 11|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+ SG_ CAN_PPS : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ CAN_BRAKE_SW : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 773 PEUGEOT_CAN_BUS_305: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_STEER_ANG : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CAN_STEER_SP : 16|8@1+ (4,0) [0|1020] "deg/s"  AIM_LOGGER
+
+BO_ 781 PEUGEOT_CAN_BUS_30D: 9 PEUGEOT_CAN_BUS
+ SG_ CAN_SPEED_FR : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ CAN_SPEED_FL : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ CAN_SPEED_RR : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ CAN_SPEED_RL : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 841 PEUGEOT_CAN_BUS_349: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_GEAR_MAN : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ CAN_GEAR : 28|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 909 PEUGEOT_CAN_BUS_38D: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_SPEED_VEH : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 973 PEUGEOT_CAN_BUS_3CD: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_BRAKE_PR : 40|8@1+ (1,-34) [-34|221] "bar"  AIM_LOGGER
+
+BO_ 1160 PEUGEOT_CAN_BUS_488: 8 PEUGEOT_CAN_BUS
+ SG_ CAN_ECT : 0|8@1+ (1.1,-48) [-48|232.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol PEUGEOT / CAN_BUS, driver 02.00.01, bus mode 6";
+CM_ SG_ 520 CAN_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 CAN_PPS "AiM channel CC02, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 520 CAN_BRAKE_SW "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 CAN_STEER_ANG "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 CAN_STEER_SP "AiM channel CC05, 10 Hz, physical = raw*4+0";
+CM_ SG_ 781 CAN_SPEED_FR "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 781 CAN_SPEED_FL "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 781 CAN_SPEED_RR "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 781 CAN_SPEED_RL "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 841 CAN_GEAR_MAN "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 841 CAN_GEAR "AiM channel CC10, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 909 CAN_SPEED_VEH "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 973 CAN_BRAKE_PR "AiM channel CC13, 10 Hz, physical = raw*1-34";
+CM_ SG_ 1160 CAN_ECT "AiM channel CC14, 10 Hz, physical = raw*1.1-48";
+
+VAL_ 841 CAN_GEAR 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "N" ;
+

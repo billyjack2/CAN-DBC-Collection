@@ -1,0 +1,81 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: YAMAHA_YXZ_SS AIM_LOGGER
+
+BO_ 522 YAMAHA_YXZ_SS_20A: 8 YAMAHA_YXZ_SS
+ SG_ ECU_VehSpeed : 8|16@1+ (0.00895,0) [0|586.538] "km/h"  AIM_LOGGER
+ SG_ ECU_RPM : 24|16@1+ (0.391304,0) [0|25644.1] "rpm"  AIM_LOGGER
+
+BO_ 534 YAMAHA_YXZ_SS_216: 8 YAMAHA_YXZ_SS
+ SG_ ECU_TPS : 8|10@1+ (0.154083,0) [0|157.627] "%"  AIM_LOGGER
+
+BO_ 546 YAMAHA_YXZ_SS_222: 8 YAMAHA_YXZ_SS
+ SG_ ECU_ClutchEngag : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ECU_Gear : 5|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+
+BO_ 554 YAMAHA_YXZ_SS_22A: 8 YAMAHA_YXZ_SS
+ SG_ ECU_BrkSw : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 570 YAMAHA_YXZ_SS_23A: 8 YAMAHA_YXZ_SS
+ SG_ ECU_MIL : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_Error : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 574 YAMAHA_YXZ_SS_23E: 8 YAMAHA_YXZ_SS
+ SG_ ECU_CoolTemp : 0|8@1+ (0.625,-30) [-30|129.375] "C"  AIM_LOGGER
+ SG_ ECU_IntakeAirT : 8|8@1+ (0.555556,-17.7778) [-17.7778|123.889] "C"  AIM_LOGGER
+
+BO_ 582 YAMAHA_YXZ_SS_246: 8 YAMAHA_YXZ_SS
+ SG_ ECU_GearLevPos : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 656 YAMAHA_YXZ_SS_290: 8 YAMAHA_YXZ_SS
+ SG_ ECU_AWD : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol YAMAHA / YXZ SS, driver 02.00.06, bus mode 6";
+CM_ SG_ 522 ECU_VehSpeed "AiM channel CC02, 10 Hz, physical = raw*0.00895+0";
+CM_ SG_ 522 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 534 ECU_TPS "AiM channel CC03, 10 Hz, physical = raw*0.154083+0";
+CM_ SG_ 546 ECU_ClutchEngag "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 546 ECU_Gear "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 554 ECU_BrkSw "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 570 ECU_MIL "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 570 ECU_Error "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 574 ECU_CoolTemp "AiM channel CC09, 10 Hz, physical = raw*0.625-30";
+CM_ SG_ 574 ECU_IntakeAirT "AiM channel CC10, 10 Hz, physical = raw*0.555556-17.7778";
+CM_ SG_ 582 ECU_GearLevPos "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 656 ECU_AWD "AiM channel CC12, 10 Hz, identity";
+
+

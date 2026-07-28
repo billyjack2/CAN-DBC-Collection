@@ -1,0 +1,58 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: CATERHAM_420R_MY2018 AIM_LOGGER
+
+BO_ 814 CATERHAM_420R_MY2018_32E: 8 CATERHAM_420R_MY2018
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECT m1 : 8|8@1+ (0.61238,-28) [-28|128.157] "C"  AIM_LOGGER
+ SG_ RPM m1 : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ TPSv m1 : 32|8@1+ (0.5208,-23.95) [-23.95|108.854] "%"  AIM_LOGGER
+ SG_ MAP m2 : 40|8@1+ (0.00388533,0.17) [0.17|1.16076] "bar"  AIM_LOGGER
+ SG_ Throttle_site_ m1 : 40|8@1+ (0.4167,0) [0|106.258] "%"  AIM_LOGGER
+ SG_ Supply_volt m1 : 48|8@1+ (82.1,-550) [-550|20385.5] "V"  AIM_LOGGER
+ SG_ Air_temp m1 : 56|8@1+ (0.7757,-43.5) [-43.5|154.303] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol CATERHAM / 420R MY2018, driver 02.00.00, bus mode 6";
+CM_ SG_ 814 ECT "AiM channel CC06, 10 Hz, physical = raw*0.61238-28";
+CM_ SG_ 814 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 TPSv "AiM channel CC03, 10 Hz, physical = raw*0.5208-23.95";
+CM_ SG_ 814 MAP "AiM channel CC07, 10 Hz, physical = raw*0.00388533+0.17";
+CM_ SG_ 814 Throttle_site_ "AiM channel CC04, 10 Hz, physical = raw*0.4167+0";
+CM_ SG_ 814 Supply_volt "AiM channel CC05, 10 Hz, physical = raw*82.1-550";
+CM_ SG_ 814 Air_temp "AiM channel CC06, 10 Hz, physical = raw*0.7757-43.5";
+
+

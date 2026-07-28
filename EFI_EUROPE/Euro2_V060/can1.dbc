@@ -1,0 +1,127 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EFI_EUROPE_Euro2_V060 AIM_LOGGER
+
+BO_ 768 EFI_EUROPE_Euro2_V060_300: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ E2_TPS : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ E2_MAP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ E2_LNR1L : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 769 EFI_EUROPE_Euro2_V060_301: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_DFARFP : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_P_OIL : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ E2_AE : 40|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ E2_LNR2L : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 770 EFI_EUROPE_Euro2_V060_302: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_USER1 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER2 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER3 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER4 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 771 EFI_EUROPE_Euro2_V060_303: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_USER5 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER6 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER7 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER8 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 772 EFI_EUROPE_Euro2_V060_304: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_TEROG_BASE : 8|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ E2_TEROG : 24|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ E2_SA_BASE : 40|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ E2_SA : 56|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+
+BO_ 773 EFI_EUROPE_Euro2_V060_305: 8 EFI_EUROPE_Euro2_V060
+ SG_ E2_AFRNGK1_LOG : 0|8@1+ (0.0078125,0) [0|1.99219] "λ"  AIM_LOGGER
+ SG_ E2_KFUEL_LEARN : 24|16@1+ (0.00305176,0) [0|199.997] "%"  AIM_LOGGER
+ SG_ E2_CLC1 : 40|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ E2_TH2O : 48|8@1+ (1,-56) [-56|199] "C"  AIM_LOGGER
+ SG_ E2_TAIR : 56|8@1+ (1,-56) [-56|199] "C"  AIM_LOGGER
+
+BO_ 774 EFI_EUROPE_Euro2_V060_306: 9 EFI_EUROPE_Euro2_V060
+ SG_ E2_USER9 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER10 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER10_01 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_USER12 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 775 EFI_EUROPE_Euro2_V060_307: 8 EFI_EUROPE_Euro2_V060
+ SG_ E2_BARO : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ E2_LNR3L : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ E2_LNR4L : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 776 EFI_EUROPE_Euro2_V060_308: 8 EFI_EUROPE_Euro2_V060
+ SG_ E2_VBATT_DIR : 8|16@1+ (17.5781,0) [0|1.15198e+06] "mV"  AIM_LOGGER
+ SG_ E2_VBATT_KEY : 24|16@1+ (17.5781,0) [0|1.15198e+06] "mV"  AIM_LOGGER
+
+
+CM_ "AiM protocol EFI_EUROPE / Euro2 V060, driver 02.00.04, bus mode 6";
+CM_ SG_ 768 E2_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 E2_TPS "AiM channel CC02, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 768 E2_MAP "AiM channel CC03, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 E2_LNR1L "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 E2_DFARFP "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 E2_P_OIL "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 E2_AE "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 E2_LNR2L "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 E2_USER1 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 E2_USER2 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 E2_USER3 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 E2_USER4 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 E2_USER5 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 E2_USER6 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 E2_USER7 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 E2_USER8 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 E2_TEROG_BASE "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 E2_TEROG "AiM channel CC18, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 E2_SA_BASE "AiM channel CC19, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 772 E2_SA "AiM channel CC20, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 773 E2_AFRNGK1_LOG "AiM channel CC21, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 773 E2_KFUEL_LEARN "AiM channel CC22, 10 Hz, physical = raw*0.00305176+0";
+CM_ SG_ 773 E2_CLC1 "AiM channel CC23, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 773 E2_TH2O "AiM channel CC24, 10 Hz, physical = raw*1-56";
+CM_ SG_ 773 E2_TAIR "AiM channel CC25, 10 Hz, physical = raw*1-56";
+CM_ SG_ 774 E2_USER9 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 E2_USER10 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 E2_USER10_01 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 E2_USER12 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 E2_BARO "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 775 E2_LNR3L "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 775 E2_LNR4L "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 E2_VBATT_DIR "AiM channel CC33, 10 Hz, physical = raw*17.5781+0";
+CM_ SG_ 776 E2_VBATT_KEY "AiM channel CC34, 10 Hz, physical = raw*17.5781+0";
+
+

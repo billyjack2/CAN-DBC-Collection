@@ -1,0 +1,95 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: IGNITECH_IGNIJET07_125_Du AIM_LOGGER
+
+BO_ 806 IGNITECH_IGNIJET07_125_Du_326: 8 IGNITECH_IGNIJET07_125_Du
+ SG_ StartLimit : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ClutchMs : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RpmLimIgn : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RpmLimInj : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RpmLimAdv : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AdvCyl1 : 8|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ MainInjT1 : 16|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ SecInjT1 : 24|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ WaterTemp : 32|8@1+ (1,-100) [-100|155] "C"  AIM_LOGGER
+ SG_ AirTemp : 40|8@1+ (1,-100) [-100|155] "C"  AIM_LOGGER
+ SG_ Gear : 48|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ GearShLt : 56|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 807 IGNITECH_IGNIJET07_125_Du_327: 8 IGNITECH_IGNIJET07_125_Du
+ SG_ LambdaAFR : 0|8@1+ (0.1,0) [0|25.5] "λ"  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ AirPress : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ SupVolt : 48|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 808 IGNITECH_IGNIJET07_125_Du_328: 8 IGNITECH_IGNIJET07_125_Du
+ SG_ ServoEx : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ ServoInl : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ PotVolt : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ Speed : 48|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 809 IGNITECH_IGNIJET07_125_Du_329: 8 IGNITECH_IGNIJET07_125_Du
+ SG_ InlAirPress : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ThrotPos : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AccCInj : 32|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol IGNITECH / IGNIJET07 125 Du, driver 02.00.02, bus mode 6";
+CM_ SG_ 806 StartLimit "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 ClutchMs "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 RpmLimIgn "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 RpmLimInj "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 RpmLimAdv "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 AdvCyl1 "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 MainInjT1 "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 806 SecInjT1 "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 806 WaterTemp "AiM channel CC03, 10 Hz, physical = raw*1-100";
+CM_ SG_ 806 AirTemp "AiM channel CC02, 10 Hz, physical = raw*1-100";
+CM_ SG_ 806 Gear "AiM channel CC01, 10 Hz, identity";
+CM_ SG_ 806 GearShLt "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 807 LambdaAFR "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 807 RPM "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 807 AirPress "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 807 SupVolt "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 ServoEx "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 ServoInl "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 PotVolt "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 Speed "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 InlAirPress "AiM channel CC21, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 809 ThrotPos "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 809 AccCInj "AiM channel CC23, 10 Hz, physical = raw*0.1-100";
+
+

@@ -1,0 +1,191 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LEGEND_CARS_AiM_PYTHON AIM_LOGGER
+
+BO_ 256 LEGEND_CARS_AiM_PYTHON_100: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ GAS_PEDAL_1_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GAS_PEDAL_2_CNT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS_2_CNT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TPS_1_CNT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 257 LEGEND_CARS_AiM_PYTHON_101: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ RPM_360 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ENG_POS : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SMOT_ERR : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 258 LEGEND_CARS_AiM_PYTHON_102: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ GAS_PEDAL_1 : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ GAS_PEDAL_2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS_2 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS_1 : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 259 LEGEND_CARS_AiM_PYTHON_103: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ ECT_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ IAT_CNT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECT : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ IAT : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 260 LEGEND_CARS_AiM_PYTHON_104: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ MAP : 8|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ ECU_T : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ V_BATTERY : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ BARO_P : 56|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+BO_ 261 LEGEND_CARS_AiM_PYTHON_105: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ MAP_CNT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TARGET_TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TARGET_GAS_PEDAL : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ VREF : 56|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 262 LEGEND_CARS_AiM_PYTHON_106: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ INJ_MAIN_TIME : 8|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ INJ_BATT_CORR : 24|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ INJ_ECT_CORR : 40|16@1+ (1,-100) [-100|65435] "%"  AIM_LOGGER
+ SG_ INJ_CRANK_CORR : 56|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+
+BO_ 263 LEGEND_CARS_AiM_PYTHON_107: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ INJ_BARO_CORR : 8|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ INJ_AIR_T_CORR : 24|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ INJ_PHASE : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_TIME : 56|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+
+BO_ 264 LEGEND_CARS_AiM_PYTHON_108: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ IGN_BASE_ADV : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_DWELL_TIME : 24|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ IGN_ECT_CORR : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_CRANK_CORR : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 265 LEGEND_CARS_AiM_PYTHON_109: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ IGN_BARO_CORR : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_IAT_CORR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ IGN_ADVANCE : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ GEAR_CNT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 266 LEGEND_CARS_AiM_PYTHON_10A: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ DTPS : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ IGN_TRANS_CORR : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ INJ_TRANS_CORR : 40|16@1+ (0.1,-100) [-100|6453.5] "%"  AIM_LOGGER
+ SG_ GEAR : 56|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 267 LEGEND_CARS_AiM_PYTHON_10B: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ ANALOG_DIAG_HIGH : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ANALOG_DIAG_LOW : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ENGINE_DIAG_1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ENGINE_DIAG_2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 268 LEGEND_CARS_AiM_PYTHON_10C: 9 LEGEND_CARS_AiM_PYTHON
+ SG_ ENGINE_DIAG_3 : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ H_BRIDGE_DIAG_1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ H_BRIDGE_DIAG_2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ H_BRIDGE_DIAG_3 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 269 LEGEND_CARS_AiM_PYTHON_10D: 8 LEGEND_CARS_AiM_PYTHON
+ SG_ ETB_DIAG : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SWITCH_1_IN : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ SWITCH_2_IN : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 773 LEGEND_CARS_AiM_PYTHON_305: 8 LEGEND_CARS_AiM_PYTHON
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PPS_ACK m255 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CTR m255 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 783 LEGEND_CARS_AiM_PYTHON_30F: 8 LEGEND_CARS_AiM_PYTHON
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TPS_ACK m254 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol LEGEND_CARS / AiM PYTHON, driver 02.00.09, bus mode 6";
+CM_ SG_ 256 GAS_PEDAL_1_CNT "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 GAS_PEDAL_2_CNT "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS_2_CNT "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS_1_CNT "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 RPM "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 RPM_360 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 ENG_POS "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 257 SMOT_ERR "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 258 GAS_PEDAL_1 "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 258 GAS_PEDAL_2 "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 258 TPS_2 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 258 TPS_1 "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 ECT_CNT "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 IAT_CNT "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 259 ECT "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 IAT "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 260 MAP "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 260 ECU_T "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 V_BATTERY "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 BARO_P "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 261 MAP_CNT "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 261 TARGET_TPS "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 261 TARGET_GAS_PEDAL "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 261 VREF "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 262 INJ_MAIN_TIME "AiM channel CC29, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 262 INJ_BATT_CORR "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 262 INJ_ECT_CORR "AiM channel CC31, 10 Hz, physical = raw*1-100";
+CM_ SG_ 262 INJ_CRANK_CORR "AiM channel CC32, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 263 INJ_BARO_CORR "AiM channel CC33, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 263 INJ_AIR_T_CORR "AiM channel CC34, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 263 INJ_PHASE "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 263 INJ_TIME "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 264 IGN_BASE_ADV "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 IGN_DWELL_TIME "AiM channel CC39, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 264 IGN_ECT_CORR "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 IGN_CRANK_CORR "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 IGN_BARO_CORR "AiM channel CC42, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 IGN_IAT_CORR "AiM channel CC43, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 IGN_ADVANCE "AiM channel CC44, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 GEAR_CNT "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 266 DTPS "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 266 IGN_TRANS_CORR "AiM channel CC45, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 266 INJ_TRANS_CORR "AiM channel CC37, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 266 GEAR "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 267 ANALOG_DIAG_HIGH "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 267 ANALOG_DIAG_LOW "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 267 ENGINE_DIAG_1 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 267 ENGINE_DIAG_2 "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 ENGINE_DIAG_3 "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 H_BRIDGE_DIAG_1 "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 H_BRIDGE_DIAG_2 "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 268 H_BRIDGE_DIAG_3 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 ETB_DIAG "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 SWITCH_1_IN "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 SWITCH_2_IN "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 PPS_ACK "AiM channel CC57, 10 Hz, identity";
+CM_ SG_ 773 CTR "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 783 TPS_ACK "AiM channel CC59, 10 Hz, identity";
+
+

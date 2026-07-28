@@ -1,0 +1,158 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VOLKSWAGEN_VWGroup AIM_LOGGER
+
+BO_ 194 VOLKSWAGEN_VWGroup_0C2: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_STANG : 2|14@1+ (0.175,0) [0|2867.02] "deg"  AIM_LOGGER
+ SG_ VW_STSPD : 16|15@1+ (0.04375,0) [0|1433.56] "deg/s"  AIM_LOGGER
+
+BO_ 416 VOLKSWAGEN_VWGroup_1A0: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_SPD2 : 17|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 640 VOLKSWAGEN_VWGroup_280: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_CLUTCH : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_ENGINEMOMENT : 8|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+ SG_ VW_RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ VW_GASPERC : 40|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 648 VOLKSWAGEN_VWGroup_288: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_WATERTEMP : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ VW_BRK : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_SPD1 : 24|8@1+ (1.28,0) [0|326.4] "km/h"  AIM_LOGGER
+
+BO_ 800 VOLKSWAGEN_VWGroup_320: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_OILP_ALARM : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_COOL_ALARM : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_FUEL : 16|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ VW_SPDASH : 46|8@1+ (0.32,0) [0|81.6] ""  AIM_LOGGER
+
+BO_ 896 VOLKSWAGEN_VWGroup_380: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_AIRTEMP : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ VW_TPS : 56|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 906 VOLKSWAGEN_VWGroup_38A: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_TIP_TK_DW : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_TIP_TK_UP : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 978 VOLKSWAGEN_VWGroup_3D2: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_STMOM : 0|10@1+ (0.0147,0) [0|15.0381] "Nm"  AIM_LOGGER
+
+BO_ 1056 VOLKSWAGEN_VWGroup_420: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_ATMTEMP : 16|8@1+ (0.5,-50) [-50|77.5] "C"  AIM_LOGGER
+ SG_ VW_OILTEMP : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1088 VOLKSWAGEN_VWGroup_440: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_SHIFT_ACT : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VW_GEAR : 8|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ VW_ENG_MOM : 24|8@1+ (0.39,0) [0|99.45] "%"  AIM_LOGGER
+
+BO_ 1184 VOLKSWAGEN_VWGroup_4A0: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_FRLF_SPEED : 1|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ VW_FRRG_SPEED : 17|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ VW_RRLF_SPEED : 33|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ VW_RRRG_SPEED : 49|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 1192 VOLKSWAGEN_VWGroup_4A8: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_YAWRATE : 0|14@1+ (0.01,0) [0|163.83] "deg/s"  AIM_LOGGER
+ SG_ VW_BRKPR : 16|12@1+ (0.1,0) [0|409.5] "bar"  AIM_LOGGER
+
+BO_ 1416 VOLKSWAGEN_VWGroup_588: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_BOOST_TDI : 32|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ VW_ENGOILT : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 1440 VOLKSWAGEN_VWGroup_5A0: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_ACCLAT : 0|8@1+ (0.01,0) [0|2.55] "g"  AIM_LOGGER
+
+BO_ 1600 VOLKSWAGEN_VWGroup_640: 9 VOLKSWAGEN_VWGroup
+ SG_ VW_SIN_NAM : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VW_SIN_NEW1 : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VW_SIN_NEW2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ VW_SIN_NAB : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1603 VOLKSWAGEN_VWGroup_643: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_SIP_PK1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VW_SIP_PK2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VW_GEARBOX_T : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 1794 VOLKSWAGEN_VWGroup_702: 8 VOLKSWAGEN_VWGroup
+ SG_ VW_BOOST_TFSI : 32|8@1+ (0.02,0) [0|5.1] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol VOLKSWAGEN / VWGroup, driver 02.00.01, bus mode 6";
+CM_ SG_ 194 VW_STANG "AiM channel CC01, 10 Hz, physical = raw*0.175+0";
+CM_ SG_ 194 VW_STSPD "AiM channel CC02, 10 Hz, physical = raw*0.04375+0";
+CM_ SG_ 416 VW_SPD2 "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 640 VW_CLUTCH "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 VW_ENGINEMOMENT "AiM channel CC04, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 640 VW_RPM "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 VW_GASPERC "AiM channel CC06, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 648 VW_WATERTEMP "AiM channel CC08, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 648 VW_BRK "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 648 VW_SPD1 "AiM channel CC10, 10 Hz, physical = raw*1.28+0";
+CM_ SG_ 800 VW_OILP_ALARM "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 VW_COOL_ALARM "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 VW_FUEL "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 800 VW_SPDASH "AiM channel CC11, 10 Hz, physical = raw*0.32+0";
+CM_ SG_ 896 VW_AIRTEMP "AiM channel CC15, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 VW_TPS "AiM channel CC16, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 906 VW_TIP_TK_DW "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 906 VW_TIP_TK_UP "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 978 VW_STMOM "AiM channel CC19, 10 Hz, physical = raw*0.0147+0";
+CM_ SG_ 1056 VW_ATMTEMP "AiM channel CC20, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 1056 VW_OILTEMP "AiM channel CC21, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1088 VW_SHIFT_ACT "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1088 VW_GEAR "AiM channel CC22, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1088 VW_ENG_MOM "AiM channel CC23, 10 Hz, physical = raw*0.39+0";
+CM_ SG_ 1184 VW_FRLF_SPEED "AiM channel CC25, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 VW_FRRG_SPEED "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 VW_RRLF_SPEED "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1184 VW_RRRG_SPEED "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1192 VW_YAWRATE "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1192 VW_BRKPR "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1416 VW_BOOST_TDI "AiM channel CC31, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1416 VW_ENGOILT "AiM channel CC32, 10 Hz, physical = raw*1-60";
+CM_ SG_ 1440 VW_ACCLAT "AiM channel CC33, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1600 VW_SIN_NAM "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 VW_SIN_NEW1 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 VW_SIN_NEW2 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1600 VW_SIN_NAB "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1603 VW_SIP_PK1 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1603 VW_SIP_PK2 "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1603 VW_GEARBOX_T "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1794 VW_BOOST_TFSI "AiM channel CC41, 10 Hz, physical = raw*0.02+0";
+
+VAL_ 1088 VW_GEAR 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "6" 9 "9" 10 "-" ;
+

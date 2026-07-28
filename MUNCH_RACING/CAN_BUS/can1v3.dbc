@@ -1,0 +1,121 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MUNCH_RACING_CAN_BUS AIM_LOGGER
+
+BO_ 183 MUNCH_RACING_CAN_BUS_0B7: 8 MUNCH_RACING_CAN_BUS
+ SG_ StModeReq : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TrqReq : 16|14@1+ (1,-819.1) [-819.1|15563.9] "Nm"  AIM_LOGGER
+ SG_ RpmReq : 38|15@1+ (1,-10000) [-10000|22767] ""  AIM_LOGGER
+
+BO_ 184 MUNCH_RACING_CAN_BUS_0B8: 8 MUNCH_RACING_CAN_BUS
+ SG_ EngTorque : 0|16@1+ (0.03125,-1023) [-1023|1024.97] "Nm"  AIM_LOGGER
+ SG_ RPM : 36|16@1+ (1,-10000) [-10000|55535] "rpm"  AIM_LOGGER
+
+BO_ 185 MUNCH_RACING_CAN_BUS_0B9: 8 MUNCH_RACING_CAN_BUS
+ SG_ StMode : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ ReadyHv : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SleepInd : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ReadyInt : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ErrShtOff : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ErrEmyOff : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ErrLImper : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ErrFreeWh : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TrqAbsMax : 24|10@1+ (2,-1022) [-1022|1024] "Nm"  AIM_LOGGER
+ SG_ TrqAbsMin : 34|10@1+ (2,-1022) [-1022|1024] "Nm"  AIM_LOGGER
+ SG_ TrqDinMax : 44|10@1+ (2,-1022) [-1022|1024] "Nm"  AIM_LOGGER
+ SG_ TrqDynMin : 54|10@1+ (10,-1022) [-1022|9208] "Nm"  AIM_LOGGER
+
+BO_ 971 MUNCH_RACING_CAN_BUS_3CB: 8 MUNCH_RACING_CAN_BUS
+ SG_ IMax : 12|10@1+ (1,-511) [-511|512] "A"  AIM_LOGGER
+ SG_ IMin : 22|10@1+ (1,-511) [-511|512] "A"  AIM_LOGGER
+ SG_ UMax : 32|10@1+ (1000,0) [0|1.023e+06] "mV"  AIM_LOGGER
+ SG_ UMin : 42|10@1+ (1000,0) [0|1.023e+06] "mV"  AIM_LOGGER
+
+BO_ 973 MUNCH_RACING_CAN_BUS_3CD: 8 MUNCH_RACING_CAN_BUS
+ SG_ UCurr : 14|10@1+ (1000,0) [0|1.023e+06] "mV"  AIM_LOGGER
+ SG_ ICurr : 26|10@1+ (1,-511) [-511|512] "A"  AIM_LOGGER
+ SG_ FlagS3 : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ FlagS2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagS1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1705 MUNCH_RACING_CAN_BUS_6A9: 8 MUNCH_RACING_CAN_BUS
+ SG_ MilReq : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TempMot : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ TempPwr : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ TempRotor : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1712 MUNCH_RACING_CAN_BUS_6B0: 8 MUNCH_RACING_CAN_BUS
+ SG_ EngPow : 0|16@1+ (0.008,-262.1) [-262.1|262.18] "kW"  AIM_LOGGER
+ SG_ CurrId : 16|16@1+ (0.03125,-1024) [-1024|1023.97] "A"  AIM_LOGGER
+ SG_ CurrIq : 32|16@1+ (0.03125,-1024) [-1024|1023.97] "A"  AIM_LOGGER
+
+
+CM_ "AiM protocol MUNCH RACING / CAN BUS, driver 02.00.01, bus mode 6";
+CM_ SG_ 183 StModeReq "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 183 TrqReq "AiM channel CC01, 10 Hz, physical = raw*1-819.1";
+CM_ SG_ 183 RpmReq "AiM channel CC02, 10 Hz, physical = raw*1-10000";
+CM_ SG_ 184 EngTorque "AiM channel CC05, 10 Hz, physical = raw*0.03125-1023";
+CM_ SG_ 184 RPM "AiM channel CC04, 10 Hz, physical = raw*1-10000";
+CM_ SG_ 185 StMode "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ReadyHv "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 SleepInd "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ReadyInt "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ErrShtOff "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ErrEmyOff "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ErrLImper "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 ErrFreeWh "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 185 TrqAbsMax "AiM channel CC07, 10 Hz, physical = raw*2-1022";
+CM_ SG_ 185 TrqAbsMin "AiM channel CC08, 10 Hz, physical = raw*2-1022";
+CM_ SG_ 185 TrqDinMax "AiM channel CC06, 10 Hz, physical = raw*2-1022";
+CM_ SG_ 185 TrqDynMin "AiM channel CC09, 10 Hz, physical = raw*10-1022";
+CM_ SG_ 971 IMax "AiM channel CC21, 10 Hz, physical = raw*1-511";
+CM_ SG_ 971 IMin "AiM channel CC20, 10 Hz, physical = raw*1-511";
+CM_ SG_ 971 UMax "AiM channel CC18, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 971 UMin "AiM channel CC19, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 973 UCurr "AiM channel CC23, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 973 ICurr "AiM channel CC22, 10 Hz, physical = raw*1-511";
+CM_ SG_ 973 FlagS3 "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 973 FlagS2 "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 973 FlagS1 "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1705 MilReq "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1705 TempMot "AiM channel CC29, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1705 TempPwr "AiM channel CC27, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1705 TempRotor "AiM channel CC28, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1712 EngPow "AiM channel CC33, 10 Hz, physical = raw*0.008-262.1";
+CM_ SG_ 1712 CurrId "AiM channel CC31, 10 Hz, physical = raw*0.03125-1024";
+CM_ SG_ 1712 CurrIq "AiM channel CC32, 10 Hz, physical = raw*0.03125-1024";
+
+

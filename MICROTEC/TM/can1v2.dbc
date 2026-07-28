@@ -1,0 +1,73 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICROTEC_TM AIM_LOGGER
+
+BO_ 512 MICROTEC_TM_200: 8 MICROTEC_TM
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 560 MICROTEC_TM_230: 8 MICROTEC_TM
+ SG_ TPS : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ DTPS : 24|16@1+ (1,0) [0|65535] "deg/s"  AIM_LOGGER
+ SG_ Lambda : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 564 MICROTEC_TM_234: 8 MICROTEC_TM
+ SG_ GEAR : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 568 MICROTEC_TM_238: 9 MICROTEC_TM
+ SG_ TH2O : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ TAir : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ PAir : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Vacuum : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 576 MICROTEC_TM_240: 8 MICROTEC_TM
+ SG_ VBatt : 8|16@1+ (100,0) [0|6.5535e+06] "mV"  AIM_LOGGER
+ SG_ MapSw : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MICROTEC / TM, driver 02.00.01, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 560 DTPS "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Lambda "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 564 GEAR "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 568 TH2O "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 TAir "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 568 PAir "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 568 Vacuum "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 576 VBatt "AiM channel CC10, 10 Hz, physical = raw*100+0";
+CM_ SG_ 576 MapSw "AiM channel CC11, 10 Hz, physical = raw*1+0";
+
+

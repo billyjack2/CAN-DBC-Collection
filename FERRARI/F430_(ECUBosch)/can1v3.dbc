@@ -1,0 +1,86 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_F430__ECUBosch_ AIM_LOGGER
+
+BO_ 7 FERRARI_F430__ECUBosch__007: 8 FERRARI_F430__ECUBosch_
+ SG_ VehSpeed : 0|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 192 FERRARI_F430__ECUBosch__0C0: 8 FERRARI_F430__ECUBosch_
+ SG_ SteerAng : 0|16@1+ (0.1,-1) [-1|6552.5] "deg"  AIM_LOGGER
+ SG_ SteerSpeed : 16|8@1+ (5,0) [0|1275] "deg/s"  AIM_LOGGER
+
+BO_ 496 FERRARI_F430__ECUBosch__1F0: 8 FERRARI_F430__ECUBosch_
+ SG_ SpeedFL : 0|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 16|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 32|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 48|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 790 FERRARI_F430__ECUBosch__316: 8 FERRARI_F430__ECUBosch_
+ SG_ BrakeSwitch : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 809 FERRARI_F430__ECUBosch__329: 8 FERRARI_F430__ECUBosch_
+ SG_ Gear : 44|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 892 FERRARI_F430__ECUBosch__37C: 8 FERRARI_F430__ECUBosch_
+ SG_ RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+
+BO_ 1311 FERRARI_F430__ECUBosch__51F: 8 FERRARI_F430__ECUBosch_
+ SG_ PedalPos : 16|16@1+ (0.001526,0) [0|100.006] "%"  AIM_LOGGER
+ SG_ EngCoolTemp : 48|8@1+ (0.74,-48) [-48|140.7] "C"  AIM_LOGGER
+
+BO_ 1555 FERRARI_F430__ECUBosch__613: 8 FERRARI_F430__ECUBosch_
+ SG_ OilTemp : 8|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ CstLed : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / F430 (ECUBosch), driver 03.00.04, bus mode 6";
+CM_ SG_ 7 VehSpeed "AiM channel CC01, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 192 SteerAng "AiM channel CC02, 10 Hz, physical = raw*0.1-1";
+CM_ SG_ 192 SteerSpeed "AiM channel CC03, 10 Hz, physical = raw*5+0";
+CM_ SG_ 496 SpeedFL "AiM channel CC04, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 SpeedFR "AiM channel CC05, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 SpeedRL "AiM channel CC06, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 SpeedRR "AiM channel CC07, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 790 BrakeSwitch "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 Gear "AiM channel CC09, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 892 RPM "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1311 PedalPos "AiM channel CC12, 10 Hz, physical = raw*0.001526+0";
+CM_ SG_ 1311 EngCoolTemp "AiM channel CC11, 10 Hz, physical = raw*0.74-48";
+CM_ SG_ 1555 OilTemp "AiM channel CC13, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1555 CstLed "AiM channel CC14, 10 Hz, physical = raw*1+0";
+
+VAL_ 809 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "R" ;
+

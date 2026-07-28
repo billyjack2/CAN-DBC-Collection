@@ -1,0 +1,108 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ARCTIC_CAT_WILD_CAT AIM_LOGGER
+
+BO_ 128 ARCTIC_CAT_WILD_CAT_080: 10 ARCTIC_CAT_WILD_CAT
+ SG_ EngineCoolantT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ Battery : 8|8@1+ (93.7,0) [0|23893.5] "mV"  AIM_LOGGER
+ SG_ InletAirTemp : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ManifoldAirPress : 24|8@1+ (0.00473,0) [0|1.20615] "bar"  AIM_LOGGER
+ SG_ PedalPosition : 32|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ EngineHour : 56|24@1+ (59999.9,0) [0|1.00663e+12] "ms"  AIM_LOGGER
+
+BO_ 256 ARCTIC_CAT_WILD_CAT_100: 8 ARCTIC_CAT_WILD_CAT
+ SG_ BrakeSwitch : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OverrideSW : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AWDActivation : 10|1@1+ (4,2) [2|6] ""  AIM_LOGGER
+ SG_ Gear : 24|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 529 ARCTIC_CAT_WILD_CAT_211: 9 ARCTIC_CAT_WILD_CAT
+ SG_ EngineSpeed : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ErrorCode1 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCode2 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCode3 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCode4 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCode5 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCode6 : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ErrorCodeSw : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ThrottlePosition : 56|10@1+ (0.148588,-14.5617) [-14.5617|137.444] "%"  AIM_LOGGER
+
+BO_ 1569 ARCTIC_CAT_WILD_CAT_621: 8 ARCTIC_CAT_WILD_CAT
+ SG_ EPSInputForce : 0|16@1+ (0.1,-3200) [-3200|3353.5] "Nm"  AIM_LOGGER
+ SG_ EPSOuputForce : 16|16@1+ (0.1,-3200) [-3200|3353.5] "Nm"  AIM_LOGGER
+ SG_ EPSCurrent : 32|16@1+ (0.0038146,-0.125) [-0.125|249.865] "A"  AIM_LOGGER
+ SG_ EPSTemp : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1570 ARCTIC_CAT_WILD_CAT_622: 8 ARCTIC_CAT_WILD_CAT
+ SG_ VehicleSpeed : 0|8@1+ (1.66667,0) [0|425] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol ARCTIC_CAT / WILD_CAT, driver 02.00.06, bus mode 6";
+CM_ SG_ 128 EngineCoolantT "AiM channel CC02, 10 Hz, physical = raw*1-40";
+CM_ SG_ 128 Battery "AiM channel CC06, 10 Hz, physical = raw*93.7+0";
+CM_ SG_ 128 InletAirTemp "AiM channel CC03, 10 Hz, physical = raw*1-40";
+CM_ SG_ 128 ManifoldAirPress "AiM channel CC04, 10 Hz, physical = raw*0.00473+0";
+CM_ SG_ 128 PedalPosition "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 EngineHour "AiM channel CC05, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 256 BrakeSwitch "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 256 OverrideSW "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 AWDActivation "AiM channel CC09, 10 Hz, physical = raw*4+2";
+CM_ SG_ 256 Gear "AiM channel CC08, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 EngineSpeed "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 ErrorCode1 "AiM channel CC13, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCode2 "AiM channel CC14, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCode3 "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCode4 "AiM channel CC16, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCode5 "AiM channel CC17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCode6 "AiM channel CC18, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ErrorCodeSw "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 529 ThrottlePosition "AiM channel CC12, 10 Hz, physical = raw*0.148588-14.5617";
+CM_ SG_ 1569 EPSInputForce "AiM channel CC20, 10 Hz, physical = raw*0.1-3200";
+CM_ SG_ 1569 EPSOuputForce "AiM channel CC21, 10 Hz, physical = raw*0.1-3200";
+CM_ SG_ 1569 EPSCurrent "AiM channel CC22, 10 Hz, physical = raw*0.0038146-0.125";
+CM_ SG_ 1569 EPSTemp "AiM channel CC23, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1570 VehicleSpeed "AiM channel CC24, 10 Hz, physical = raw*1.66667+0";
+
+VAL_ 256 BrakeSwitch 0 "off" 1 "on" ;
+VAL_ 256 Gear 2 "N" 56 "P" 57 "R" 59 "H" 60 "L" ;
+VAL_ 529 ErrorCode1 47 "-" 48 "0030" 49 "0031" 50 "0032" 99 "0063" 100 "0064" 263 "0107" 264 "0108" 274 "0112" 275 "0113" 276 "0114" 278 "0116" 279 "0117" 280 "-" ;
+VAL_ 529 ErrorCode2 279 "-" 280 "118" 281 "119" 289 "121" 290 "122" 291 "123" 304 "130" 305 "131" 306 "132" 369 "171" 370 "172" 537 "219" 538 "-" ;
+VAL_ 529 ErrorCode3 560 "-" 561 "231" 562 "232" 609 "261" 610 "262" 611 "263" 612 "264" 613 "265" 614 "266" 822 "336" 823 "337" 825 "339" 826 "-" ;
+VAL_ 529 ErrorCode4 831 "-" 832 "340" 833 "341" 834 "342" 1152 "480" 1153 "481" 1154 "482" 1155 "483" 1156 "484" 1157 "485" 1280 "500" 1288 "508" 1289 "-" ;
+VAL_ 529 ErrorCode5 1288 "-" 1289 "509" 1312 "520" 1378 "562" 1379 "563" 1537 "601" 1557 "615" 1558 "616" 1559 "617" 1584 "630" 1602 "642" 1603 "643" 1604 "-" ;
+VAL_ 529 ErrorCode6 4095 "-" 4096 "1000" 4097 "1001" 8960 "2300" 8961 "2301" 8963 "2303" 8964 "2304" 9521 "2531" 9522 "2532" 9523 "-" ;
+VAL_ 529 ErrorCodeSw 39320 "Err" 39321 "None" 39322 "Err" 49492 "Err" 49493 "None" 49494 "Err" ;
+

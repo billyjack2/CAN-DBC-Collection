@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOSCH_MS43_CLUBSPORT AIM_LOGGER
+
+BO_ 1904 BOSCH_MS43_CLUBSPORT_770: 8 BOSCH_MS43_CLUBSPORT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM m255 : 17|15@1+ (1,0) [0|32767] "rpm"  AIM_LOGGER
+ SG_ VehSpeed m255 : 32|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ IgnitAngle m255 : 48|8@1+ (0.075,0) [0|19.125] "deg"  AIM_LOGGER
+ SG_ Gear m9 : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ EngCoolTemp m3 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilTemp m4 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelTemp m5 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AirTemp m6 : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1905 BOSCH_MS43_CLUBSPORT_771: 8 BOSCH_MS43_CLUBSPORT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FuelPress1 m3 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ WaterPress m4 : 40|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ MapAfT1 m0 : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MapAfT2 m1 : 48|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress2 m3 : 48|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ AirPress m2 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+ SG_ OilPress m3 : 56|8@1+ (0.0512,0) [0|13.056] "bar"  AIM_LOGGER
+ SG_ CrankcasePress m4 : 56|8@1+ (0.0256,0) [0|6.528] "bar"  AIM_LOGGER
+
+BO_ 1906 BOSCH_MS43_CLUBSPORT_772: 8 BOSCH_MS43_CLUBSPORT
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Lambda1 m0 : 24|16@1+ (6.10351e-05,0) [0|3.99994] "λ"  AIM_LOGGER
+ SG_ Lambda2 m0 : 40|16@1+ (6.10351e-05,0) [0|3.99994] "λ"  AIM_LOGGER
+ SG_ TCActive m0 : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BOSCH / MS43_CLUBSPORT, driver 02.00.01, bus mode 6";
+CM_ SG_ 1904 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1904 VehSpeed "AiM channel CC02, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 1904 IgnitAngle "AiM channel CC03, 10 Hz, physical = raw*0.075+0";
+CM_ SG_ 1904 Gear "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1904 EngCoolTemp "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 OilTemp "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 FuelTemp "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1904 AirTemp "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1905 FuelPress1 "AiM channel CC12, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 WaterPress "AiM channel CC15, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 MapAfT1 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1905 MapAfT2 "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1905 FuelPress2 "AiM channel CC13, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 AirPress "AiM channel CC11, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1905 OilPress "AiM channel CC14, 10 Hz, physical = raw*0.0512+0";
+CM_ SG_ 1905 CrankcasePress "AiM channel CC16, 10 Hz, physical = raw*0.0256+0";
+CM_ SG_ 1906 Lambda1 "AiM channel CC18, 10 Hz, physical = raw*6.10351e-05+0";
+CM_ SG_ 1906 Lambda2 "AiM channel CC19, 10 Hz, physical = raw*6.10351e-05+0";
+CM_ SG_ 1906 TCActive "AiM channel CC17, 10 Hz, physical = raw*1+0";
+
+VAL_ 1904 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

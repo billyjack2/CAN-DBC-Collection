@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EDELBROCK_ProFlo4 AIM_LOGGER
+
+BO_ 768 EDELBROCK_ProFlo4_300: 8 EDELBROCK_ProFlo4
+ SG_ Rpm : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ AFR : 16|8@1+ (0.05,10) [10|22.75] "A/F"  AIM_LOGGER
+ SG_ AFRT : 24|8@1+ (0.1,0) [0|25.5] "A/F"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+ SG_ MAP : 48|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+ SG_ KFuelLearn : 56|8@1+ (1,-100) [-100|155] "%"  AIM_LOGGER
+
+BO_ 769 EDELBROCK_ProFlo4_301: 8 EDELBROCK_ProFlo4
+ SG_ Fuel_Press : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Injection_Time : 24|16@1+ (0.001,0) [0|65.535] "us"  AIM_LOGGER
+ SG_ Inj_Duty : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Spark_Advance : 48|16@1+ (0.25,0) [0|16383.8] "deg"  AIM_LOGGER
+ SG_ IAC_ : 56|8@1+ (0.392156,0) [0|99.9998] "%"  AIM_LOGGER
+
+BO_ 770 EDELBROCK_ProFlo4_302: 8 EDELBROCK_ProFlo4
+ SG_ CLC1 : 8|16@1+ (0.05,0) [0|3276.75] "%"  AIM_LOGGER
+ SG_ TAIR : 24|16@1+ (0.555556,-17.7778) [-17.7778|36390.6] "F"  AIM_LOGGER
+ SG_ TH2o : 40|16@1+ (0.555556,-17.7778) [-17.7778|36390.6] "F"  AIM_LOGGER
+ SG_ VBATT : 48|8@1+ (70.588,0) [0|17999.9] "V"  AIM_LOGGER
+ SG_ LearnStatus : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 771 EDELBROCK_ProFlo4_303: 8 EDELBROCK_ProFlo4
+ SG_ Idle_Target : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CLC_Status : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Fan1_Status : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Fan2_Status : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol EDELBROCK / ProFlo4, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 Rpm "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 AFR "AiM channel CC02, 10 Hz, physical = raw*0.05+10";
+CM_ SG_ 768 AFRT "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 TPS "AiM channel CC04, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 768 MAP "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 768 KFuelLearn "AiM channel CC06, 10 Hz, physical = raw*1-100";
+CM_ SG_ 769 Fuel_Press "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 769 Injection_Time "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 769 Inj_Duty "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Spark_Advance "AiM channel CC10, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 769 IAC_ "AiM channel CC11, 10 Hz, physical = raw*0.392156+0";
+CM_ SG_ 770 CLC1 "AiM channel CC12, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 770 TAIR "AiM channel CC13, 10 Hz, physical = raw*0.555556-17.7778";
+CM_ SG_ 770 TH2o "AiM channel CC14, 10 Hz, physical = raw*0.555556-17.7778";
+CM_ SG_ 770 VBATT "AiM channel CC15, 10 Hz, physical = raw*70.588+0";
+CM_ SG_ 770 LearnStatus "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Idle_Target "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 CLC_Status "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Fan1_Status "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Fan2_Status "AiM channel CC20, 10 Hz, physical = raw*1+0";
+
+

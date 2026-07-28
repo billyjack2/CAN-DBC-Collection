@@ -1,0 +1,81 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: LEGEND_CARS_890_CAN_BUS AIM_LOGGER
+
+BO_ 256 LEGEND_CARS_890_CAN_BUS_100: 8 LEGEND_CARS_890_CAN_BUS
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ MAP_ : 16|16@1+ (0.00025,0) [0|16.3837] "mbar"  AIM_LOGGER
+ SG_ TPS : 32|10@1+ (0.1,0) [0|102.3] "%"  AIM_LOGGER
+ SG_ BAROMETRIC_PRESS : 48|16@1+ (0.001,0) [0|65.535] "mbar"  AIM_LOGGER
+
+BO_ 257 LEGEND_CARS_890_CAN_BUS_101: 8 LEGEND_CARS_890_CAN_BUS
+ SG_ ECT : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IAT : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ BATTERY_VOLTAGE : 40|8@1+ (70.5,0) [0|17977.5] "V"  AIM_LOGGER
+
+BO_ 514 LEGEND_CARS_890_CAN_BUS_202: 8 LEGEND_CARS_890_CAN_BUS
+ SG_ INJ_TIME_1 : 16|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ INJ_TIME_2 : 32|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+ SG_ INJ_TIME_3 : 48|16@1+ (0.001,0) [0|65.535] "ms"  AIM_LOGGER
+
+BO_ 516 LEGEND_CARS_890_CAN_BUS_204: 8 LEGEND_CARS_890_CAN_BUS
+ SG_ SPARK1 : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SPARK2 : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ SPARK3 : 32|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 518 LEGEND_CARS_890_CAN_BUS_206: 8 LEGEND_CARS_890_CAN_BUS
+ SG_ DELTA_OPEN_WTPS : 32|16@1+ (0.5,0) [0|32767.5] "%/s"  AIM_LOGGER
+ SG_ DELTA_CLOSE_WTPS : 48|16@1+ (0.5,0) [0|32767.5] "%/s"  AIM_LOGGER
+
+
+CM_ "AiM protocol LEGEND_CARS / 890_CAN_BUS, driver 02.00.03, bus mode 6";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 MAP_ "AiM channel CC03, 10 Hz, physical = raw*0.00025+0";
+CM_ SG_ 256 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 256 BAROMETRIC_PRESS "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 257 ECT "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 IAT "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 257 BATTERY_VOLTAGE "AiM channel CC07, 10 Hz, physical = raw*70.5+0";
+CM_ SG_ 514 INJ_TIME_1 "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 514 INJ_TIME_2 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 514 INJ_TIME_3 "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 SPARK1 "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SPARK2 "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SPARK3 "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 518 DELTA_OPEN_WTPS "AiM channel CC14, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 518 DELTA_CLOSE_WTPS "AiM channel CC15, 10 Hz, physical = raw*0.5+0";
+
+

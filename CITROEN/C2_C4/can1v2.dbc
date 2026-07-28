@@ -1,0 +1,56 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: CITROEN_C2_C4 AIM_LOGGER
+
+BO_ 520 CITROEN_C2_C4_208: 8 CITROEN_C2_C4
+ SG_ RPM : 8|16@1+ (0.13,0) [0|8519.55] "rpm"  AIM_LOGGER
+ SG_ PPS : 25|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ BrakeSw : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1101 CITROEN_C2_C4_44D: 8 CITROEN_C2_C4
+ SG_ Speed : 48|8@1+ (1.22,0) [0|311.1] "km/h"  AIM_LOGGER
+
+BO_ 1160 CITROEN_C2_C4_488: 8 CITROEN_C2_C4
+ SG_ ECT : 0|8@1+ (1.1,-48) [-48|232.5] "C"  AIM_LOGGER
+
+
+CM_ SG_ 520 RPM "AiM channel CC01, 10 Hz, physical = raw*0.13+0";
+CM_ SG_ 520 PPS "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 BrakeSw "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1101 Speed "AiM channel CC04, 10 Hz, physical = raw*1.22+0";
+CM_ SG_ 1160 ECT "AiM channel CC05, 10 Hz, physical = raw*1.1-48";
+
+

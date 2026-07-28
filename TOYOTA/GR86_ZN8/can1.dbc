@@ -1,0 +1,103 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOYOTA_GR86_ZN8 AIM_LOGGER
+
+BO_ 64 TOYOTA_GR86_ZN8_040: 8 TOYOTA_GR86_ZN8
+ SG_ RPM : 16|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.392,0) [0|99.96] "%"  AIM_LOGGER
+ SG_ PPS : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ PPS2 : 48|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 312 TOYOTA_GR86_ZN8_138: 8 TOYOTA_GR86_ZN8
+ SG_ SteerAngle : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ YawRate : 32|16@1+ (0.272,0) [0|17825.5] "deg/s"  AIM_LOGGER
+
+BO_ 313 TOYOTA_GR86_ZN8_139: 8 TOYOTA_GR86_ZN8
+ SG_ VehicleSpd : 16|13@1+ (0.05625,0) [0|460.744] "km/h"  AIM_LOGGER
+ SG_ Brake_Switch : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakePress : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 314 TOYOTA_GR86_ZN8_13A: 8 TOYOTA_GR86_ZN8
+ SG_ Wheel_Speed_FL : 12|13@1+ (0.05625,0) [0|460.744] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FR : 25|13@1+ (0.05625,0) [0|460.744] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RL : 38|13@1+ (0.05625,0) [0|460.744] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 51|13@1+ (0.05625,0) [0|460.744] "km/h"  AIM_LOGGER
+
+BO_ 315 TOYOTA_GR86_ZN8_13B: 8 TOYOTA_GR86_ZN8
+ SG_ LatAcc : 48|8@1+ (0.01936,0) [0|4.9368] "g"  AIM_LOGGER
+ SG_ LongAcc : 56|8@1+ (-0.01,0) [-2.55|0] "g"  AIM_LOGGER
+
+BO_ 323 TOYOTA_GR86_ZN8_143: 8 TOYOTA_GR86_ZN8
+ SG_ Vehicle_Spd_2 : 24|14@1+ (0.05625,0) [0|921.544] "km/h"  AIM_LOGGER
+
+BO_ 577 TOYOTA_GR86_ZN8_241: 8 TOYOTA_GR86_ZN8
+ SG_ Gear : 35|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ Clutch_Position : 40|8@1+ (0.78125,0) [0|199.219] "%"  AIM_LOGGER
+ SG_ ClutchSw : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 837 TOYOTA_GR86_ZN8_345: 8 TOYOTA_GR86_ZN8
+ SG_ OilTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ WaterTemp : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 912 TOYOTA_GR86_ZN8_390: 8 TOYOTA_GR86_ZN8
+ SG_ IntakeAirTemp : 32|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol TOYOTA / GR86 ZN8, driver 02.00.02, bus mode 6";
+CM_ SG_ 64 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 64 TPS "AiM channel CC02, 10 Hz, physical = raw*0.392+0";
+CM_ SG_ 64 PPS "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 64 PPS2 "AiM channel CC04, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 312 SteerAngle "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 YawRate "AiM channel CC06, 10 Hz, physical = raw*0.272+0";
+CM_ SG_ 313 VehicleSpd "AiM channel CC09, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 313 Brake_Switch "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 313 BrakePress "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 314 Wheel_Speed_FL "AiM channel CC10, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 314 Wheel_Speed_FR "AiM channel CC11, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 314 Wheel_Speed_RL "AiM channel CC12, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 314 Wheel_Speed_RR "AiM channel CC13, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 315 LatAcc "AiM channel CC15, 10 Hz, physical = raw*0.01936+0";
+CM_ SG_ 315 LongAcc "AiM channel CC14, 10 Hz, physical = raw*-0.01+0";
+CM_ SG_ 323 Vehicle_Spd_2 "AiM channel CC16, 10 Hz, physical = raw*0.05625+0";
+CM_ SG_ 577 Gear "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 577 Clutch_Position "AiM channel CC19, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 577 ClutchSw "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 837 OilTemp "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 837 WaterTemp "AiM channel CC20, 10 Hz, physical = raw*1-40";
+CM_ SG_ 912 IntakeAirTemp "AiM channel CC22, 10 Hz, physical = raw*0.5-40";
+
+

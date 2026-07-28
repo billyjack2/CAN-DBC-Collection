@@ -1,0 +1,70 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ASTON_MARTIN_CAN_HS AIM_LOGGER
+
+BO_ 2147746656 ASTON_MARTIN_CAN_HS_40360: 9 ASTON_MARTIN_CAN_HS
+ SG_ Rpm : 56|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+
+BO_ 2221146720 ASTON_MARTIN_CAN_HS_4640260: 8 ASTON_MARTIN_CAN_HS
+ SG_ PedalPos : 1|7@1+ (1,0) [0|127] "%"  AIM_LOGGER
+ SG_ Gear : 24|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 2300313968 ASTON_MARTIN_CAN_HS_91C0170: 9 ASTON_MARTIN_CAN_HS
+ SG_ SpeedVeh : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 2506883440 ASTON_MARTIN_CAN_HS_156C0170: 8 ASTON_MARTIN_CAN_HS
+ SG_ BrakePress : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 2511340128 ASTON_MARTIN_CAN_HS_15B00260: 8 ASTON_MARTIN_CAN_HS
+ SG_ OilPressWarn : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ WaterTemp : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 2524447296 ASTON_MARTIN_CAN_HS_16780240: 8 ASTON_MARTIN_CAN_HS
+ SG_ SWAngle : 32|16@1+ (0.1,-780) [-780|5773.5] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol ASTON_MARTIN / CAN_HS, driver 02.00.02, bus mode 6";
+CM_ SG_ 2147746656 Rpm "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2221146720 PedalPos "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2221146720 Gear "AiM channel CC02, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2300313968 SpeedVeh "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2506883440 BrakePress "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2511340128 OilPressWarn "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2511340128 WaterTemp "AiM channel CC06, 10 Hz, physical = raw*1-60";
+CM_ SG_ 2524447296 SWAngle "AiM channel CC08, 10 Hz, physical = raw*0.1-780";
+
+VAL_ 2221146720 Gear 0 "0" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "R" ;
+

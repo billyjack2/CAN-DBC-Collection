@@ -1,0 +1,87 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: YAMAHA_YXZ AIM_LOGGER
+
+BO_ 522 YAMAHA_YXZ_20A: 8 YAMAHA_YXZ
+ SG_ VehicleSpeed : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (0.391304,0) [0|25644.1] "rpm"  AIM_LOGGER
+
+BO_ 570 YAMAHA_YXZ_23A: 8 YAMAHA_YXZ
+ SG_ ECU_MIL : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_Error : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 574 YAMAHA_YXZ_23E: 8 YAMAHA_YXZ
+ SG_ WaterTemp : 0|8@1+ (0.625,-30) [-30|129.375] "C"  AIM_LOGGER
+
+BO_ 582 YAMAHA_YXZ_246: 8 YAMAHA_YXZ
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 656 YAMAHA_YXZ_290: 8 YAMAHA_YXZ
+ SG_ ECU_AWD : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+
+BO_ 2024 YAMAHA_YXZ_7E8: 8 YAMAHA_YXZ
+ SG_ MUX M : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ BaromPress m35 : 8|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ BatteryVolt m33 : 24|8@1+ (74.2,0) [0|18921] "V"  AIM_LOGGER
+ SG_ OilPressureSw m35 : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeSw m35 : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Throttle m33 : 40|16@1+ (0.0019665,0) [0|128.875] "%"  AIM_LOGGER
+ SG_ IntakeAirTemp m34 : 40|8@1+ (1,-30) [-30|225] "C"  AIM_LOGGER
+ SG_ MAP m34 : 56|8@1+ (0.005,0) [0|1.275] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol YAMAHA / YXZ, driver 02.00.07, bus mode 6";
+CM_ SG_ 522 VehicleSpeed "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 522 RPM "AiM channel CC01, 10 Hz, physical = raw*0.391304+0";
+CM_ SG_ 570 ECU_MIL "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 570 ECU_Error "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 574 WaterTemp "AiM channel CC05, 10 Hz, physical = raw*0.625-30";
+CM_ SG_ 582 Gear "AiM channel CC06, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 656 ECU_AWD "AiM channel CC07, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2024 BaromPress "AiM channel CC12, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2024 BatteryVolt "AiM channel CC09, 10 Hz, physical = raw*74.2+0";
+CM_ SG_ 2024 OilPressureSw "AiM channel CC14, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2024 BrakeSw "AiM channel CC13, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 2024 Throttle "AiM channel CC08, 10 Hz, physical = raw*0.0019665+0";
+CM_ SG_ 2024 IntakeAirTemp "AiM channel CC10, 10 Hz, physical = raw*1-30";
+CM_ SG_ 2024 MAP "AiM channel CC11, 10 Hz, physical = raw*0.005+0";
+
+VAL_ 570 ECU_MIL 19 "off" 20 "on" 21 "off" ;
+VAL_ 582 Gear 2 "N" 32 "1" 64 "2" 96 "3" 128 "4" 160 "5" 228 "R" ;
+VAL_ 656 ECU_AWD 1 "2" 2 "4" 8 "DL" ;
+VAL_ 2024 OilPressureSw 0 "OFF" 1 "ON" ;
+VAL_ 2024 BrakeSw 0 "OFF" 1 "ON" ;
+

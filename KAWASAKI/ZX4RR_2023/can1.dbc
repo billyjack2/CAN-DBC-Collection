@@ -1,0 +1,75 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KAWASAKI_ZX4RR_2023 AIM_LOGGER
+
+BO_ 256 KAWASAKI_ZX4RR_2023_100: 8 KAWASAKI_ZX4RR_2023
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Grip_Position : 16|8@1+ (0.78125,0) [0|199.219] "%"  AIM_LOGGER
+
+BO_ 288 KAWASAKI_ZX4RR_2023_120: 8 KAWASAKI_ZX4RR_2023
+ SG_ ECT : 8|16@1+ (0.5,-60) [-60|32707.5] "C"  AIM_LOGGER
+ SG_ IAT : 24|16@1+ (0.5,-60) [-60|32707.5] "C"  AIM_LOGGER
+
+BO_ 289 KAWASAKI_ZX4RR_2023_121: 8 KAWASAKI_ZX4RR_2023
+ SG_ Gear : 0|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ Clutch : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 546 KAWASAKI_ZX4RR_2023_222: 8 KAWASAKI_ZX4RR_2023
+ SG_ S_KTRC_Mod : 3|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ KEBC_Mod : 6|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ KLCM_Act : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ KQS_Up_Act : 18|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ KQS_Dw_Act : 20|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Pow_Mode : 24|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ KLCM_Mod : 26|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KAWASAKI / ZX4RR_2023, driver 02.00.00, bus mode 6";
+CM_ SG_ 256 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 Grip_Position "AiM channel CC02, 10 Hz, physical = raw*0.78125+0";
+CM_ SG_ 288 ECT "AiM channel CC03, 10 Hz, physical = raw*0.5-60";
+CM_ SG_ 288 IAT "AiM channel CC04, 10 Hz, physical = raw*0.5-60";
+CM_ SG_ 289 Gear "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 289 Clutch "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 546 S_KTRC_Mod "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 546 KEBC_Mod "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 546 KLCM_Act "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 546 KQS_Up_Act "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 546 KQS_Dw_Act "AiM channel CC11, 10 Hz, identity";
+CM_ SG_ 546 Pow_Mode "AiM channel CC12, 10 Hz, identity";
+CM_ SG_ 546 KLCM_Mod "AiM channel CC13, 10 Hz, identity";
+
+

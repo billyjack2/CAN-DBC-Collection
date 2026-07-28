@@ -1,0 +1,156 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MARELLI_TATUUS_F4 AIM_LOGGER
+
+BO_ 512 MARELLI_TATUUS_F4_200: 8 MARELLI_TATUUS_F4
+ SG_ ECU_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ECU_THROTTLE : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ECU_ALARM : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 516 MARELLI_TATUUS_F4_204: 9 MARELLI_TATUUS_F4
+ SG_ ECU_WATER_T : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_OIL_T : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ ECU_OIL_P : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ ECU_BATTERY : 56|16@1+ (100,0) [0|6.5535e+06] "V"  AIM_LOGGER
+
+BO_ 532 MARELLI_TATUUS_F4_214: 9 MARELLI_TATUUS_F4
+ SG_ ECU_CAM_REAL : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_SYC_LOST : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_SYC_STAT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_DIAG_PED : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 536 MARELLI_TATUUS_F4_218: 9 MARELLI_TATUUS_F4
+ SG_ ECU_TPS1_V : 8|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ ECU_TPS2_V : 24|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ ECU_PPS1_V : 40|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+ SG_ ECU_PPS2_V : 56|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 540 MARELLI_TATUUS_F4_21C: 9 MARELLI_TATUUS_F4
+ SG_ ECU_TPS1 : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ECU_TPS2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ECU_PPS1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ ECU_PPS2 : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 544 MARELLI_TATUUS_F4_220: 9 MARELLI_TATUUS_F4
+ SG_ ECU_IGN_LIM : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_INJ_LIM : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_SPEED_FL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ ECU_SPEED_FR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 772 MARELLI_TATUUS_F4_304: 8 MARELLI_TATUUS_F4
+ SG_ ECU_FUEL_PMP : 0|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_RAIN_LGH : 8|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_DAQ_GCC : 16|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_VALVES : 24|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_VBAT_AUX : 32|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_COIL_IJ : 40|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_COIL_IJ2 : 48|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_STARTER1 : 56|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+
+BO_ 773 MARELLI_TATUUS_F4_305: 9 MARELLI_TATUUS_F4
+ SG_ ECU_STARTER2 : 0|8@1+ (0.1,0) [0|25.5] "A"  AIM_LOGGER
+ SG_ ECU_V_BATT : 8|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ ECU_PSD_T : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ ECU_ALM_STAT : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ ECU_IN_STAT : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ ECU_OUT_STAT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 816 MARELLI_TATUUS_F4_330: 8 MARELLI_TATUUS_F4
+ SG_ ECU_PAD_UP : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ ECU_PAD_DWN : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 820 MARELLI_TATUUS_F4_334: 8 MARELLI_TATUUS_F4
+ SG_ ECU_BUTTON : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1280 MARELLI_TATUUS_F4_500: 9 MARELLI_TATUUS_F4
+ SG_ ECU_GEAR : 8|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ ECU_GEAR_POT : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ ECU_GBOX_TMP : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ ECU_PAD_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 1284 MARELLI_TATUUS_F4_504: 8 MARELLI_TATUUS_F4
+ SG_ ECU_SHAFT : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol MARELLI / TATUUS_F4, driver 00.00.00, bus mode 6";
+CM_ SG_ 512 ECU_RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ECU_THROTTLE "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 ECU_ALARM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 ECU_WATER_T "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_OIL_T "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 ECU_OIL_P "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 516 ECU_BATTERY "AiM channel CC07, 10 Hz, physical = raw*100+0";
+CM_ SG_ 532 ECU_CAM_REAL "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 ECU_SYC_LOST "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 ECU_SYC_STAT "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 ECU_DIAG_PED "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 ECU_TPS1_V "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 ECU_TPS2_V "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 ECU_PPS1_V "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 ECU_PPS2_V "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 ECU_TPS1 "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 540 ECU_TPS2 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 540 ECU_PPS1 "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 540 ECU_PPS2 "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 ECU_IGN_LIM "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 ECU_INJ_LIM "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 ECU_SPEED_FL "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 ECU_SPEED_FR "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_FUEL_PMP "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_RAIN_LGH "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_DAQ_GCC "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_VALVES "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_VBAT_AUX "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_COIL_IJ "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_COIL_IJ2 "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 ECU_STARTER1 "AiM channel CC31, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 ECU_STARTER2 "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 ECU_V_BATT "AiM channel CC33, 10 Hz, physical = raw*100+0";
+CM_ SG_ 773 ECU_PSD_T "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ECU_ALM_STAT "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ECU_IN_STAT "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ECU_OUT_STAT "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 ECU_PAD_UP "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 ECU_PAD_DWN "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 820 ECU_BUTTON "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 ECU_GEAR "AiM channel CC41, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1280 ECU_GEAR_POT "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 ECU_GBOX_TMP "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1280 ECU_PAD_STATE "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1284 ECU_SHAFT "AiM channel CC45, 10 Hz, physical = raw*1+0";
+
+VAL_ 1280 ECU_GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" ;
+

@@ -1,0 +1,141 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BOOSTEC_TCM AIM_LOGGER
+
+BO_ 1792 BOOSTEC_TCM_700: 8 BOOSTEC_TCM
+ SG_ RPM : 0|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ MAP : 16|16@1+ (1,0) [0|65535] "mbar"  AIM_LOGGER
+ SG_ TPS : 32|16@1+ (0.097656,0) [0|6399.89] "%"  AIM_LOGGER
+ SG_ MAIN_FUEL_QTY : 48|16@1+ (1e-05,0) [0|0.65535] "l"  AIM_LOGGER
+
+BO_ 1793 BOOSTEC_TCM_701: 8 BOOSTEC_TCM
+ SG_ ECT : 0|16@1+ (0.1,-273.1) [-273.1|6280.4] "C"  AIM_LOGGER
+ SG_ IAT : 16|16@1+ (0.1,-273.1) [-273.1|6280.4] "C"  AIM_LOGGER
+ SG_ EGT1 : 32|16@1+ (0.1,-273.1) [-273.1|6280.4] "C"  AIM_LOGGER
+ SG_ OIL_TEMP : 48|16@1+ (0.1,-273.1) [-273.1|6280.4] "C"  AIM_LOGGER
+
+BO_ 1794 BOOSTEC_TCM_702: 8 BOOSTEC_TCM
+ SG_ LAMBDA1 : 0|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ OIL_PRESS : 16|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ RAIL_PRESSURE : 32|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ INJ_ANGLE_1 : 48|16@1+ (0.010986,0) [0|719.968] "deg"  AIM_LOGGER
+
+BO_ 1795 BOOSTEC_TCM_703: 8 BOOSTEC_TCM
+ SG_ SUPPLY_VOLT : 0|16@1+ (0.001,0) [0|65.535] "V"  AIM_LOGGER
+ SG_ VEHICLE_SPD : 16|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ EMAP : 32|16@1+ (1,0) [0|65535] "mbar"  AIM_LOGGER
+ SG_ BARO_PRESS : 48|16@1+ (1,0) [0|65535] "mbar"  AIM_LOGGER
+
+BO_ 1796 BOOSTEC_TCM_704: 8 BOOSTEC_TCM
+ SG_ LAMBDA2 : 0|16@1+ (0.001,0) [0|65.535] "lambda"  AIM_LOGGER
+ SG_ INJ_ANGLE_2 : 16|16@1+ (0.010986,0) [0|719.968] "deg"  AIM_LOGGER
+ SG_ MAF : 48|16@1+ (2.49e-07,0) [0|0.0163182] "kg"  AIM_LOGGER
+
+BO_ 1797 BOOSTEC_TCM_705: 8 BOOSTEC_TCM
+ SG_ TORQUE_REQ : 0|16@1+ (0.2,-388) [-388|12719] "Nm"  AIM_LOGGER
+ SG_ TORQUE_REQ_LIM : 16|16@1+ (0.2,-388) [-388|12719] "Nm"  AIM_LOGGER
+ SG_ TORQUE : 32|16@1+ (0.2,-388) [-388|12719] "Nm"  AIM_LOGGER
+
+BO_ 1798 BOOSTEC_TCM_706: 8 BOOSTEC_TCM
+ SG_ PILOT_FUEL : 0|16@1+ (1e-05,0) [0|0.65535] "l"  AIM_LOGGER
+ SG_ POST_FUEL_QTY : 16|16@1+ (1e-05,0) [0|0.65535] "kg"  AIM_LOGGER
+ SG_ PILOT_INJ_ANGLE : 32|16@1+ (0.010986,0) [0|719.968] "deg"  AIM_LOGGER
+ SG_ POST_INJ_ANGLE : 48|16@1+ (0.010986,0) [0|719.968] "deg"  AIM_LOGGER
+
+BO_ 1799 BOOSTEC_TCM_707: 8 BOOSTEC_TCM
+ SG_ MIL : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ GLOW_LIGHT : 16|16@1+ (1,2) [2|65537] ""  AIM_LOGGER
+ SG_ CRUISE_ACT : 32|16@1+ (1,4) [4|65539] ""  AIM_LOGGER
+
+BO_ 1824 BOOSTEC_TCM_720: 8 BOOSTEC_TCM
+ SG_ atcmdgear : 0|16@1+ (1,-1) [-1|65534] ""  AIM_LOGGER
+ SG_ attorquelim : 16|16@1+ (0.2,-388) [-388|12719] ""  AIM_LOGGER
+ SG_ BlipReq : 32|16@1+ (0.2,-388) [-388|12719] ""  AIM_LOGGER
+ SG_ roadspeed_01 : 48|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+
+BO_ 1825 BOOSTEC_TCM_721: 8 BOOSTEC_TCM
+ SG_ transtemp : 0|16@1+ (0.1,-273.1) [-273.1|6280.4] ""  AIM_LOGGER
+ SG_ oiltemp_01 : 16|16@1+ (0.1,-273.1) [-273.1|6280.4] ""  AIM_LOGGER
+ SG_ at_lockup : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ cel_01 : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1826 BOOSTEC_TCM_722: 8 BOOSTEC_TCM
+ SG_ MPFlag : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TransBrake : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol BOOSTEC / TCM, driver 02.00.01, bus mode 6";
+CM_ SG_ 1792 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 MAP "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1792 TPS "AiM channel CC03, 10 Hz, physical = raw*0.097656+0";
+CM_ SG_ 1792 MAIN_FUEL_QTY "AiM channel CC04, 10 Hz, physical = raw*1e-05+0";
+CM_ SG_ 1793 ECT "AiM channel CC05, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1793 IAT "AiM channel CC06, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1793 EGT1 "AiM channel CC07, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1793 OIL_TEMP "AiM channel CC08, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1794 LAMBDA1 "AiM channel CC09, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1794 OIL_PRESS "AiM channel CC10, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1794 RAIL_PRESSURE "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1794 INJ_ANGLE_1 "AiM channel CC12, 10 Hz, physical = raw*0.010986+0";
+CM_ SG_ 1795 SUPPLY_VOLT "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1795 VEHICLE_SPD "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1795 EMAP "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1795 BARO_PRESS "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1796 LAMBDA2 "AiM channel CC17, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1796 INJ_ANGLE_2 "AiM channel CC18, 10 Hz, physical = raw*0.010986+0";
+CM_ SG_ 1796 MAF "AiM channel CC19, 10 Hz, physical = raw*2.49e-07+0";
+CM_ SG_ 1797 TORQUE_REQ "AiM channel CC20, 10 Hz, physical = raw*0.2-388";
+CM_ SG_ 1797 TORQUE_REQ_LIM "AiM channel CC21, 10 Hz, physical = raw*0.2-388";
+CM_ SG_ 1797 TORQUE "AiM channel CC22, 10 Hz, physical = raw*0.2-388";
+CM_ SG_ 1798 PILOT_FUEL "AiM channel CC23, 10 Hz, physical = raw*1e-05+0";
+CM_ SG_ 1798 POST_FUEL_QTY "AiM channel CC25, 10 Hz, physical = raw*1e-05+0";
+CM_ SG_ 1798 PILOT_INJ_ANGLE "AiM channel CC24, 10 Hz, physical = raw*0.010986+0";
+CM_ SG_ 1798 POST_INJ_ANGLE "AiM channel CC26, 10 Hz, physical = raw*0.010986+0";
+CM_ SG_ 1799 MIL "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1799 GLOW_LIGHT "AiM channel CC28, 10 Hz, physical = raw*1+2";
+CM_ SG_ 1799 CRUISE_ACT "AiM channel CC29, 10 Hz, physical = raw*1+4";
+CM_ SG_ 1824 atcmdgear "AiM channel CC30, 10 Hz, physical = raw*1-1";
+CM_ SG_ 1824 attorquelim "AiM channel CC31, 10 Hz, physical = raw*0.2-388";
+CM_ SG_ 1824 BlipReq "AiM channel CC32, 10 Hz, physical = raw*0.2-388";
+CM_ SG_ 1824 roadspeed_01 "AiM channel CC33, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1825 transtemp "AiM channel CC34, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1825 oiltemp_01 "AiM channel CC36, 10 Hz, physical = raw*0.1-273.1";
+CM_ SG_ 1825 at_lockup "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1825 cel_01 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1826 MPFlag "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1826 TransBrake "AiM channel CC39, 10 Hz, physical = raw*1+0";
+
+

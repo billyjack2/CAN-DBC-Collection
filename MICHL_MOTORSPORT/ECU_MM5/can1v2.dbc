@@ -1,0 +1,143 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MICHL_MOTORSPORT_ECU_MM5 AIM_LOGGER
+
+BO_ 768 MICHL_MOTORSPORT_ECU_MM5_300: 8 MICHL_MOTORSPORT_ECU_MM5
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Load : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Adv : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 769 MICHL_MOTORSPORT_ECU_MM5_301: 8 MICHL_MOTORSPORT_ECU_MM5
+ SG_ OnTime : 8|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ Angle : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Duty : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 770 MICHL_MOTORSPORT_ECU_MM5_302: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ Ego1 : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ Ego2 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ EgoL1 : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ EgoL2 : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 771 MICHL_MOTORSPORT_ECU_MM5_303: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ ManifAirPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ OilPress : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BaroPress : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 772 MICHL_MOTORSPORT_ECU_MM5_304: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ Knock1 : 8|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ Knock2 : 24|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ AP1 : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ AP2 : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 773 MICHL_MOTORSPORT_ECU_MM5_305: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ ThrotPos : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Its : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Batt : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ Mav : 56|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 774 MICHL_MOTORSPORT_ECU_MM5_306: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ StatMsb : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ StatLsb : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Cam1 : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Cam2 : 40|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Slip : 56|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 775 MICHL_MOTORSPORT_ECU_MM5_307: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ SpeedLeft : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRight : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedDrvn : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedPull : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 776 MICHL_MOTORSPORT_ECU_MM5_308: 8 MICHL_MOTORSPORT_ECU_MM5
+ SG_ FluidHautePress : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ MInspPress : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ IntTirePress : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 777 MICHL_MOTORSPORT_ECU_MM5_309: 8 MICHL_MOTORSPORT_ECU_MM5
+ SG_ Speed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ FuelTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 778 MICHL_MOTORSPORT_ECU_MM5_30A: 9 MICHL_MOTORSPORT_ECU_MM5
+ SG_ CoolLiquidTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AdmAirTemp : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ HeadTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MICHL_MOTORSPORT / ECU_MM5, driver 02.00.00, bus mode 6";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 Load "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 768 Adv "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 OnTime "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Angle "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Duty "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Ego1 "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 Ego2 "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 EgoL1 "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 770 EgoL2 "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 771 ManifAirPress "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 OilPress "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 FuelPress "AiM channel CC13, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 771 BaroPress "AiM channel CC14, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 772 Knock1 "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Knock2 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 AP1 "AiM channel CC17, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 772 AP2 "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 ThrotPos "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 Its "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 773 Batt "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Mav "AiM channel CC22, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 774 StatMsb "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 StatLsb "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 774 Cam1 "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 774 Cam2 "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 774 Slip "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 775 SpeedLeft "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 775 SpeedRight "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 775 SpeedDrvn "AiM channel CC30, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 775 SpeedPull "AiM channel CC31, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 776 FluidHautePress "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 776 MInspPress "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 776 IntTirePress "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 777 Speed "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 777 FuelTemp "AiM channel CC36, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 778 CoolLiquidTemp "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 778 OilTemp "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 778 AdmAirTemp "AiM channel CC39, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 778 HeadTemp "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+
+

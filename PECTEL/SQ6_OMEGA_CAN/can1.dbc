@@ -1,0 +1,185 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PECTEL_SQ6_OMEGA_CAN AIM_LOGGER
+
+BO_ 256 PECTEL_SQ6_OMEGA_CAN_100: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_FL_SPEED : 8|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ CAN_FR_SPEED : 24|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ CAN_RL_SPEED : 40|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+ SG_ CAN_RR_SPEED : 56|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+
+BO_ 264 PECTEL_SQ6_OMEGA_CAN_108: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_TPS_A : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CAN_TPS_B : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ CAN_PPS : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 265 PECTEL_SQ6_OMEGA_CAN_109: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_TPS_C : 0|8@1+ (0.1,0) [0|25.5] "deg"  AIM_LOGGER
+ SG_ CAN_OIL_LEVEL : 24|16@1+ (10,0) [0|655350] ""  AIM_LOGGER
+
+BO_ 272 PECTEL_SQ6_OMEGA_CAN_110: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_ACT : 8|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_ECT : 24|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_EOT : 40|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_FT : 56|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+
+BO_ 280 PECTEL_SQ6_OMEGA_CAN_118: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_TEX1 : 8|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_TEX2 : 24|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_TEX3 : 40|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+ SG_ CAN_AAT : 56|16@1+ (0.01,-10) [-10|645.35] "C"  AIM_LOGGER
+
+BO_ 288 PECTEL_SQ6_OMEGA_CAN_120: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_ECUT : 8|16@1+ (0.1,-100) [-100|6453.5] "C"  AIM_LOGGER
+
+BO_ 296 PECTEL_SQ6_OMEGA_CAN_128: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_EOP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_FP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_FRP : 40|16@1+ (0.05,0) [0|3276.75] "bar"  AIM_LOGGER
+ SG_ CAN_PRP : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 304 PECTEL_SQ6_OMEGA_CAN_130: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_CRANK_PRES : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_P_WAT : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 312 PECTEL_SQ6_OMEGA_CAN_138: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_STEER : 8|16@1+ (0.1,-3277) [-3277|3276.5] "deg"  AIM_LOGGER
+ SG_ CAN_P_SYS : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_GEAR_CUT : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+
+BO_ 320 PECTEL_SQ6_OMEGA_CAN_140: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_LAMB1 : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ CAN_LAMB2 : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ CAN_LAMB3 : 40|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ CAN_LAMB4 : 56|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+
+BO_ 344 PECTEL_SQ6_OMEGA_CAN_158: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_INJ_TIME : 8|16@1+ (0.004,0) [0|262.14] "ms"  AIM_LOGGER
+ SG_ CAN_IGN_ANG : 24|16@1+ (0.25,-90) [-90|16293.8] "deg"  AIM_LOGGER
+ SG_ CAN_D_WG_TOTAL : 40|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ CAN_WG_TARGET : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 352 PECTEL_SQ6_OMEGA_CAN_160: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_CAL_POT : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAN_TCS_POT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAN_BOOST_POT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 368 PECTEL_SQ6_OMEGA_CAN_170: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ CAN_MAP : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_SPEED : 56|16@1+ (0.06,0) [0|3932.1] "km/h"  AIM_LOGGER
+
+BO_ 376 PECTEL_SQ6_OMEGA_CAN_178: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_TURBO1 : 8|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+ SG_ CAN_TURBO2 : 24|16@1+ (59.9999,0) [0|3.93209e+06] "deg/s"  AIM_LOGGER
+ SG_ CAN_VBAT : 40|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ CAN_ENGINE_ERR : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 384 PECTEL_SQ6_OMEGA_CAN_180: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_BAP : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ CAN_FUEL_USED : 56|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+BO_ 392 PECTEL_SQ6_OMEGA_CAN_188: 9 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_GEAR : 24|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+ SG_ CAN_ALS_STATE : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ CAN_TCS_STATE : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 400 PECTEL_SQ6_OMEGA_CAN_190: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_BRAKE_SW : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ CAN_P2P_SW : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 432 PECTEL_SQ6_OMEGA_CAN_1B0: 8 PECTEL_SQ6_OMEGA_CAN
+ SG_ CAN_BRAKE_P_F : 8|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ CAN_BRAKE_P_R : 24|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol PECTEL / SQ6_OMEGA_CAN, driver 02.00.03, bus mode 6";
+CM_ SG_ 256 CAN_FL_SPEED "AiM channel CC01, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 256 CAN_FR_SPEED "AiM channel CC02, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 256 CAN_RL_SPEED "AiM channel CC03, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 256 CAN_RR_SPEED "AiM channel CC04, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 264 CAN_TPS_A "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 CAN_TPS_B "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 CAN_PPS "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 CAN_TPS_C "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 265 CAN_OIL_LEVEL "AiM channel CC09, 10 Hz, physical = raw*10+0";
+CM_ SG_ 272 CAN_ACT "AiM channel CC11, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 272 CAN_ECT "AiM channel CC10, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 272 CAN_EOT "AiM channel CC12, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 272 CAN_FT "AiM channel CC13, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 280 CAN_TEX1 "AiM channel CC14, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 280 CAN_TEX2 "AiM channel CC15, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 280 CAN_TEX3 "AiM channel CC16, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 280 CAN_AAT "AiM channel CC17, 10 Hz, physical = raw*0.01-10";
+CM_ SG_ 288 CAN_ECUT "AiM channel CC18, 10 Hz, physical = raw*0.1-100";
+CM_ SG_ 296 CAN_EOP "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 CAN_FP "AiM channel CC20, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 296 CAN_FRP "AiM channel CC21, 10 Hz, physical = raw*0.05+0";
+CM_ SG_ 296 CAN_PRP "AiM channel CC22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 304 CAN_CRANK_PRES "AiM channel CC23, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 304 CAN_P_WAT "AiM channel CC24, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 CAN_STEER "AiM channel CC26, 10 Hz, physical = raw*0.1-3277";
+CM_ SG_ 312 CAN_P_SYS "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 CAN_GEAR_CUT "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 320 CAN_LAMB1 "AiM channel CC30, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 320 CAN_LAMB2 "AiM channel CC31, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 320 CAN_LAMB3 "AiM channel CC28, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 320 CAN_LAMB4 "AiM channel CC29, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 344 CAN_INJ_TIME "AiM channel CC35, 10 Hz, physical = raw*0.004+0";
+CM_ SG_ 344 CAN_IGN_ANG "AiM channel CC33, 10 Hz, physical = raw*0.25-90";
+CM_ SG_ 344 CAN_D_WG_TOTAL "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 344 CAN_WG_TARGET "AiM channel CC32, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 352 CAN_CAL_POT "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 352 CAN_TCS_POT "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 352 CAN_BOOST_POT "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 CAN_RPM "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 CAN_MAP "AiM channel CC41, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 368 CAN_SPEED "AiM channel CC40, 10 Hz, physical = raw*0.06+0";
+CM_ SG_ 376 CAN_TURBO1 "AiM channel CC43, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 376 CAN_TURBO2 "AiM channel CC42, 10 Hz, physical = raw*59.9999+0";
+CM_ SG_ 376 CAN_VBAT "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 376 CAN_ENGINE_ERR "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 384 CAN_BAP "AiM channel CC46, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 384 CAN_FUEL_USED "AiM channel CC47, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 392 CAN_GEAR "AiM channel CC48, 10 Hz, identity";
+CM_ SG_ 392 CAN_ALS_STATE "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 CAN_TCS_STATE "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 CAN_BRAKE_SW "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 CAN_P2P_SW "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 CAN_BRAKE_P_F "AiM channel CC53, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 432 CAN_BRAKE_P_R "AiM channel CC54, 10 Hz, physical = raw*0.005+0";
+
+

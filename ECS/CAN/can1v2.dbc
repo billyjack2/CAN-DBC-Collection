@@ -1,0 +1,71 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ECS_CAN AIM_LOGGER
+
+BO_ 650 ECS_CAN_28A: 9 ECS_CAN
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ManifAirPress : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ ThrotPos : 40|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ ENgCoolTemp : 56|16@1+ (1,-30) [-30|65505] "C"  AIM_LOGGER
+
+BO_ 651 ECS_CAN_28B: 9 ECS_CAN
+ SG_ IntkAirTemp : 8|16@1+ (1,-30) [-30|65505] "C"  AIM_LOGGER
+ SG_ OilPress : 24|16@1+ (0.0689474,0) [0|4518.47] "bar"  AIM_LOGGER
+ SG_ FuelPress : 40|16@1+ (0.0689474,0) [0|4518.47] "bar"  AIM_LOGGER
+ SG_ Knock : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 652 ECS_CAN_28C: 9 ECS_CAN
+ SG_ InjDc : 8|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ IgnAdv : 24|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ Speed : 40|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+ SG_ Lambda : 56|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+
+
+CM_ "AiM protocol ECS / CAN, driver 02.00.00, bus mode 6";
+CM_ SG_ 650 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 650 ManifAirPress "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 650 ThrotPos "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 650 ENgCoolTemp "AiM channel CC02, 10 Hz, physical = raw*1-30";
+CM_ SG_ 651 IntkAirTemp "AiM channel CC05, 10 Hz, physical = raw*1-30";
+CM_ SG_ 651 OilPress "AiM channel CC06, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 651 FuelPress "AiM channel CC07, 10 Hz, physical = raw*0.0689474+0";
+CM_ SG_ 651 Knock "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 652 InjDc "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 652 IgnAdv "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 652 Speed "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 652 Lambda "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+
+

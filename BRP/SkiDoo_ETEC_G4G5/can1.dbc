@@ -1,0 +1,93 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BRP_SkiDoo_ETEC_G4G5 AIM_LOGGER
+
+BO_ 258 BRP_SkiDoo_ETEC_G4G5_102: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Engine_Speed : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ TPS : 16|8@1+ (0.3922,0) [0|100.011] "%"  AIM_LOGGER
+ SG_ Engine_Temp : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ Air_Temperature : 32|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ Air_Pressure : 40|8@1+ (0.005,0) [0|1.275] "mbar"  AIM_LOGGER
+
+BO_ 304 BRP_SkiDoo_ETEC_G4G5_130: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Rave_Position : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+
+BO_ 306 BRP_SkiDoo_ETEC_G4G5_132: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Intake_Pressure : 8|8@1+ (0.005,0.5) [0.5|1.775] "mbar"  AIM_LOGGER
+
+BO_ 768 BRP_SkiDoo_ETEC_G4G5_300: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Engine_BreakIn : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 770 BRP_SkiDoo_ETEC_G4G5_302: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Muffler_Temp : 0|8@1+ (5,-60) [-60|1215] "C"  AIM_LOGGER
+ SG_ Tune_Temperature : 8|8@1+ (5,-60) [-60|1215] "C"  AIM_LOGGER
+
+BO_ 786 BRP_SkiDoo_ETEC_G4G5_312: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Vehicle_Speed : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 834 BRP_SkiDoo_ETEC_G4G5_342: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Engine_Hours : 8|16@1+ (59999.9,0) [0|3.93209e+09] "h"  AIM_LOGGER
+
+BO_ 854 BRP_SkiDoo_ETEC_G4G5_356: 9 BRP_SkiDoo_ETEC_G4G5
+ SG_ Knock_Counter_1 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 858 BRP_SkiDoo_ETEC_G4G5_35A: 8 BRP_SkiDoo_ETEC_G4G5
+ SG_ Knock_Counter_2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Start_RER_Status : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 860 BRP_SkiDoo_ETEC_G4G5_35C: 9 BRP_SkiDoo_ETEC_G4G5
+ SG_ EMM_Temperature : 56|16@1+ (0.039063,0) [0|2559.99] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BRP / SkiDoo ETEC G4G5, driver 02.00.01, bus mode 6";
+CM_ SG_ 258 Engine_Speed "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 258 TPS "AiM channel CC02, 10 Hz, physical = raw*0.3922+0";
+CM_ SG_ 258 Engine_Temp "AiM channel CC03, 10 Hz, physical = raw*1-60";
+CM_ SG_ 258 Air_Temperature "AiM channel CC04, 10 Hz, physical = raw*1-60";
+CM_ SG_ 258 Air_Pressure "AiM channel CC05, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 304 Rave_Position "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 306 Intake_Pressure "AiM channel CC07, 10 Hz, physical = raw*0.005+0.5";
+CM_ SG_ 768 Engine_BreakIn "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 770 Muffler_Temp "AiM channel CC10, 10 Hz, physical = raw*5-60";
+CM_ SG_ 770 Tune_Temperature "AiM channel CC09, 10 Hz, physical = raw*5-60";
+CM_ SG_ 786 Vehicle_Speed "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 834 Engine_Hours "AiM channel CC12, 10 Hz, physical = raw*59999.9+0";
+CM_ SG_ 854 Knock_Counter_1 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 858 Knock_Counter_2 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 858 Start_RER_Status "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 860 EMM_Temperature "AiM channel CC16, 10 Hz, physical = raw*0.039063+0";
+
+

@@ -1,0 +1,277 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DUQUEINE_D09_V35A_V51 AIM_LOGGER
+
+BO_ 130 DUQUEINE_D09_V35A_V51_082: 8 DUQUEINE_D09_V35A_V51
+ SG_ VFuelConsLap : 8|16@1+ (0.001,0) [0|65.535] "l"  AIM_LOGGER
+ SG_ IgnLim_Active : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SRG_Beacon : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ pRail : 48|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ eWG2lrn_Report : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 152 DUQUEINE_D09_V35A_V51_098: 11 DUQUEINE_D09_V35A_V51
+ SG_ ELB_EngTime : 24|32@1+ (1,0) [0|4.29497e+09] "s"  AIM_LOGGER
+ SG_ ELB_TotalKm : 56|32@1+ (100,0) [0|4.29497e+11] "km"  AIM_LOGGER
+
+BO_ 256 DUQUEINE_D09_V35A_V51_100: 8 DUQUEINE_D09_V35A_V51
+ SG_ ParDiffBestTime : 24|32@1+ (1,0) [0|4.29497e+09] "ms"  AIM_LOGGER
+ SG_ Dash_LumLed : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Dash_LumDisp : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 260 DUQUEINE_D09_V35A_V51_104: 8 DUQUEINE_D09_V35A_V51
+ SG_ SwPitLimState : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwFCYState : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCState : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwRainLightState : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwHeadRestState : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Ignition : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwFuelLowState : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SwForceFPState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 264 DUQUEINE_D09_V35A_V51_108: 9 DUQUEINE_D09_V35A_V51
+ SG_ rPedal : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ CarSpeed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 276 DUQUEINE_D09_V35A_V51_114: 9 DUQUEINE_D09_V35A_V51
+ SG_ RotPedal_Pos : 8|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+ SG_ ELB_EngKm : 40|32@1+ (100,0) [0|4.29497e+11] "km"  AIM_LOGGER
+ SG_ RotTCPos : 56|16@1+ (1,1) [1|65536] ""  AIM_LOGGER
+
+BO_ 277 DUQUEINE_D09_V35A_V51_115: 11 DUQUEINE_D09_V35A_V51
+ SG_ Lbd1OutRich : 24|32@1+ (0.001,0) [0|4.29497e+06] "lambda"  AIM_LOGGER
+ SG_ Lbd2OutRich : 56|32@1+ (0.001,0) [0|4.29497e+06] "lambda"  AIM_LOGGER
+
+BO_ 292 DUQUEINE_D09_V35A_V51_124: 9 DUQUEINE_D09_V35A_V51
+ SG_ PbuCh1Cur : 8|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh2Cur : 24|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh8Cur : 40|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+ SG_ PbuCh9Cur : 56|16@1+ (0.1,0) [0|6553.5] "A"  AIM_LOGGER
+
+BO_ 293 DUQUEINE_D09_V35A_V51_125: 8 DUQUEINE_D09_V35A_V51
+ SG_ Act_LapTime : 24|32@1+ (1,0) [0|4.29497e+09] "ms"  AIM_LOGGER
+ SG_ PedThrLearnState : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PedThrLearnTime : 48|16@1+ (10,0) [0|655350] "s"  AIM_LOGGER
+ SG_ eWG1lrn_Report : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 296 DUQUEINE_D09_V35A_V51_128: 8 DUQUEINE_D09_V35A_V51
+ SG_ aSteering : 24|32@1+ (0.1,0) [0|4.29497e+08] "deg"  AIM_LOGGER
+ SG_ VBatt : 40|16@1+ (10,0) [0|655350] "V"  AIM_LOGGER
+
+BO_ 308 DUQUEINE_D09_V35A_V51_134: 11 DUQUEINE_D09_V35A_V51
+ SG_ PITiSpeed : 0|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+ SG_ FCYiSpeed : 8|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+ SG_ ELB_EngineSN : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ PITTgtSpeed : 56|32@1+ (0.1,0) [0|4.29497e+08] ""  AIM_LOGGER
+
+BO_ 312 DUQUEINE_D09_V35A_V51_138: 9 DUQUEINE_D09_V35A_V51
+ SG_ pBrakeF : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ vBarrel : 24|16@1+ (0.001,0) [0|65.535] "V"  AIM_LOGGER
+ SG_ pBrakeR : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 392 DUQUEINE_D09_V35A_V51_188: 8 DUQUEINE_D09_V35A_V51
+ SG_ vFuelCons : 8|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+ SG_ Gear : 16|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ SwFuelP2_State : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VTankLevelEstd : 40|16@1+ (0.001,0) [0|65.535] "l"  AIM_LOGGER
+ SG_ SwResAlarmState : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 400 DUQUEINE_D09_V35A_V51_190: 11 DUQUEINE_D09_V35A_V51
+ SG_ TPMSFLTemp : 24|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TPMSFRTemp : 56|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 408 DUQUEINE_D09_V35A_V51_198: 9 DUQUEINE_D09_V35A_V51
+ SG_ xDamper_FL : 8|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_FR : 24|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RL : 40|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+ SG_ xDamper_RR : 56|16@1+ (0.1,0) [0|6553.5] "mm"  AIM_LOGGER
+
+BO_ 424 DUQUEINE_D09_V35A_V51_1A8: 8 DUQUEINE_D09_V35A_V51
+ SG_ DashAlarm : 24|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+ SG_ LogLapTime : 40|16@1+ (1,0) [0|65535] "ms"  AIM_LOGGER
+ SG_ AirCompTemp : 48|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ AirCompState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 432 DUQUEINE_D09_V35A_V51_1B0: 11 DUQUEINE_D09_V35A_V51
+ SG_ TPMSFLPressure : 24|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+ SG_ TPMSFRPressure : 56|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+
+BO_ 512 DUQUEINE_D09_V35A_V51_200: 11 DUQUEINE_D09_V35A_V51
+ SG_ TPMSRLTemp : 24|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+ SG_ TPMSRRTemp : 56|32@1+ (1,0) [0|4.29497e+09] "C"  AIM_LOGGER
+
+BO_ 517 DUQUEINE_D09_V35A_V51_205: 9 DUQUEINE_D09_V35A_V51
+ SG_ pWater : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ IgnLimAbs : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ pClutch : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ tExhaust2 : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 532 DUQUEINE_D09_V35A_V51_214: 11 DUQUEINE_D09_V35A_V51
+ SG_ AuxLapDiffBestTi : 56|32@1+ (0.001,0) [0|4.29497e+06] "ms"  AIM_LOGGER
+
+BO_ 534 DUQUEINE_D09_V35A_V51_216: 9 DUQUEINE_D09_V35A_V51
+ SG_ WSpeed_FL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_FR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_RL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ WSpeed_RR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 544 DUQUEINE_D09_V35A_V51_220: 11 DUQUEINE_D09_V35A_V51
+ SG_ TPMSRLPressure : 24|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+ SG_ TPMSRRPressure : 56|32@1+ (0.01,0) [0|4.29497e+07] "bar"  AIM_LOGGER
+
+BO_ 546 DUQUEINE_D09_V35A_V51_222: 9 DUQUEINE_D09_V35A_V51
+ SG_ tAir : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tWater : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tOil : 40|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ tOilGbx : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 548 DUQUEINE_D09_V35A_V51_224: 9 DUQUEINE_D09_V35A_V51
+ SG_ pOil : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ pFuel : 24|16@1+ (0.01,0.01) [0.01|655.36] "bar"  AIM_LOGGER
+ SG_ AirCompPressur : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ tExhaust : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 550 DUQUEINE_D09_V35A_V51_226: 11 DUQUEINE_D09_V35A_V51
+ SG_ BrakeTempFR : 24|32@1+ (0.001,0) [0|4.29497e+06] "C"  AIM_LOGGER
+ SG_ BrakeTempFL : 56|32@1+ (0.001,0) [0|4.29497e+06] "C"  AIM_LOGGER
+
+BO_ 552 DUQUEINE_D09_V35A_V51_228: 11 DUQUEINE_D09_V35A_V51
+ SG_ rdElementFront : 24|32@1+ (0.001,0) [0|4.29497e+06] ""  AIM_LOGGER
+ SG_ An9Corr : 56|32@1+ (1,0) [0|4.29497e+09] ""  AIM_LOGGER
+
+BO_ 560 DUQUEINE_D09_V35A_V51_230: 8 DUQUEINE_D09_V35A_V51
+ SG_ Tspare5 : 8|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ Tspare6 : 24|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 1839 DUQUEINE_D09_V35A_V51_72F: 9 DUQUEINE_D09_V35A_V51
+ SG_ BestLapTime : 24|32@1+ (1,0) [0|4.29497e+09] "ms"  AIM_LOGGER
+ SG_ LogCurrentLap : 40|16@1+ (1,0) [0|65535] " "  AIM_LOGGER
+ SG_ pBaro : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol DUQUEINE / D09_V35A_V51, driver 02.00.01, bus mode 6";
+CM_ SG_ 130 VFuelConsLap "AiM channel CC04, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 130 IgnLim_Active "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 130 SRG_Beacon "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 130 pRail "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 130 eWG2lrn_Report "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 152 ELB_EngTime "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 152 ELB_TotalKm "AiM channel CC06, 10 Hz, physical = raw*100+0";
+CM_ SG_ 256 ParDiffBestTime "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 Dash_LumLed "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 Dash_LumDisp "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwPitLimState "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwFCYState "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 TCState "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwRainLightState "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwHeadRestState "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 Ignition "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwFuelLowState "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 260 SwForceFPState "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 rPedal "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 264 RPM "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 264 CarSpeed "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 276 RotPedal_Pos "AiM channel CC24, 10 Hz, physical = raw*1+1";
+CM_ SG_ 276 ELB_EngKm "AiM channel CC22, 10 Hz, physical = raw*100+0";
+CM_ SG_ 276 RotTCPos "AiM channel CC23, 10 Hz, physical = raw*1+1";
+CM_ SG_ 277 Lbd1OutRich "AiM channel CC25, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 277 Lbd2OutRich "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 292 PbuCh1Cur "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh2Cur "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh8Cur "AiM channel CC30, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 292 PbuCh9Cur "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 293 Act_LapTime "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 PedThrLearnState "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 293 PedThrLearnTime "AiM channel CC33, 10 Hz, physical = raw*10+0";
+CM_ SG_ 293 eWG1lrn_Report "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 296 aSteering "AiM channel CC35, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 296 VBatt "AiM channel CC36, 10 Hz, physical = raw*10+0";
+CM_ SG_ 308 PITiSpeed "AiM channel CC39, 10 Hz, physical = raw*1+1";
+CM_ SG_ 308 FCYiSpeed "AiM channel CC38, 10 Hz, physical = raw*1+1";
+CM_ SG_ 308 ELB_EngineSN "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 308 PITTgtSpeed "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 pBrakeF "AiM channel CC41, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 312 vBarrel "AiM channel CC42, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 312 pBrakeR "AiM channel CC43, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 392 vFuelCons "AiM channel CC44, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 392 Gear "AiM channel CC45, 10 Hz, identity";
+CM_ SG_ 392 SwFuelP2_State "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 392 VTankLevelEstd "AiM channel CC47, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 392 SwResAlarmState "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 TPMSFLTemp "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 TPMSFRTemp "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 408 xDamper_FL "AiM channel CC51, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_FR "AiM channel CC52, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_RL "AiM channel CC53, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 408 xDamper_RR "AiM channel CC54, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 424 DashAlarm "AiM channel CC58, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 LogLapTime "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 AirCompTemp "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 424 AirCompState "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 432 TPMSFLPressure "AiM channel CC59, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 432 TPMSFRPressure "AiM channel CC60, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 TPMSRLTemp "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 TPMSRRTemp "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 pWater "AiM channel CC63, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 517 IgnLimAbs "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 517 pClutch "AiM channel CC65, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 517 tExhaust2 "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 AuxLapDiffBestTi "AiM channel CC67, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 534 WSpeed_FL "AiM channel CC68, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 534 WSpeed_FR "AiM channel CC69, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 534 WSpeed_RL "AiM channel CC70, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 534 WSpeed_RR "AiM channel CC71, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 544 TPMSRLPressure "AiM channel CC72, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 544 TPMSRRPressure "AiM channel CC73, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 546 tAir "AiM channel CC74, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 546 tWater "AiM channel CC75, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 546 tOil "AiM channel CC76, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 546 tOilGbx "AiM channel CC77, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 548 pOil "AiM channel CC78, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 548 pFuel "AiM channel CC79, 10 Hz, physical = raw*0.01+0.01";
+CM_ SG_ 548 AirCompPressur "AiM channel CC80, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 548 tExhaust "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 550 BrakeTempFR "AiM channel CC82, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 550 BrakeTempFL "AiM channel CC83, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 552 rdElementFront "AiM channel CC84, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 552 An9Corr "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Tspare5 "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 560 Tspare6 "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1839 BestLapTime "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1839 LogCurrentLap "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1839 pBaro "AiM channel CC90, 10 Hz, physical = raw*0.001+0";
+
+

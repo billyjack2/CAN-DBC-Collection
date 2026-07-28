@@ -1,0 +1,63 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HYUNDAI_I20N_Rally2_BC3N AIM_LOGGER
+
+BO_ 1360 HYUNDAI_I20N_Rally2_BC3N_550: 8 HYUNDAI_I20N_Rally2_BC3N
+ SG_ Vehicle_Speed : 16|8@1+ (1,0) [0|255] "km/h"  AIM_LOGGER
+ SG_ Gear_Position_ : 28|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Throttle_Pedal : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Front_Brk_Press : 40|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Rear_Brk_Press : 48|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ Hand_Brake_Press : 56|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 1361 HYUNDAI_I20N_Rally2_BC3N_551: 8 HYUNDAI_I20N_Rally2_BC3N
+ SG_ StDrvgMode : 5|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ RPM_ACVCam : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ Steering_Angle_ : 32|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+
+
+CM_ "AiM protocol HYUNDAI / I20N Rally2 BC3N, driver 02.00.01, bus mode 6";
+CM_ SG_ 1360 Vehicle_Speed "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Gear_Position_ "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Throttle_Pedal "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Front_Brk_Press "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Rear_Brk_Press "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1360 Hand_Brake_Press "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 StDrvgMode "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 RPM_ACVCam "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1361 Steering_Angle_ "AiM channel CC08, 10 Hz, physical = raw*1+0";
+
+

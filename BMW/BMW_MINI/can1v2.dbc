@@ -1,0 +1,124 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_BMW_MINI AIM_LOGGER
+
+BO_ 6 BMW_BMW_MINI_006: 8 BMW_BMW_MINI
+ SG_ ABS_FAIL : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 339 BMW_BMW_MINI_153: 8 BMW_BMW_MINI
+ SG_ BRAKE_SWITCH : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SPEED : 8|16@1+ (0.0078125,0) [0|511.992] "km/h"  AIM_LOGGER
+ SG_ ASC_REG : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 402 BMW_BMW_MINI_192: 8 BMW_BMW_MINI
+ SG_ TORQUE : 16|16@1+ (0.0391,0) [0|2562.42] "Nm"  AIM_LOGGER
+
+BO_ 496 BMW_BMW_MINI_1F0: 8 BMW_BMW_MINI
+ SG_ WHFL : 0|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ WHFR : 16|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ WHRL : 32|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ WHRR : 48|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+
+BO_ 499 BMW_BMW_MINI_1F3: 8 BMW_BMW_MINI
+ SG_ DSC_REG : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 501 BMW_BMW_MINI_1F5: 8 BMW_BMW_MINI
+ SG_ STEER_ANGLE : 0|16@1+ (0.043956,0) [0|2880.66] "deg"  AIM_LOGGER
+ SG_ STEER_ANG2 : 48|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 504 BMW_BMW_MINI_1F8: 8 BMW_BMW_MINI
+ SG_ BRAKE_PRESSURE : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 790 BMW_BMW_MINI_316: 8 BMW_BMW_MINI
+ SG_ RPM : 16|16@1+ (0.15625,0) [0|10239.8] "rpm"  AIM_LOGGER
+ SG_ ENGINE_MOMENT : 32|8@1+ (0.3906,0) [0|99.603] "%"  AIM_LOGGER
+
+BO_ 809 BMW_BMW_MINI_329: 8 BMW_BMW_MINI
+ SG_ WATER_TEMP : 8|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ CLUTCH_SWITCH : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PEDAL_POSITION : 40|8@1+ (0.3906,0) [0|99.603] "%"  AIM_LOGGER
+
+BO_ 1083 BMW_BMW_MINI_43B: 8 BMW_BMW_MINI
+ SG_ GEARBOX_OILT : 0|8@1+ (1,-55) [-55|200] "C"  AIM_LOGGER
+ SG_ RPM_TURBO : 11|13@1+ (5.99999,0) [0|49145.9] "rpm"  AIM_LOGGER
+
+BO_ 1087 BMW_BMW_MINI_43F: 8 BMW_BMW_MINI
+ SG_ GEAR : 0|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1349 BMW_BMW_MINI_545: 8 BMW_BMW_MINI
+ SG_ MIL_CHK_ENG : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ENGINE_OIL_TEMP : 32|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ FULL_LOAD_ALTE : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1555 BMW_BMW_MINI_613: 8 BMW_BMW_MINI
+ SG_ FUEL : 16|7@1+ (1,0) [0|127] "l"  AIM_LOGGER
+
+BO_ 1557 BMW_BMW_MINI_615: 8 BMW_BMW_MINI
+ SG_ ELECTROV_STATE : 12|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ TEMP_OUTSIDE : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / BMW_MINI, driver 02.00.04, bus mode 6";
+CM_ SG_ 6 ABS_FAIL "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 BRAKE_SWITCH "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 339 SPEED "AiM channel CC04, 10 Hz, physical = raw*0.0078125+0";
+CM_ SG_ 339 ASC_REG "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 402 TORQUE "AiM channel CC03, 10 Hz, physical = raw*0.0391+0";
+CM_ SG_ 496 WHFL "AiM channel CC04, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 WHFR "AiM channel CC05, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 WHRL "AiM channel CC06, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 496 WHRR "AiM channel CC07, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 499 DSC_REG "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 501 STEER_ANGLE "AiM channel CC05, 10 Hz, physical = raw*0.043956+0";
+CM_ SG_ 501 STEER_ANG2 "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 504 BRAKE_PRESSURE "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 790 RPM "AiM channel CC08, 10 Hz, physical = raw*0.15625+0";
+CM_ SG_ 790 ENGINE_MOMENT "AiM channel CC09, 10 Hz, physical = raw*0.3906+0";
+CM_ SG_ 809 WATER_TEMP "AiM channel CC11, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 809 CLUTCH_SWITCH "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 PEDAL_POSITION "AiM channel CC10, 10 Hz, physical = raw*0.3906+0";
+CM_ SG_ 1083 GEARBOX_OILT "AiM channel CC13, 10 Hz, physical = raw*1-55";
+CM_ SG_ 1083 RPM_TURBO "AiM channel CC14, 10 Hz, physical = raw*5.99999+0";
+CM_ SG_ 1087 GEAR "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1349 MIL_CHK_ENG "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1349 ENGINE_OIL_TEMP "AiM channel CC16, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1349 FULL_LOAD_ALTE "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1555 FUEL "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1557 ELECTROV_STATE "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1557 TEMP_OUTSIDE "AiM channel CC21, 10 Hz, physical = raw*1+0";
+
+VAL_ 1087 GEAR -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" ;
+

@@ -1,0 +1,115 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: WCS_MK100_Race_ABS AIM_LOGGER
+
+BO_ 133 WCS_MK100_Race_ABS_085: 8 WCS_MK100_Race_ABS
+ SG_ SteeringWheelAng : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ Status : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SAS_Calibrated : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 162 WCS_MK100_Race_ABS_0A2: 8 WCS_MK100_Race_ABS
+ SG_ VehicleSpeed_ABS : 28|14@1+ (0.0625,0) [0|1023.94] "km/h"  AIM_LOGGER
+
+BO_ 164 WCS_MK100_Race_ABS_0A4: 8 WCS_MK100_Race_ABS
+ SG_ BrakeLightSwitch : 32|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 168 WCS_MK100_Race_ABS_0A8: 8 WCS_MK100_Race_ABS
+ SG_ ABSWarningLamp : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABSIntervention : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESPWarningLamp : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESPIntervention : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESPOffLamp : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakeWarningLamp : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SportInfoLamp : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RaceInfoLamp : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 269 WCS_MK100_Race_ABS_10D: 8 WCS_MK100_Race_ABS
+ SG_ WDCWhPres_FL : 0|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ WDCWhPres_FR : 8|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ WDCWhPres_RL : 16|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+ SG_ WDCWhPres_RR : 24|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 925 WCS_MK100_Race_ABS_39D: 8 WCS_MK100_Race_ABS
+ SG_ LongitudinalAcce : 15|9@1+ (0.01,0) [0|5.11] "g"  AIM_LOGGER
+ SG_ LateralAccelerat : 32|9@1+ (0.01,0) [0|5.11] "g"  AIM_LOGGER
+ SG_ EBDActive_RL : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EBDActive_RR : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MainCylinderPres : 56|8@1+ (1,0) [0|255] "bar"  AIM_LOGGER
+
+BO_ 973 WCS_MK100_Race_ABS_3CD: 8 WCS_MK100_Race_ABS
+ SG_ FYAWRATE : 0|14@1+ (0.01,0) [0|163.83] "deg/s"  AIM_LOGGER
+ SG_ ValidYawRate : 54|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ValidAy : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1933 WCS_MK100_Race_ABS_78D: 8 WCS_MK100_Race_ABS
+ SG_ WDCCALVEL_5MS_FL : 0|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WDCCALVEL_5MS_FR : 16|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WDCCALVEL_5MS_RL : 32|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WDCCALVEL_5MS_RR : 48|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol WCS / MK100 Race ABS, driver 02.00.02, bus mode 6";
+CM_ SG_ 133 SteeringWheelAng "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 133 Status "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 133 SAS_Calibrated "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 162 VehicleSpeed_ABS "AiM channel CC04, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 164 BrakeLightSwitch "AiM channel CC05, 10 Hz, identity";
+CM_ SG_ 168 ABSWarningLamp "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 168 ABSIntervention "AiM channel CC12, 10 Hz, identity";
+CM_ SG_ 168 ESPWarningLamp "AiM channel CC09, 10 Hz, identity";
+CM_ SG_ 168 ESPIntervention "AiM channel CC11, 10 Hz, identity";
+CM_ SG_ 168 ESPOffLamp "AiM channel CC13, 10 Hz, identity";
+CM_ SG_ 168 BrakeWarningLamp "AiM channel CC07, 10 Hz, identity";
+CM_ SG_ 168 SportInfoLamp "AiM channel CC08, 10 Hz, identity";
+CM_ SG_ 168 RaceInfoLamp "AiM channel CC06, 10 Hz, identity";
+CM_ SG_ 269 WDCWhPres_FL "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 WDCWhPres_FR "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 WDCWhPres_RL "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 269 WDCWhPres_RR "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 925 LongitudinalAcce "AiM channel CC19, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 925 LateralAccelerat "AiM channel CC18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 925 EBDActive_RL "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 925 EBDActive_RR "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 925 MainCylinderPres "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 973 FYAWRATE "AiM channel CC23, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 973 ValidYawRate "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 973 ValidAy "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1933 WDCCALVEL_5MS_FL "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1933 WDCCALVEL_5MS_FR "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1933 WDCCALVEL_5MS_RL "AiM channel CC27, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1933 WDCCALVEL_5MS_RR "AiM channel CC26, 10 Hz, physical = raw*0.01+0";
+
+

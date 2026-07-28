@@ -1,0 +1,127 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: PORSCHE_CAYMAN_981_GT4CS AIM_LOGGER
+
+BO_ 768 PORSCHE_CAYMAN_981_GT4CS_300: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Intake_Air_T : 0|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+ SG_ AirBox_P : 10|6@1+ (0.018,0) [0|1.134] "bar"  AIM_LOGGER
+ SG_ Oil_P : 16|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ Oil_T : 24|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ Throttle : 32|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ Water_T : 56|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+BO_ 769 PORSCHE_CAYMAN_981_GT4CS_301: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Acc_lat : 0|9@1+ (0.00101937,-0.259939) [-0.259939|0.260958] "g"  AIM_LOGGER
+ SG_ Acc_long : 9|10@1+ (0.00318552,-1.63099) [-1.63099|1.6278] "g"  AIM_LOGGER
+ SG_ Yaw_rate : 24|11@1+ (0.1,0) [0|204.7] "deg/s"  AIM_LOGGER
+ SG_ Steer_Angle : 40|14@1+ (0.1,0) [0|1638.3] "deg"  AIM_LOGGER
+
+BO_ 770 PORSCHE_CAYMAN_981_GT4CS_302: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Speed : 0|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ Speed_FL : 16|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_FR : 28|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RL : 40|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Speed_RR : 52|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+
+BO_ 771 PORSCHE_CAYMAN_981_GT4CS_303: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Battery_Volt : 0|8@1+ (50,5000) [5000|17750] "mV"  AIM_LOGGER
+ SG_ Fuel_Lev : 8|7@1+ (1,0) [0|127] "l"  AIM_LOGGER
+ SG_ Distance : 16|20@1+ (1000,0) [0|1.04858e+09] "m"  AIM_LOGGER
+ SG_ Gear : 36|4@1+ (1,-1) [-1|14] "gear"  AIM_LOGGER
+ SG_ Torque : 40|10@1+ (1,0) [0|1023] "Nm"  AIM_LOGGER
+
+BO_ 772 PORSCHE_CAYMAN_981_GT4CS_304: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Brake_Press : 0|10@1+ (0.3,-30) [-30|276.9] "bar"  AIM_LOGGER
+ SG_ Brake_SW : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESP_Staus : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TC_Satus : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MIL_Diag : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Air_Temp : 24|8@1+ (0.5,-50) [-50|77.5] "C"  AIM_LOGGER
+
+BO_ 773 PORSCHE_CAYMAN_981_GT4CS_305: 8 PORSCHE_CAYMAN_981_GT4CS
+ SG_ Gear_Lever : 0|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Shift_Pad_Up : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Pad_Down : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Pit_Speed : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Lev_Down : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Lev_Up : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABS_Brake : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ESP_Interv : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Oversteer : 16|8@1+ (0.004,0) [0|1.02] ""  AIM_LOGGER
+ SG_ Understeer : 24|8@1+ (0.004,0) [0|1.02] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol PORSCHE / CAYMAN_981_GT4CS, driver 02.00.03, bus mode 6";
+CM_ SG_ 768 Intake_Air_T "AiM channel CC04, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 768 AirBox_P "AiM channel CC06, 10 Hz, physical = raw*0.018+0";
+CM_ SG_ 768 Oil_P "AiM channel CC05, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 768 Oil_T "AiM channel CC03, 10 Hz, physical = raw*1-60";
+CM_ SG_ 768 Throttle "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 768 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 768 Water_T "AiM channel CC02, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 769 Acc_lat "AiM channel CC09, 10 Hz, physical = raw*0.00101937-0.259939";
+CM_ SG_ 769 Acc_long "AiM channel CC08, 10 Hz, physical = raw*0.00318552-1.63099";
+CM_ SG_ 769 Yaw_rate "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 769 Steer_Angle "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 770 Speed_FL "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_FR "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_RL "AiM channel CC15, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 770 Speed_RR "AiM channel CC16, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 771 Battery_Volt "AiM channel CC19, 10 Hz, physical = raw*50+5000";
+CM_ SG_ 771 Fuel_Lev "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 771 Distance "AiM channel CC18, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 771 Gear "AiM channel CC17, 10 Hz, physical = raw*1-1";
+CM_ SG_ 771 Torque "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Brake_Press "AiM channel CC23, 10 Hz, physical = raw*0.3-30";
+CM_ SG_ 772 Brake_SW "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 ESP_Staus "AiM channel CC25, 10 Hz, identity";
+CM_ SG_ 772 TC_Satus "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 MIL_Diag "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 772 Air_Temp "AiM channel CC22, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 773 Gear_Lever "AiM channel CC28, 10 Hz, identity";
+CM_ SG_ 773 Shift_Pad_Up "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Shift_Pad_Down "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Pit_Speed "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Shift_Lev_Down "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Shift_Lev_Up "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ABS_Brake "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 ESP_Interv "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 773 Oversteer "AiM channel CC36, 10 Hz, physical = raw*0.004+0";
+CM_ SG_ 773 Understeer "AiM channel CC37, 10 Hz, physical = raw*0.004+0";
+
+

@@ -1,0 +1,142 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: ASTON_MARTIN_V12_VANTAGE_GT3 AIM_LOGGER
+
+BO_ 360 ASTON_MARTIN_V12_VANTAGE_GT3_168: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ PPS : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TPS : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Lambda : 56|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+
+BO_ 361 ASTON_MARTIN_V12_VANTAGE_GT3_169: 8 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ BoostPress2 : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ MAP_old : 24|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ BeaconTh : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 368 ASTON_MARTIN_V12_VANTAGE_GT3_170: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ BrakePressFR : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrakePressF : 8|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrakePressFL : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrakePressR : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ Brake : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrakePressRL : 40|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ BrakePressRR : 56|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+
+BO_ 370 ASTON_MARTIN_V12_VANTAGE_GT3_172: 8 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ WaterTemp : 0|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ FuelTemp : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ FuelCons : 24|16@1+ (1,0) [0|65535] "l"  AIM_LOGGER
+ SG_ IntakeAirTemp : 32|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Gear : 40|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 372 ASTON_MARTIN_V12_VANTAGE_GT3_174: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ SpeedFR : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedFL : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 374 ASTON_MARTIN_V12_VANTAGE_GT3_176: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ V12QtyInjMg : 8|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+ SG_ SWAngle : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ MAP : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ IgnitAdvan : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 376 ASTON_MARTIN_V12_VANTAGE_GT3_178: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ Lambda2 : 8|16@1+ (0.01,0) [0|655.35] "λ"  AIM_LOGGER
+ SG_ TPS2 : 24|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ Mapping : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TractionCtrl : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ SpeedVeh : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 384 ASTON_MARTIN_V12_VANTAGE_GT3_180: 9 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ AtmPress : 8|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ FuelPress : 24|16@1+ (0.1,0) [0|6553.5] "bar"  AIM_LOGGER
+ SG_ EGTPress : 40|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ EGTPress2 : 56|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+
+BO_ 386 ASTON_MARTIN_V12_VANTAGE_GT3_182: 8 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ EGT : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ EGT2 : 24|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ AirTempD : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 388 ASTON_MARTIN_V12_VANTAGE_GT3_184: 8 ASTON_MARTIN_V12_VANTAGE_GT3
+ SG_ Torque : 8|16@1+ (0.1,0) [0|6553.5] "Nm"  AIM_LOGGER
+
+
+CM_ "AiM protocol ASTON_MARTIN / V12 VANTAGE GT3, driver 02.00.00, bus mode 6";
+CM_ SG_ 360 PPS "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 TPS "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 360 RPM "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 360 Lambda "AiM channel CC04, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 361 BoostPress2 "AiM channel CC05, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 MAP_old "AiM channel CC06, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 361 BeaconTh "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 BrakePressFR "AiM channel CC08, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrakePressF "AiM channel CC12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrakePressFL "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrakePressR "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 Brake "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 368 BrakePressRL "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 368 BrakePressRR "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 370 WaterTemp "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 FuelTemp "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 FuelCons "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 IntakeAirTemp "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 370 Gear "AiM channel CC19, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 372 SpeedFR "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 SpeedFL "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 SpeedRL "AiM channel CC22, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 372 SpeedRR "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 V12QtyInjMg "AiM channel CC24, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 374 SWAngle "AiM channel CC25, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 374 MAP "AiM channel CC26, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 374 IgnitAdvan "AiM channel CC27, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 376 Lambda2 "AiM channel CC28, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 376 TPS2 "AiM channel CC29, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 376 Mapping "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 376 TractionCtrl "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 376 SpeedVeh "AiM channel CC32, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 384 AtmPress "AiM channel CC33, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 384 FuelPress "AiM channel CC34, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 384 EGTPress "AiM channel CC35, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 384 EGTPress2 "AiM channel CC36, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 386 EGT "AiM channel CC37, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 386 EGT2 "AiM channel CC38, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 386 AirTempD "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 388 Torque "AiM channel CC40, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 370 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

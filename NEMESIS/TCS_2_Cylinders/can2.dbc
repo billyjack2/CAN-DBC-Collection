@@ -1,0 +1,99 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NEMESIS_TCS_2_Cylinders AIM_LOGGER
+
+BO_ 572 NEMESIS_TCS_2_Cylinders_23C: 9 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_BATTVOLT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TPS_Raw : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 580 NEMESIS_TCS_2_Cylinders_244: 8 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_T_IGNCOIL1 : 8|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+ SG_ TCS_T_IGNCOIL2 : 24|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+
+BO_ 584 NEMESIS_TCS_2_Cylinders_248: 9 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_TPS : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_RPM : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 588 NEMESIS_TCS_2_Cylinders_24C: 9 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_WHEEL_F : 24|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+ SG_ TCS_WHEEL_R : 56|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+
+BO_ 592 NEMESIS_TCS_2_Cylinders_250: 9 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_SPD_Virt : 56|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+
+BO_ 596 NEMESIS_TCS_2_Cylinders_254: 8 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_CORNER_POS : 24|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ TCS_TYRE_SLIP_ : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ TCS_TC_MAP_LEV : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_TC_SLIP_COR : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 600 NEMESIS_TCS_2_Cylinders_258: 8 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_QUICK_SHFT : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_QUICK_RET : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 604 NEMESIS_TCS_2_Cylinders_25C: 8 NEMESIS_TCS_2_Cylinders
+ SG_ TCS_SYST_ST_2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_SYST_ST_1 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR1 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR2 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR3 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR4 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol NEMESIS / TCS_2_Cylinders, driver 00.01.01, bus mode ?";
+CM_ SG_ 572 TCS_BATTVOLT "AiM channel ECU 5, 10 Hz, physical = raw*1+0";
+CM_ SG_ 572 TCS_TPS_Raw "AiM channel ECU 6, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 TCS_T_IGNCOIL1 "AiM channel ECU 7, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 580 TCS_T_IGNCOIL2 "AiM channel ECU 8, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 584 TCS_TPS "AiM channel ECU 4, 10 Hz, physical = raw*1+0";
+CM_ SG_ 584 TCS_RPM "AiM channel ECU 1, 10 Hz, physical = raw*1+0";
+CM_ SG_ 588 TCS_WHEEL_F "AiM channel ECU 2, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 588 TCS_WHEEL_R "AiM channel ECU 3, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 592 TCS_SPD_Virt "AiM channel ECU 9, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 596 TCS_CORNER_POS "AiM channel ECU 15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 596 TCS_TYRE_SLIP_ "AiM channel ECU 10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 596 TCS_TC_MAP_LEV "AiM channel ECU 11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 596 TCS_TC_SLIP_COR "AiM channel ECU 12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 TCS_QUICK_SHFT "AiM channel ECU 13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 TCS_QUICK_RET "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_SYST_ST_2 "AiM channel ECU 16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_SYST_ST_1 "AiM channel ECU 17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_DIAG_ERR1 "AiM channel ECU 18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_DIAG_ERR2 "AiM channel ECU 19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_DIAG_ERR3 "AiM channel ECU 20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_DIAG_ERR4 "AiM channel ECU 21, 10 Hz, physical = raw*1+0";
+
+

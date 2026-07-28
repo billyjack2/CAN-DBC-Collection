@@ -1,0 +1,102 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FERRARI_430GT2 AIM_LOGGER
+
+BO_ 528 FERRARI_430GT2_210: 9 FERRARI_430GT2
+ SG_ RPM : 56|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 536 FERRARI_430GT2_218: 9 FERRARI_430GT2
+ SG_ ThrotPos : 8|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ FuelPress : 56|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 540 FERRARI_430GT2_21C: 8 FERRARI_430GT2
+ SG_ OilPress : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Gear : 40|16@1+ (1,0) [0|65535] "gear"  AIM_LOGGER
+
+BO_ 544 FERRARI_430GT2_220: 9 FERRARI_430GT2
+ SG_ CarterPress : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ AccX : 24|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ AccY : 40|16@1+ (0.001,0) [0|65.535] "g"  AIM_LOGGER
+ SG_ Gyro : 56|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 548 FERRARI_430GT2_224: 8 FERRARI_430GT2
+ SG_ SteerAng : 8|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 552 FERRARI_430GT2_228: 8 FERRARI_430GT2
+ SG_ FrontBrakeP : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ RearBrakeP : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+
+BO_ 556 FERRARI_430GT2_22C: 9 FERRARI_430GT2
+ SG_ WaterTemp : 8|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+ SG_ OilTemp : 56|16@1+ (0.1,0) [0|6553.5] "C"  AIM_LOGGER
+
+BO_ 564 FERRARI_430GT2_234: 8 FERRARI_430GT2
+ SG_ LambdaLeft : 8|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ LambdaRight : 24|16@1+ (0.001,0) [0|65.535] "λ"  AIM_LOGGER
+ SG_ BattVoltage : 40|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+
+BO_ 572 FERRARI_430GT2_23C: 9 FERRARI_430GT2
+ SG_ SpeedFL : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol FERRARI / 430GT2, driver 02.00.00, bus mode 6";
+CM_ SG_ 528 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 ThrotPos "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 536 FuelPress "AiM channel CC03, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 540 OilPress "AiM channel CC05, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 540 Gear "AiM channel CC04, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 544 CarterPress "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 544 AccX "AiM channel CC07, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 544 AccY "AiM channel CC08, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 544 Gyro "AiM channel CC09, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 548 SteerAng "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 552 FrontBrakeP "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 552 RearBrakeP "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 556 WaterTemp "AiM channel CC13, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 556 OilTemp "AiM channel CC14, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 564 LambdaLeft "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 564 LambdaRight "AiM channel CC16, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 564 BattVoltage "AiM channel CC17, 10 Hz, physical = raw*10+0";
+CM_ SG_ 572 SpeedFL "AiM channel CC18, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 572 SpeedFR "AiM channel CC19, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 572 SpeedRL "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 572 SpeedRR "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+
+VAL_ 540 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

@@ -1,0 +1,137 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: NEMESIS_TCS AIM_LOGGER
+
+BO_ 572 NEMESIS_TCS_23C: 9 NEMESIS_TCS
+ SG_ TCS_BATTVOLT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TPS_VOLT : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 576 NEMESIS_TCS_240: 9 NEMESIS_TCS
+ SG_ TCS_TH_TEETH_F : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TL_TEETH_F : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TH_TEETH_R : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TL_TEETH_R : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 580 NEMESIS_TCS_244: 8 NEMESIS_TCS
+ SG_ TCS_T_IGNCOIL1 : 8|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+ SG_ TCS_T_IGNCOIL2 : 32|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+
+BO_ 584 NEMESIS_TCS_248: 9 NEMESIS_TCS
+ SG_ TCS_TPS : 24|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_RPM : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 588 NEMESIS_TCS_24C: 9 NEMESIS_TCS
+ SG_ TCS_WHEEL_F : 24|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+ SG_ TCS_WHEEL_R : 56|16@1+ (0.036,0) [0|2359.26] ""  AIM_LOGGER
+
+BO_ 596 NEMESIS_TCS_254: 8 NEMESIS_TCS
+ SG_ TCS_TC_MAP_LEV : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_TC_SLIP_COR : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 600 NEMESIS_TCS_258: 8 NEMESIS_TCS
+ SG_ TCS_QUICK_SHFT : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_QUICK_RET : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 604 NEMESIS_TCS_25C: 9 NEMESIS_TCS
+ SG_ TCS_QS_EN_POD : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_PIT_LIM : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_TC_EN_DB : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_TC_ACT : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_QS_ACT : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_SPEED_LIM : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_MIN_SPEED : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_MIN_TPS : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_WH_DETEC : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_WH_ACTIV : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_QS_STATUS : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_QS_REQUEST : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_QS_CUTTING : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_TC_EN_POD : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TCS_TC_VOLT : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ TCS_TC_TEMP : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 608 NEMESIS_TCS_260: 8 NEMESIS_TCS
+ SG_ TCS_DIAG_ERR1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR2 : 1|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR3 : 2|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TCS_DIAG_ERR4 : 3|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 612 NEMESIS_TCS_264: 8 NEMESIS_TCS
+ SG_ TCS_T_IGNCOIL3 : 8|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+ SG_ TCS_T_IGNCOIL4 : 32|16@1+ (1e-06,0) [0|0.065535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol NEMESIS / TCS, driver 00.01.01, bus mode ?";
+CM_ SG_ 572 TCS_BATTVOLT "AiM channel ECU 5, 10 Hz, physical = raw*1+0";
+CM_ SG_ 572 TCS_TPS_VOLT "AiM channel ECU 6, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 TCS_TH_TEETH_F "AiM channel ECU 16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 TCS_TL_TEETH_F "AiM channel ECU 15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 TCS_TH_TEETH_R "AiM channel ECU 18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 576 TCS_TL_TEETH_R "AiM channel ECU 17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 580 TCS_T_IGNCOIL1 "AiM channel ECU 7, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 580 TCS_T_IGNCOIL2 "AiM channel ECU 8, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 584 TCS_TPS "AiM channel ECU 4, 10 Hz, physical = raw*1+0";
+CM_ SG_ 584 TCS_RPM "AiM channel ECU 1, 10 Hz, physical = raw*1+0";
+CM_ SG_ 588 TCS_WHEEL_F "AiM channel ECU 2, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 588 TCS_WHEEL_R "AiM channel ECU 3, 10 Hz, physical = raw*0.036+0";
+CM_ SG_ 596 TCS_TC_MAP_LEV "AiM channel ECU 11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 596 TCS_TC_SLIP_COR "AiM channel ECU 12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 TCS_QUICK_SHFT "AiM channel ECU 13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 600 TCS_QUICK_RET "AiM channel ECU 14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_QS_EN_POD "AiM channel ECU 31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_PIT_LIM "AiM channel ECU 32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_TC_EN_DB "AiM channel ECU 33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_TC_ACT "AiM channel ECU 34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_QS_ACT "AiM channel ECU 35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_SPEED_LIM "AiM channel ECU 36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_MIN_SPEED "AiM channel ECU 23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_MIN_TPS "AiM channel ECU 24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_WH_DETEC "AiM channel ECU 25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_WH_ACTIV "AiM channel ECU 26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_QS_STATUS "AiM channel ECU 27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_QS_REQUEST "AiM channel ECU 28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_QS_CUTTING "AiM channel ECU 29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_TC_EN_POD "AiM channel ECU 30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_TC_VOLT "AiM channel ECU 37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 604 TCS_TC_TEMP "AiM channel ECU 38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 TCS_DIAG_ERR1 "AiM channel ECU 19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 TCS_DIAG_ERR2 "AiM channel ECU 20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 TCS_DIAG_ERR3 "AiM channel ECU 21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 608 TCS_DIAG_ERR4 "AiM channel ECU 22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 612 TCS_T_IGNCOIL3 "AiM channel ECU 9, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 612 TCS_T_IGNCOIL4 "AiM channel ECU 10, 10 Hz, physical = raw*1e-06+0";
+
+

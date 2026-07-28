@@ -1,0 +1,137 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOYOTA_Supra_Gen5 AIM_LOGGER
+
+BO_ 165 TOYOTA_Supra_Gen5_0A5: 8 TOYOTA_Supra_Gen5
+ SG_ Eng_Torque : 16|12@1+ (0.5,-1023.5) [-1023.5|1024] "Nm"  AIM_LOGGER
+ SG_ Gbx_Torque : 28|12@1+ (0.5,-1023.5) [-1023.5|1024] "Nm"  AIM_LOGGER
+ SG_ RPM : 40|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 217 TOYOTA_Supra_Gen5_0D9: 8 TOYOTA_Supra_Gen5
+ SG_ Pedal_Pos : 16|12@1+ (0.025,0) [0|102.375] "%"  AIM_LOGGER
+ SG_ Throttle : 32|12@1+ (0.025,0) [0|102.375] "%"  AIM_LOGGER
+
+BO_ 239 TOYOTA_Supra_Gen5_0EF: 8 TOYOTA_Supra_Gen5
+ SG_ Brake_P_F : 16|16@1+ (-0.015,480) [-503.025|480] "bar"  AIM_LOGGER
+ SG_ Brake_P_R : 40|16@1+ (-0.0075,240) [-251.512|240] "bar"  AIM_LOGGER
+
+BO_ 371 TOYOTA_Supra_Gen5_173: 8 TOYOTA_Supra_Gen5
+ SG_ ABS : 28|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ ASC : 40|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ Brake_Status : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 409 TOYOTA_Supra_Gen5_199: 8 TOYOTA_Supra_Gen5
+ SG_ Long_Acc : 16|16@1+ (0.0002,-6.6259) [-6.6259|6.4811] "g"  AIM_LOGGER
+
+BO_ 410 TOYOTA_Supra_Gen5_19A: 8 TOYOTA_Supra_Gen5
+ SG_ Lat_Acc : 16|16@1+ (0.0002,-6.6259) [-6.6259|6.4811] "g"  AIM_LOGGER
+
+BO_ 415 TOYOTA_Supra_Gen5_19F: 8 TOYOTA_Supra_Gen5
+ SG_ Yaw_Rate : 16|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+
+BO_ 417 TOYOTA_Supra_Gen5_1A1: 8 TOYOTA_Supra_Gen5
+ SG_ Speed : 16|16@1+ (0.01562,0) [0|1023.66] "km/h"  AIM_LOGGER
+
+BO_ 494 TOYOTA_Supra_Gen5_1EE: 8 TOYOTA_Supra_Gen5
+ SG_ Hi_Beam : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 502 TOYOTA_Supra_Gen5_1F6: 8 TOYOTA_Supra_Gen5
+ SG_ Indicator_lights : 4|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+
+BO_ 596 TOYOTA_Supra_Gen5_254: 8 TOYOTA_Supra_Gen5
+ SG_ Wheel_Speed_RL : 0|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_RR : 16|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FL : 32|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+ SG_ Wheel_Speed_FR : 48|16@1+ (0.01562,-511.98) [-511.98|511.677] "km/h"  AIM_LOGGER
+
+BO_ 641 TOYOTA_Supra_Gen5_281: 8 TOYOTA_Supra_Gen5
+ SG_ Battery_Volt : 0|12@1+ (15,0) [0|61425] "mV"  AIM_LOGGER
+
+BO_ 708 TOYOTA_Supra_Gen5_2C4: 8 TOYOTA_Supra_Gen5
+ SG_ Fuel_Raw_ul : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 714 TOYOTA_Supra_Gen5_2CA: 8 TOYOTA_Supra_Gen5
+ SG_ Amb_T : 0|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+BO_ 769 TOYOTA_Supra_Gen5_301: 8 TOYOTA_Supra_Gen5
+ SG_ Steering_Angle : 16|16@1+ (0.04395,-1440.1) [-1440.1|1440.16] "deg"  AIM_LOGGER
+
+BO_ 816 TOYOTA_Supra_Gen5_330: 8 TOYOTA_Supra_Gen5
+ SG_ Fuel_used : 32|8@1+ (1,0) [0|255] "l"  AIM_LOGGER
+ SG_ Fuel_Lamp : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fuel_km : 48|12@1+ (0.0625,0) [0|255.938] "m"  AIM_LOGGER
+
+BO_ 1017 TOYOTA_Supra_Gen5_3F9: 8 TOYOTA_Supra_Gen5
+ SG_ Eng_T : 32|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ Oil_T : 40|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ Gear_Display : 48|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+ SG_ Rpm_MAX : 56|8@1+ (50,0) [0|12750] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol TOYOTA / Supra Gen5, driver 02.00.11, bus mode 6";
+CM_ SG_ 165 Eng_Torque "AiM channel CC03, 10 Hz, physical = raw*0.5-1023.5";
+CM_ SG_ 165 Gbx_Torque "AiM channel CC02, 10 Hz, physical = raw*0.5-1023.5";
+CM_ SG_ 165 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 217 Pedal_Pos "AiM channel CC05, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 217 Throttle "AiM channel CC04, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 239 Brake_P_F "AiM channel CC06, 10 Hz, physical = raw*-0.015+480";
+CM_ SG_ 239 Brake_P_R "AiM channel CC07, 10 Hz, physical = raw*-0.0075+240";
+CM_ SG_ 371 ABS "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 ASC "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 Brake_Status "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 Long_Acc "AiM channel CC11, 10 Hz, physical = raw*0.0002-6.6259";
+CM_ SG_ 410 Lat_Acc "AiM channel CC12, 10 Hz, physical = raw*0.0002-6.6259";
+CM_ SG_ 415 Yaw_Rate "AiM channel CC13, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 417 Speed "AiM channel CC14, 10 Hz, physical = raw*0.01562+0";
+CM_ SG_ 494 Hi_Beam "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 502 Indicator_lights "AiM channel CC16, 10 Hz, identity";
+CM_ SG_ 596 Wheel_Speed_RL "AiM channel CC17, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_RR "AiM channel CC18, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_FL "AiM channel CC19, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 596 Wheel_Speed_FR "AiM channel CC20, 10 Hz, physical = raw*0.01562-511.98";
+CM_ SG_ 641 Battery_Volt "AiM channel CC21, 10 Hz, physical = raw*15+0";
+CM_ SG_ 708 Fuel_Raw_ul "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 714 Amb_T "AiM channel CC23, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 769 Steering_Angle "AiM channel CC24, 10 Hz, physical = raw*0.04395-1440.1";
+CM_ SG_ 816 Fuel_used "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 816 Fuel_Lamp "AiM channel CC27, 10 Hz, identity";
+CM_ SG_ 816 Fuel_km "AiM channel CC25, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 1017 Eng_T "AiM channel CC29, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 Oil_T "AiM channel CC30, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 Gear_Display "AiM channel CC28, 10 Hz, identity";
+CM_ SG_ 1017 Rpm_MAX "AiM channel CC31, 10 Hz, physical = raw*50+0";
+
+

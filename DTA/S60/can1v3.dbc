@@ -1,0 +1,69 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DTA_S60 AIM_LOGGER
+
+BO_ 512 DTA_S60_200: 9 DTA_S60
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ ThrotAng : 24|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ WaterTemp : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+ SG_ AirTemp : 56|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+BO_ 513 DTA_S60_201: 9 DTA_S60
+ SG_ ManifAirPress : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ Lambda : 24|16@1+ (1,0) [0|65535] "λ"  AIM_LOGGER
+ SG_ BattV : 40|16@1+ (1000,0) [0|6.5535e+07] "mV"  AIM_LOGGER
+ SG_ WheelSpeed : 56|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+
+BO_ 514 DTA_S60_202: 8 DTA_S60
+ SG_ OilPress : 8|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ FuelPress : 24|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ OilTemp : 40|16@1+ (1,0) [0|65535] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol DTA / S60, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 ThrotAng "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 WaterTemp "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 AirTemp "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 ManifAirPress "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 513 Lambda "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 BattV "AiM channel CC08, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 513 WheelSpeed "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 514 OilPress "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 514 FuelPress "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 514 OilTemp "AiM channel CC09, 10 Hz, physical = raw*1+0";
+
+

@@ -1,0 +1,129 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAZDA_CAN_J60N_RX8 AIM_LOGGER
+
+BO_ 129 MAZDA_CAN_J60N_RX8_081: 8 MAZDA_CAN_J60N_RX8
+ SG_ AbslSWAngle : 24|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+
+BO_ 133 MAZDA_CAN_J60N_RX8_085: 8 MAZDA_CAN_J60N_RX8
+ SG_ BrakePres : 8|16@1+ (0.24,-24) [-24|15704.4] "bar"  AIM_LOGGER
+ SG_ Brake1 : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 144 MAZDA_CAN_J60N_RX8_090: 9 MAZDA_CAN_J60N_RX8
+ SG_ YawRate : 8|12@1+ (0.1,-180) [-180|229.5] "deg/s"  AIM_LOGGER
+ SG_ LateralAcc : 40|12@1+ (0.001,-2) [-2|2.095] "g"  AIM_LOGGER
+ SG_ LongAcc : 56|12@1+ (0.001,-2) [-2|2.095] "g"  AIM_LOGGER
+
+BO_ 513 MAZDA_CAN_J60N_RX8_201: 8 MAZDA_CAN_J60N_RX8
+ SG_ RPM : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ SpeedVeh_01 : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ TPS : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 515 MAZDA_CAN_J60N_RX8_203: 8 MAZDA_CAN_J60N_RX8
+ SG_ ActEngTorque : 0|8@1+ (0.393701,0) [0|100.394] "Nm"  AIM_LOGGER
+
+BO_ 530 MAZDA_CAN_J60N_RX8_212: 8 MAZDA_CAN_J60N_RX8
+ SG_ ABSEvent : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABSFail_01 : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake2 : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 533 MAZDA_CAN_J60N_RX8_215: 8 MAZDA_CAN_J60N_RX8
+ SG_ ETPS : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 561 MAZDA_CAN_J60N_RX8_231: 8 MAZDA_CAN_J60N_RX8
+ SG_ TxRatio : 24|16@1+ (10,0) [0|655350] "mV"  AIM_LOGGER
+ SG_ Gear : 36|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 576 MAZDA_CAN_J60N_RX8_240: 8 MAZDA_CAN_J60N_RX8
+ SG_ CalcLoad : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 592 MAZDA_CAN_J60N_RX8_250: 8 MAZDA_CAN_J60N_RX8
+ SG_ IgnitionAdvance : 16|8@1+ (0.5,-64) [-64|63.5] "deg"  AIM_LOGGER
+ SG_ IntakeAirTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ MAF : 40|16@1+ (0.01,0) [0|655.35] ""  AIM_LOGGER
+
+BO_ 1056 MAZDA_CAN_J60N_RX8_420: 8 MAZDA_CAN_J60N_RX8
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilSw : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1072 MAZDA_CAN_J60N_RX8_430: 8 MAZDA_CAN_J60N_RX8
+ SG_ FuelLevel : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 1200 MAZDA_CAN_J60N_RX8_4B0: 9 MAZDA_CAN_J60N_RX8
+ SG_ SpeedFL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+BO_ 2024 MAZDA_CAN_J60N_RX8_7E8: 8 MAZDA_CAN_J60N_RX8
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ AFR m52 : 32|16@1+ (3.05028e-05,0) [0|1.999] "λ"  AIM_LOGGER
+ SG_ CatalyzTemp m60 : 40|16@1+ (0.1,-40) [-40|6513.5] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol MAZDA / CAN J60N RX8, driver 02.00.02, bus mode 6";
+CM_ SG_ 129 AbslSWAngle "AiM channel CC01, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 133 BrakePres "AiM channel CC02, 10 Hz, physical = raw*0.24-24";
+CM_ SG_ 133 Brake1 "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 144 YawRate "AiM channel CC04, 10 Hz, physical = raw*0.1-180";
+CM_ SG_ 144 LateralAcc "AiM channel CC05, 10 Hz, physical = raw*0.001-2";
+CM_ SG_ 144 LongAcc "AiM channel CC06, 10 Hz, physical = raw*0.001-2";
+CM_ SG_ 513 RPM "AiM channel CC07, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 513 SpeedVeh_01 "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 513 TPS "AiM channel CC08, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 515 ActEngTorque "AiM channel CC10, 10 Hz, physical = raw*0.393701+0";
+CM_ SG_ 530 ABSEvent "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 ABSFail_01 "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 530 Brake2 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 ETPS "AiM channel CC14, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 561 TxRatio "AiM channel CC16, 10 Hz, physical = raw*10+0";
+CM_ SG_ 561 Gear "AiM channel CC15, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 576 CalcLoad "AiM channel CC17, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 592 IgnitionAdvance "AiM channel CC18, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 592 IntakeAirTemp "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 592 MAF "AiM channel CC20, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1056 WaterTemp "AiM channel CC21, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 OilSw "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1072 FuelLevel "AiM channel CC23, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1200 SpeedFL "AiM channel CC24, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedFR "AiM channel CC25, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedRL "AiM channel CC26, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedRR "AiM channel CC27, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 2024 AFR "AiM channel CC29, 10 Hz, physical = raw*3.05028e-05+0";
+CM_ SG_ 2024 CatalyzTemp "AiM channel CC28, 10 Hz, physical = raw*0.1-40";
+
+VAL_ 561 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "-" ;
+

@@ -1,0 +1,97 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: TOYOTA_GR_SUPRA_GT4 AIM_LOGGER
+
+BO_ 409 TOYOTA_GR_SUPRA_GT4_199: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ nEngine : 0|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+ SG_ aSteering : 31|9@1+ (1,0) [0|511] "deg"  AIM_LOGGER
+ SG_ nGear : 40|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ rThrottle : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 516 TOYOTA_GR_SUPRA_GT4_204: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ pOil : 8|8@1+ (0.1,0) [0|25.5] "bar"  AIM_LOGGER
+
+BO_ 517 TOYOTA_GR_SUPRA_GT4_205: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ tCrankcase : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ tOilsump : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ tWater1 : 48|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 518 TOYOTA_GR_SUPRA_GT4_206: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ tWater1_AIM : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 528 TOYOTA_GR_SUPRA_GT4_210: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ vCar : 0|9@1+ (1,0) [0|511] "km/h"  AIM_LOGGER
+ SG_ Fuel_Used : 48|16@1+ (0.01,0) [0|655.35] "l"  AIM_LOGGER
+
+BO_ 769 TOYOTA_GR_SUPRA_GT4_301: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ Press_FL : 0|8@1+ (0.0125,0.975) [0.975|4.1625] "bar"  AIM_LOGGER
+ SG_ Temp_FL : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Press_FR : 16|8@1+ (0.0125,0.975) [0.975|4.1625] "bar"  AIM_LOGGER
+ SG_ Temp_FR : 24|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Press_RL : 32|8@1+ (0.0125,0.975) [0.975|4.1625] "bar"  AIM_LOGGER
+ SG_ Temp_RL : 40|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Press_RR : 48|8@1+ (0.0125,0.975) [0.975|4.1625] "bar"  AIM_LOGGER
+ SG_ Temp_RR : 56|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 1472 TOYOTA_GR_SUPRA_GT4_5C0: 8 TOYOTA_GR_SUPRA_GT4
+ SG_ pBrakef : 8|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+ SG_ pBrakeR : 48|16@1+ (0.01526,0) [0|1000.06] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol TOYOTA / GR SUPRA GT4, driver 02.01.01, bus mode 6";
+CM_ SG_ 409 nEngine "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 aSteering "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 nGear "AiM channel CC03, 10 Hz, identity";
+CM_ SG_ 409 rThrottle "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 516 pOil "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 517 tCrankcase "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 517 tOilsump "AiM channel CC07, 10 Hz, physical = raw*1-40";
+CM_ SG_ 517 tWater1 "AiM channel CC08, 10 Hz, physical = raw*1-40";
+CM_ SG_ 518 tWater1_AIM "AiM channel CC09, 10 Hz, physical = raw*1-40";
+CM_ SG_ 528 vCar "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 Fuel_Used "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 769 Press_FL "AiM channel CC12, 10 Hz, physical = raw*0.0125+0.975";
+CM_ SG_ 769 Temp_FL "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Press_FR "AiM channel CC14, 10 Hz, physical = raw*0.0125+0.975";
+CM_ SG_ 769 Temp_FR "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Press_RL "AiM channel CC16, 10 Hz, physical = raw*0.0125+0.975";
+CM_ SG_ 769 Temp_RL "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 769 Press_RR "AiM channel CC18, 10 Hz, physical = raw*0.0125+0.975";
+CM_ SG_ 769 Temp_RR "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1472 pBrakef "AiM channel CC05, 10 Hz, physical = raw*0.01526+0";
+CM_ SG_ 1472 pBrakeR "AiM channel CC07, 10 Hz, physical = raw*0.01526+0";
+
+

@@ -1,0 +1,69 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_FOCUS_PZEV0304 AIM_LOGGER
+
+BO_ 513 FORD_FOCUS_PZEV0304_201: 8 FORD_FOCUS_PZEV0304
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ Speed : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ PedalPos : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 517 FORD_FOCUS_PZEV0304_205: 8 FORD_FOCUS_PZEV0304
+ SG_ BrakeSwitch : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 1056 FORD_FOCUS_PZEV0304_420: 8 FORD_FOCUS_PZEV0304
+ SG_ EngCoolTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ FuelPulse : 16|8@1+ (0.002,0) [0|0.51] "l/s"  AIM_LOGGER
+
+BO_ 1072 FORD_FOCUS_PZEV0304_430: 8 FORD_FOCUS_PZEV0304
+ SG_ FuelLevel : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 1265 FORD_FOCUS_PZEV0304_4F1: 8 FORD_FOCUS_PZEV0304
+ SG_ TyreFront : 48|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+ SG_ TyreRear : 56|8@1+ (1,1) [1|256] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / FOCUS PZEV0304, driver 02.00.00, bus mode 6";
+CM_ SG_ 513 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 Speed "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 513 PedalPos "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 517 BrakeSwitch "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 EngCoolTemp "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 FuelPulse "AiM channel CC06, 10 Hz, physical = raw*0.002+0";
+CM_ SG_ 1072 FuelLevel "AiM channel CC07, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1265 TyreFront "AiM channel CC08, 10 Hz, physical = raw*1+1";
+CM_ SG_ 1265 TyreRear "AiM channel CC09, 10 Hz, physical = raw*1+1";
+
+

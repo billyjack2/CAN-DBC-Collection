@@ -1,0 +1,619 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AEM_VCU300 AIM_LOGGER
+
+BO_ 2196807680 AEM_VCU300_2F0A000: 8 AEM_VCU300
+ SG_ Run_Mode_State : 8|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Drive_Mode_State : 10|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Run_Time : 14|10@1+ (1000,0) [0|1.023e+06] "s"  AIM_LOGGER
+ SG_ Stop_Command_Sta : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Start_Command_St : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OPState : 18|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+ SG_ MC2DischargeCmd : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1DischargeCmd : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MCPower : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4Enable : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3Enable : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2Enable : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1Enable : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Start_Safe : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3ContEnable : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2ContEnable : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1ContEnable : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ PumpCont_XCheck : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ HVIL_Charge : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ HVIL_Main : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4DischargeCmd : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3DischargeCmd : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1_NegFB : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1_HVDetect : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4_DCVoltageSaf : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_DCVoltageSaf : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_DCVoltageSaf : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1_DCVoltageSaf : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4ContEnable : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_NegFB : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_HVDetect : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_NegFB : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_HVDetect : 54|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Performance_Leve : 56|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+ SG_ MC4_NegFB : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4_HVDetect : 62|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2196807682 AEM_VCU300_2F0A002: 8 AEM_VCU300
+ SG_ VCU_12V_Input : 0|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+ SG_ MC1_PreChg_Cmd : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1_Pos_Cmd : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ VCU_5V_Output : 10|6@1+ (100,0) [0|6300] "V"  AIM_LOGGER
+ SG_ MC4_Pos_Cmd : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_PreChgComple : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_PreChg_Cmd : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC3_Pos_Cmd : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_PreChgComple : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_PreChg_Cmd : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC2_Pos_Cmd : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC1_PreChgComple : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpeedMode_Allowe : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ InvControl_Mode : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Launch_Mode : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Burnout_Mode : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Idle_Mode : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Creep_Mode : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4_PreChgComple : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MC4_PreChg_Cmd : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LineLock_Cntrl : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TransBrake_Cntrl : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_Pump_Wake : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_Pump2_Cntrl : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_Pump1_Cntrl : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPump1_On : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_Fan2_On : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_Fan1_On : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cool_PumpSpdTarg : 40|8@1+ (150,0) [0|38249.9] "rpm"  AIM_LOGGER
+ SG_ Brake_LampsCntrl : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ TransBrake_Switc : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LineLock_Switch : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ IMDState : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ShiftSol_Cntrl : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Sol2 : 54|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Shift_Sol1 : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Contactors_Enabl : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Acc_PowerCntrl : 58|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Acc_LightCntrl : 59|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ReverseLamps_Cnt : 60|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ParkLamps_Cntrl : 61|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ HVSafetyLight_Cn : 62|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Head_LampsCntrl : 63|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2196807684 AEM_VCU300_2F0A004: 9 AEM_VCU300
+ SG_ LimMult_MC1Temp_ : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC1Curr_ : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Launch_T : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_DriveSha : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_CellVolt : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_CellV_01 : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Batt_SOC : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Batt_DCL : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor1_T : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor1_S : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC4Temp_ : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC4Curr_ : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC3Temp_ : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC3Curr_ : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC2Temp_ : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC2Curr_ : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Pack_Cur : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Over_rev : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor4_T : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor4_S : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor3_T : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor3_S : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor2_T : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Motor2_S : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Shift2_T : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Shift1_T : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Pack_Vol : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Pack_Tem : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_Pack__01 : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LaunchTimer_Runn : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC4CurrR : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC3CurrR : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC2CurrR : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_MC1CurrR : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_VehSpd_L : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LimMult_VehSpd_H : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LaunchRamp_Time : 40|8@1+ (100,0) [0|25500] "s"  AIM_LOGGER
+ SG_ Run_Time_Counter : 56|16@1+ (1000,0) [0|6.5535e+07] "s"  AIM_LOGGER
+
+BO_ 2196807686 AEM_VCU300_2F0A006: 8 AEM_VCU300
+ SG_ AccelPedal : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ AccelPedal1 : 8|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ AccelPedal2 : 16|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ AccelPedalXCheck : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Start_Switch : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Ignition_Switch : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake_Switch2 : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake_Switch1 : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake_Switch : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AccelPedal2Valid : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AccelPedal1Valid : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ AccelPedalValid : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Manual_Regen : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Manual_Regen1 : 48|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ Manual_Regen2 : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 2196807688 AEM_VCU300_2F0A008: 8 AEM_VCU300
+ SG_ ManRegen_XCheckD : 0|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ ParkLamp_Switch : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Head_LampSwitch : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Reverse_Switch : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Drive_Switch : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Neutral_Switch : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Park_Switch : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Manual_Regen2Val : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Manual_Regen1Val : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Logging_Switch : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Wake_Switch : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Acc_LightSwitch : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cooling_PumpOrdS : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Cooling_FanOrdSw : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Enable_Switch : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2196807698 AEM_VCU300_2F0A012: 9 AEM_VCU300
+ SG_ Brake_Pressure : 8|16@1+ (0.1,0) [0|6553.5] "psi"  AIM_LOGGER
+ SG_ Transmission_Pre : 24|16@1+ (0.1,0) [0|6553.5] "psi"  AIM_LOGGER
+ SG_ WheelBar_Press1 : 40|16@1+ (0.1,0) [0|6553.5] "psi"  AIM_LOGGER
+ SG_ WheelBar_Press2 : 56|16@1+ (0.1,0) [0|6553.5] "psi"  AIM_LOGGER
+
+BO_ 2196807700 AEM_VCU300_2F0A014: 8 AEM_VCU300
+ SG_ Transmission_Tem : 0|8@1+ (1,-50) [-50|205] "C"  AIM_LOGGER
+ SG_ Coolant_Temp1 : 8|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+ SG_ Coolant_Temp2 : 16|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 2196807702 AEM_VCU300_2F0A016: 8 AEM_VCU300
+ SG_ Vehicle_Speed : 8|8@1+ (1,0) [0|255] "mph"  AIM_LOGGER
+ SG_ DriveShaft_Speed : 24|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ DriveWheel_Speed : 32|8@1+ (1,0) [0|255] "mph"  AIM_LOGGER
+ SG_ Ground_WheelSpee : 40|8@1+ (1,0) [0|255] "mph"  AIM_LOGGER
+
+BO_ 2196807712 AEM_VCU300_2F0A020: 8 AEM_VCU300
+ SG_ Motor1_Torque_Re : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_TqLimHi : 16|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_TqLimLo : 36|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_TqTable : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_TqLimMHi : 48|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+ SG_ Motor1_TqLimMult : 56|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+
+BO_ 2196807714 AEM_VCU300_2F0A022: 8 AEM_VCU300
+ SG_ Motor1_CreepTorq : 12|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_ReverseTo : 16|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor1_TorqueTri : 36|12@1+ (0.001,0) [0|4.095] ""  AIM_LOGGER
+ SG_ MotorTqSpd_FeedF : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ PedalTqMult_Tbl1 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PedalTqMult_Tbl2 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 2196807716 AEM_VCU300_2F0A024: 8 AEM_VCU300
+ SG_ Motor2_TorqueReq : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor2_TqLimHi : 16|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor2_TqLimLo : 36|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor2_TqTable : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor2_TqLimM_01 : 48|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+ SG_ Motor2_TqLimMult : 56|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+
+BO_ 2196807718 AEM_VCU300_2F0A026: 8 AEM_VCU300
+ SG_ Motor2_CreepTorq : 12|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor2_ReverseTo : 16|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor2TorquTriT : 36|12@1+ (0.001,0) [0|4.095] ""  AIM_LOGGER
+ SG_ RegenBrake_Torqu : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ PedalTqMult_Tbl3 : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ PedalTqMult_Tbl4 : 56|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+
+BO_ 2196807720 AEM_VCU300_2F0A028: 8 AEM_VCU300
+ SG_ Motor3_TorqueReq : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor3_TqLimHi : 16|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor3_TqLimLo : 36|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor3_TqTable : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor3TqLimMHi : 48|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+ SG_ Motor3TqLimMultL : 56|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+
+BO_ 2196807728 AEM_VCU300_2F0A030: 8 AEM_VCU300
+ SG_ Motor3_CreepTorq : 12|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor3_ReverseTo : 16|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor3TorqueTriT : 36|12@1+ (0.001,0) [0|4.095] ""  AIM_LOGGER
+ SG_ Motor4_TorqueReq : 40|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+
+BO_ 2196807730 AEM_VCU300_2F0A032: 8 AEM_VCU300
+ SG_ Motor4_TqLimHi : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor4_TqLimLo : 16|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor4_TqTable : 36|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ Motor4_CreepTorq : 40|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor4TqLimMHi : 48|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+ SG_ Motor4TqLimMLo : 56|8@1+ (0.005,0) [0|1.275] ""  AIM_LOGGER
+
+BO_ 2196807732 AEM_VCU300_2F0A034: 8 AEM_VCU300
+ SG_ Motor4_ReverseTo : 12|12@1+ (0.1,0) [0|409.5] "Nm"  AIM_LOGGER
+ SG_ Motor4_TorqueTri : 16|12@1+ (0.001,0) [0|4.095] ""  AIM_LOGGER
+ SG_ Launch_Torque_Mu : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Launch_Torque_Ti : 32|8@1+ (0.1,0) [0|25.5] "h"  AIM_LOGGER
+ SG_ LaunchTableSelec : 45|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 2196807734 AEM_VCU300_2F0A036: 9 AEM_VCU300
+ SG_ IdleTargetSpeed : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ StartRampTargetS : 24|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ FreeRevTarget_Sp : 40|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ BurnoutTargetSpe : 56|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 2196807736 AEM_VCU300_2F0A038: 8 AEM_VCU300
+ SG_ LaunchTargetSpee : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ MotorTargetSpeed : 24|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ SpeedCtrlPID : 44|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ SpeedCtrlPIDErr : 48|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+
+BO_ 2196807744 AEM_VCU300_2F0A040: 8 AEM_VCU300
+ SG_ SpeedCtrlPIDPTer : 12|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ SpeedCtrlPIDITer : 16|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+ SG_ SpeedCtrlPIDDTer : 36|12@1+ (0.5,0) [0|2047.5] "Nm"  AIM_LOGGER
+
+BO_ 2196807748 AEM_VCU300_2F0A044: 8 AEM_VCU300
+ SG_ Fault_AccPed2S : 0|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_AccPed2IL : 1|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultAccPed2IH_ : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_AccPed1S_ : 3|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_AccPed1IL : 4|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_AccPed1IH : 5|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Acc_Power : 6|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Acc_LED : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolTemp1IL : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolTemp1IH : 9|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolingP2 : 10|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolPump1 : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultBrkPreIL : 12|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultBrkPreIH : 13|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Brake_Lamp : 14|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_AccelPedal : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultMC1SupplyVL : 16|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_MC1_Contac : 17|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultIgnChgPlugX : 18|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultIdleTarget : 19|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Head_Lamps : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultDCVolSafeLi : 21|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolTemp2IL : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultCoolTemp2IH : 23|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultLineLockSol : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultMC4SupplyVL : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultMC4Contact : 27|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_MC3SupplyV : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_MC3_Contac : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_MC2SupplyV : 30|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_MC2_Contac : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultRegLevXChk : 32|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Park_Lamps : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg2Spik : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg2IL : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg2IH : 36|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg1S : 37|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg1IL : 38|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultManReg1IH : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_WBarPr1IL : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Trans_Temp : 41|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultTransTempIH : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultTransPresIL : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultTransPresIH : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultTransBrkSol : 45|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_Shift_Sol : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultReverseLamp : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultWheelSpNR : 48|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultWheelSpNL : 49|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultWheelSpDR : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultWheelSpDL : 51|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FaultWheelSpDD : 52|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_WBarPr2IL : 53|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_WBarPr2IH : 54|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Fault_WBarPr1IL_2 : 55|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol AEM / VCU300, driver 02.00.01, bus mode 6";
+CM_ SG_ 2196807680 Run_Mode_State "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 Drive_Mode_State "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 Run_Time "AiM channel CC14, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 2196807680 Stop_Command_Sta "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 Start_Command_St "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 OPState "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2DischargeCmd "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1DischargeCmd "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MCPower "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4Enable "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3Enable "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2Enable "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1Enable "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 Start_Safe "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3ContEnable "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2ContEnable "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1ContEnable "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 PumpCont_XCheck "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 HVIL_Charge "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 HVIL_Main "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4DischargeCmd "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3DischargeCmd "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1_NegFB "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1_HVDetect "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4_DCVoltageSaf "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3_DCVoltageSaf "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2_DCVoltageSaf "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC1_DCVoltageSaf "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4ContEnable "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3_NegFB "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC3_HVDetect "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2_NegFB "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC2_HVDetect "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 Performance_Leve "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4_NegFB "AiM channel CC06, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807680 MC4_HVDetect "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 VCU_12V_Input "AiM channel CC79, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2196807682 MC1_PreChg_Cmd "AiM channel CC77, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC1_Pos_Cmd "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 VCU_5V_Output "AiM channel CC78, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2196807682 MC4_Pos_Cmd "AiM channel CC40, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC3_PreChgComple "AiM channel CC72, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC3_PreChg_Cmd "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC3_Pos_Cmd "AiM channel CC73, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC2_PreChgComple "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC2_PreChg_Cmd "AiM channel CC74, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC2_Pos_Cmd "AiM channel CC75, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC1_PreChgComple "AiM channel CC76, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 SpeedMode_Allowe "AiM channel CC65, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 InvControl_Mode "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Launch_Mode "AiM channel CC68, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Burnout_Mode "AiM channel CC69, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Idle_Mode "AiM channel CC70, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Creep_Mode "AiM channel CC62, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC4_PreChgComple "AiM channel CC66, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 MC4_PreChg_Cmd "AiM channel CC71, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 LineLock_Cntrl "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 TransBrake_Cntrl "AiM channel CC56, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_Pump_Wake "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_Pump2_Cntrl "AiM channel CC60, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_Pump1_Cntrl "AiM channel CC61, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 OilPump1_On "AiM channel CC63, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_Fan2_On "AiM channel CC64, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_Fan1_On "AiM channel CC67, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Cool_PumpSpdTarg "AiM channel CC58, 10 Hz, physical = raw*150+0";
+CM_ SG_ 2196807682 Brake_LampsCntrl "AiM channel CC48, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 TransBrake_Switc "AiM channel CC50, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 LineLock_Switch "AiM channel CC51, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 IMDState "AiM channel CC52, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 ShiftSol_Cntrl "AiM channel CC49, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Shift_Sol2 "AiM channel CC53, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Shift_Sol1 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Contactors_Enabl "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Acc_PowerCntrl "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Acc_LightCntrl "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 ReverseLamps_Cnt "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 ParkLamps_Cntrl "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 HVSafetyLight_Cn "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807682 Head_LampsCntrl "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC1Temp_ "AiM channel CC114, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC1Curr_ "AiM channel CC93, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Launch_T "AiM channel CC95, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_DriveSha "AiM channel CC116, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_CellVolt "AiM channel CC98, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_CellV_01 "AiM channel CC109, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Batt_SOC "AiM channel CC117, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Batt_DCL "AiM channel CC115, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor1_T "AiM channel CC82, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor1_S "AiM channel CC92, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC4Temp_ "AiM channel CC110, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC4Curr_ "AiM channel CC86, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC3Temp_ "AiM channel CC111, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC3Curr_ "AiM channel CC112, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC2Temp_ "AiM channel CC107, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC2Curr_ "AiM channel CC113, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Pack_Cur "AiM channel CC91, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Over_rev "AiM channel CC97, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor4_T "AiM channel CC94, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor4_S "AiM channel CC103, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor3_T "AiM channel CC104, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor3_S "AiM channel CC105, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor2_T "AiM channel CC106, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Motor2_S "AiM channel CC108, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Shift2_T "AiM channel CC96, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Shift1_T "AiM channel CC99, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Pack_Vol "AiM channel CC100, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Pack_Tem "AiM channel CC101, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_Pack__01 "AiM channel CC102, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LaunchTimer_Runn "AiM channel CC84, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC4CurrR "AiM channel CC87, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC3CurrR "AiM channel CC88, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC2CurrR "AiM channel CC81, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_MC1CurrR "AiM channel CC89, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_VehSpd_L "AiM channel CC85, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LimMult_VehSpd_H "AiM channel CC90, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807684 LaunchRamp_Time "AiM channel CC83, 10 Hz, physical = raw*100+0";
+CM_ SG_ 2196807684 Run_Time_Counter "AiM channel CC80, 10 Hz, physical = raw*1000+0";
+CM_ SG_ 2196807686 AccelPedal "AiM channel CC131, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 AccelPedal1 "AiM channel CC132, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 AccelPedal2 "AiM channel CC130, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 AccelPedalXCheck "AiM channel CC126, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 Start_Switch "AiM channel CC121, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 Ignition_Switch "AiM channel CC122, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 Brake_Switch2 "AiM channel CC123, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 Brake_Switch1 "AiM channel CC125, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 Brake_Switch "AiM channel CC124, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 AccelPedal2Valid "AiM channel CC127, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 AccelPedal1Valid "AiM channel CC129, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 AccelPedalValid "AiM channel CC128, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807686 Manual_Regen "AiM channel CC119, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 Manual_Regen1 "AiM channel CC120, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807686 Manual_Regen2 "AiM channel CC118, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807688 ManRegen_XCheckD "AiM channel CC147, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2196807688 ParkLamp_Switch "AiM channel CC141, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Head_LampSwitch "AiM channel CC138, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Reverse_Switch "AiM channel CC142, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Drive_Switch "AiM channel CC143, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Neutral_Switch "AiM channel CC144, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Park_Switch "AiM channel CC145, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Manual_Regen2Val "AiM channel CC146, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Manual_Regen1Val "AiM channel CC133, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Logging_Switch "AiM channel CC136, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Wake_Switch "AiM channel CC134, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Acc_LightSwitch "AiM channel CC135, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Cooling_PumpOrdS "AiM channel CC137, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Cooling_FanOrdSw "AiM channel CC139, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807688 Enable_Switch "AiM channel CC140, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807698 Brake_Pressure "AiM channel CC151, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807698 Transmission_Pre "AiM channel CC149, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807698 WheelBar_Press1 "AiM channel CC150, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807698 WheelBar_Press2 "AiM channel CC148, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807700 Transmission_Tem "AiM channel CC154, 10 Hz, physical = raw*1-50";
+CM_ SG_ 2196807700 Coolant_Temp1 "AiM channel CC153, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807700 Coolant_Temp2 "AiM channel CC152, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807702 Vehicle_Speed "AiM channel CC157, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807702 DriveShaft_Speed "AiM channel CC158, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807702 DriveWheel_Speed "AiM channel CC156, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807702 Ground_WheelSpee "AiM channel CC155, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807712 Motor1_Torque_Re "AiM channel CC161, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807712 Motor1_TqLimHi "AiM channel CC160, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807712 Motor1_TqLimLo "AiM channel CC163, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807712 Motor1_TqTable "AiM channel CC164, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807712 Motor1_TqLimMHi "AiM channel CC162, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807712 Motor1_TqLimMult "AiM channel CC159, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807714 Motor1_CreepTorq "AiM channel CC170, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807714 Motor1_ReverseTo "AiM channel CC167, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807714 Motor1_TorqueTri "AiM channel CC169, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2196807714 MotorTqSpd_FeedF "AiM channel CC168, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807714 PedalTqMult_Tbl1 "AiM channel CC166, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807714 PedalTqMult_Tbl2 "AiM channel CC165, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807716 Motor2_TorqueReq "AiM channel CC176, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807716 Motor2_TqLimHi "AiM channel CC172, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807716 Motor2_TqLimLo "AiM channel CC174, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807716 Motor2_TqTable "AiM channel CC175, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807716 Motor2_TqLimM_01 "AiM channel CC173, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807716 Motor2_TqLimMult "AiM channel CC171, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807718 Motor2_CreepTorq "AiM channel CC182, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807718 Motor2_ReverseTo "AiM channel CC181, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807718 Motor2TorquTriT "AiM channel CC180, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2196807718 RegenBrake_Torqu "AiM channel CC179, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807718 PedalTqMult_Tbl3 "AiM channel CC178, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807718 PedalTqMult_Tbl4 "AiM channel CC177, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807720 Motor3_TorqueReq "AiM channel CC188, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807720 Motor3_TqLimHi "AiM channel CC187, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807720 Motor3_TqLimLo "AiM channel CC186, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807720 Motor3_TqTable "AiM channel CC185, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807720 Motor3TqLimMHi "AiM channel CC184, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807720 Motor3TqLimMultL "AiM channel CC183, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807728 Motor3_CreepTorq "AiM channel CC192, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807728 Motor3_ReverseTo "AiM channel CC191, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807728 Motor3TorqueTriT "AiM channel CC190, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2196807728 Motor4_TorqueReq "AiM channel CC189, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807730 Motor4_TqLimHi "AiM channel CC198, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807730 Motor4_TqLimLo "AiM channel CC197, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807730 Motor4_TqTable "AiM channel CC196, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807730 Motor4_CreepTorq "AiM channel CC195, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807730 Motor4TqLimMHi "AiM channel CC194, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807730 Motor4TqLimMLo "AiM channel CC193, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 2196807732 Motor4_ReverseTo "AiM channel CC203, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807732 Motor4_TorqueTri "AiM channel CC201, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 2196807732 Launch_Torque_Mu "AiM channel CC202, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807732 Launch_Torque_Ti "AiM channel CC200, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 2196807732 LaunchTableSelec "AiM channel CC199, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807734 IdleTargetSpeed "AiM channel CC207, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807734 StartRampTargetS "AiM channel CC206, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807734 FreeRevTarget_Sp "AiM channel CC205, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807734 BurnoutTargetSpe "AiM channel CC204, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807736 LaunchTargetSpee "AiM channel CC211, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807736 MotorTargetSpeed "AiM channel CC210, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 2196807736 SpeedCtrlPID "AiM channel CC209, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807736 SpeedCtrlPIDErr "AiM channel CC208, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807744 SpeedCtrlPIDPTer "AiM channel CC214, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807744 SpeedCtrlPIDITer "AiM channel CC213, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807744 SpeedCtrlPIDDTer "AiM channel CC212, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 2196807748 Fault_AccPed2S "AiM channel CC263, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_AccPed2IL "AiM channel CC264, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultAccPed2IH_ "AiM channel CC246, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_AccPed1S_ "AiM channel CC265, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_AccPed1IL "AiM channel CC266, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_AccPed1IH "AiM channel CC268, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Acc_Power "AiM channel CC269, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Acc_LED "AiM channel CC267, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolTemp1IL "AiM channel CC216, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolTemp1IH "AiM channel CC250, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolingP2 "AiM channel CC235, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolPump1 "AiM channel CC258, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultBrkPreIL "AiM channel CC261, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultBrkPreIH "AiM channel CC262, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Brake_Lamp "AiM channel CC227, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_AccelPedal "AiM channel CC255, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultMC1SupplyVL "AiM channel CC233, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_MC1_Contac "AiM channel CC257, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultIgnChgPlugX "AiM channel CC249, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultIdleTarget "AiM channel CC259, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Head_Lamps "AiM channel CC224, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultDCVolSafeLi "AiM channel CC260, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolTemp2IL "AiM channel CC234, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultCoolTemp2IH "AiM channel CC238, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultLineLockSol "AiM channel CC251, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultMC4SupplyVL "AiM channel CC229, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultMC4Contact "AiM channel CC252, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_MC3SupplyV "AiM channel CC253, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_MC3_Contac "AiM channel CC248, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_MC2SupplyV "AiM channel CC254, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_MC2_Contac "AiM channel CC256, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultRegLevXChk "AiM channel CC243, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Park_Lamps "AiM channel CC244, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg2Spik "AiM channel CC245, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg2IL "AiM channel CC232, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg2IH "AiM channel CC237, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg1S "AiM channel CC240, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg1IL "AiM channel CC217, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultManReg1IH "AiM channel CC247, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_WBarPr1IL "AiM channel CC226, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Trans_Temp "AiM channel CC228, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultTransTempIH "AiM channel CC230, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultTransPresIL "AiM channel CC231, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultTransPresIH "AiM channel CC236, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultTransBrkSol "AiM channel CC239, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_Shift_Sol "AiM channel CC241, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultReverseLamp "AiM channel CC242, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultWheelSpNR "AiM channel CC215, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultWheelSpNL "AiM channel CC220, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultWheelSpDR "AiM channel CC221, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultWheelSpDL "AiM channel CC218, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 FaultWheelSpDD "AiM channel CC219, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_WBarPr2IL "AiM channel CC222, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_WBarPr2IH "AiM channel CC223, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2196807748 Fault_WBarPr1IL_2 "AiM channel CC225, 10 Hz, physical = raw*1+0";
+
+

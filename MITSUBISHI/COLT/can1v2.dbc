@@ -1,0 +1,98 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MITSUBISHI_COLT AIM_LOGGER
+
+BO_ 512 MITSUBISHI_COLT_200: 8 MITSUBISHI_COLT
+ SG_ ABSAlarm : 2|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ BrkAlarm : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SpeedFL : 24|12@1+ (0.053,0) [0|217.035] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 40|12@1+ (0.053,0) [0|217.035] "km/h"  AIM_LOGGER
+
+BO_ 520 MITSUBISHI_COLT_208: 9 MITSUBISHI_COLT
+ SG_ SPeedRR : 40|12@1+ (0.053,0) [0|217.035] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 56|12@1+ (0.053,0) [0|217.035] "km/h"  AIM_LOGGER
+
+BO_ 528 MITSUBISHI_COLT_210: 8 MITSUBISHI_COLT
+ SG_ PedalPos : 16|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 768 MITSUBISHI_COLT_300: 8 MITSUBISHI_COLT
+ SG_ BrakeSw : 8|1@1+ (100,0) [0|100] ""  AIM_LOGGER
+
+BO_ 776 MITSUBISHI_COLT_308: 8 MITSUBISHI_COLT
+ SG_ RPM : 16|13@1+ (1,0) [0|8191] "rpm"  AIM_LOGGER
+ SG_ Mil : 25|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ OilPressSw : 26|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1042 MITSUBISHI_COLT_412: 8 MITSUBISHI_COLT
+ SG_ VehSpeed : 8|8@1+ (0.96,0) [0|244.8] "km/h"  AIM_LOGGER
+ SG_ FUelLevel : 40|8@1+ (0.434783,0) [0|110.87] "%"  AIM_LOGGER
+
+BO_ 1046 MITSUBISHI_COLT_416: 8 MITSUBISHI_COLT
+ SG_ BattVolt : 0|8@1+ (100,500) [500|26000] "mV"  AIM_LOGGER
+
+BO_ 1544 MITSUBISHI_COLT_608: 8 MITSUBISHI_COLT
+ SG_ EngCoolTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 2024 MITSUBISHI_COLT_7E8: 8 MITSUBISHI_COLT
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IntkAirTemp m15 : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ ManifAirPress m11 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ ThrotPos m17 : 24|8@1+ (0.458716,0) [0|116.972] "%"  AIM_LOGGER
+ SG_ Lambda m20 : 32|16@1+ (3.05028,0) [0|199900] "λ"  AIM_LOGGER
+
+
+CM_ "AiM protocol MITSUBISHI / COLT, driver 02.00.03, bus mode 6";
+CM_ SG_ 512 ABSAlarm "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 BrkAlarm "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 SpeedFL "AiM channel CC01, 10 Hz, physical = raw*0.053+0";
+CM_ SG_ 512 SpeedFR "AiM channel CC02, 10 Hz, physical = raw*0.053+0";
+CM_ SG_ 520 SPeedRR "AiM channel CC05, 10 Hz, physical = raw*0.053+0";
+CM_ SG_ 520 SpeedRL "AiM channel CC06, 10 Hz, physical = raw*0.053+0";
+CM_ SG_ 528 PedalPos "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 768 BrakeSw "AiM channel CC08, 10 Hz, physical = raw*100+0";
+CM_ SG_ 776 RPM "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 Mil "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 776 OilPressSw "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1042 VehSpeed "AiM channel CC12, 10 Hz, physical = raw*0.96+0";
+CM_ SG_ 1042 FUelLevel "AiM channel CC13, 10 Hz, physical = raw*0.434783+0";
+CM_ SG_ 1046 BattVolt "AiM channel CC14, 10 Hz, physical = raw*100+500";
+CM_ SG_ 1544 EngCoolTemp "AiM channel CC15, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 IntkAirTemp "AiM channel CC16, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 ManifAirPress "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 ThrotPos "AiM channel CC18, 10 Hz, physical = raw*0.458716+0";
+CM_ SG_ 2024 Lambda "AiM channel CC19, 10 Hz, physical = raw*3.05028+0";
+
+

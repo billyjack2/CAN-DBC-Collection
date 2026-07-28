@@ -1,0 +1,84 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MAZDA_RX8 AIM_LOGGER
+
+BO_ 513 MAZDA_RX8_201: 8 MAZDA_RX8
+ SG_ RPM : 8|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+
+BO_ 530 MAZDA_RX8_212: 8 MAZDA_RX8
+ SG_ Brake : 43|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 533 MAZDA_RX8_215: 8 MAZDA_RX8
+ SG_ PPS : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 592 MAZDA_RX8_250: 8 MAZDA_RX8
+ SG_ IntakeAirTemp : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1056 MAZDA_RX8_420: 8 MAZDA_RX8
+ SG_ WaterTemp : 0|8@1+ (1,0) [0|255] "C"  AIM_LOGGER
+
+BO_ 1201 MAZDA_RX8_4B1: 9 MAZDA_RX8
+ SG_ SpeedFL : 8|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 2024 MAZDA_RX8_7E8: 8 MAZDA_RX8
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FuelLevel m47 : 24|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+ SG_ AFR m52 : 32|16@1+ (2.89921e-05,0) [0|1.9] "A/F"  AIM_LOGGER
+ SG_ Adv m14 : 40|16@1+ (0.00195312,-64) [-64|63.998] "deg"  AIM_LOGGER
+ SG_ TempCat m60 : 40|16@1+ (1,-40) [-40|65495] "C"  AIM_LOGGER
+ SG_ LoadEng m67 : 40|16@1+ (0.392157,0) [0|25700] "%"  AIM_LOGGER
+
+
+CM_ "AiM protocol MAZDA / RX8, driver 02.00.04, bus mode 6";
+CM_ SG_ 513 RPM "AiM channel CC01, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 530 Brake "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 533 PPS "AiM channel CC03, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 592 IntakeAirTemp "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 WaterTemp "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1201 SpeedFL "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1201 SpeedFR "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1201 SpeedRL "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1201 SpeedRR "AiM channel CC09, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 2024 FuelLevel "AiM channel CC11, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 2024 AFR "AiM channel CC12, 10 Hz, physical = raw*2.89921e-05+0";
+CM_ SG_ 2024 Adv "AiM channel CC10, 10 Hz, physical = raw*0.00195312-64";
+CM_ SG_ 2024 TempCat "AiM channel CC13, 10 Hz, physical = raw*1-40";
+CM_ SG_ 2024 LoadEng "AiM channel CC14, 10 Hz, physical = raw*0.392157+0";
+
+

@@ -1,0 +1,196 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: DUCATI_PANIGALE_V4 AIM_LOGGER
+
+BO_ 24 DUCATI_PANIGALE_V4_018: 8 DUCATI_PANIGALE_V4
+ SG_ Speed_Front : 11|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ Speed_Rear : 24|13@1+ (0.0625,0) [0|511.938] "km/h"  AIM_LOGGER
+ SG_ DWC_Lv : 32|3@1+ (1,1) [1|8] ""  AIM_LOGGER
+ SG_ DTC_OFF : 35|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DTC_Lv : 36|4@1+ (0.5,1) [1|8.5] ""  AIM_LOGGER
+ SG_ DSC_OFF : 42|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ DSC_Lv : 43|1@1+ (1,1) [1|2] ""  AIM_LOGGER
+ SG_ DWC_OFF : 46|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 25 DUCATI_PANIGALE_V4_019: 8 DUCATI_PANIGALE_V4
+ SG_ Trq_Red : 0|8@1+ (0.666667,0) [0|170] ""  AIM_LOGGER
+ SG_ S_19B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_19B2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Trq_Slow : 24|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Trq_Fast : 32|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ S_19B5 : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 34 DUCATI_PANIGALE_V4_022: 8 DUCATI_PANIGALE_V4
+ SG_ S_22N0 : 4|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_22C0 : 8|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ S_22N5 : 20|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_22C3 : 24|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ S_22N8 : 32|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_22N9 : 36|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ Brake_Front : 40|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 36 DUCATI_PANIGALE_V4_024: 8 DUCATI_PANIGALE_V4
+ SG_ Twist_grip : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+ SG_ EngineStatus : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ RPM : 24|16@1+ (0.5,0) [0|32767.5] "rpm"  AIM_LOGGER
+ SG_ S_24b34 : 34|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Gear : 37|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+ SG_ S_24B5 : 40|7@1+ (1,0) [0|127] ""  AIM_LOGGER
+ SG_ Brake_Switch : 47|1@1+ (1,0) [0|1] " "  AIM_LOGGER
+
+BO_ 128 DUCATI_PANIGALE_V4_080: 8 DUCATI_PANIGALE_V4
+ SG_ S_80C0 : 12|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ S_80C1 : 16|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ ShiftSw : 26|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ Eng_St : 37|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ S_80N10 : 40|4@1+ (1,0) [0|15] ""  AIM_LOGGER
+ SG_ S_80b44 : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_80S11 : 45|3@1+ (1,0) [0|7] ""  AIM_LOGGER
+
+BO_ 256 DUCATI_PANIGALE_V4_100: 8 DUCATI_PANIGALE_V4
+ SG_ S_100B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ TPS_Vert : 28|12@1+ (0.08,0) [0|327.6] "deg"  AIM_LOGGER
+ SG_ TPS_Hor : 32|12@1+ (0.08,0) [0|327.6] "deg"  AIM_LOGGER
+
+BO_ 288 DUCATI_PANIGALE_V4_120: 8 DUCATI_PANIGALE_V4
+ SG_ Battery_Volt : 16|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+
+BO_ 336 DUCATI_PANIGALE_V4_150: 8 DUCATI_PANIGALE_V4
+ SG_ S_150B0 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Battery_Volt2 : 24|8@1+ (100,0) [0|25500] "V"  AIM_LOGGER
+
+BO_ 372 DUCATI_PANIGALE_V4_174: 8 DUCATI_PANIGALE_V4
+ SG_ Roll_Rate : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ Lon_Acc : 32|16@1+ (0.0001274,-4.17452) [-4.17452|4.17464] "g"  AIM_LOGGER
+
+BO_ 376 DUCATI_PANIGALE_V4_178: 8 DUCATI_PANIGALE_V4
+ SG_ Yaw_Rate : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ Lat_Acc : 32|16@1+ (0.0001274,-4.17452) [-4.17452|4.17464] "g"  AIM_LOGGER
+
+BO_ 381 DUCATI_PANIGALE_V4_17D: 8 DUCATI_PANIGALE_V4
+ SG_ Roll_Rate_2 : 0|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ Lon_Acc_2 : 32|16@1+ (0.0001274,4.17452) [4.17452|12.5237] "g"  AIM_LOGGER
+
+BO_ 384 DUCATI_PANIGALE_V4_180: 8 DUCATI_PANIGALE_V4
+ SG_ Intake_Temp : 32|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ Engine_Temp : 40|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 392 DUCATI_PANIGALE_V4_188: 8 DUCATI_PANIGALE_V4
+ SG_ Pitch_Rate : 8|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ Bike_Angle : 24|16@1+ (0.0125,-409.6) [-409.6|409.587] "deg"  AIM_LOGGER
+
+BO_ 396 DUCATI_PANIGALE_V4_18C: 8 DUCATI_PANIGALE_V4
+ SG_ Yaw_Rate_2 : 8|16@1+ (0.005,-163.84) [-163.84|163.835] "deg/s"  AIM_LOGGER
+ SG_ acc_gyr_pro10 : 24|16@1+ (0.0125,-409.6) [-409.6|409.587] ""  AIM_LOGGER
+
+BO_ 400 DUCATI_PANIGALE_V4_190: 8 DUCATI_PANIGALE_V4
+ SG_ EBC_Lv : 3|2@1+ (1,1) [1|4] ""  AIM_LOGGER
+ SG_ EBC_ON : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ S_190B1 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ S_190B2 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 768 DUCATI_PANIGALE_V4_300: 8 DUCATI_PANIGALE_V4
+ SG_ IAT_2 : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 864 DUCATI_PANIGALE_V4_360: 8 DUCATI_PANIGALE_V4
+ SG_ Minuti : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Ore : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol DUCATI / PANIGALE V4, driver 02.00.10, bus mode 6";
+CM_ SG_ 24 Speed_Front "AiM channel CC02, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 24 Speed_Rear "AiM channel CC01, 10 Hz, physical = raw*0.0625+0";
+CM_ SG_ 24 DWC_Lv "AiM channel CC04, 10 Hz, physical = raw*1+1";
+CM_ SG_ 24 DTC_OFF "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 24 DTC_Lv "AiM channel CC06, 10 Hz, physical = raw*0.5+1";
+CM_ SG_ 24 DSC_OFF "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 24 DSC_Lv "AiM channel CC08, 10 Hz, physical = raw*1+1";
+CM_ SG_ 24 DWC_OFF "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 25 Trq_Red "AiM channel CC09, 10 Hz, physical = raw*0.666667+0";
+CM_ SG_ 25 S_19B1 "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 25 S_19B2 "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 25 Trq_Slow "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 25 Trq_Fast "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 25 S_19B5 "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22N0 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22C0 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22N5 "AiM channel CC19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22C3 "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22N8 "AiM channel CC20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 S_22N9 "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 34 Brake_Front "AiM channel CC15, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 36 Twist_grip "AiM channel CC25, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 36 EngineStatus "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 36 RPM "AiM channel CC22, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 36 S_24b34 "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 36 Gear "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 36 S_24B5 "AiM channel CC28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 36 Brake_Switch "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 S_80C0 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 S_80C1 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 ShiftSw "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 Eng_St "AiM channel CC32, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 128 S_80N10 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 S_80b44 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 S_80S11 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 S_100B1 "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 256 TPS_Vert "AiM channel CC36, 10 Hz, physical = raw*0.08+0";
+CM_ SG_ 256 TPS_Hor "AiM channel CC37, 10 Hz, physical = raw*0.08+0";
+CM_ SG_ 288 Battery_Volt "AiM channel CC39, 10 Hz, physical = raw*100+0";
+CM_ SG_ 336 S_150B0 "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 Battery_Volt2 "AiM channel CC40, 10 Hz, physical = raw*100+0";
+CM_ SG_ 372 Roll_Rate "AiM channel CC43, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 372 Lon_Acc "AiM channel CC42, 10 Hz, physical = raw*0.0001274-4.17452";
+CM_ SG_ 376 Yaw_Rate "AiM channel CC45, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 376 Lat_Acc "AiM channel CC44, 10 Hz, physical = raw*0.0001274-4.17452";
+CM_ SG_ 381 Roll_Rate_2 "AiM channel CC47, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 381 Lon_Acc_2 "AiM channel CC46, 10 Hz, physical = raw*0.0001274+4.17452";
+CM_ SG_ 384 Intake_Temp "AiM channel CC49, 10 Hz, physical = raw*1-40";
+CM_ SG_ 384 Engine_Temp "AiM channel CC48, 10 Hz, physical = raw*1-40";
+CM_ SG_ 392 Pitch_Rate "AiM channel CC50, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 392 Bike_Angle "AiM channel CC51, 10 Hz, physical = raw*0.0125-409.6";
+CM_ SG_ 396 Yaw_Rate_2 "AiM channel CC52, 10 Hz, physical = raw*0.005-163.84";
+CM_ SG_ 396 acc_gyr_pro10 "AiM channel CC53, 10 Hz, physical = raw*0.0125-409.6";
+CM_ SG_ 400 EBC_Lv "AiM channel CC56, 10 Hz, physical = raw*1+1";
+CM_ SG_ 400 EBC_ON "AiM channel CC55, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 S_190B1 "AiM channel CC57, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 S_190B2 "AiM channel CC54, 10 Hz, physical = raw*1+0";
+CM_ SG_ 768 IAT_2 "AiM channel CC58, 10 Hz, physical = raw*1-40";
+CM_ SG_ 864 Minuti "AiM channel CC59, 10 Hz, physical = raw*1+0";
+CM_ SG_ 864 Ore "AiM channel CC60, 10 Hz, physical = raw*1+0";
+
+VAL_ 128 Eng_St 0 "Hi" 1 "Mid" 2 "Low" 3 " " ;
+

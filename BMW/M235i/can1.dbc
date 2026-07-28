@@ -1,0 +1,120 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMW_M235i AIM_LOGGER
+
+BO_ 217 BMW_M235i_0D9: 8 BMW_M235i
+ SG_ ECU_THROTTLE : 16|12@1+ (0.025,0) [0|102.375] "%"  AIM_LOGGER
+
+BO_ 243 BMW_M235i_0F3: 8 BMW_M235i
+ SG_ ECU_RPM : 12|12@1+ (10,0) [0|40950] "rpm"  AIM_LOGGER
+
+BO_ 371 BMW_M235i_173: 8 BMW_M235i
+ SG_ ECU_FN_ABS : 28|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ ECU_FN_ACS : 40|12@1+ (1,0) [0|4095] ""  AIM_LOGGER
+ SG_ ECU_BRK_STATE : 56|6@1+ (1,0) [0|63] ""  AIM_LOGGER
+
+BO_ 409 BMW_M235i_199: 8 BMW_M235i
+ SG_ ECU_INL_ACC : 16|16@1+ (0.000203874,-6.62589) [-6.62589|6.73496] "g"  AIM_LOGGER
+
+BO_ 410 BMW_M235i_19A: 8 BMW_M235i
+ SG_ ECU_LAT_ACC : 16|16@1+ (0.000203874,-6.62589) [-6.62589|6.73496] "g"  AIM_LOGGER
+
+BO_ 415 BMW_M235i_19F: 8 BMW_M235i
+ SG_ ECU_GYRO : 16|16@1+ (0.005,-163.8) [-163.8|163.875] "deg/s"  AIM_LOGGER
+
+BO_ 417 BMW_M235i_1A1: 8 BMW_M235i
+ SG_ ECU_SPEED : 22|10@1+ (1,0) [0|1023] "km/h"  AIM_LOGGER
+
+BO_ 442 BMW_M235i_1BA: 8 BMW_M235i
+ SG_ ECU_CUR_IBS : 24|16@1+ (0.02,-200) [-200|1110.7] "A"  AIM_LOGGER
+
+BO_ 596 BMW_M235i_254: 8 BMW_M235i
+ SG_ ECU_WS_RL : 0|15@1+ (0.01875,0) [0|614.381] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_RR : 16|15@1+ (0.01875,0) [0|614.381] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FL : 32|15@1+ (0.01875,0) [0|614.381] "km/h"  AIM_LOGGER
+ SG_ ECU_WS_FR : 48|15@1+ (0.01875,0) [0|614.381] "km/h"  AIM_LOGGER
+
+BO_ 641 BMW_M235i_281: 8 BMW_M235i
+ SG_ ECU_BATTERY : 0|12@1+ (15,0) [0|61425] "mV"  AIM_LOGGER
+
+BO_ 708 BMW_M235i_2C4: 8 BMW_M235i
+ SG_ ECU_FUEL_RAW : 0|16@1+ (1e-06,0) [0|0.065535] "l/s"  AIM_LOGGER
+
+BO_ 714 BMW_M235i_2CA: 8 BMW_M235i
+ SG_ ECU_AIR_T : 8|8@1+ (0.5,-40) [-40|87.5] "C"  AIM_LOGGER
+
+BO_ 769 BMW_M235i_301: 8 BMW_M235i
+ SG_ ECU_STER_ANG : 16|16@1+ (0.0444444,-1440) [-1440|1472.67] "deg"  AIM_LOGGER
+
+BO_ 922 BMW_M235i_39A: 8 BMW_M235i
+ SG_ ECU_GEAR_T : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1017 BMW_M235i_3F9: 8 BMW_M235i
+ SG_ ECU_WATER_T : 32|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ ECU_OIL_T : 40|8@1+ (1,-48) [-48|207] "C"  AIM_LOGGER
+ SG_ ECU_GEAR : 48|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 1019 BMW_M235i_3FB: 8 BMW_M235i
+ SG_ ECU_AIR_P : 0|8@1+ (0.002,0.598) [0.598|1.108] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol BMW / M235i, driver 02.00.04, bus mode 6";
+CM_ SG_ 217 ECU_THROTTLE "AiM channel CC01, 10 Hz, physical = raw*0.025+0";
+CM_ SG_ 243 ECU_RPM "AiM channel CC02, 10 Hz, physical = raw*10+0";
+CM_ SG_ 371 ECU_FN_ABS "AiM channel CC03, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 ECU_FN_ACS "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 371 ECU_BRK_STATE "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 409 ECU_INL_ACC "AiM channel CC06, 10 Hz, physical = raw*0.000203874-6.62589";
+CM_ SG_ 410 ECU_LAT_ACC "AiM channel CC07, 10 Hz, physical = raw*0.000203874-6.62589";
+CM_ SG_ 415 ECU_GYRO "AiM channel CC08, 10 Hz, physical = raw*0.005-163.8";
+CM_ SG_ 417 ECU_SPEED "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 442 ECU_CUR_IBS "AiM channel CC10, 10 Hz, physical = raw*0.02-200";
+CM_ SG_ 596 ECU_WS_RL "AiM channel CC11, 10 Hz, physical = raw*0.01875+0";
+CM_ SG_ 596 ECU_WS_RR "AiM channel CC12, 10 Hz, physical = raw*0.01875+0";
+CM_ SG_ 596 ECU_WS_FL "AiM channel CC13, 10 Hz, physical = raw*0.01875+0";
+CM_ SG_ 596 ECU_WS_FR "AiM channel CC14, 10 Hz, physical = raw*0.01875+0";
+CM_ SG_ 641 ECU_BATTERY "AiM channel CC15, 10 Hz, physical = raw*15+0";
+CM_ SG_ 708 ECU_FUEL_RAW "AiM channel CC16, 10 Hz, physical = raw*1e-06+0";
+CM_ SG_ 714 ECU_AIR_T "AiM channel CC17, 10 Hz, physical = raw*0.5-40";
+CM_ SG_ 769 ECU_STER_ANG "AiM channel CC18, 10 Hz, physical = raw*0.0444444-1440";
+CM_ SG_ 922 ECU_GEAR_T "AiM channel CC19, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1017 ECU_WATER_T "AiM channel CC20, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 ECU_OIL_T "AiM channel CC21, 10 Hz, physical = raw*1-48";
+CM_ SG_ 1017 ECU_GEAR "AiM channel CC22, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 1019 ECU_AIR_P "AiM channel CC23, 10 Hz, physical = raw*0.002+0.598";
+
+VAL_ 1017 ECU_GEAR 0 "-" 1 "N" 2 "R" 3 "P" 4 "-" 5 "1" 6 "2" 7 "3" 8 "4" 9 "5" 10 "6" 11 "7" 12 "8" 13 "-" ;
+

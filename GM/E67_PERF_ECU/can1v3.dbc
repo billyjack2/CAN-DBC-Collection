@@ -1,0 +1,74 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: GM_E67_PERF_ECU AIM_LOGGER
+
+BO_ 201 GM_E67_PERF_ECU_0C9: 8 GM_E67_PERF_ECU
+ SG_ OilPSw : 7|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RPM : 18|14@1+ (1,0) [0|16383] "rpm"  AIM_LOGGER
+ SG_ TPS : 32|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 501 GM_E67_PERF_ECU_1F5: 8 GM_E67_PERF_ECU
+ SG_ Gear : 24|12@1+ (1,0) [0|4095] "gear"  AIM_LOGGER
+
+BO_ 1217 GM_E67_PERF_ECU_4C1: 8 GM_E67_PERF_ECU
+ SG_ ECT : 16|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ IAT : 24|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1233 GM_E67_PERF_ECU_4D1: 8 GM_E67_PERF_ECU
+ SG_ OilT : 8|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ OilP : 16|8@1+ (0.04,0) [0|10.2] "bar"  AIM_LOGGER
+ SG_ RedPw : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MIL : 50|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 2024 GM_E67_PERF_ECU_7E8: 8 GM_E67_PERF_ECU
+ SG_ MUX M : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MapObd m11 : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+
+
+CM_ "AiM protocol GM / E67 PERF ECU, driver 03.00.04, bus mode 6";
+CM_ SG_ 201 OilPSw "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 201 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 201 TPS "AiM channel CC03, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 501 Gear "AiM channel CC04, 10 Hz, identity";
+CM_ SG_ 1217 ECT "AiM channel CC04, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1217 IAT "AiM channel CC05, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1233 OilT "AiM channel CC06, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1233 OilP "AiM channel CC07, 10 Hz, physical = raw*0.04+0";
+CM_ SG_ 1233 RedPw "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1233 MIL "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 2024 MapObd "AiM channel CC10, 10 Hz, physical = raw*0.01+0";
+
+

@@ -1,0 +1,81 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: AUDI_R8_GT4_SMC AIM_LOGGER
+
+BO_ 132 AUDI_R8_GT4_SMC_084: 8 AUDI_R8_GT4_SMC
+ SG_ Team_Speed : 32|12@1+ (0.125,0) [0|511.875] "km/h"  AIM_LOGGER
+
+BO_ 134 AUDI_R8_GT4_SMC_086: 8 AUDI_R8_GT4_SMC
+ SG_ Team_Steering : 16|14@1+ (0.1,0) [0|1638.3] "deg"  AIM_LOGGER
+
+BO_ 259 AUDI_R8_GT4_SMC_103: 8 AUDI_R8_GT4_SMC
+ SG_ Team_WspFL : 16|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspFR : 28|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRL : 40|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+ SG_ Team_WspRR : 52|12@1+ (0.1,0) [0|409.5] "km/h"  AIM_LOGGER
+
+BO_ 261 AUDI_R8_GT4_SMC_105: 8 AUDI_R8_GT4_SMC
+ SG_ Team_RPM : 16|16@1+ (0.25,0) [0|16383.8] "rpm"  AIM_LOGGER
+ SG_ Team_AnaPedal : 48|8@1+ (0.4,0) [0|102] "%"  AIM_LOGGER
+
+BO_ 262 AUDI_R8_GT4_SMC_106: 8 AUDI_R8_GT4_SMC
+ SG_ Team_Pbrake_F : 16|10@1+ (0.3,-30) [-30|276.9] "bar"  AIM_LOGGER
+
+BO_ 1536 AUDI_R8_GT4_SMC_600: 8 AUDI_R8_GT4_SMC
+ SG_ Team_Gear : 56|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+
+BO_ 1538 AUDI_R8_GT4_SMC_602: 8 AUDI_R8_GT4_SMC
+ SG_ Team_FuelCons : 0|32@1+ (0.001,0) [0|4.29497e+06] "l"  AIM_LOGGER
+
+BO_ 1600 AUDI_R8_GT4_SMC_640: 8 AUDI_R8_GT4_SMC
+ SG_ Team_Twater : 24|8@1+ (0.75,-48) [-48|143.25] "C"  AIM_LOGGER
+
+
+CM_ "AiM protocol AUDI / R8_GT4_SMC, driver 02.00.01, bus mode 6";
+CM_ SG_ 132 Team_Speed "AiM channel CC01, 10 Hz, physical = raw*0.125+0";
+CM_ SG_ 134 Team_Steering "AiM channel CC02, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Team_WspFL "AiM channel CC03, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Team_WspFR "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Team_WspRL "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 259 Team_WspRR "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 261 Team_RPM "AiM channel CC08, 10 Hz, physical = raw*0.25+0";
+CM_ SG_ 261 Team_AnaPedal "AiM channel CC07, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 262 Team_Pbrake_F "AiM channel CC09, 10 Hz, physical = raw*0.3-30";
+CM_ SG_ 1536 Team_Gear "AiM channel CC10, 10 Hz, identity";
+CM_ SG_ 1538 Team_FuelCons "AiM channel CC11, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 1600 Team_Twater "AiM channel CC12, 10 Hz, physical = raw*0.75-48";
+
+

@@ -1,0 +1,117 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_FOCUS_2013 AIM_LOGGER
+
+BO_ 16 FORD_FOCUS_2013_010: 9 FORD_FOCUS_2013
+ SG_ SignSteer : 39|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ SteerAng : 56|15@1+ (0.04375,0) [0|1433.56] "deg"  AIM_LOGGER
+
+BO_ 112 FORD_FOCUS_2013_070: 8 FORD_FOCUS_2013
+ SG_ TrqActual : 48|11@1+ (0.1,-50) [-50|154.7] "Nm"  AIM_LOGGER
+
+BO_ 128 FORD_FOCUS_2013_080: 8 FORD_FOCUS_2013
+ SG_ BrakeSw : 2|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ PPS : 8|10@1+ (1,0) [0|1023] "%"  AIM_LOGGER
+
+BO_ 144 FORD_FOCUS_2013_090: 8 FORD_FOCUS_2013
+ SG_ RPM : 40|13@1+ (2,0) [0|16382] "rpm"  AIM_LOGGER
+
+BO_ 248 FORD_FOCUS_2013_0F8: 8 FORD_FOCUS_2013
+ SG_ TurboPress : 40|16@1+ (0.01,0) [0|655.35] "bar"  AIM_LOGGER
+ SG_ EngOilTmp : 56|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+
+BO_ 304 FORD_FOCUS_2013_130: 8 FORD_FOCUS_2013
+ SG_ OilPresSw : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 312 FORD_FOCUS_2013_138: 8 FORD_FOCUS_2013
+ SG_ Gear : 20|3@1+ (1,0) [0|7] "gear"  AIM_LOGGER
+
+BO_ 400 FORD_FOCUS_2013_190: 9 FORD_FOCUS_2013
+ SG_ WhSpdFL : 8|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WhSpdFR : 24|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WhSpdRL : 40|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+ SG_ WhSpdRR : 56|15@1+ (0.01,0) [0|327.67] "km/h"  AIM_LOGGER
+
+BO_ 448 FORD_FOCUS_2013_1C0: 9 FORD_FOCUS_2013
+ SG_ DrvSlip : 12|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ BrakeTrq : 56|13@1+ (0.4,0) [0|3276.4] "Nm"  AIM_LOGGER
+
+BO_ 480 FORD_FOCUS_2013_1E0: 8 FORD_FOCUS_2013
+ SG_ VehSpeed : 40|16@1+ (0.01,0) [0|655.35] "km/h"  AIM_LOGGER
+
+BO_ 512 FORD_FOCUS_2013_200: 8 FORD_FOCUS_2013
+ SG_ BaroPress : 0|6@1+ (0.01,0.5) [0.5|1.13] "bar"  AIM_LOGGER
+
+BO_ 624 FORD_FOCUS_2013_270: 8 FORD_FOCUS_2013
+ SG_ AmbTemp : 8|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+
+BO_ 752 FORD_FOCUS_2013_2F0: 9 FORD_FOCUS_2013
+ SG_ EngineTemp : 40|8@1+ (1,-60) [-60|195] "C"  AIM_LOGGER
+ SG_ IntakeAirT : 56|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+
+BO_ 896 FORD_FOCUS_2013_380: 8 FORD_FOCUS_2013
+ SG_ FuelLev : 24|10@1+ (0.2,0) [0|204.6] "l"  AIM_LOGGER
+
+BO_ 1077 FORD_FOCUS_2013_435: 8 FORD_FOCUS_2013
+ SG_ Battery : 40|8@1+ (62.5,0) [0|15937.5] "V"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / FOCUS_2013, driver 02.00.02, bus mode 6";
+CM_ SG_ 16 SignSteer "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 16 SteerAng "AiM channel CC02, 10 Hz, physical = raw*0.04375+0";
+CM_ SG_ 112 TrqActual "AiM channel CC03, 10 Hz, physical = raw*0.1-50";
+CM_ SG_ 128 BrakeSw "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 128 PPS "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 144 RPM "AiM channel CC06, 10 Hz, physical = raw*2+0";
+CM_ SG_ 248 TurboPress "AiM channel CC08, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 248 EngOilTmp "AiM channel CC07, 10 Hz, physical = raw*1-60";
+CM_ SG_ 304 OilPresSw "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 312 Gear "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 WhSpdFL "AiM channel CC11, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 400 WhSpdFR "AiM channel CC12, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 400 WhSpdRL "AiM channel CC13, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 400 WhSpdRR "AiM channel CC14, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 448 DrvSlip "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 448 BrakeTrq "AiM channel CC16, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 480 VehSpeed "AiM channel CC17, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 512 BaroPress "AiM channel CC18, 10 Hz, physical = raw*0.01+0.5";
+CM_ SG_ 624 AmbTemp "AiM channel CC19, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 752 EngineTemp "AiM channel CC21, 10 Hz, physical = raw*1-60";
+CM_ SG_ 752 IntakeAirT "AiM channel CC20, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 896 FuelLev "AiM channel CC22, 10 Hz, physical = raw*0.2+0";
+CM_ SG_ 1077 Battery "AiM channel CC23, 10 Hz, physical = raw*62.5+0";
+
+

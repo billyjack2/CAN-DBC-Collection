@@ -1,0 +1,146 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: KTM_X_BOW_GT4 AIM_LOGGER
+
+BO_ 304 KTM_X_BOW_GT4_130: 8 KTM_X_BOW_GT4
+ SG_ Acc_Y : 32|16@1+ (0.0001274,-4.175) [-4.175|4.17416] ""  AIM_LOGGER
+
+BO_ 305 KTM_X_BOW_GT4_131: 8 KTM_X_BOW_GT4
+ SG_ Acc_X : 32|16@1+ (0.0001274,-4.175) [-4.175|4.17416] ""  AIM_LOGGER
+
+BO_ 336 KTM_X_BOW_GT4_150: 8 KTM_X_BOW_GT4
+ SG_ Gear_pot : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Fuel_cons : 24|16@1+ (0.004384,0) [0|287.305] ""  AIM_LOGGER
+ SG_ p_AC : 40|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ pwmAC : 48|8@1+ (0.1023,0) [0|26.0865] ""  AIM_LOGGER
+ SG_ Out_Status : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 338 KTM_X_BOW_GT4_152: 8 KTM_X_BOW_GT4
+ SG_ pCoMP : 8|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+ SG_ T_gearbox : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear_shift_req : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Gear : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 340 KTM_X_BOW_GT4_154: 8 KTM_X_BOW_GT4
+ SG_ Sensor_Diag : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ T_oil : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Button : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ P_oil : 40|16@1+ (0.001,0) [0|65.535] ""  AIM_LOGGER
+
+BO_ 342 KTM_X_BOW_GT4_156: 8 KTM_X_BOW_GT4
+ SG_ Lambda : 0|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+ SG_ Air_mass_flow : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Lambda_Target : 16|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+ SG_ Catlyst_Tmp : 24|8@1+ (5,0) [0|1275] ""  AIM_LOGGER
+ SG_ Spark_Adv : 32|8@1+ (0.5,-64) [-64|63.5] ""  AIM_LOGGER
+ SG_ CLC_fuel : 40|8@1+ (0.78125,-100) [-100|99.2188] ""  AIM_LOGGER
+ SG_ P_fuel_H : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 416 KTM_X_BOW_GT4_1A0: 8 KTM_X_BOW_GT4
+ SG_ ABS_error : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABS_brk : 11|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 640 KTM_X_BOW_GT4_280: 8 KTM_X_BOW_GT4
+ SG_ RPM : 16|16@1+ (0.25,0) [0|16383.8] ""  AIM_LOGGER
+ SG_ Pedal_pos : 40|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+
+BO_ 648 KTM_X_BOW_GT4_288: 8 KTM_X_BOW_GT4
+ SG_ Water_temp : 8|8@1+ (0.75,-48) [-48|143.25] ""  AIM_LOGGER
+
+BO_ 672 KTM_X_BOW_GT4_2A0: 8 KTM_X_BOW_GT4
+ SG_ ABS_switch : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 896 KTM_X_BOW_GT4_380: 8 KTM_X_BOW_GT4
+ SG_ Air_temp : 8|8@1+ (0.75,-48) [-48|143.25] ""  AIM_LOGGER
+ SG_ TPS : 56|8@1+ (0.4,0) [0|102] ""  AIM_LOGGER
+
+BO_ 1056 KTM_X_BOW_GT4_420: 8 KTM_X_BOW_GT4
+ SG_ T_Air : 8|8@1+ (0.5,-50) [-50|77.5] ""  AIM_LOGGER
+
+BO_ 1184 KTM_X_BOW_GT4_4A0: 8 KTM_X_BOW_GT4
+ SG_ Speed_fl : 0|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Speed_fr : 16|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Speed_rl : 32|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+ SG_ Speed_rr : 48|16@1+ (0.005,0) [0|327.675] ""  AIM_LOGGER
+
+BO_ 1192 KTM_X_BOW_GT4_4A8: 8 KTM_X_BOW_GT4
+ SG_ Brake_press_F : 16|12@1+ (0.1,0) [0|409.5] ""  AIM_LOGGER
+
+BO_ 1416 KTM_X_BOW_GT4_588: 8 KTM_X_BOW_GT4
+ SG_ MAP_press : 32|8@1+ (0.01,0) [0|2.55] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol KTM / X-BOW_GT4, driver 00.01.02, bus mode ?";
+CM_ SG_ 304 Acc_Y "AiM channel ECU 6, 20 Hz, physical = raw*0.0001274-4.175";
+CM_ SG_ 305 Acc_X "AiM channel ECU 5, 20 Hz, physical = raw*0.0001274-4.175";
+CM_ SG_ 336 Gear_pot "AiM channel ECU 13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 336 Fuel_cons "AiM channel ECU 25, 10 Hz, physical = raw*0.004384+0";
+CM_ SG_ 336 p_AC "AiM channel ECU 12, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 336 pwmAC "AiM channel ECU 14, 10 Hz, physical = raw*0.1023+0";
+CM_ SG_ 336 Out_Status "AiM channel ECU 21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 338 pCoMP "AiM channel ECU 15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 338 T_gearbox "AiM channel ECU 23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 338 Gear_shift_req "AiM channel ECU 16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 338 Gear "AiM channel ECU 17, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 340 Sensor_Diag "AiM channel ECU 19, 10 Hz, physical = raw*1+0";
+CM_ SG_ 340 T_oil "AiM channel ECU 24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 340 Button "AiM channel ECU 20, 10 Hz, physical = raw*1+0";
+CM_ SG_ 340 P_oil "AiM channel ECU 22, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 342 Lambda "AiM channel ECU 18, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 342 Air_mass_flow "AiM channel ECU 28, 10 Hz, physical = raw*1+0";
+CM_ SG_ 342 Lambda_Target "AiM channel ECU 36, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 342 Catlyst_Tmp "AiM channel ECU 37, 10 Hz, physical = raw*5+0";
+CM_ SG_ 342 Spark_Adv "AiM channel ECU 29, 10 Hz, physical = raw*0.5-64";
+CM_ SG_ 342 CLC_fuel "AiM channel ECU 30, 10 Hz, physical = raw*0.78125-100";
+CM_ SG_ 342 P_fuel_H "AiM channel ECU 31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 ABS_error "AiM channel ECU 34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 416 ABS_brk "AiM channel ECU 35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 640 RPM "AiM channel ECU 1, 20 Hz, physical = raw*0.25+0";
+CM_ SG_ 640 Pedal_pos "AiM channel ECU 27, 10 Hz, physical = raw*0.4+0";
+CM_ SG_ 648 Water_temp "AiM channel ECU 32, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 672 ABS_switch "AiM channel ECU 33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 896 Air_temp "AiM channel ECU 3, 10 Hz, physical = raw*0.75-48";
+CM_ SG_ 896 TPS "AiM channel ECU 2, 20 Hz, physical = raw*0.4+0";
+CM_ SG_ 1056 T_Air "AiM channel ECU 26, 10 Hz, physical = raw*0.5-50";
+CM_ SG_ 1184 Speed_fl "AiM channel ECU 8, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 Speed_fr "AiM channel ECU 9, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 Speed_rl "AiM channel ECU 10, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1184 Speed_rr "AiM channel ECU 11, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 1192 Brake_press_F "AiM channel ECU 7, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 1416 MAP_press "AiM channel ECU 4, 20 Hz, physical = raw*0.01+0";
+
+VAL_ 338 Gear 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 " " 8 " " 255 "R" ;
+

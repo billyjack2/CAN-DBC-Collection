@@ -1,0 +1,148 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: FORD_FIESTA AIM_LOGGER
+
+BO_ 115 FORD_FIESTA_073: 9 FORD_FIESTA
+ SG_ YawRateCalib : 8|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ YawRate : 9|15@1+ (0.1,-360) [-360|2916.7] "deg/s"  AIM_LOGGER
+ SG_ LatAccCalib : 24|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LatAcc : 25|15@1+ (0.00101937,-3.0581) [-3.0581|30.3435] "g"  AIM_LOGGER
+ SG_ LongAccCalib : 40|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ LongAcc : 41|15@1+ (0.00101937,-3.0581) [-3.0581|30.3435] "g"  AIM_LOGGER
+ SG_ ROLLRATECALIB : 56|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ RollRate : 57|15@1+ (0.1,-360) [-360|2916.7] "deg/s"  AIM_LOGGER
+
+BO_ 128 FORD_FIESTA_080: 8 FORD_FIESTA
+ SG_ SWAngle : 8|16@1+ (0.1,-1000) [-1000|5553.5] "deg"  AIM_LOGGER
+ SG_ SWAngleCalib : 47|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 253 FORD_FIESTA_0FD: 8 FORD_FIESTA
+ SG_ ExtimAmbTemp : 16|10@1+ (0.25,-128) [-128|127.75] "C"  AIM_LOGGER
+ SG_ AccPedalPosD : 24|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 400 FORD_FIESTA_190: 8 FORD_FIESTA
+ SG_ AccPedRaw : 8|10@1+ (1,0) [0|1023] ""  AIM_LOGGER
+ SG_ Clutch : 20|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ Brake : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ FuelInst : 56|8@1+ (0.392157,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 513 FORD_FIESTA_201: 8 FORD_FIESTA
+ SG_ RPM : 8|15@1+ (1,0) [0|32767] "rpm"  AIM_LOGGER
+ SG_ AccPedalPos : 48|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 526 FORD_FIESTA_20E: 8 FORD_FIESTA
+ SG_ KVMSpeed : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+BO_ 527 FORD_FIESTA_20F: 8 FORD_FIESTA
+ SG_ BrakePress : 8|16@1+ (0.01,-300) [-300|355.35] "bar"  AIM_LOGGER
+
+BO_ 529 FORD_FIESTA_211: 8 FORD_FIESTA
+ SG_ ABSSpike : 22|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABSFail : 28|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ ABSEvent : 29|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ EBDFail : 31|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 561 FORD_FIESTA_231: 8 FORD_FIESTA
+ SG_ Gear : 4|4@1+ (1,0) [0|15] "gear"  AIM_LOGGER
+
+BO_ 576 FORD_FIESTA_240: 8 FORD_FIESTA
+ SG_ EPASFail : 15|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 864 FORD_FIESTA_360: 8 FORD_FIESTA
+ SG_ IntakeAirTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1056 FORD_FIESTA_420: 8 FORD_FIESTA
+ SG_ WaterTemp : 0|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+ SG_ AtmPress : 24|8@1+ (0.01,0) [0|2.55] "bar"  AIM_LOGGER
+ SG_ BattChargeTell : 33|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+ SG_ MILTelTale : 38|2@1+ (1,0) [0|3] ""  AIM_LOGGER
+ SG_ OilPressTellTale : 44|1@1+ (1,0) [0|1] ""  AIM_LOGGER
+
+BO_ 1060 FORD_FIESTA_424: 8 FORD_FIESTA
+ SG_ IntakeAirTempPID : 56|8@1+ (1,-40) [-40|215] "C"  AIM_LOGGER
+
+BO_ 1072 FORD_FIESTA_430: 8 FORD_FIESTA
+ SG_ FuelLevel : 0|8@1+ (0.5,0) [0|127.5] "%"  AIM_LOGGER
+
+BO_ 1200 FORD_FIESTA_4B0: 9 FORD_FIESTA
+ SG_ SpeedFL : 8|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedFR : 24|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRL : 40|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+ SG_ SpeedRR : 56|16@1+ (0.01,-100) [-100|555.35] "km/h"  AIM_LOGGER
+
+
+CM_ "AiM protocol FORD / FIESTA, driver 02.00.00, bus mode 6";
+CM_ SG_ 115 YawRateCalib "AiM channel CC02, 10 Hz, physical = raw*1+0";
+CM_ SG_ 115 YawRate "AiM channel CC01, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 115 LatAccCalib "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 115 LatAcc "AiM channel CC03, 10 Hz, physical = raw*0.00101937-3.0581";
+CM_ SG_ 115 LongAccCalib "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 115 LongAcc "AiM channel CC06, 10 Hz, physical = raw*0.00101937-3.0581";
+CM_ SG_ 115 ROLLRATECALIB "AiM channel CC07, 10 Hz, physical = raw*1+0";
+CM_ SG_ 115 RollRate "AiM channel CC08, 10 Hz, physical = raw*0.1-360";
+CM_ SG_ 128 SWAngle "AiM channel CC10, 10 Hz, physical = raw*0.1-1000";
+CM_ SG_ 128 SWAngleCalib "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 253 ExtimAmbTemp "AiM channel CC11, 10 Hz, physical = raw*0.25-128";
+CM_ SG_ 253 AccPedalPosD "AiM channel CC12, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 400 AccPedRaw "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 Clutch "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 Brake "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 400 FuelInst "AiM channel CC16, 10 Hz, physical = raw*0.392157+0";
+CM_ SG_ 513 RPM "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 513 AccPedalPos "AiM channel CC18, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 526 KVMSpeed "AiM channel CC19, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 527 BrakePress "AiM channel CC20, 10 Hz, physical = raw*0.01-300";
+CM_ SG_ 529 ABSSpike "AiM channel CC21, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 ABSFail "AiM channel CC24, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 ABSEvent "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 529 EBDFail "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 561 Gear "AiM channel CC25, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 576 EPASFail "AiM channel CC26, 10 Hz, physical = raw*1+0";
+CM_ SG_ 864 IntakeAirTemp "AiM channel CC27, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 WaterTemp "AiM channel CC28, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1056 AtmPress "AiM channel CC29, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 1056 BattChargeTell "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 MILTelTale "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1056 OilPressTellTale "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 1060 IntakeAirTempPID "AiM channel CC33, 10 Hz, physical = raw*1-40";
+CM_ SG_ 1072 FuelLevel "AiM channel CC34, 10 Hz, physical = raw*0.5+0";
+CM_ SG_ 1200 SpeedFL "AiM channel CC35, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedFR "AiM channel CC36, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedRL "AiM channel CC37, 10 Hz, physical = raw*0.01-100";
+CM_ SG_ 1200 SpeedRR "AiM channel CC38, 10 Hz, physical = raw*0.01-100";
+
+VAL_ 561 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" ;
+

@@ -1,0 +1,61 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EM_DTM_2012 AIM_LOGGER
+
+BO_ 512 EM_DTM_2012_200: 9 EM_DTM_2012
+ SG_ RPM : 8|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BrakePress : 24|16@1+ (0.005,0) [0|327.675] "bar"  AIM_LOGGER
+ SG_ LapDist : 40|16@1+ (0.1,0) [0|6553.5] "m"  AIM_LOGGER
+ SG_ ThrotPos : 56|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+
+BO_ 516 EM_DTM_2012_204: 9 EM_DTM_2012
+ SG_ VehSpeed : 8|16@1+ (0.1,0) [0|6553.5] "km/h"  AIM_LOGGER
+ SG_ SteerAngle : 24|16@1+ (0.01,0) [0|655.35] "deg"  AIM_LOGGER
+ SG_ PedalPos : 40|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ LapNumber : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol EM / DTM_2012, driver 02.00.00, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*1+0";
+CM_ SG_ 512 BrakePress "AiM channel CC03, 10 Hz, physical = raw*0.005+0";
+CM_ SG_ 512 LapDist "AiM channel CC04, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 512 ThrotPos "AiM channel CC02, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 516 VehSpeed "AiM channel CC05, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 516 SteerAngle "AiM channel CC07, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 516 PedalPos "AiM channel CC06, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 516 LapNumber "AiM channel CC08, 10 Hz, physical = raw*1+0";
+
+

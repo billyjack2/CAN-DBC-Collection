@@ -1,0 +1,156 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: IGNITECH_IGNIJET_12A AIM_LOGGER
+
+BO_ 806 IGNITECH_IGNIJET_12A_326: 8 IGNITECH_IGNIJET_12A
+ SG_ FlagLimiter : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ IgnAdv : 8|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ InjTa1 : 16|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ InjTb1 : 24|8@1+ (0.1,0) [0|25.5] "ms"  AIM_LOGGER
+ SG_ EngT : 32|8@1+ (1,-100) [-100|155] "C"  AIM_LOGGER
+ SG_ IntAirT : 40|8@1+ (1,-100) [-100|155] "C"  AIM_LOGGER
+ SG_ Gear : 48|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ GearState : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 807 IGNITECH_IGNIJET_12A_327: 8 IGNITECH_IGNIJET_12A
+ SG_ AFR : 0|8@1+ (0.1,0) [0|25.5] "λ"  AIM_LOGGER
+ SG_ AFR1 : 8|8@1+ (0.1,0) [0|25.5] "λ"  AIM_LOGGER
+ SG_ RPM : 16|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+ SG_ BaroP : 32|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ VBatt : 48|16@1+ (1,0) [0|65535] "V"  AIM_LOGGER
+
+BO_ 808 IGNITECH_IGNIJET_12A_328: 8 IGNITECH_IGNIJET_12A
+ SG_ ExhServo : 0|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ InServo : 16|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ PotVolt : 32|16@1+ (1,0) [0|65535] "mV"  AIM_LOGGER
+ SG_ RearSpeed : 48|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 809 IGNITECH_IGNIJET_12A_329: 8 IGNITECH_IGNIJET_12A
+ SG_ MAP : 0|16@1+ (0.001,0) [0|65.535] "bar"  AIM_LOGGER
+ SG_ Throttle : 16|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ TpsCorrInj : 32|16@1+ (0.1,0) [0|6553.5] "%"  AIM_LOGGER
+ SG_ FrontSpeed : 48|16@1+ (1,0) [0|65535] "km/h"  AIM_LOGGER
+
+BO_ 810 IGNITECH_IGNIJET_12A_32A: 8 IGNITECH_IGNIJET_12A
+ SG_ Slip : 0|16@1+ (0.01,0) [0|655.35] "%"  AIM_LOGGER
+ SG_ AdvRetTrk : 16|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ VehSpdDer : 32|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ RPMDer : 48|16@1+ (1,0) [0|65535] "rpm"  AIM_LOGGER
+
+BO_ 811 IGNITECH_IGNIJET_12A_32B: 8 IGNITECH_IGNIJET_12A
+ SG_ AdvRetAcc : 0|16@1+ (0.1,0) [0|6553.5] "deg"  AIM_LOGGER
+ SG_ AccTreshold : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ DegFaultIgn : 24|8@1+ (0.1,0) [0|25.5] ""  AIM_LOGGER
+ SG_ PropEffect : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ MinAdvDes : 40|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ StLimit : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ StLimitRPM : 56|8@1+ (100,0) [0|25500] ""  AIM_LOGGER
+
+BO_ 812 IGNITECH_IGNIJET_12A_32C: 8 IGNITECH_IGNIJET_12A
+ SG_ Proprietary1 : 0|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Proprietary2 : 16|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Proprietary3 : 32|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 813 IGNITECH_IGNIJET_12A_32D: 8 IGNITECH_IGNIJET_12A
+ SG_ FlagMulti1 : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagMulti2 : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ VoltMin1 : 16|8@1+ (10,0) [0|2550] "mV"  AIM_LOGGER
+ SG_ VoltMin2 : 24|8@1+ (10,0) [0|2550] "mV"  AIM_LOGGER
+ SG_ VoltMin3 : 32|8@1+ (10,0) [0|2550] "mV"  AIM_LOGGER
+ SG_ CmpTp : 40|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ CmpIap : 48|8@1+ (1,0) [0|255] "%"  AIM_LOGGER
+ SG_ Proprietary4 : 56|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 814 IGNITECH_IGNIJET_12A_32E: 8 IGNITECH_IGNIJET_12A
+ SG_ FlagOutRng : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ FlagMaxVal : 8|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Proprietary5 : 16|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Proprietary6 : 24|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ Proprietary7 : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol IGNITECH / IGNIJET_12A, driver 02.00.04, bus mode 6";
+CM_ SG_ 806 FlagLimiter "AiM channel CC04, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 IgnAdv "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 806 InjTa1 "AiM channel CC06, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 806 InjTb1 "AiM channel CC07, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 806 EngT "AiM channel CC03, 10 Hz, physical = raw*1-100";
+CM_ SG_ 806 IntAirT "AiM channel CC02, 10 Hz, physical = raw*1-100";
+CM_ SG_ 806 Gear "AiM channel CC01, 10 Hz, enumeration, see VAL_";
+CM_ SG_ 806 GearState "AiM channel CC08, 10 Hz, physical = raw*1+0";
+CM_ SG_ 807 AFR "AiM channel CC10, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 807 AFR1 "AiM channel CC11, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 807 RPM "AiM channel CC09, 10 Hz, physical = raw*1+0";
+CM_ SG_ 807 BaroP "AiM channel CC12, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 807 VBatt "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 ExhServo "AiM channel CC15, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 InServo "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 PotVolt "AiM channel CC17, 10 Hz, physical = raw*1+0";
+CM_ SG_ 808 RearSpeed "AiM channel CC14, 10 Hz, physical = raw*1+0";
+CM_ SG_ 809 MAP "AiM channel CC19, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 809 Throttle "AiM channel CC20, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 809 TpsCorrInj "AiM channel CC21, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 809 FrontSpeed "AiM channel CC18, 10 Hz, physical = raw*1+0";
+CM_ SG_ 810 Slip "AiM channel CC22, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 810 AdvRetTrk "AiM channel CC23, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 810 VehSpdDer "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 810 RPMDer "AiM channel CC25, 10 Hz, physical = raw*1+0";
+CM_ SG_ 811 AdvRetAcc "AiM channel CC26, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 811 AccTreshold "AiM channel CC27, 10 Hz, physical = raw*1+0";
+CM_ SG_ 811 DegFaultIgn "AiM channel CC28, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 811 PropEffect "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 811 MinAdvDes "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 811 StLimit "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 811 StLimitRPM "AiM channel CC32, 10 Hz, physical = raw*100+0";
+CM_ SG_ 812 Proprietary1 "AiM channel CC33, 10 Hz, physical = raw*1+0";
+CM_ SG_ 812 Proprietary2 "AiM channel CC34, 10 Hz, physical = raw*1+0";
+CM_ SG_ 812 Proprietary3 "AiM channel CC35, 10 Hz, physical = raw*1+0";
+CM_ SG_ 813 FlagMulti1 "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 813 FlagMulti2 "AiM channel CC37, 10 Hz, physical = raw*1+0";
+CM_ SG_ 813 VoltMin1 "AiM channel CC38, 10 Hz, physical = raw*10+0";
+CM_ SG_ 813 VoltMin2 "AiM channel CC39, 10 Hz, physical = raw*10+0";
+CM_ SG_ 813 VoltMin3 "AiM channel CC40, 10 Hz, physical = raw*10+0";
+CM_ SG_ 813 CmpTp "AiM channel CC41, 10 Hz, physical = raw*1+0";
+CM_ SG_ 813 CmpIap "AiM channel CC42, 10 Hz, physical = raw*1+0";
+CM_ SG_ 813 Proprietary4 "AiM channel CC43, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 FlagOutRng "AiM channel CC44, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 FlagMaxVal "AiM channel CC45, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 Proprietary5 "AiM channel CC46, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 Proprietary6 "AiM channel CC47, 10 Hz, physical = raw*1+0";
+CM_ SG_ 814 Proprietary7 "AiM channel CC48, 10 Hz, physical = raw*1+0";
+
+VAL_ 806 Gear -1 "R" 0 "N" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "-" ;
+

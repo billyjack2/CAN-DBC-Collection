@@ -1,0 +1,141 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: SODEMO_EV_14 AIM_LOGGER
+
+BO_ 512 SODEMO_EV_14_200: 9 SODEMO_EV_14
+ SG_ RPM : 8|16@1+ (10,0) [0|655350] "rpm"  AIM_LOGGER
+ SG_ TPS1 : 24|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+ SG_ MAP : 40|10@1+ (4,0) [0|4092] "bar"  AIM_LOGGER
+ SG_ Rich : 56|10@1+ (0.00195503,0) [0|2] ""  AIM_LOGGER
+
+BO_ 516 SODEMO_EV_14_204: 8 SODEMO_EV_14
+ SG_ AirTemp : 8|10@1+ (0.156403,-30) [-30|130] ""  AIM_LOGGER
+ SG_ TPS2 : 24|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+ SG_ PPS1 : 40|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+ SG_ CAM1Ang : 48|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+
+BO_ 520 SODEMO_EV_14_208: 8 SODEMO_EV_14
+ SG_ CAM2Ang : 0|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ CAM3Ang : 16|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ CAM4Ang : 32|8@1+ (1,0) [0|255] "deg"  AIM_LOGGER
+ SG_ Speed : 48|8@1+ (1.373,0) [0|350.115] "km/h"  AIM_LOGGER
+
+BO_ 524 SODEMO_EV_14_20C: 8 SODEMO_EV_14
+ SG_ SetCAM12 : 8|16@1+ (1,0) [0|65535] "deg"  AIM_LOGGER
+ SG_ Advance : 16|8@1+ (1,-180) [-180|75] "deg"  AIM_LOGGER
+ SG_ Inj1Time : 40|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ SetCAM34 : 48|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+
+BO_ 528 SODEMO_EV_14_210: 9 SODEMO_EV_14
+ SG_ WaterTemp : 8|10@1+ (0.156403,-30) [-30|130] "C"  AIM_LOGGER
+ SG_ Inj2Time : 24|16@1+ (0.001,0) [0|65.535] "h"  AIM_LOGGER
+ SG_ CarterPress : 40|10@1+ (0.00124633,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ OilTemp : 56|10@1+ (0.156403,0) [0|160] "C"  AIM_LOGGER
+
+BO_ 532 SODEMO_EV_14_214: 9 SODEMO_EV_14
+ SG_ Gear : 8|8@1+ (1,0) [0|255] "gear"  AIM_LOGGER
+ SG_ TotKm : 24|16@1+ (0.1,0) [0|6553.5] ""  AIM_LOGGER
+ SG_ ErrFlag : 40|10@1+ (1,0) [0|1023] ""  AIM_LOGGER
+ SG_ ErrFlag2 : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+BO_ 536 SODEMO_EV_14_218: 9 SODEMO_EV_14
+ SG_ AtmPress : 8|10@1+ (0.00124633,0) [0|1.275] "bar"  AIM_LOGGER
+ SG_ VPotBV : 24|10@1+ (4.88759,0) [0|5000] "V"  AIM_LOGGER
+ SG_ FuelPress : 40|10@1+ (0.0146628,0) [0|15] "bar"  AIM_LOGGER
+ SG_ OilPress : 56|10@1+ (0.0146628,0) [0|15] "bar"  AIM_LOGGER
+
+BO_ 540 SODEMO_EV_14_21C: 9 SODEMO_EV_14
+ SG_ RCOCAM1 : 8|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ RCOCAM2 : 24|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ RCOCAM3 : 40|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+ SG_ RCOCAM4 : 56|16@1+ (1,0) [0|65535] "%"  AIM_LOGGER
+
+BO_ 544 SODEMO_EV_14_220: 9 SODEMO_EV_14
+ SG_ BattVolt : 8|10@1+ (20.0391,0) [0|20500] "V"  AIM_LOGGER
+ SG_ FuelRem : 24|16@1+ (0.01,0) [0|655.35] "UKgal"  AIM_LOGGER
+ SG_ FlagSw : 32|8@1+ (1,0) [0|255] ""  AIM_LOGGER
+ SG_ PPS2 : 56|10@1+ (0.0977517,0) [0|100] "%"  AIM_LOGGER
+
+BO_ 548 SODEMO_EV_14_224: 9 SODEMO_EV_14
+ SG_ PhaseFlag : 8|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ FuelBurned : 24|16@1+ (0.01,0) [0|655.35] "UKgal"  AIM_LOGGER
+ SG_ CorrFlag : 40|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+ SG_ Libre : 56|16@1+ (1,0) [0|65535] ""  AIM_LOGGER
+
+
+CM_ "AiM protocol SODEMO / EV 14, driver 02.00.04, bus mode 6";
+CM_ SG_ 512 RPM "AiM channel CC01, 10 Hz, physical = raw*10+0";
+CM_ SG_ 512 TPS1 "AiM channel CC03, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 512 MAP "AiM channel CC02, 10 Hz, physical = raw*4+0";
+CM_ SG_ 512 Rich "AiM channel CC04, 10 Hz, physical = raw*0.00195503+0";
+CM_ SG_ 516 AirTemp "AiM channel CC08, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 516 TPS2 "AiM channel CC06, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 516 PPS1 "AiM channel CC07, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 516 CAM1Ang "AiM channel CC05, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 CAM2Ang "AiM channel CC12, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 CAM3Ang "AiM channel CC10, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 CAM4Ang "AiM channel CC11, 10 Hz, physical = raw*1+0";
+CM_ SG_ 520 Speed "AiM channel CC09, 10 Hz, physical = raw*1.373+0";
+CM_ SG_ 524 SetCAM12 "AiM channel CC13, 10 Hz, physical = raw*1+0";
+CM_ SG_ 524 Advance "AiM channel CC14, 10 Hz, physical = raw*1-180";
+CM_ SG_ 524 Inj1Time "AiM channel CC15, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 524 SetCAM34 "AiM channel CC16, 10 Hz, physical = raw*1+0";
+CM_ SG_ 528 WaterTemp "AiM channel CC17, 10 Hz, physical = raw*0.156403-30";
+CM_ SG_ 528 Inj2Time "AiM channel CC20, 10 Hz, physical = raw*0.001+0";
+CM_ SG_ 528 CarterPress "AiM channel CC19, 10 Hz, physical = raw*0.00124633+0";
+CM_ SG_ 528 OilTemp "AiM channel CC18, 10 Hz, physical = raw*0.156403+0";
+CM_ SG_ 532 Gear "AiM channel CC21, 10 Hz, identity";
+CM_ SG_ 532 TotKm "AiM channel CC24, 10 Hz, physical = raw*0.1+0";
+CM_ SG_ 532 ErrFlag "AiM channel CC22, 10 Hz, physical = raw*1+0";
+CM_ SG_ 532 ErrFlag2 "AiM channel CC23, 10 Hz, physical = raw*1+0";
+CM_ SG_ 536 AtmPress "AiM channel CC25, 10 Hz, physical = raw*0.00124633+0";
+CM_ SG_ 536 VPotBV "AiM channel CC28, 10 Hz, physical = raw*4.88759+0";
+CM_ SG_ 536 FuelPress "AiM channel CC26, 10 Hz, physical = raw*0.0146628+0";
+CM_ SG_ 536 OilPress "AiM channel CC27, 10 Hz, physical = raw*0.0146628+0";
+CM_ SG_ 540 RCOCAM1 "AiM channel CC29, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 RCOCAM2 "AiM channel CC30, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 RCOCAM3 "AiM channel CC31, 10 Hz, physical = raw*1+0";
+CM_ SG_ 540 RCOCAM4 "AiM channel CC32, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 BattVolt "AiM channel CC34, 10 Hz, physical = raw*20.0391+0";
+CM_ SG_ 544 FuelRem "AiM channel CC35, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 544 FlagSw "AiM channel CC36, 10 Hz, physical = raw*1+0";
+CM_ SG_ 544 PPS2 "AiM channel CC33, 10 Hz, physical = raw*0.0977517+0";
+CM_ SG_ 548 PhaseFlag "AiM channel CC38, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 FuelBurned "AiM channel CC37, 10 Hz, physical = raw*0.01+0";
+CM_ SG_ 548 CorrFlag "AiM channel CC39, 10 Hz, physical = raw*1+0";
+CM_ SG_ 548 Libre "AiM channel CC40, 10 Hz, physical = raw*1+0";
+
+
